@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import dictionary from '../src/dictionary.js';
 import { setDictionary, fits, isWord, letterPower } from '../src/lexicon.js';
 import { COMMON } from '../src/words.js';
-import { WORLDS, WORLD_IDS } from '../src/worlds.js';
-import { evaluate } from '../src/engine.js';
+import { PLACES, PLACE_IDS, ADJ_IDS, themeWords } from '../src/worlds.js';
+import { cursedLetter } from '../src/engine.js';
+import { readThemes, problems } from '../tools/themes.mjs';
 import { Hints, HINT_IDS } from '../src/hints.js';
 import { Game, newState } from '../src/game.js';
 
@@ -16,10 +17,12 @@ const close = (a, b) => assert.ok(Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(
 
 test('every listed word is spellable, and every clue fits an ordinary rack', () => {
   for (const w of COMMON) assert.ok(isWord(w.toUpperCase()), w);
-  for (const id of WORLD_IDS) {
-    for (const w of WORLDS[id].fits) assert.ok(isWord(w), w);
-    for (const [w] of WORLDS[id].clues) assert.ok(isWord(w) && w.length <= 8, w);
-  }
+  for (const id of [...PLACE_IDS, ...ADJ_IDS]) for (const w of themeWords(id)) assert.ok(isWord(w), w);
+});
+test('the theme files are sound, and built', () => {
+  const themes = readThemes();
+  assert.deepEqual(problems(themes, isWord, ADJ_IDS), []);
+  assert.deepEqual(themes.map((t) => [t.id, t.words, t.clues]), PLACE_IDS.map((id) => [id, PLACES[id].fits, PLACES[id].clues]), 'run npm run build');
 });
 test('forms of a themed word fit too, coincidences do not', () => {
   for (const w of ['SWINGS', 'SWINGING', 'HOPPED', 'SLIDING', 'SHOUTED']) assert.ok(fits('playground', w), w);
@@ -38,7 +41,7 @@ test('any real word pays and keeps earning, gibberish does not', () => {
 test('off-theme words always work, fitting ones count double', () => {
   const g = game({ rack: [...'TABLESAND'] });
   assert.ok(g.check('TABLE').paid > 0 && !g.check('TABLE').fits);
-  const other = game({ rack: [...'TABLESAND'], world: 'seaside' });
+  const other = game({ rack: [...'TABLESAND'], place: 'seaside' });
   assert.ok(other.check('SAND').fits);
   close(other.payout('SAND'), 2 * letterPower('SAND'));
 });
@@ -52,22 +55,21 @@ test('solving clues reveals more, pays lead and finally keeps the rule', () => {
     if (i < 7) assert.equal(g.s.mastered.length, 0);
   }
   assert.ok(g.leadNow() > 4);
-  assert.deepEqual([g.s.mastered, g.openClues().length, g.s.solvedNow], [['playground'], 0, 8]);
+  assert.deepEqual([g.s.mastered, g.openClues().length, g.s.here.length], [['echoing'], 0, 8]);
   g.startOver();
-  assert.ok(g.buyWorld('kitchen'));
   g.s.prev = 'CAT';
-  assert.ok(g.chains('TOP'), 'the playground rule came along');
+  assert.ok(g.chains('TOP'), 'the echoing rule came along');
 });
 test('each world plays by its own rule', () => {
   const play = game({ rack: [...'TOPXXXXX'] });
   const plain = play.check('TOP').paid;
   play.s.prev = 'CAT';
   close(play.check('TOP').paid, 2 * plain);
-  const cook = game({ world: 'kitchen', words: { TABLE: 1 } });
+  const cook = game({ adj: 'warm', words: { TABLE: 1 } });
   const cold = cook.ev.rate;
   for (let i = 0; i < 400; i++) cook.tick(1);
   close(cook.ev.rate, 3 * cold);
-  const sea = game({ world: 'seaside' });
+  const sea = game({ adj: 'deep' });
   assert.equal(sea.rackSize, 10);
 });
 test('the preview tells the truth', () => {
@@ -80,9 +82,10 @@ test('the preview tells the truth', () => {
 });
 test('bad racks never get stuck', () => {
   const racks = ['VVWJQXKZ', 'QQQQQQQQ', 'IIIIUUUU', 'BCDFGHJK', 'ZZZXXXVV', 'EEEEEEEE', 'JVQXZWKY', 'AAAAAAAA', ''];
-  for (const world of WORLD_IDS) for (const rack of racks) {
-    for (let seed = 1; seed <= 6; seed++) {
-      const g = game({ rack: [...rack], world }, seed);
+  PLACE_IDS.forEach((place, n) => racks.forEach((rack, m) => {
+    const adj = ADJ_IDS[(n + m) % ADJ_IDS.length];
+    for (let seed = 1; seed <= 2; seed++) {
+      const g = game({ rack: [...rack], place, adj }, seed);
       let worst = 0;
       let since = 0;
       for (let words = 0; words < 12;) {
@@ -91,10 +94,10 @@ test('bad racks never get stuck', () => {
         if (g.swap()) assert.ok(g.spellable().some((f) => f.w.length >= 4), 'a swapped rack always has a word');
         g.tick(0.5);
         since += 0.5;
-        assert.ok(since < 14, `stuck from ${rack}`);
+        assert.ok(since < 14, `stuck from ${rack} in ${adj} ${place}`);
       }
     }
-  }
+  }))
 });
 test('a rack that fills up by itself can always spell something', () => {
   for (let seed = 1; seed <= 200; seed++) {
@@ -151,7 +154,7 @@ test('starting over always pays, and what you buy changes the next board', () =>
   g.s.words = {};
   g.s.cells = {};
   g.refresh();
-  g.s.rack = [...'CATBAKERX'];
+  Object.assign(g.s, { rack: [...'CATBAKERX'], place: 'playground', adj: 'echoing' });
   assert.ok(g.payout('CAT') > letterPower('CAT') * 1.49, 'an old friend is stronger');
   g.s.prev = null;
   close(g.payout('BAKER'), letterPower('BAKER') * 2);
@@ -198,30 +201,72 @@ test('stacking never covers a whole word, and crossing words must stay real', ()
     for (const b of board.ev.board.words) assert.ok(isWord(b.w) && board.s.words[b.w], b.w);
   }
 });
-test('worlds are bought with lead, in any order', () => {
-  const g = game({ rack: [...'CATXXXXX'], lead: 20 });
-  g.spell('CAT');
-  assert.ok(g.buyWorld('seaside'), 'can buy mid-board');
-  assert.deepEqual([g.s.world, g.s.lead], ['playground', 17]);
-  g.startOver();
-  g.goTo('kitchen');
-  assert.equal(g.s.world, 'playground', 'not bought yet');
-  const { lead } = g.s;
-  assert.ok(g.buyWorld('kitchen') && !g.buyWorld('kitchen'));
-  assert.equal(g.s.world, 'kitchen', 'buying between boards goes there');
-  close(g.s.lead, lead - 8);
-  g.startOver();
-  assert.deepEqual([g.s.worlds, g.s.world], [['playground', 'seaside', 'kitchen'], 'kitchen']);
-  const poor = game({ lead: 2.9 });
-  assert.equal(poor.buyWorld('kitchen'), false);
+test('each start over offers three different worlds, and lead opens harder ones', () => {
+  for (let seed = 1; seed < 30; seed++) {
+    const g = game({ rack: [...'CATXXXXX'], lead: 50 }, seed);
+    g.spell('CAT');
+    g.startOver();
+    const at = (k) => new Set(g.s.choices.map((c) => c[k])).size;
+    assert.deepEqual([at('place'), at('adj')], [3, 3]);
+    assert.ok(g.s.choices.every((c) => PLACES[c.place].tier === 1 && c.place !== 'playground'));
+    assert.equal(g.goTo({ place: 'castle', adj: 'deep' }), false, 'not on offer');
+    const { lead } = g.s;
+    assert.ok(g.reroll());
+    close(g.s.lead, lead - 0.5);
+    assert.ok(g.openTier());
+    assert.ok(g.s.choices.some((c) => PLACES[c.place].tier === 2));
+    const pick = g.s.choices[1];
+    assert.ok(g.goTo(pick));
+    assert.deepEqual([g.s.place, g.s.adj, g.s.clues.length], [pick.place, pick.adj, 8]);
+    g.s.ink = 1e6;
+    g.spell(g.hint()?.w || 'CAT');
+    assert.equal(g.goTo(pick), false, 'the board has begun');
+  }
 });
-test('saves from before worlds cost lead keep the worlds they had', () => {
-  const old = (extra) => { const st = { ...newState(), ...extra }; delete st.worlds; return new Game(st).s.worlds; };
-  assert.deepEqual(old({ solved: ['SWING'] }), ['playground']);
-  assert.deepEqual(old({ solved: ['SWING', 'TAG', 'SLIDE', 'LADDER'] }), ['playground', 'kitchen']);
-  assert.deepEqual(old({ world: 'seaside', solved: ['SWING', 'TAG', 'SLIDE', 'LADDER', 'OVEN', 'SPOON', 'WHISK', 'APRON'] }), ['playground', 'kitchen', 'seaside']);
+test('adjectives do what they say', () => {
+  const cells = across('KING');
+  const words = { KING: 1 };
+  const base = game({ adj: 'tangled', rack: [...'WSXXXXXX'], words, cells });
+  close(game({ adj: 'tiny', cells: { ...cells, '-2,0': { c: 'K', h: 2 } }, words }).ev.info.get('KING').bonus, 0.4);
+  assert.equal(base.check('WING').spot.replaces[0], 'KING');
+  // Frozen: iced squares are out of bounds until a word lands beside them.
+  const cold = game({ adj: 'frozen', rack: [...'TOPXXXXX'], ice: { '0,1': 1, '3,3': 1 } });
+  const warm = game({ rack: [...'TOPXXXXX'] });
+  const across0 = cold.check('TOP').spots.findIndex((p) => !p.d);
+  const r = cold.spell('TOP', [], across0);
+  close(r.paid, warm.check('TOP').paid * 1.25);
+  assert.deepEqual(cold.s.ice, { '3,3': 1 });
+  // Giant and harder places: short words pay half, once.
+  close(game({ adj: 'giant' }).payout('TABLES'), 3 * letterPower('TABLES'));
+  close(game({ adj: 'giant', place: 'castle' }).payout('OAT'), 0.5 * letterPower('OAT'));
+  // Haunted: words fade, and using them again brings them back.
+  const h = game({ adj: 'haunted', words, cells, rack: [...'WSXXXXXX'] });
+  const fresh = h.ev.rate;
+  for (let i = 0; i < 400; i++) h.tick(1);
+  close(h.ev.rate, 0.3 * fresh);
+  // Cursed: the letter moves on.
+  const c = game({ adj: 'cursed' });
+  const l = cursedLetter(c.s);
+  c.s.spelt = 4;
+  assert.notEqual(cursedLetter(c.s), l);
+  close(c.payout(cursedLetter(c.s) + 'ZZ'), letterPower(cursedLetter(c.s) + 'ZZ') / 4);
+  assert.equal(game({ adj: 'windy' }).swapSeconds, 2);
 });
-
+test('saves from the three fixed worlds carry on', () => {
+  const old = (extra) => {
+    const st = { ...newState(), world: 'playground', worlds: ['playground'], solvedNow: 0, ...extra };
+    for (const k of ['place', 'adj', 'clues', 'here', 'clueLead', 'tier', 'book', 'stars', 'seen', 'choices', 'touched', 'clock', 'ice', 'spelt']) delete st[k];
+    return new Game(JSON.parse(JSON.stringify(st))).s;
+  };
+  const a = old({ world: 'kitchen', worlds: ['playground', 'kitchen', 'seaside'], solved: ['OVEN', 'SWING'], solvedNow: 1, lead: 4, words: { OVEN: 2 }, ink: 50, lexicon: { OVEN: 1, SWINGS: 1 }, mastered: ['playground'] });
+  assert.deepEqual([a.place, a.adj, a.tier, a.lead, a.here, a.clueLead, a.ink, a.words.OVEN], ['kitchen', 'warm', 2, 4, ['OVEN'], 0.5, 50, 2]);
+  assert.deepEqual([a.mastered, a.solved, a.book.playground], [['echoing'], ['playground:SWING', 'kitchen:OVEN'], ['SWING']]);
+  assert.equal(old({ worlds: ['playground', 'seaside'], lead: 1 }).lead, 4, 'one bought world is paid back');
+  const between = old({ last: ['CAT'], words: {}, board: 2 });
+  assert.equal(between.choices.length, 3);
+  const oldest = { solved: ['SWING', 'TAG', 'SLIDE', 'LADDER'] };
+  assert.equal(old({ ...oldest, worlds: undefined, world: 'kitchen' }).place, 'kitchen');
+});
 test('hints stop once a move has been used, and only offer stacks that work', () => {
   const game = new Game(null, () => 0.3);
   const hints = new Hints(game);

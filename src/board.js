@@ -56,9 +56,10 @@ export function readBoard(cells) {
 
 /**
  * Try a word in one position. Matching letters are used as they are, other letters are
- * covered, and every word that results must be real. Returns null when it is not allowed.
+ * covered, and every word that results must be real. `ice` marks squares that cannot be used.
+ * Returns null when it is not allowed.
  */
-export function tryPlace(cells, w, x, y, d, radius, isWord) {
+export function tryPlace(cells, w, x, y, d, radius, isWord, ice = {}) {
   const dx = d ? 0 : 1;
   const dy = d ? 1 : 0;
   const n = w.length;
@@ -77,6 +78,7 @@ export function tryPlace(cells, w, x, y, d, radius, isWord) {
     const cx = x + dx * i;
     const cy = y + dy * i;
     const c = cell(cx, cy);
+    if (ice[key(cx, cy)]) return null;
     if (c || cell(cx + dy, cy + dx) || cell(cx - dy, cy - dx)) joined = true;
     if (c?.c === w[i]) { kept.push(i); stack += c.h - 1; continue; }
     if (c) { if (c.h >= MAX_HEIGHT) return null; covers++; stack += c.h; }
@@ -114,32 +116,43 @@ export function tryPlace(cells, w, x, y, d, radius, isWord) {
 }
 
 /** Every allowed position for a word. */
-export function allPlacements(cells, w, radius, isWord) {
+export function allPlacements(cells, w, radius, isWord, ice) {
   const out = [];
   if (!Object.keys(cells).length) {
     const start = -Math.floor((w.length - 1) / 2);
-    for (const d of [0, 1]) { const p = tryPlace(cells, w, d ? 0 : start, d ? start : 0, d, radius, isWord); if (p) out.push(p); }
+    for (const d of [0, 1]) { const p = tryPlace(cells, w, d ? 0 : start, d ? start : 0, d, radius, isWord, ice); if (p) out.push(p); }
     return out;
   }
   for (let a = -radius; a <= radius; a++) {
     for (let b = -radius; b <= radius - w.length + 1; b++) {
-      for (let d = 0; d < 2; d++) { const p = tryPlace(cells, w, d ? a : b, d ? b : a, d, radius, isWord); if (p) out.push(p); }
+      for (let d = 0; d < 2; d++) { const p = tryPlace(cells, w, d ? a : b, d ? b : a, d, radius, isWord, ice); if (p) out.push(p); }
     }
   }
   return out;
 }
 
 /** The allowed positions that use a given letter already on the board. Much quicker than trying them all. */
-export function placementsUsing(cells, letter, w, radius, isWord) {
+export function placementsUsing(cells, letter, w, radius, isWord, ice) {
   const out = [];
   for (const k in cells) {
     if (cells[k].c !== letter) continue;
     const [x, y] = k.split(',').map(Number);
     for (let i = w.indexOf(letter); i >= 0; i = w.indexOf(letter, i + 1)) {
-      for (let d = 0; d < 2; d++) { const p = tryPlace(cells, w, x - (d ? 0 : i), y - (d ? i : 0), d, radius, isWord); if (p) out.push(p); }
+      for (let d = 0; d < 2; d++) { const p = tryPlace(cells, w, x - (d ? 0 : i), y - (d ? i : 0), d, radius, isWord, ice); if (p) out.push(p); }
     }
   }
   return out;
+}
+
+/** The iced squares that touch a placement, and so would thaw. */
+export function thawedBy(ice, p) {
+  const out = new Set();
+  for (let i = 0; i < p.w.length; i++) {
+    const x = p.x + (p.d ? 0 : i);
+    const y = p.y + (p.d ? i : 0);
+    for (const k of [key(x + 1, y), key(x - 1, y), key(x, y + 1), key(x, y - 1)]) if (ice[k]) out.add(k);
+  }
+  return [...out];
 }
 
 /** The board after a placement. */

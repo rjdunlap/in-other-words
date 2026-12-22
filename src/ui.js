@@ -1,10 +1,10 @@
 // Everything the player sees and touches. Rules live in game.js.
 import dictionary from './dictionary.js';
 import { setDictionary, LETTER_POINTS } from './lexicon.js';
-import { WORLDS, WORLD_IDS } from './worlds.js';
-import { ROOTS, TUNING, isOldFriend, warmth, hasRule } from './engine.js';
+import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldLead, look } from './worlds.js';
+import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
 import { Hints } from './hints.js';
-import { Game, UPGRADES, FOUNDRY, SAVE_VERSION } from './game.js';
+import { Game, UPGRADES, FOUNDRY, REROLL_COST, SAVE_VERSION } from './game.js';
 
 setDictionary(dictionary);
 const $ = (id) => document.getElementById(id);
@@ -47,14 +47,13 @@ const el = (tag, props = {}, ...kids) => {
   return e;
 };
 const PLAIN = '#c3cfca';
-const color = (isFit) => (isFit ? WORLDS[s().world].color : PLAIN);
+const color = (isFit) => (isFit ? PLACES[s().place].color : PLAIN);
 const setting = (k) => { try { return !!localStorage.getItem(`lampblack-${k}`); } catch { return false; } };
 const setSetting = (k, on) => { try { localStorage.setItem(`lampblack-${k}`, on ? 1 : ''); } catch { /* not remembered */ } };
 let muted = setting('muted');
 function dress() {
-  const { look, color: c } = WORLDS[s().world];
-  for (const [k, v] of Object.entries(look)) document.documentElement.style.setProperty(`--${k}`, v);
-  document.documentElement.style.setProperty('--world', c);
+  for (const [k, v] of Object.entries(look(s().place))) document.documentElement.style.setProperty(`--${k}`, v);
+  document.documentElement.style.setProperty('--world', PLACES[s().place].color);
 }
 
 // ---- what the player is doing ----
@@ -99,8 +98,9 @@ function spell() {
   chord(r.clues.length ? 'clue' : r.fits ? 'fit' : 'plain', r.w.length);
   payFloat(r.paid, r.fits);
   hints.refresh();
-  if (r.mastered) toast(`${WORLDS[r.mastered].name} complete. Its rule now works everywhere.`, 4500);
-  else if (r.clues.length) toast(`${r.clues.join(', ')}! +0.5 lead`);
+  if (r.cleared) toast(`Every clue solved! +${r.lead.toFixed(1)} lead${r.mastered ? `. ${ADJECTIVES[r.mastered].name} now works everywhere` : ''}`, 4500);
+  else if (r.clues.length) toast(`${r.clues.join(', ')}! +${r.lead.toFixed(1)} lead`);
+  else if (r.star) toast(`★ ${PLACES[s().place].name}: all ink +${TUNING.star * 100}%`);
   respell();
   draw();
   lastCells = null;
@@ -117,9 +117,10 @@ function drawTop() {
   const text = `Start over: +${lead.toFixed(1)} lead`;
   if (over.textContent !== text) over.textContent = text;
   over.classList.toggle('good', lead >= 3);
-  const goal = `${game.solvedIn(s().world)}/${WORLDS[s().world].clues.length} clues`;
-  const line = `${WORLDS[s().world].name}  ${goal}`;
-  if ($('goal').textContent !== line) $('goal').replaceChildren(el('b', { textContent: WORLDS[s().world].name }), `  ${goal}`);
+  const name = worldName(s());
+  const curse = cursedLetter(s());
+  const goal = `${s().here.length}/${s().clues.length} clues${curse ? ` · ${curse} is cursed` : ''}`;
+  if ($('goal').textContent !== `${name}  ${goal}`) $('goal').replaceChildren(el('b', { textContent: name }), `  ${goal}`);
 }
 
 function drawTabs() {
@@ -135,29 +136,32 @@ function drawView() {
   else v.replaceChildren(board());
 }
 
-/** What the world's rule is doing right now. */
+/** An adjective's rule, with what it is doing right now. */
 function ruleText(id) {
-  const { rule } = WORLDS[id];
-  if (id === 'playground' && s().prev) return `${rule.text} Now ${s().prev.at(-1)}.`;
-  if (id === 'kitchen') return `${rule.text} Now ×${warmth(s()).toFixed(1)}.`;
-  return rule.text;
+  const { name, rule } = ADJECTIVES[id];
+  const now = id === 'echoing' && s().prev ? s().prev.at(-1) : id === 'warm' ? `×${warmth(s()).toFixed(1)}` : '';
+  return `${name}: ${rule}${now && ` (now ${now})`}`;
 }
+const tierRule = (place) => { const { short } = TIERS[PLACES[place].tier]; return short ? `Under ${short} letters ×½` : ''; };
+/** Clue text, or nothing in a secret world. */
+const clueText = (c) => (s().adj === 'secret' && !c.solved ? '' : c.text);
 function clueRow(c) {
   const shown = s().shown[c.word] || 0;
   const blanks = [...c.word].map((l, i) => el('span', { textContent: c.solved || i < shown ? l : '' }));
   const row = el('button', { className: 'clue' + (c.solved ? ' done' : '') + (game.aim?.word === c.word ? ' on' : ''), disabled: c.solved,
-    ariaLabel: c.solved ? `${c.word}, solved` : `${c.text}, ${c.word.length} letters`, onclick: () => aim(c.word) },
-  el('span', { className: 'text', textContent: c.text }), el('span', { className: 'blanks' }, ...blanks));
+    ariaLabel: c.solved ? `${c.word}, solved` : `${clueText(c)}, ${c.word.length} letters`, onclick: () => aim(c.word) },
+  el('span', { className: 'text', textContent: clueText(c) }), el('span', { className: 'blanks' }, ...blanks));
   return row;
 }
 function clueList() {
-  const w = WORLDS[s().world];
   const clues = game.clues();
-  const kids = [el('p', { className: 'intro' }, el('b', { textContent: `${w.name} words ×2` }))];
+  const kids = [el('p', { className: 'intro' }, el('b', { textContent: `${worldName(s())} words ×${s().adj === 'haunted' ? TUNING.hauntFits : TUNING.fits}` }))];
   kids.push(...clues.filter((c) => !c.solved).map(clueRow));
   const done = clues.filter((c) => c.solved);
   if (done.length) kids.push(el('p', { className: 'solved' }, 'Solved: ', el('b', { textContent: done.map((c) => c.word).join(', ') })));
-  for (const id of WORLD_IDS) if (hasRule(s(), id)) kids.push(el('p', { className: 'rule' }, ruleText(id)));
+  for (const id of Object.keys(ADJECTIVES)) if (hasRule(s(), id)) kids.push(el('p', { className: 'rule' }, ruleText(id)));
+  if (tierRule(s().place)) kids.push(el('p', { className: 'rule' }, tierRule(s().place)));
+  if (Object.keys(s().book).length) kids.push(el('button', { id: 'book', textContent: `Book  ★ ${s().stars}`, onclick: openBook }));
   return kids;
 }
 /** Every word at work, on the board or not. */
@@ -178,14 +182,15 @@ function drawClueBar() {
   const shown = s().shown[c.word] || 0;
   const cost = game.revealCost(c.word);
   $('clue-bar').replaceChildren(
-    el('span', { className: 'text', textContent: c.text }),
+    el('span', { className: 'text', textContent: clueText(c) }),
     el('span', { className: 'blanks' }, ...[...c.word].map((l, i) => el('span', { textContent: i < shown ? l : '' }))),
     el('button', { id: 'reveal', ariaLabel: `Reveal a letter for ${cost} ink`, disabled: !cost || s().ink < cost, onclick: () => { if (game.reveal(c.word)) { click(500); draw(); save(); } } }, 'Reveal', el('small', { textContent: cost ? `${fmt(cost).replace('.0', '')} ink` : '' })));
 }
+const fitLabel = () => (s().adj === 'haunted' ? `theme ×${TUNING.hauntFits}` : `theme ×${TUNING.fits}`);
 function describe(w) {
   const it = game.ev.info.get(w);
   const why = [];
-  if (it.fits) why.push(`${WORLDS[s().world].name} ×2`);
+  if (it.fits) why.push(fitLabel());
   if (it.level > 1) why.push(`spelled ${it.level} times`);
   if (isOldFriend(s(), w)) why.push('past board');
   if (it.crosses.length) why.push(`crosses ${it.crosses.join(', ')}`);
@@ -230,12 +235,13 @@ function board() {
         const colors = runs.map((q) => color(game.ev.info.get(q.w)?.fits));
         e = el('button', { textContent: c.c, tabIndex: -1, ariaLabel: `${c.c}, in ${runs.map((q) => q.w).join(' and ')}`, className: g || typed.some((t) => t.x === x && t.y === y) ? 'on' : '' });
         e.style.background = colors.length > 1 && colors[0] !== colors[1] ? `linear-gradient(135deg, ${colors[0]} 50%, ${colors[1]} 50%)` : colors[0] || PLAIN;
+        if (s().adj === 'haunted') e.style.opacity = Math.max(...runs.map((q) => game.ev.info.get(q.w)?.fade || 0), 0.3);
         if (c.h > 1) e.append(el('small', { textContent: c.h }));
         if (lastCells && lastCells[k] !== c) { e.classList.add('drop'); e.style.animationDelay = `${(x + y + 2 * r) % 9 * 35}ms`; }
       } else if (g) {
         e = el('i', { textContent: g.ch, className: c ? 'ghost over' : 'ghost', style: { '--c': tint } });
         if (c) e.append(el('small', { textContent: c.h + 1 }));
-      } else e = el('i');
+      } else e = el('i', { className: s().ice[k] ? 'ice' : '' });
       e.dataset.x = x;
       e.dataset.y = y;
       out.push(e);
@@ -329,9 +335,13 @@ function explain(r) {
   const { spot } = r;
   const why = [];
   if (r.clues.length) why.push('clue ×3');
-  if (r.fits) why.push(`${WORLDS[s().world].name} ×2`);
+  if (r.fits) why.push(fitLabel());
   if (r.chain) why.push('chain ×2');
-  if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'seaside')) why.push('long word ×2');
+  if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'deep')) why.push('long word ×2');
+  if (s().adj === 'giant' && r.w.length >= TUNING.giantLetters) why.push('giant ×3');
+  if (tooShort(s(), r.w)) why.push('short ×½');
+  if (r.w.includes(cursedLetter(s()))) why.push('cursed ×¼');
+  if (spot.thaws?.length) why.push(`thaw ${pct(spot.thaws.length * TUNING.thaw)}`);
   const { bonus } = r.after.info.get(r.w);
   if (bonus) why.push(`board ${pct(bonus)}`);
   if (r.level > 1) why.push('repeat ×½');
@@ -400,25 +410,33 @@ function openStartOver() {
       openFoundry();
     } })));
 }
+/** The most lead a tier of worlds can multiply by. */
+const topLead = (tier) => Math.max(...Object.values(ADJECTIVES).filter((a) => a.tier <= tier).map((a) => a.lead)) * Math.max(...Object.values(PLACES).filter((p) => p.tier <= tier).map((p) => TIERS[p.tier].lead));
+/** Theme words found in each place. */
+function openBook() {
+  dialog(el('h2', { textContent: `★ ${s().stars}: all ink +${Math.round(s().stars * TUNING.star * 100)}%` }),
+    ...Object.entries(s().book).sort((a, b) => b[1].length - a[1].length).map(([id, found]) => {
+      const n = game.starsFor(id);
+      const row = el('div', { className: 'item' }, el('b', { textContent: PLACES[id].name }), el('small', { textContent: `${found.length}${n < STARS.length ? `/${STARS[n]}` : ''} words` }), el('span', { className: 'price', textContent: '★'.repeat(n) + '☆'.repeat(STARS.length - n) }));
+      row.style.setProperty('--world', PLACES[id].color);
+      return row;
+    }), el('div', { className: 'row sticky' }, closeBtn()));
+}
 function openFoundry() {
   const row = (id, name, level, max) => el('button', { className: 'item', disabled: game.foundryMaxed(id) || s().lead < game.foundryCost(id), onclick: () => { const y = $('dialog').scrollTop; if (game.forge(id)) { chord('fit', 4); save(); openFoundry(); $('dialog').scrollTop = y; } } },
     el('b', { textContent: name }), level && !max ? el('small', { textContent: `Level ${level}` }) : null, el('span', { className: 'price', textContent: max ? 'Done' : `${game.foundryCost(id)} lead` }));
   const picking = !!s().last; // between boards: the next world can still be chosen
-  const price = game.worldPrice();
-  const reopen = () => { const y = $('dialog').scrollTop; openFoundry(); $('dialog').scrollTop = y; };
-  const worlds = WORLD_IDS.map((id) => {
-    const w = WORLDS[id];
-    const open = game.worldOpen(id);
-    const b = el('button', { className: 'item world' + (s().world === id ? ' on' : ''), disabled: open ? !picking : s().lead < price, onclick: () => {
-      if (open) game.goTo(id);
-      else if (game.buyWorld(id)) chord('clue', 6);
-      rackSeen = 0; dress(); save(); reopen();
-    } },
-      el('b', { textContent: w.name }), el('small', { textContent: w.rule.text }),
-      el('span', { className: 'price', textContent: open ? `${game.solvedIn(id)}/${w.clues.length} clues` : `${price} lead` }));
-    b.style.setProperty('--world', w.color);
+  const reopen = () => { const y = $('dialog').scrollTop; rackSeen = 0; dress(); save(); openFoundry(); $('dialog').scrollTop = y; };
+  const worlds = !picking ? [] : s().choices.map((c) => {
+    const on = c.place === s().place && c.adj === s().adj;
+    const b = el('button', { className: 'item world' + (on ? ' on' : ''), ariaPressed: on, onclick: () => { game.goTo(c); reopen(); } },
+      el('b', { textContent: worldName(c) }), el('small', { textContent: [ADJECTIVES[c.adj].rule, tierRule(c.place)].filter(Boolean).join('. ') }),
+      el('span', { className: 'price', textContent: `lead ×${+worldLead(c).toFixed(1)}` }));
+    b.style.setProperty('--world', PLACES[c.place].color);
     return b;
   });
+  if (picking) worlds.push(el('button', { className: 'item', id: 'reroll', disabled: s().lead < REROLL_COST, onclick: () => { if (game.reroll()) { chord('plain', 3); reopen(); } } }, el('b', { textContent: 'Other worlds' }), el('span', { className: 'price', textContent: `${REROLL_COST} lead` })));
+  if (game.tierPrice() < Infinity) worlds.push(el('button', { className: 'item', id: 'tier', disabled: s().lead < game.tierPrice(), onclick: () => { if (game.openTier()) { chord('clue', 7); reopen(); } } }, el('b', { textContent: 'Open harder worlds' }), el('small', { textContent: `Up to lead ×${+topLead(s().tier + 1).toFixed(1)}` }), el('span', { className: 'price', textContent: `${game.tierPrice()} lead` })));
   dialog(el('h2', { textContent: `${s().lead.toFixed(1)} lead` }),
     el('h3', { textContent: picking ? 'Next world' : 'Worlds' }), ...worlds,
     el('h3', { textContent: 'Upgrades' }),
@@ -494,6 +512,7 @@ addEventListener('keydown', (e) => {
 let last = Date.now();
 let saveIn = 5;
 let pulseIn = 1;
+let fadeIn = 4;
 function frame() {
   const now = Date.now();
   const dt = Math.max(0, (now - last) / 1000);
@@ -514,6 +533,7 @@ function frame() {
   if (!typed.length) { const line = hints.tick(dt); if ($('tip') && $('tip').textContent !== line) $('tip').textContent = line; }
   drawTop();
   tickButtons();
+  if (s().adj === 'haunted' && tab === 'board' && !typed.length && (fadeIn -= dt) < 0) { fadeIn = 4; drawView(); }
   if ((pulseIn -= dt) < 0) {
     pulseIn = 0.6;
     const tiles = document.querySelectorAll('.chip, #board button');

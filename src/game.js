@@ -1,9 +1,9 @@
 // Game state and every action a player can take. No DOM in here.
-import { allPlacements, placementsUsing, lay, lift } from './board.js';
-import { evaluate, strength, hasRoot, hasRule, ROOTS, TUNING } from './engine.js';
-import { isWord, familiarWords, count, lacking, fits, isFamiliar, LETTER_POINTS } from './lexicon.js';
+import { allPlacements, placementsUsing, lay, lift, thawedBy } from './board.js';
+import { evaluate, strength, hasRoot, hasRule, cursedLetter, ROOTS, TUNING } from './engine.js';
+import { isWord, familiarWords, count, lacking, fits, themed, isFamiliar, LETTER_POINTS } from './lexicon.js';
 import { HINT_IDS } from './hints.js';
-import { WORLDS, WORLD_IDS, WORLD_PRICES } from './worlds.js';
+import { PLACES, PLACE_IDS, ADJECTIVES, ADJ_IDS, TIERS, MAX_TIER, BOARD_CLUES, STARS, worldLead } from './worlds.js';
 
 export const SAVE_VERSION = 3;
 const FREQ = { A: 8, B: 2, C: 3, D: 4, E: 11, F: 2, G: 3, H: 3, I: 7, J: 0.7, K: 2, L: 5, M: 3, N: 6, O: 7, P: 3, Q: 0.2, R: 6, S: 5, T: 6, U: 3, V: 1, W: 2.5, X: 0.7, Y: 2, Z: 0.5 };
@@ -27,6 +27,7 @@ export const FOUNDRY = {
   help: { name: 'Start with automatic respelling', cost: 4, grow: 2, max: 2 },
 };
 const ROOT_COST = 3;
+export const REROLL_COST = 0.5;
 
 /** What opens as you spell. Any words count. */
 export const UNLOCKS = [
@@ -34,35 +35,64 @@ export const UNLOCKS = [
 ];
 
 export const CLUES_SHOWN = 4;
+const CLUE_LEAD = 0.5; // half as much the second time
+const CLEAR_LEAD = 1; // for solving every clue on a board
 
 export function newState() {
   return {
     v: SAVE_VERSION,
     // This board:
-    words: {}, cells: {}, rack: [...'TAREXEOS'], ink: 0, made: 0, found: 0, solvedNow: 0, simmer: 0, last: null,
+    words: {}, cells: {}, rack: [...'TAREXEOS'], ink: 0, made: 0, found: 0, simmer: 0, last: null,
+    place: 'playground', adj: 'echoing', clues: PLACES.playground.clues.slice(0, BOARD_CLUES).map((c) => c[0]), here: [], clueLead: 0, shown: {},
+    ice: {}, touched: {}, clock: 0, spelt: 0, choices: null,
     up: { type: 0, pay: 0, rack: 0, post: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
-    aim: null, prev: null, heat: 0, world: 'playground',
+    aim: null, prev: null, heat: 0,
     // Kept from board to board:
-    lexicon: {}, worlds: ['playground'], did: {}, solved: [], shown: {}, mastered: [], roots: [], lead: 0, board: 1,
+    lexicon: {}, tier: 1, book: {}, stars: 0, seen: {}, did: {}, solved: [], mastered: [], roots: [], lead: 0, board: 1,
     perm: { rack: 0, keep: 0, memory: 0, craft: 0, draws: 0, help: 0 }, played: 0, t: 0,
+  };
+}
+
+/** Saves from when there were three fixed worlds, each with one rule of its own. */
+const OLD_WORLDS = { playground: 'echoing', kitchen: 'warm', seaside: 'deep' };
+function fromOldWorlds(old) {
+  const { world, worlds, solvedNow = 0, solved = [], ...rest } = old;
+  const first = (place) => PLACES[place].clues.slice(0, BOARD_CLUES).map((c) => c[0]);
+  const ids = Object.keys(OLD_WORLDS);
+  const solvedIn = (id) => first(id).filter((w) => solved.includes(w));
+  // Before worlds cost lead, four clues opened the next one.
+  const had = worlds || ids.filter((id, i) => i === 0 || id === world || solvedIn(id).length || solvedIn(ids[i - 1]).length >= 4);
+  const book = {};
+  for (const id of ids) {
+    const found = [...new Set(Object.keys(old.lexicon || {}).map((w) => fits(id, w)).filter(Boolean))];
+    if (found.length) book[id] = found;
+  }
+  return {
+    ...rest, place: world, adj: OLD_WORLDS[world], clues: first(world), here: solvedIn(world), clueLead: solvedNow / 2, book,
+    // Lead spent on worlds goes to harder ones: both extra worlds open tier 2, a single one is paid back.
+    tier: had.length > 2 ? 2 : 1, lead: (old.lead || 0) + (worlds && had.length === 2 ? 3 : 0),
+    seen: Object.fromEntries(had.map((id) => [id, 1])), solved: ids.flatMap((id) => solvedIn(id).map((w) => `${id}:${w}`)),
+    mastered: (old.mastered || []).map((id) => OLD_WORLDS[id]),
   };
 }
 
 export class Game {
   constructor(state, rng = Math.random) {
     const fresh = newState();
+    if (state?.world) state = fromOldWorlds(state);
     this.s = state ? { ...fresh, ...state, up: { ...fresh.up, ...state.up }, perm: { ...fresh.perm, ...state.perm } } : fresh;
-    if (state && !state.worlds) this.s.worlds = this.worldsBeforeLead();
     // Saves from before hints: someone this far in has used everything already.
-    if (state && !state.did && Object.keys(this.s.lexicon).length > 20) this.s.did = Object.fromEntries(HINT_IDS.map((id) => [id, 1]));
+    if (state && !state.did && Object.keys(this.s.lexicon).length > 20) this.s.did = Object.fromEntries(HINT_IDS.filter((id) => !/^rule|^tier/.test(id)).map((id) => [id, 1]));
     this.rng = rng;
+    this.s.stars = this.countStars();
+    if (this.s.last && !this.s.choices) this.drawChoices();
     this.refresh();
     if (!Object.keys(this.s.cells).length) this.fillBoard();
   }
-  get rackSize() { return 8 + this.s.up.rack + this.s.perm.rack + (hasRule(this.s, 'seaside') ? TUNING.deepRack : 0); }
-  get radius() { return 4 + this.s.up.land; }
+  get rackSize() { return 8 + this.s.up.rack + this.s.perm.rack + (hasRule(this.s, 'deep') ? TUNING.deepRack : 0); }
+  get radius() { return 4 + this.s.up.land - (this.s.adj === 'tiny' ? 1 : 0); }
   get letterSeconds() { return 1.5 / 1.25 ** this.s.up.post; }
-  get swapSeconds() { return 8 / 1.25 ** this.s.up.post; }
+  get swapSeconds() { return 8 / 1.25 ** this.s.up.post / (this.s.adj === 'windy' ? TUNING.windSwap : 1); }
   get helpSeconds() { return 40 / this.s.up.help; }
   get wordCount() { return Object.keys(this.s.words).length; }
   unlocked(id) { return this.s.board > 1 || this.wordCount >= UNLOCKS.find((u) => u.id === id).at; }
@@ -78,12 +108,15 @@ export class Game {
     const { s } = this;
     this.earn(this.ev.rate * dt);
     s.played += dt;
+    const second = Math.floor(s.clock);
+    s.clock += dt;
     s.swapWait = Math.max(0, s.swapWait - dt);
     s.heat = Math.max(0, s.heat - dt / TUNING.craftCool);
-    if (s.simmer < 1 && hasRule(s, 'kitchen')) {
+    if (s.simmer < 1 && hasRule(s, 'warm')) {
       s.simmer = Math.min(1, s.simmer + dt / 60 / TUNING.simmerMinutes);
       this.ev = evaluate(s);
     }
+    if (s.adj === 'haunted' && Math.floor(s.clock) > second) this.refresh();
     const did = { dealt: false, helped: null };
     if (s.rack.length < this.rackSize) {
       s.letterTimer += dt;
@@ -102,6 +135,7 @@ export class Game {
         did.helped = { w, paid: this.payout(w) };
         this.earn(did.helped.paid);
         s.words[w]++;
+        s.touched[w] = s.clock;
         this.refresh();
       }
     }
@@ -119,26 +153,50 @@ export class Game {
   // ---- clues ----
   /** The clues on show: [{ word, text, solved }]. New ones appear as others are solved. */
   clues() {
-    const all = WORLDS[this.s.world].clues.map(([word, text]) => ({ word, text, solved: this.s.solved.includes(word) }));
+    const { place, clues, here } = this.s;
+    const all = clues.map((word) => ({ word, text: PLACES[place].clues.find((c) => c[0] === word)?.[1] || '', solved: here.includes(word) }));
     return [...all.filter((c) => !c.solved).slice(0, CLUES_SHOWN), ...all.filter((c) => c.solved)];
   }
   openClues() { return this.clues().filter((c) => !c.solved); }
-  solvedIn(world) { return WORLDS[world].clues.filter(([w]) => this.s.solved.includes(w)).length; }
-  /** Saves from when four clues opened the next world keep every world they had. */
-  worldsBeforeLead() {
-    return WORLD_IDS.filter((id, i) => i === 0 || id === this.s.world || this.solvedIn(id) || this.solvedIn(WORLD_IDS[i - 1]) >= 4);
+  /** Eight clues for a new board: ones never solved come first. */
+  drawClues() {
+    const { place, solved } = this.s;
+    const order = PLACES[place].clues.map(([w]) => ({ w, r: this.rng() + (solved.includes(`${place}:${w}`) ? 1 : 0) }));
+    return order.sort((a, b) => a.r - b.r).slice(0, BOARD_CLUES).map((o) => o.w);
   }
-  worldOpen(world) { return this.s.worlds.includes(world); }
-  /** Worlds can be bought in any order. Each one costs more than the last. */
-  worldPrice() { return WORLD_PRICES[Math.min(this.s.worlds.length, WORLD_PRICES.length) - 1]; }
-  buyWorld(world) {
-    const price = this.worldPrice();
-    if (this.worldOpen(world) || this.s.lead < price) return false;
-    this.s.lead -= price;
-    this.s.worlds = [...this.s.worlds, world];
-    this.goTo(world);
+
+  // ---- worlds ----
+  /** Three worlds to choose from: different places, unseen ones first, and one as hard as you have opened. */
+  drawChoices() {
+    const { tier, seen, place } = this.s;
+    const mix = (ids, weight) => ids.map((id) => ({ id, r: this.rng() + weight(id) })).sort((a, b) => a.r - b.r).map((o) => o.id);
+    const places = mix(PLACE_IDS.filter((id) => PLACES[id].tier <= tier), (id) => (id === place ? 9 : 0) + Math.min(2, seen[id] || 0) * 0.6);
+    const hard = places.findIndex((id) => PLACES[id].tier === tier);
+    if (hard > 2) places.unshift(...places.splice(hard, 1));
+    const adjs = mix(ADJ_IDS.filter((id) => ADJECTIVES[id].tier <= tier), (id) => (id === this.s.adj ? 1 : 0));
+    this.s.choices = places.slice(0, 3).map((p, i) => ({ place: p, adj: adjs[i] })).sort((a, b) => worldLead(a) - worldLead(b));
+  }
+  reroll() {
+    if (!this.s.last || this.s.lead < REROLL_COST) return false;
+    this.s.lead -= REROLL_COST;
+    this.drawChoices();
+    this.goTo(this.s.choices[0]);
     return true;
   }
+  /** What the next tier of worlds costs. Infinity once all are open. */
+  tierPrice() { return this.s.tier < MAX_TIER ? TIERS[this.s.tier + 1].price : Infinity; }
+  openTier() {
+    if (this.s.lead < this.tierPrice()) return false;
+    this.s.lead -= this.tierPrice();
+    this.s.tier++;
+    this.s.did.tier = 1;
+    if (this.s.last) { this.drawChoices(); this.goTo(this.s.choices.at(-1)); }
+    return true;
+  }
+  /** Stars earned in the book for a place, by how many of its words have been found there. */
+  starsFor(place) { return STARS.filter((n) => (this.s.book[place]?.length || 0) >= n).length; }
+  countStars() { return Object.keys(this.s.book).reduce((n, id) => n + this.starsFor(id), 0); }
+
   /** The clue being worked on: letters lean toward it. */
   get aim() { const open = this.openClues(); return open.find((c) => c.word === this.s.aim) || open[0] || null; }
   aimAt(word) { this.s.aim = word; }
@@ -159,7 +217,7 @@ export class Game {
   /** Familiar words the rack can spell right now. */
   spellable() {
     const have = count(this.s.rack);
-    return familiarWords().filter((f) => !lacking(f.letters, have).length);
+    return familiarWords(this.s).filter((f) => !lacking(f.letters, have).length);
   }
   randomLetter() {
     const { rack } = this.s;
@@ -180,7 +238,7 @@ export class Game {
     const room = this.rackSize - this.s.rack.length;
     const have = count(this.s.rack);
     if (room === 1 && !this.spellable().length) {
-      const near = familiarWords().map((f) => lacking(f.letters, have)).filter((m) => m.length === 1);
+      const near = familiarWords(this.s).map((f) => lacking(f.letters, have)).filter((m) => m.length === 1);
       if (near.length) return near[Math.floor(this.rng() * near.length)][0];
     }
     if (this.aim && this.rng() < 0.4) {
@@ -192,10 +250,11 @@ export class Game {
   /** Free, always. A swapped rack is full and always hides a word of four letters or more. */
   swap() {
     if (this.s.swapWait > 0) return false;
-    const from4 = 4 + this.s.perm.draws;
-    const seeds = familiarWords().filter((f) => f.w.length >= from4 && f.w.length <= Math.min(from4 + 2, this.rackSize) && !(f.w in this.s.words));
-    const themed = seeds.filter((f) => fits(this.s.world, f.w));
-    const from = themed.length && this.rng() < 0.6 ? themed : seeds.length ? seeds : familiarWords();
+    const least = Math.max(4, TIERS[PLACES[this.s.place].tier].short, this.s.adj === 'giant' ? TUNING.giantLetters : 0);
+    const from4 = Math.min(this.rackSize - 1, least + this.s.perm.draws);
+    const seeds = familiarWords(this.s).filter((f) => f.w.length >= from4 && f.w.length <= Math.min(from4 + 2, this.rackSize) && !(f.w in this.s.words));
+    const fitting = seeds.filter((f) => themed(this.s, f.w));
+    const from = fitting.length && this.rng() < 0.6 ? fitting : seeds.length ? seeds : familiarWords(this.s);
     this.s.rack = [...from[Math.floor(this.rng() * from.length)].w];
     while (this.s.rack.length < this.rackSize) this.s.rack.push(this.pickLetter());
     this.shuffle();
@@ -206,7 +265,8 @@ export class Game {
   /** What a letter costs to craft, after `already` others in the same word. */
   letterPrice(l, already = 0) {
     return (TUNING.craftBase + TUNING.craftPoint * LETTER_POINTS[l]) * this.ev.pay
-      * TUNING.craftHeat ** (this.s.heat + already) * TUNING.craftSkill ** this.s.perm.craft;
+      * TUNING.craftHeat ** (this.s.heat + already) * TUNING.craftSkill ** this.s.perm.craft
+      * TIERS[PLACES[this.s.place].tier].craft * (this.s.adj === 'windy' ? TUNING.windCraft : 1);
   }
   priceOf(letters) { return Math.ceil(letters.reduce((sum, l, i) => sum + this.letterPrice(l, i), 0)); }
   shuffle() {
@@ -219,22 +279,23 @@ export class Game {
     const reach = count([...this.s.rack, ...Object.values(this.s.cells).map((c) => c.c)]);
     const clues = new Set(this.openClues().map((c) => c.word));
     const score = (f) => strength(this.s, f.w) * (f.w in this.s.words ? 0.1 : 1) * (clues.has(f.w) ? 0.001 : 1);
-    for (const f of familiarWords().filter((o) => !lacking(o.letters, reach).length).sort((a, b) => score(b) - score(a))) {
+    for (const f of familiarWords(this.s).filter((o) => !lacking(o.letters, reach).length).sort((a, b) => score(b) - score(a))) {
       const [missing] = lacking(f.letters, have);
       if (!missing) return f;
-      if (!this.onBoard(f.w) && placementsUsing(this.s.cells, missing, f.w, this.radius, isWord).some((p) => !lacking(count(p.needs), have).length)) return f;
+      if (!this.onBoard(f.w) && placementsUsing(this.s.cells, missing, f.w, this.radius, isWord, this.s.ice).some((p) => !lacking(count(p.needs), have).length)) return f;
     }
     return null;
   }
 
   // ---- words ----
-  chains(w) { return hasRule(this.s, 'playground') && this.s.prev?.at(-1) === w[0]; }
+  chains(w) { return hasRule(this.s, 'echoing') && this.s.prev?.at(-1) === w[0]; }
   clueFor(w) {
-    const root = fits(this.s.world, w);
+    const root = fits(this.s.place, w);
     return this.openClues().find((c) => c.word === w || c.word === root) || null;
   }
   payout(w, clue = null, bonus = 0) {
-    return strength(this.s, w) * this.ev.pay * (1 + bonus) * (w in this.s.words ? TUNING.again : 1) * (clue ? TUNING.clue : 1);
+    const curse = w.includes(cursedLetter(this.s)) ? TUNING.curse : 1;
+    return curse * strength(this.s, w) * this.ev.pay * (1 + bonus) * (w in this.s.words ? TUNING.again : 1) * (clue ? TUNING.clue : 1);
   }
   onBoard(w) { return !!this.ev.info.get(w)?.onBoard; }
   /**
@@ -244,11 +305,12 @@ export class Game {
    */
   spots(w, pins = []) {
     const have = count(this.s.rack);
-    let all = this.onBoard(w) ? [] : allPlacements(this.s.cells, w, this.radius, isWord);
+    let all = this.onBoard(w) ? [] : allPlacements(this.s.cells, w, this.radius, isWord, this.s.ice);
     const pinned = all.filter((p) => pins.every((a) => a.x === p.x + (p.d ? 0 : a.i) && a.y === p.y + (p.d ? a.i : 0)));
     if (pinned.length) all = pinned;
     if (!all.length) all = [{ w, loose: true, needs: [...w], kept: [], made: [], crosses: [], replaces: [], stack: 0 }];
-    const value = (p) => p.stack * TUNING.stack + p.crosses.length * TUNING.cross + p.made.reduce((n, m) => n + (isFamiliar(m.to) ? 0.1 : -1), 0);
+    if (Object.keys(this.s.ice).length) all = all.map((p) => (p.loose ? p : { ...p, thaws: thawedBy(this.s.ice, p) }));
+    const value = (p) => p.stack * TUNING.stack + p.crosses.length * TUNING.cross + (p.thaws?.length || 0) * TUNING.thaw + p.made.reduce((n, m) => n + (isFamiliar(m.to) ? 0.1 : -1), 0);
     return all.map((p) => { const missing = lacking(count(p.needs), have); return { ...p, missing, cost: this.priceOf(missing) }; })
       .sort((a, b) => a.cost - b.cost || value(b) - value(a) || a.needs.length - b.needs.length || Math.abs(a.x) + Math.abs(a.y) - Math.abs(b.x) - Math.abs(b.y));
   }
@@ -263,7 +325,12 @@ export class Game {
     const spelled = [...new Set([w, ...spot.made.map((m) => m.to)])];
     const words = { ...this.s.words };
     for (const o of spelled) words[o] = (words[o] || 0) + 1;
-    const after = evaluate(this.s, words, cells);
+    // Spelling or crossing a word keeps it from fading in a haunted world.
+    const touched = { ...this.s.touched };
+    for (const o of [...spelled, ...spot.crosses]) touched[o] = this.s.clock;
+    const after = evaluate({ ...this.s, touched }, words, cells);
+    const thaw = 1 + TUNING.thaw * (spot.thaws?.length || 0);
+    const loose = this.s.adj === 'tangled' && !after.info.get(w).onBoard ? TUNING.loose : 1;
     const chain = this.chains(w);
     const clues = [];
     let paid = 0;
@@ -271,9 +338,9 @@ export class Game {
       const clue = this.clueFor(o);
       const first = clue && !clues.includes(clue.word);
       if (first) clues.push(clue.word);
-      paid += this.payout(o, first ? clue : null, after.info.get(o).bonus) * (o === w && chain ? TUNING.chain : 1);
+      paid += this.payout(o, first ? clue : null, after.info.get(o).bonus) * (o === w ? (chain ? TUNING.chain : 1) * thaw * loose : 1);
     }
-    return { w, level: words[w], clues, fits: !!fits(this.s.world, w), chain, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink >= spot.cost };
+    return { w, level: words[w], clues, fits: !!themed(this.s, w), chain, touched, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink >= spot.cost };
   }
   spell(w, pins, pick) {
     const r = this.check(w, pins, pick);
@@ -288,17 +355,35 @@ export class Game {
     }
     s.words = r.words;
     s.cells = r.cells;
+    s.touched = r.touched;
+    if (r.spot.thaws?.length) { s.ice = { ...s.ice }; for (const k of r.spot.thaws) delete s.ice[k]; }
+    if (s.last) s.seen[s.place] = (s.seen[s.place] || 0) + 1;
     s.last = null; // the new board has begun
+    s.choices = null;
     s.prev = w;
-    const used = { spell: true, reuse: r.spot.kept.length, stack: r.spot.stack, craft: r.spot.missing.length, fits: r.fits, clue: r.clues.length, 'rule-playground': r.chain };
+    s.spelt++;
+    const used = { spell: true, reuse: r.spot.kept.length, stack: r.spot.stack, craft: r.spot.missing.length, fits: r.fits, clue: r.clues.length, 'rule-echoing': r.chain };
     for (const id in used) if (used[id]) s.did[id] = 1;
     for (const o of r.spelled) if (!(o in s.lexicon)) { s.lexicon[o] = s.board; s.found++; }
-    for (const c of r.clues) {
-      s.solved.push(c);
-      s.solvedNow++;
-      const n = this.solvedIn(s.world);
-      if (n === WORLDS[s.world].clues.length) { s.mastered.push(s.world); r.mastered = s.world; }
+    const stars = this.starsFor(s.place);
+    for (const o of r.spelled) {
+      const root = fits(s.place, o);
+      if (root && !(s.book[s.place] ||= []).includes(root)) s.book[s.place].push(root);
     }
+    if (this.starsFor(s.place) > stars) { r.star = this.starsFor(s.place); s.stars = this.countStars(); }
+    r.lead = 0;
+    for (const c of r.clues) {
+      const id = `${s.place}:${c}`;
+      r.lead += (s.solved.includes(id) ? CLUE_LEAD / 2 : CLUE_LEAD) * (s.adj === 'secret' ? 2 : 1);
+      if (!s.solved.includes(id)) s.solved.push(id);
+      s.here.push(c);
+      if (s.here.length < s.clues.length) continue;
+      r.cleared = true;
+      r.lead += CLEAR_LEAD;
+      if (ADJECTIVES[s.adj].keepsRule && !s.mastered.includes(s.adj)) { s.mastered.push(s.adj); r.mastered = s.adj; }
+    }
+    s.clueLead += r.lead;
+    r.lead *= worldLead(s);
     this.refresh();
     return r;
   }
@@ -314,7 +399,7 @@ export class Game {
   fillBoard() {
     for (const w of this.strongest()) {
       if (this.onBoard(w)) continue;
-      const p = allPlacements(this.s.cells, w, this.radius, isWord).filter((q) => !q.covers && !q.made.length).sort((a, b) => b.crosses.length - a.crosses.length)[0];
+      const p = allPlacements(this.s.cells, w, this.radius, isWord, this.s.ice).filter((q) => !q.covers && !q.made.length).sort((a, b) => b.crosses.length - a.crosses.length)[0];
       if (p) { this.s.cells = lay(this.s.cells, p); this.refresh(); }
     }
   }
@@ -339,33 +424,42 @@ export class Game {
    * poor board pays. Straight-line at first, so quitting early is never a trick.
    */
   leadNow() {
-    const { made, found, solvedNow } = this.s;
-    return (made < 100 ? made / 100 : (made / 100) ** 0.27) + found / 20 + solvedNow / 2;
+    const { made, found, clueLead } = this.s;
+    return ((made < 100 ? made / 100 : (made / 100) ** 0.27) + found / 20 + clueLead) * worldLead(this.s);
   }
   strongest() { return Object.keys(this.s.words).sort((a, b) => strength(this.s, b) - strength(this.s, a)); }
   keepsakes() { return this.strongest().slice(0, this.s.perm.keep * 3); }
-  startOver(world = this.s.world) {
-    const { did, lexicon, worlds, solved, shown, mastered, roots, perm, board, played } = this.s;
+  startOver() {
+    const { did, lexicon, tier, book, stars, seen, solved, mastered, roots, perm, board, played, place, adj } = this.s;
     const lead = this.s.lead + this.leadNow();
     const last = this.strongest().slice(0, 15); // so words can still be kept from the foundry afterwards
     const words = Object.fromEntries(this.keepsakes().map((w) => [w, 1]));
-    this.s = { ...newState(), did: { ...did, over: 1 }, lexicon, worlds, solved, shown, mastered, roots, perm, lead, world, played, board: board + 1, words, last };
+    this.s = { ...newState(), did: { ...did, over: 1 }, lexicon, tier, book, stars, seen, solved, mastered, roots, perm, lead, played, place, adj, board: board + 1, words, last };
     this.s.up.help = perm.help;
-    this.refresh();
-    this.fillBoard();
-    this.swap();
-    this.s.swapWait = 0;
+    this.drawChoices();
+    this.goTo(this.s.choices[0]);
   }
   /** Pick where the board you are about to play is set. Only before its first word. */
-  goTo(world) {
-    if (!this.worldOpen(world) || !this.s.last) return;
-    this.s.world = world;
-    this.s.aim = null;
-    this.s.rack = [];
+  goTo({ place, adj }) {
+    if (!this.s.last || !this.s.choices.some((c) => c.place === place && c.adj === adj)) return false;
+    Object.assign(this.s, { place, adj, aim: null, rack: [], cells: {}, ice: {} });
+    this.s.clues = this.drawClues();
     this.refresh();
+    this.fillBoard();
+    this.freeze();
     this.s.swapWait = 0;
     this.swap();
     this.s.swapWait = 0;
+    return true;
+  }
+  /** Ice over part of a frozen board. The middle lines stay clear, so there is always a place to start. */
+  freeze() {
+    if (this.s.adj !== 'frozen') return;
+    for (let x = -this.radius; x <= this.radius; x++) {
+      for (let y = -this.radius; y <= this.radius; y++) {
+        if (x && y && !this.s.cells[`${x},${y}`] && this.rng() < TUNING.ice) this.s.ice[`${x},${y}`] = 1;
+      }
+    }
   }
   foundryCost(id) { return ROOTS[id] ? ROOT_COST + 2 * this.s.roots.length : Math.round(FOUNDRY[id].cost * FOUNDRY[id].grow ** this.s.perm[id]); }
   foundryMaxed(id) { return ROOTS[id] ? this.s.roots.includes(id) : this.s.perm[id] >= FOUNDRY[id].max; }

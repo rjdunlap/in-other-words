@@ -1,94 +1,40 @@
-// Themed worlds. Each has clues to solve, a generous list of words that fit, and one
-// rule that makes its boards play differently. To add a world, add an entry here.
+// A world is an adjective plus a place, such as Frozen Kitchen. Places are written in
+// themes/*.txt and built into themes.js; adjectives and their rules are in adjectives.js.
+import themes from './themes.js';
+import { ADJECTIVES, ADJ_IDS } from './adjectives.js';
+
 const list = (s) => s.trim().split(/\s+/).map((w) => w.toUpperCase());
 
-export const WORLDS = {
-  playground: {
-    name: 'Playground', color: '#ffd54a',
-    look: { bg: '#0e2f33', deep: '#09242a', lift: '#17434a', line: '#23555c', soft: '#a9c4c0' },
-    rule: { name: 'Word chain', text: 'Start with the last word’s last letter: ×2.' },
-    clues: [
-      ['SWING', 'It goes back and forth'],
-      ['TAG', 'You’re it!'],
-      ['SLIDE', 'Climb up, whoosh down'],
-      ['LADDER', 'One rung at a time to the top'],
-      ['SEESAW', 'When you go up, your friend goes down'],
-      ['SANDBOX', 'Castles get built here, and it ends up in your shoes'],
-      ['TUNNEL', 'Crawl in one end and out the other'],
-      ['RECESS', 'The bell rings and everyone runs outside'],
-    ],
-    fits: list(`arm balance ball bar bars bark bat bell bench bike blanket bounce boy bubble bucket bully
-      cartwheel castle catch chain chalk chant chase cheer child children circle clap climb clown count
-      crawl dare dash dig dirt dive dodge doll dream drop dust fall fence field flip fort friend frisbee
-      fun game giggle girl glide goal grass gravel hang helmet hide hill hop hoop hopscotch hula hut
-      jacks jog juice jump jungle junior kick kid kids kite knee lap laugh lawn leap line lunch marble mat
-      maze monkey mud mulch nap net noise paint pal park parent path picnic pirate play playmate pole pond pogo
-      pretend prank puddle pull push race ramp ride ring roll rope round rubber run sand scab scooter scrape
-      scream seat seek shade shoe shoelace shout shovel shriek silly sit skate skip slip snack soccer
-      spin splash spring sprint squeal stick stomp stump sun sunny swap sway swoop teacher team teeter tetherball
-      throw tire toddler toss totter toy trade tramp tree tricycle trike trip truce tug tumble turn twirl wall
-      water whee wheel whistle win wood wrestle yard yell youth zip`),
-  },
-  kitchen: {
-    name: 'Kitchen', color: '#ff9b6a',
-    look: { bg: '#3b1a2b', deep: '#2b111f', lift: '#54283e', line: '#6b3852', soft: '#d3b3c0' },
-    rule: { name: 'Simmer', text: 'Ink warms up to ×3 over 5 minutes.' },
-    clues: [
-      ['OVEN', 'Set it to 350 and wait'],
-      ['SPOON', 'Good for soup, bad for steak'],
-      ['WHISK', 'It beats eggs, but nobody minds'],
-      ['APRON', 'Wear it to keep your shirt clean'],
-      ['KETTLE', 'It whistles when it’s ready'],
-      ['FRIDGE', 'Its light goes off when you close the door. Probably'],
-      ['RECIPE', 'Follow it step by step to dinner'],
-      ['TOASTER', 'Bread goes down, then jumps back up'],
-    ],
-    fits: list(`aroma bacon bagel bake baker basil baste batter bean beat beef berry bin biscuit bite blend
-      blender boil bottle bowl bread breakfast brew broil broth brown brunch bun burn burner butter cabinet
-      cake can candy carrot carve casserole celery cereal cheese chef chicken chill chili chives chop clean
-      clove cocoa coffee colander cook cooker cookie cool corn counter cream crisp crumb crust cup cupboard
-      curry cut cutlery dice dine dinner dip dish dishes dough drain drawer drink dry eat egg fat feast fish
-      flame flavor flip flour foil food fork freeze freezer fruit fry fryer garlic garnish gas ginger glass
-      glaze grate grater gravy grease grill grind ham heat herb honey hot hungry ice jam jar jelly jug juice
-      kale kitchen knead knife ladle lamb leek lemon lid lime lunch mash meal meat melt menu microwave milk
-      mince mint mix mixer mitt mold muffin mug mustard napkin noodle nut oat oil olive omelet onion orange
-      order pan pancake pantry pasta paste pastry pea peel peeler pepper pickle pie pinch pizza plate platter
-      poach pork pot potato pour prep pudding rack raisin rice rinse roast roll rosemary sage salad salsa
-      salt sauce saute scald scale scoop sear season serve shelf shrimp sieve sift simmer sink skillet
-      slice smell smoke snack soap soup sour soy spatula spice spicy sponge sprinkle stale steak steam stew
-      stir stool stove strain sugar supper sweet table tap taste tasty tea teapot thyme timer tin toast
-      tomato tongs tray tureen vanilla vinegar waffle wash water wheat wine wok yeast yolk yogurt yum yummy zest`),
-  },
-  seaside: {
-    name: 'Seaside', color: '#6fd6f5',
-    look: { bg: '#102b54', deep: '#0a1f40', lift: '#1c3f73', line: '#2c558f', soft: '#afc4e2' },
-    rule: { name: 'Deep water', text: '+2 rack letters. Words of 6+ letters ×2.' },
-    clues: [
-      ['CRAB', 'Walks sideways and pinches'],
-      ['GULL', 'It has its eye on your chips'],
-      ['TIDE', 'Comes in and goes out, twice a day'],
-      ['SHELL', 'Hold it to your ear to hear the waves'],
-      ['TOWEL', 'It saves your spot on the sand'],
-      ['ANCHOR', 'Heavy, so the boat stays put'],
-      ['HARBOR', 'Where the boats sleep'],
-      ['TREASURE', 'X marks the spot'],
-    ],
-    fits: list(`afloat algae aqua bait barge barnacle bay beach bikini bird blue boat bob bow bridge breeze briny
-      bucket bubble buoy cabana cabin canoe cape captain cargo cast castle catch chest clam cliff coast cod cold
-      compass cooler coral cove crew cruise current dam deck deep dinghy dive diver dock dolphin drift drown dune
-      eel ebb ferry fin fish fisher fishing fleet flip float flood foam fog gale gill gold gulf haul helm hook
-      horizon hot hull hut ice island isle jelly jetty kayak keel kelp knot lagoon lifeguard lighthouse lobster
-      lotion map marina marine mast mate mermaid mist mussel naval navy net ocean oar octopus orca otter oyster
-      paddle palm parasol pearl pebble pelican pier pinch pirate plank plankton pool port prawn raft rain ray reef
-      relax rescue ripple rock rope row rudder sail sailboat sailor salmon salt salty sand sandal sandy
-      sardine scuba sea seafood seagull seal seaside seaweed shade shallow shark ship shipwreck shore shovel shrimp
-      shipmate sink skiff sky snorkel splash spray squid starfish stern storm sun sunburn sunhat sunny sunscreen
-      sunset sunshine surf surfer swell swim swimmer swimsuit tan tanner tern tropical trout tug tuna turtle
-      umbrella vacation vessel voyage wade walrus warm water wave wavy wet whale wharf wind windy wreck yacht`),
-  },
-};
-export const WORLD_IDS = Object.keys(WORLDS);
-export const WORLD_PRICES = [3, 8, 16, 30]; // lead for the first world you buy, the second, and so on
+export const PLACES = Object.fromEntries(themes.map(([id, name, tier, hue, accent, clues, words]) => [id, {
+  name, tier, hue, color: `hsl(${accent} 88% 70%)`, clues: clues.split('|').map((c) => c.split(':')), fits: words.split(' '),
+}]));
+export const PLACE_IDS = Object.keys(PLACES);
+export { ADJECTIVES, ADJ_IDS };
+
+/**
+ * Harder places pay more lead and ask for more: words shorter than `short` pay half, and
+ * crafting costs more. Nothing is ever refused, only worth less. `price` opens the tier.
+ */
+export const TIERS = [null,
+  { price: 0, lead: 1, short: 0, craft: 1 },
+  { price: 6, lead: 1.4, short: 4, craft: 1 },
+  { price: 25, lead: 2, short: 5, craft: 1.25 },
+  { price: 80, lead: 3, short: 5, craft: 1.6 },
+  { price: 220, lead: 4.5, short: 6, craft: 2 },
+];
+export const MAX_TIER = Math.max(...PLACE_IDS.map((id) => PLACES[id].tier), ...ADJ_IDS.map((id) => ADJECTIVES[id].tier));
+export const BOARD_CLUES = 8;
+export const STARS = [10, 20, 35]; // different theme words found for each star in the book
+
+export const worldName = (w) => `${ADJECTIVES[w.adj].name} ${PLACES[w.place].name}`;
+export const worldLead = (w) => ADJECTIVES[w.adj].lead * TIERS[PLACES[w.place].tier].lead;
+/** Screen colours for a place, all from its one hue. */
+export function look(place) {
+  const { hue } = PLACES[place];
+  return { bg: `hsl(${hue} 52% 14%)`, deep: `hsl(${hue} 58% 9.5%)`, lift: `hsl(${hue} 40% 22%)`, line: `hsl(${hue} 34% 31%)`, soft: `hsl(${hue} 24% 74%)` };
+}
+/** Word lists by id. Places and adjectives share one set of names. */
+export const themeWords = (id) => (ADJECTIVES[id] ? ADJECTIVES[id].fits : [...PLACES[id].fits, ...PLACES[id].clues.map((c) => c[0])]);
 
 /** Endings that only look like endings: SANDY is fine, but BUNNY is not a kind of BUN. */
 export const NOT_INFLECTED = new Set(list(`bunny bunnies bating baring bared barer funny funnier potter

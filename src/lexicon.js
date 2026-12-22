@@ -1,6 +1,6 @@
 // What counts as a word, how strong it is, and which world it fits. No game state.
 import { COMMON } from './words.js';
-import { WORLDS, WORLD_IDS, NOT_INFLECTED } from './worlds.js';
+import { PLACE_IDS, ADJ_IDS, themeWords, NOT_INFLECTED } from './worlds.js';
 
 export const LETTER_POINTS = {
   A: 1, B: 3, C: 3, D: 2, E: 1, F: 4, G: 2, H: 4, I: 1, J: 8, K: 5, L: 1, M: 3,
@@ -19,15 +19,17 @@ export function letterPower(word) {
   return sum * LENGTH_BONUS[Math.min(word.length, LENGTH_BONUS.length - 1)];
 }
 
-// ---- worlds ----
-const FITS = Object.fromEntries(WORLD_IDS.map((id) => [id, new Set([...WORLDS[id].fits, ...WORLDS[id].clues.map((c) => c[0])])]));
-const cache = Object.fromEntries(WORLD_IDS.map((id) => [id, new Map()]));
-/** The themed word this one is, or is a form of (SWINGS, SWINGING), or null if it does not fit. */
-export function fits(world, word) {
-  const known = cache[world];
-  if (!known.has(word)) known.set(word, rootIn(FITS[world], word));
-  return known.get(word);
+// ---- themes ----
+const themes = {}; // built when first needed: { words: Set, cache: Map }
+const theme = (id) => (themes[id] ||= { words: new Set(themeWords(id)), cache: new Map() });
+/** The word on a theme's list that this one is, or is a form of (SWINGS, SWINGING), or null. */
+export function fits(id, word) {
+  const { words, cache } = theme(id);
+  if (!cache.has(word)) cache.set(word, rootIn(words, word));
+  return cache.get(word);
 }
+/** Does a word fit this world, by its place or its adjective? */
+export const themed = (world, word) => fits(world.place, word) || fits(world.adj, word);
 const SUFFIXES = ['ING', 'ERS', 'ES', 'ED', 'ER', 'S', 'Y'];
 function rootIn(roots, word) {
   if (roots.has(word)) return word;
@@ -56,8 +58,8 @@ function possibleRoots(stem, suf) {
 const known = new Set();
 /** Would most players recognise this word? Good enough to choose between spots. */
 export function isFamiliar(w) {
-  if (!known.size) for (const f of familiarWords()) known.add(f.w);
-  return known.has(w) || (w.endsWith('S') && known.has(w.slice(0, -1))) || WORLD_IDS.some((id) => fits(id, w));
+  if (!known.size) for (const f of [...COMMON.map((c) => c.toUpperCase()), ...[...PLACE_IDS, ...ADJ_IDS].flatMap(themeWords)]) known.add(f);
+  return known.has(w) || (w.endsWith('S') && known.has(w.slice(0, -1)));
 }
 export function count(letters) {
   const m = {};
@@ -70,10 +72,9 @@ export function lacking(letters, rack) {
   for (const l in letters) for (let i = rack[l] || 0; i < letters[l]; i++) out.push(l);
   return out;
 }
-let familiar = null;
-/** Words worth suggesting: everyday ones, plus every themed word. */
-export function familiarWords() {
-  familiar ||= [...new Set([...COMMON.map((w) => w.toUpperCase()), ...WORLD_IDS.flatMap((id) => [...FITS[id]])])]
-    .map((w) => ({ w, power: letterPower(w), letters: count(w) }));
-  return familiar;
+const familiar = {};
+/** Words worth suggesting in a world: everyday ones, plus those that fit it. */
+export function familiarWords({ place, adj }) {
+  return (familiar[`${adj} ${place}`] ||= [...new Set([...COMMON.map((w) => w.toUpperCase()), ...themeWords(place), ...themeWords(adj)])]
+    .map((w) => ({ w, power: letterPower(w), letters: count(w) })));
 }

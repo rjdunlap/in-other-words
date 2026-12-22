@@ -1,7 +1,7 @@
 // The one place the game teaches. A line shows only while its move is unused and would help now.
 import { TUNING } from './engine.js';
 import { isFamiliar } from './lexicon.js';
-import { WORLDS } from './worlds.js';
+import { PLACES, ADJECTIVES, ADJ_IDS } from './worlds.js';
 
 const SECONDS = 20; // how long a line stays before the next one gets a turn
 
@@ -24,17 +24,16 @@ function stackable(game) {
 const HINTS = [
   { id: 'spell', text: () => 'Tap letters to spell a word' },
   { id: 'reuse', text: (g) => g.wordCount > 0 && 'Letters on the board can be used again' },
-  { id: 'fits', text: (g) => g.wordCount > 1 && `${WORLDS[g.s.world].name} words pay double` },
+  { id: 'fits', text: (g) => g.wordCount > 1 && `${PLACES[g.s.place].name} words pay double` },
   { id: 'stack', text: (g) => { const t = g.wordCount > 2 && stackable(g); return t && `Put ${t.l} on ${t.w} to make ${t.to}`; } },
   { id: 'move', text: (g) => g.wordCount > 2 && 'Tap the board to move a word before you set it' },
   { id: 'craft', text: (g) => g.wordCount > 3 && g.s.ink > 3 * TUNING.craftBase && 'Missing a letter? Craft it with ink' },
   { id: 'clue', text: (g) => g.wordCount > 3 && 'Solved clues earn lead' },
   { id: 'buy', text: (g) => Object.keys(g.s.up).some((id) => g.canBuy(id)) && 'You can afford an upgrade in the Workshop' },
   { id: 'swap', text: (g) => g.wordCount > 0 && g.s.swapWait <= 0 && 'Stuck? Swap your letters, it’s free' },
-  { id: 'over', text: (g) => g.leadNow() >= 3 && 'Start over to spend lead on new worlds' },
-  { id: 'rule-playground', world: 'playground', text: (g) => g.wordCount > 4 && g.s.prev && `Start with ${g.s.prev.at(-1)} for double ink` },
-  { id: 'rule-kitchen', world: 'kitchen', once: true, text: () => WORLDS.kitchen.rule.text },
-  { id: 'rule-seaside', world: 'seaside', once: true, text: () => WORLDS.seaside.rule.text },
+  { id: 'over', text: (g) => g.leadNow() >= 3 && 'Start over for lead and a new world' },
+  { id: 'tier', text: (g) => !g.s.last && g.s.lead >= g.tierPrice() && 'You have the lead to open harder worlds' },
+  ...ADJ_IDS.map((adj) => ({ id: `rule-${adj}`, adj, once: adj !== 'echoing', text: (g) => (adj !== 'echoing' ? ADJECTIVES[adj].rule : g.s.prev && `Start with ${g.s.prev.at(-1)} for double ink`) })),
 ];
 export const HINT_IDS = HINTS.map((h) => h.id);
 
@@ -42,7 +41,7 @@ export class Hints {
   constructor(game) { this.game = game; this.at = -1; this.left = 0; this.line = ''; }
   open(h) {
     const { s } = this.game;
-    return s.did[h.id] || (h.world && h.world !== s.world) ? '' : h.text(this.game) || '';
+    return s.did[h.id] || (h.adj && h.adj !== s.adj) ? '' : h.text(this.game) || '';
   }
   /** The board changed: keep the same hint if it still holds, with its words up to date. */
   refresh() {

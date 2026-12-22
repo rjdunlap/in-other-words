@@ -1,8 +1,8 @@
-// Plays five boards of six minutes each with simple bots, to check pacing and that nobody gets stuck.
+// Plays eight boards of six minutes each with simple bots, to check pacing and that nobody gets stuck.
 // Usage: node tools/simulate.js [seconds per word] [runs] [minutes per board]
 import dictionary from '../src/dictionary.js';
 import { setDictionary } from '../src/lexicon.js';
-import { WORLD_IDS } from '../src/worlds.js';
+import { worldName } from '../src/worlds.js';
 import { Game, UPGRADES, FOUNDRY, newState } from '../src/game.js';
 
 setDictionary(dictionary);
@@ -22,16 +22,16 @@ for (const style of ['casual', 'keen', 'solver']) {
     let longestIdle = 0;
     let swaps = 0;
     let start = 0;
-    while (boards.length < 10) {
+    while (boards.length < 16) {
       if (g.s.played - start >= minutes * 60) {
-        boards.push(`${Math.round(g.s.made)} ink (${g.ev.rate.toFixed(0)}/s, ${g.wordCount} words) +${g.leadNow().toFixed(1)} lead, ${g.s.world} ${g.s.solvedNow} clues`);
+        boards.push(`${Math.round(g.s.made)} ink (${g.ev.rate.toFixed(0)}/s, ${g.wordCount} words) +${g.leadNow().toFixed(1)} lead, ${worldName(g.s)} ${g.s.here.length} clues`);
         g.startOver();
-        // Buys one upgrade, then a world if it can, then whatever is left.
+        // Buys one upgrade, then harder worlds if it can, then whatever is left.
         g.forge('keep');
-        for (const w of WORLD_IDS) g.buyWorld(w);
         const bank = g.s.lead.toFixed(1);
-        boards.push(`   then ${g.s.worlds.length} worlds, ${bank} lead for upgrades`);
-        g.goTo(g.s.worlds.find((w) => g.solvedIn(w) < 8) || g.s.world);
+        g.openTier();
+        boards.push(`   ${bank} lead, tier ${g.s.tier}, ${g.s.stars} stars`);
+        g.goTo(g.s.choices.at(-1));
         for (const id of ['keep', 'memory', 'rack', 'S', 'ER', 'draws', ...Object.keys(FOUNDRY)]) g.forge(id);
         start = g.s.played;
         next = start + think;

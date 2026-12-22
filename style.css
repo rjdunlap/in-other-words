@@ -70,7 +70,8 @@ dialog h3 { font-size: 17px; margin: 12px 0 6px; }
 
 #board { display: grid; gap: 2px; aspect-ratio: 1; width: min(100%, 100cqh); max-width: 560px; margin: 0 auto; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
 #view.board { padding: 4px; container-type: size; overflow: hidden; }
-#board i, #board button { min-height: 0; padding: 0; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: var(--fs); line-height: 1; overflow: hidden; border-radius: 3px; background: #0f343a; }
+#board i, #board button { min-height: 0; padding: 0; display: grid; place-items: center; font-style: normal; font-weight: 700; font-size: var(--fs); line-height: 1; overflow: hidden; border-radius: 3px; background: var(--bg); }
+#board .ice { background: linear-gradient(135deg, #cfeeff66, #8fcbea33); box-shadow: inset 0 0 0 1px #cfeeff55; }
 #board button { color: var(--dark); background: var(--c); box-shadow: inset 0 -2px 0 rgb(0 0 0 / .22); }
 #board small { position: absolute; right: 2px; bottom: 1px; font-size: 10px; line-height: 1; }
 #board i, #board button { position: relative; }
@@ -137,3 +138,6 @@ dialog h2 + p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } #ink .pay { display: none; } }
 [hidden] { display: none !important; }
 @media (max-width: 599px) { h1 { display: none; } }
+div.item { background: var(--lift); border-radius: 8px; }
+div.item b, div.item .price { color: var(--world); }
+#book { width: 100%; margin: 4px 0 8px; }
