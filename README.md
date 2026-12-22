@@ -25,6 +25,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 | `src/worlds.js` | Worlds, clues, fitting words and rules. Add a world here. |
 | `src/words.js` | Everyday words, used for hints and to keep every rack playable. |
 | `src/engine.js` | Production rates, and most balance numbers (`TUNING`). |
+| `src/hints.js` | The single hint line: what to suggest, and when |
 | `src/game.js` | State, letters, clues, upgrades, starting over. |
 | `src/board.js` | The letter board: placing, stacking and checking words. |
 | `src/ui.js` | Everything on screen. |

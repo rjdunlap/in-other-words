@@ -5,6 +5,7 @@ import { setDictionary, fits, isWord, letterPower } from '../src/lexicon.js';
 import { COMMON } from '../src/words.js';
 import { WORLDS, WORLD_IDS } from '../src/worlds.js';
 import { evaluate } from '../src/engine.js';
+import { Hints, HINT_IDS } from '../src/hints.js';
 import { Game, newState } from '../src/game.js';
 
 setDictionary(dictionary);
@@ -219,4 +220,23 @@ test('saves from before worlds cost lead keep the worlds they had', () => {
   assert.deepEqual(old({ solved: ['SWING'] }), ['playground']);
   assert.deepEqual(old({ solved: ['SWING', 'TAG', 'SLIDE', 'LADDER'] }), ['playground', 'kitchen']);
   assert.deepEqual(old({ world: 'seaside', solved: ['SWING', 'TAG', 'SLIDE', 'LADDER', 'OVEN', 'SPOON', 'WHISK', 'APRON'] }), ['playground', 'kitchen', 'seaside']);
+});
+
+test('hints stop once a move has been used, and only offer stacks that work', () => {
+  const game = new Game(null, () => 0.3);
+  const hints = new Hints(game);
+  assert.match(hints.tick(0), /Tap letters/);
+  game.s.rack = [...'KINGTOP'];
+  game.spell('KING');
+  hints.refresh();
+  assert.doesNotMatch(hints.tick(0.1), /Tap letters/);
+  game.s.words.TOP = 1; game.s.words.AT = 1;
+  game.refresh();
+  game.s.rack = [...'WQQ'];
+  const seen = new Set();
+  for (let i = 0; i < 30; i++) seen.add(hints.tick(21));
+  assert.ok(seen.has('Put W on KING to make WING'), [...seen].join(' | '));
+  for (const id of HINT_IDS) game.s.did[id] = 1;
+  hints.tick(21);
+  assert.equal(hints.tick(21), '');
 });

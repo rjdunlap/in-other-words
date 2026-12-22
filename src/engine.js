@@ -23,11 +23,11 @@ export const TUNING = {
 };
 
 export const ROOTS = {
-  ER: { label: '-ER', text: 'Words ending in ER are twice as strong.', test: (w) => /..ER$/.test(w), power: 2 },
-  ING: { label: '-ING', text: 'Words ending in ING are two and a half times as strong.', test: (w) => /..ING$/.test(w), power: 2.5 },
-  S: { label: '-S', text: 'Words ending in S are 50% stronger.', test: (w) => /..S$/.test(w), power: 1.5 },
-  RE: { label: 'RE-', text: 'Words starting with RE give their letters back.', test: (w) => /^RE./.test(w) },
-  UN: { label: 'UN-', text: 'Words starting with UN are three times as strong.', test: (w) => /^UN./.test(w), power: 3 },
+  ER: { label: '-ER', text: 'words ×2', test: (w) => /..ER$/.test(w), power: 2 },
+  ING: { label: '-ING', text: 'words ×2.5', test: (w) => /..ING$/.test(w), power: 2.5 },
+  S: { label: '-S', text: 'words ×1.5', test: (w) => /..S$/.test(w), power: 1.5 },
+  RE: { label: 'RE-', text: 'words return their letters', test: (w) => /^RE./.test(w) },
+  UN: { label: 'UN-', text: 'words ×3', test: (w) => /^UN./.test(w), power: 3 },
 };
 export const hasRoot = (state, id, w) => state.roots.includes(id) && ROOTS[id].test(w);
 /** A world's rule applies on its own boards, and everywhere once all its clues are solved. */

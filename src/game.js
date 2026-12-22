@@ -2,6 +2,7 @@
 import { allPlacements, placementsUsing, lay, lift } from './board.js';
 import { evaluate, strength, hasRoot, hasRule, ROOTS, TUNING } from './engine.js';
 import { isWord, familiarWords, count, lacking, fits, isFamiliar, LETTER_POINTS } from './lexicon.js';
+import { HINT_IDS } from './hints.js';
 import { WORLDS, WORLD_IDS, WORLD_PRICES } from './worlds.js';
 
 export const SAVE_VERSION = 3;
@@ -9,21 +10,21 @@ const FREQ = { A: 8, B: 2, C: 3, D: 4, E: 11, F: 2, G: 3, H: 3, I: 7, J: 0.7, K:
 const VOWELS = 'AEIOU';
 
 export const UPGRADES = {
-  type: { name: 'Finer type', text: 'All ink ×1.3', cost: 40, grow: 2.2 },
-  pay: { name: 'Bold print', text: 'Spelling a word pays ×1.4', cost: 60, grow: 2.4 },
-  rack: { name: 'Longer rack', text: 'Hold one more letter', cost: 80, grow: 2.6, max: 4 },
-  post: { name: 'Faster post', text: 'Letters and swaps come back 25% faster', cost: 50, grow: 2, max: 6 },
-  help: { name: 'Apprentice', text: 'Respells words you know, by itself', cost: 300, grow: 2.5, max: 6 },
-  land: { name: 'Bigger board', text: 'One more row and column on every side', cost: 150, grow: 4, max: 3 },
+  type: { name: 'All ink ×1.3', cost: 40, grow: 2.2 },
+  pay: { name: 'Spelling pays ×1.4', cost: 60, grow: 2.4 },
+  rack: { name: '+1 rack letter', cost: 80, grow: 2.6, max: 4 },
+  post: { name: 'Letters and swaps 25% faster', cost: 50, grow: 2, max: 6 },
+  help: { name: 'Respell words automatically', cost: 300, grow: 2.5, max: 6 },
+  land: { name: 'Bigger board', cost: 150, grow: 4, max: 3 },
 };
 /** Bought with lead, kept for good. Each one changes how a board plays, not just its numbers. */
 export const FOUNDRY = {
-  rack: { name: 'Wider case', text: 'Every board starts with one more letter on the rack', cost: 2, grow: 2, max: 3 },
-  keep: { name: 'Standing type', text: 'Three more of your strongest words come with you to each new board', cost: 1, grow: 2, max: 5 },
-  memory: { name: 'Good memory', text: 'Words you spelled on earlier boards are 50% stronger', cost: 1, grow: 2, max: 4 },
-  craft: { name: 'Cheap sorts', text: 'Crafted letters cost a quarter less', cost: 2, grow: 2, max: 4 },
-  draws: { name: 'Choice sorts', text: 'A swapped rack always hides a longer word', cost: 2, grow: 2.2, max: 3 },
-  help: { name: 'Old hand', text: 'Every board starts with an apprentice', cost: 4, grow: 2, max: 2 },
+  rack: { name: '+1 rack letter', cost: 2, grow: 2, max: 3 },
+  keep: { name: 'Bring 3 more words to each board', cost: 1, grow: 2, max: 5 },
+  memory: { name: 'Words from past boards +50%', cost: 1, grow: 2, max: 4 },
+  craft: { name: 'Crafting 25% cheaper', cost: 2, grow: 2, max: 4 },
+  draws: { name: 'Swaps hide longer words', cost: 2, grow: 2.2, max: 3 },
+  help: { name: 'Start with automatic respelling', cost: 4, grow: 2, max: 2 },
 };
 const ROOT_COST = 3;
 
@@ -42,7 +43,7 @@ export function newState() {
     up: { type: 0, pay: 0, rack: 0, post: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
     aim: null, prev: null, heat: 0, world: 'playground',
     // Kept from board to board:
-    lexicon: {}, worlds: ['playground'], solved: [], shown: {}, mastered: [], roots: [], lead: 0, board: 1,
+    lexicon: {}, worlds: ['playground'], did: {}, solved: [], shown: {}, mastered: [], roots: [], lead: 0, board: 1,
     perm: { rack: 0, keep: 0, memory: 0, craft: 0, draws: 0, help: 0 }, played: 0, t: 0,
   };
 }
@@ -52,6 +53,8 @@ export class Game {
     const fresh = newState();
     this.s = state ? { ...fresh, ...state, up: { ...fresh.up, ...state.up }, perm: { ...fresh.perm, ...state.perm } } : fresh;
     if (state && !state.worlds) this.s.worlds = this.worldsBeforeLead();
+    // Saves from before hints: someone this far in has used everything already.
+    if (state && !state.did && Object.keys(this.s.lexicon).length > 20) this.s.did = Object.fromEntries(HINT_IDS.map((id) => [id, 1]));
     this.rng = rng;
     this.refresh();
     if (!Object.keys(this.s.cells).length) this.fillBoard();
@@ -287,6 +290,8 @@ export class Game {
     s.cells = r.cells;
     s.last = null; // the new board has begun
     s.prev = w;
+    const used = { spell: true, reuse: r.spot.kept.length, stack: r.spot.stack, craft: r.spot.missing.length, fits: r.fits, clue: r.clues.length, 'rule-playground': r.chain };
+    for (const id in used) if (used[id]) s.did[id] = 1;
     for (const o of r.spelled) if (!(o in s.lexicon)) { s.lexicon[o] = s.board; s.found++; }
     for (const c of r.clues) {
       s.solved.push(c);
@@ -323,6 +328,7 @@ export class Game {
     if (!this.canBuy(id)) return false;
     this.s.ink -= this.upgradeCost(id);
     this.s.up[id]++;
+    this.s.did.buy = 1;
     this.refresh();
     return true;
   }
@@ -339,11 +345,11 @@ export class Game {
   strongest() { return Object.keys(this.s.words).sort((a, b) => strength(this.s, b) - strength(this.s, a)); }
   keepsakes() { return this.strongest().slice(0, this.s.perm.keep * 3); }
   startOver(world = this.s.world) {
-    const { lexicon, worlds, solved, shown, mastered, roots, perm, board, played } = this.s;
+    const { did, lexicon, worlds, solved, shown, mastered, roots, perm, board, played } = this.s;
     const lead = this.s.lead + this.leadNow();
     const last = this.strongest().slice(0, 15); // so words can still be kept from the foundry afterwards
     const words = Object.fromEntries(this.keepsakes().map((w) => [w, 1]));
-    this.s = { ...newState(), lexicon, worlds, solved, shown, mastered, roots, perm, lead, world, played, board: board + 1, words, last };
+    this.s = { ...newState(), did: { ...did, over: 1 }, lexicon, worlds, solved, shown, mastered, roots, perm, lead, world, played, board: board + 1, words, last };
     this.s.up.help = perm.help;
     this.refresh();
     this.fillBoard();

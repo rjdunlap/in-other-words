@@ -6,7 +6,7 @@ export const WORLDS = {
   playground: {
     name: 'Playground', color: '#ffd54a',
     look: { bg: '#0e2f33', deep: '#09242a', lift: '#17434a', line: '#23555c', soft: '#a9c4c0' },
-    rule: { name: 'Word chain', text: 'Start a word with the last letter of the word before it, and it pays double.' },
+    rule: { name: 'Word chain', text: 'Start with the last word’s last letter: ×2.' },
     clues: [
       ['SWING', 'It goes back and forth'],
       ['TAG', 'You’re it!'],
@@ -32,7 +32,7 @@ export const WORLDS = {
   kitchen: {
     name: 'Kitchen', color: '#ff9b6a',
     look: { bg: '#3b1a2b', deep: '#2b111f', lift: '#54283e', line: '#6b3852', soft: '#d3b3c0' },
-    rule: { name: 'Simmer', text: 'All your ink slowly warms up, to three times as much after five minutes.' },
+    rule: { name: 'Simmer', text: 'Ink warms up to ×3 over 5 minutes.' },
     clues: [
       ['OVEN', 'Set it to 350 and wait'],
       ['SPOON', 'Good for soup, bad for steak'],
@@ -62,7 +62,7 @@ export const WORLDS = {
   seaside: {
     name: 'Seaside', color: '#6fd6f5',
     look: { bg: '#102b54', deep: '#0a1f40', lift: '#1c3f73', line: '#2c558f', soft: '#afc4e2' },
-    rule: { name: 'Deep water', text: 'Your rack holds two more letters, and words of six letters or more pay double.' },
+    rule: { name: 'Deep water', text: '+2 rack letters. Words of 6+ letters ×2.' },
     clues: [
       ['CRAB', 'Walks sideways and pinches'],
       ['GULL', 'It has its eye on your chips'],
