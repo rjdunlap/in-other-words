@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Lampblack</title>
-<meta name="claude:search" content="Lampblack is a word-building incremental game prototype. The player spells any real words from a rack of letters, and every word earns ink at once and keeps earning it. Words with a meaning, such as fire or water words, add bonuses, and an optional crossword press links words together. Starting over earns lead for lasting improvements. Bright letter blocks on a deep green ground.">
+<meta name="claude:search" content="Lampblack is a word-building incremental game prototype. The player spells any real words from a rack of letters, and every word earns ink at once and keeps earning it. Words with a meaning, such as fire or water words, add bonuses, and words join a letter board where letters can be reused and stacked. Starting over earns lead for lasting improvements. Bright letter blocks on a deep green ground.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0e2f33">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff8a5c'/%3E%3Cpath d='M10 6v20h13v-5h-7V6z' fill='%230e2f33'/%3E%3C/svg%3E">
@@ -13,20 +13,21 @@
 <main id="game">
   <header>
     <h1>Lampblack</h1>
-    <span id="board-no"></span>
+    <div id="ink"><b id="total"></b> ink <span id="rate"></span></div>
     <button id="over-btn" class="quiet"></button>
     <button id="menu-btn" class="quiet">Menu</button>
   </header>
-  <section id="ink"><b id="total"></b> ink <span id="rate"></span></section>
   <p id="goal" aria-live="polite"></p>
   <nav id="tabs"></nav>
   <section id="view"></section>
   <section id="maker" aria-label="Spell a word">
+    <div id="clue-bar"></div>
     <div id="strip"></div>
     <div id="info" aria-live="polite"></div>
     <div id="rack" aria-label="Your letters"></div>
     <div id="actions"></div>
   </section>
+  <aside id="side"></aside>
 </main>
 <dialog id="dialog"></dialog>
 <div id="toast" role="status"></div>

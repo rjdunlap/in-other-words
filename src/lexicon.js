@@ -53,6 +53,12 @@ function possibleRoots(stem, suf) {
 }
 
 // ---- racks ----
+const known = new Set();
+/** Would most players recognise this word? Good enough to choose between spots. */
+export function isFamiliar(w) {
+  if (!known.size) for (const f of familiarWords()) known.add(f.w);
+  return known.has(w) || (w.endsWith('S') && known.has(w.slice(0, -1))) || WORLD_IDS.some((id) => fits(id, w));
+}
 export function count(letters) {
   const m = {};
   for (const l of letters) m[l] = (m[l] || 0) + 1;

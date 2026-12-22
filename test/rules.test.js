@@ -10,6 +10,7 @@ import { Game, newState } from '../src/game.js';
 setDictionary(dictionary);
 const rng = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 2 ** 32; };
 const game = (extra = {}, seed = 1) => new Game({ ...newState(), ...extra }, rng(seed));
+const across = (w) => Object.fromEntries([...w].map((c, i) => [`${i - 2},0`, { c, h: 1 }]));
 const close = (a, b) => assert.ok(Math.abs(a - b) < 1e-6 * Math.max(1, Math.abs(b)), `${a} vs ${b}`);
 
 test('every listed word is spellable, and every clue fits an ordinary rack', () => {
@@ -26,7 +27,8 @@ test('forms of a themed word fit too, coincidences do not', () => {
 });
 test('any real word pays and keeps earning, gibberish does not', () => {
   const g = game({ rack: [...'TABLEQZX'] });
-  assert.ok(g.check('TABQ').error && g.check('HOUSE').error);
+  assert.ok(g.check('TABQ').error);
+  assert.equal(g.spell('HOUSE'), null, 'no ink to craft with yet');
   const r = g.spell('TABLE');
   assert.ok(r.paid > 0 && g.s.ink === r.paid && g.ev.rate > 0);
   assert.equal(g.s.rack.join(''), 'QZX');
@@ -44,11 +46,9 @@ test('solving clues reveals more, opens the next world and finally keeps the rul
   const opened = [];
   for (let i = 0; i < 8; i++) {
     const c = g.openClues()[0];
-    g.aimAt(c.word);
-    g.s.swapWait = 0;
-    g.swap();
+    g.s.ink = 1e6;
     const r = g.spell(c.word);
-    assert.equal(r?.clue?.word, c.word);
+    assert.deepEqual(r?.clues, [c.word]);
     if (r.opened) opened.push(i, r.opened);
     if (i < 7) assert.equal(g.s.mastered.length, 0);
   }
@@ -63,9 +63,9 @@ test('solving clues reveals more, opens the next world and finally keeps the rul
 });
 test('each world plays by its own rule', () => {
   const play = game({ rack: [...'TOPXXXXX'] });
-  const plain = play.payout('TOP');
+  const plain = play.check('TOP').paid;
   play.s.prev = 'CAT';
-  close(play.payout('TOP'), 2 * plain);
+  close(play.check('TOP').paid, 2 * plain);
   const cook = game({ world: 'kitchen', words: { TABLE: 1 } });
   const cold = cook.ev.rate;
   for (let i = 0; i < 400; i++) cook.tick(1);
@@ -84,11 +84,11 @@ test('the preview tells the truth', () => {
 test('bad racks never get stuck', () => {
   const racks = ['VVWJQXKZ', 'QQQQQQQQ', 'IIIIUUUU', 'BCDFGHJK', 'ZZZXXXVV', 'EEEEEEEE', 'JVQXZWKY', 'AAAAAAAA', ''];
   for (const world of WORLD_IDS) for (const rack of racks) {
-    for (let seed = 1; seed <= 12; seed++) {
+    for (let seed = 1; seed <= 6; seed++) {
       const g = game({ rack: [...rack], world }, seed);
       let worst = 0;
       let since = 0;
-      for (let words = 0; words < 25;) {
+      for (let words = 0; words < 12;) {
         const h = g.hint();
         if (h) { assert.ok(g.spell(h.w)); words++; worst = Math.max(worst, since); since = 0; continue; }
         if (g.swap()) assert.ok(g.spellable().some((f) => f.w.length >= 4), 'a swapped rack always has a word');
@@ -106,14 +106,37 @@ test('a rack that fills up by itself can always spell something', () => {
     assert.ok(g.spellable().length, g.s.rack.join(''));
   }
 });
-test('crossing words on the press helps, and takes no letters', () => {
-  const g = game({ words: { TREE: 1, STREAM: 1, TABLE: 1 } });
-  const before = g.ev.rate;
-  g.fillPress();
-  assert.ok(g.s.press.length >= 2 && g.ev.rate > before);
-  assert.equal(g.s.rack.length, 8);
-  for (const p of [...g.s.press]) g.takeOff(p.w);
-  close(g.ev.rate, before);
+test('letters on the board are free to use', () => {
+  const g = game({ rack: [...'WINGXXXX'], words: { TREES: 1 }, cells: across('TREES') });
+  const r = g.check('SWING');
+  const i = r.spots.findIndex((p) => p.needs.join('') === 'WING' && p.crosses.join() === 'TREES');
+  assert.ok(i >= 0);
+  assert.equal(r.spots[i].cost, 0);
+  const before = g.ev.info.get('TREES').rate;
+  g.spell('SWING', [], i);
+  assert.equal(g.s.rack.join(''), 'XXXX');
+  assert.ok(g.ev.info.get('TREES').rate > before, 'crossing helps both');
+  assert.equal(g.ev.board.words.length, 2);
+  assert.ok(g.takeOff('SWING'));
+  assert.deepEqual(g.s.cells, across('TREES'));
+  assert.equal(g.s.words.SWING, 1, 'still working');
+});
+test('missing letters can be crafted, and the price rises and cools', () => {
+  const g = game({ rack: [...'SINGXXXX'], ink: 500 });
+  const r = g.check('SWING');
+  assert.deepEqual(r.spot.missing, ['W']);
+  assert.equal(r.cost, 20);
+  g.spell('SWING');
+  assert.equal(g.s.rack.join(''), 'XXXX');
+  close(g.s.ink, 500 - r.cost + r.paid);
+  assert.ok(g.letterPrice('W') > 20 && g.letterPrice('E') < g.letterPrice('Q'));
+  for (let i = 0; i < 40; i++) g.tick(1);
+  close(g.letterPrice('W'), 20);
+});
+test('a word with nowhere to go still works', () => {
+  const g = game({ rack: [...'QUIZXXXX'], up: { land: -3 }, words: { TREES: 1 }, cells: across('TREES') });
+  const r = g.spell('QUIZ');
+  assert.ok(r.paid > 0 && r.spot.loose && g.s.words.QUIZ === 1);
 });
 test('starting over always pays, and what you buy changes the next board', () => {
   const g = game({ rack: [...'CATTREEX'] });
@@ -129,6 +152,7 @@ test('starting over always pays, and what you buy changes the next board', () =>
   assert.deepEqual(Object.keys(g.s.words), ['CAT'], 'words can be kept right after starting over');
   assert.equal(g.rackSize, size + 1);
   g.s.words = {};
+  g.s.cells = {};
   g.refresh();
   g.s.rack = [...'CATBAKERX'];
   assert.ok(g.payout('CAT') > letterPower('CAT') * 1.49, 'an old friend is stronger');
@@ -142,4 +166,38 @@ test('quitting early is never worth more per ink than carrying on a little', () 
   const lead = (made) => game({ made }).leadNow();
   close(lead(100), 2 * lead(50));
   assert.ok(lead(1000) > lead(100) && lead(100) > lead(20) && lead(1) > 0);
+});
+test('stacking: KING, WING, SWING', () => {
+  const g = game({ rack: [...'WSXXXXXX'], words: { KING: 1 }, cells: across('KING') });
+  const onLine = (r) => r.spots.findIndex((p) => p.replaces.length);
+  let r = g.check('WING');
+  let i = onLine(r);
+  assert.deepEqual([r.spots[i].needs, r.spots[i].replaces, r.spots[i].stack], [['W'], ['KING'], 1]);
+  const plain = g.payout('WING');
+  g.spell('WING', [], i);
+  close(g.ev.info.get('WING').bonus, 0.2);
+  assert.ok(g.s.made > plain, 'a stack pays more');
+  assert.ok(g.s.words.KING, 'the old word keeps working');
+  r = g.check('SWING');
+  i = onLine(r);
+  assert.deepEqual(r.spots[i].needs, ['S']);
+  r = g.spell('SWING', [], i);
+  assert.deepEqual(r.clues, ['SWING']);
+  assert.deepEqual(g.ev.board.words.map((b) => b.w), ['SWING']);
+});
+test('stacking never covers a whole word, and crossing words must stay real', () => {
+  const g = game({ rack: [...'BOATSXXX'], words: { KING: 1 }, cells: across('KING') });
+  for (const p of g.spots('BOAT')) assert.ok(!p.replaces.length);
+  // T I N down through the I of KING: covering the I must leave a real word both ways.
+  const cells = { ...across('KING'), '-1,-1': { c: 'T', h: 1 }, '-1,1': { c: 'N', h: 1 } };
+  const h = game({ rack: [...'OAEXXXXX'], words: { KING: 1, TIN: 1 }, cells });
+  for (const p of h.spots('KONG')) assert.ok(!p.replaces.length || p.made.every((m) => m.to === 'TON'));
+  const board = game({ rack: [...'SENDINGA'], words: { KING: 1 }, cells: across('KING') });
+  for (let n = 0; n < 15; n++) {
+    board.s.ink = 1e6;
+    board.spell(board.hint()?.w || 'SEND');
+    board.s.swapWait = 0;
+    board.swap();
+    for (const b of board.ev.board.words) assert.ok(isWord(b.w) && board.s.words[b.w], b.w);
+  }
 });

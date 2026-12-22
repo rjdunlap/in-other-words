@@ -32,13 +32,12 @@ for (const style of ['casual', 'keen', 'solver']) {
       }
       g.tick(0.5);
       for (const id of Object.keys(UPGRADES)) g.buy(id);
-      if (style === 'keen' && g.unlocked('press') && !(g.wordCount % 5)) g.fillPress();
       idle += 0.5;
       if (g.s.played < next) continue;
       let options = g.spellable();
       if (style === 'casual') options = options.filter((o) => o.w.length <= 4);
-      if (style === 'solver' && !g.s.aim) g.s.aim = g.openClues()[0]?.word || null;
-      const solve = style === 'solver' && g.s.aim && g.check(g.s.aim).w && g.rng() < 0.3 ? g.s.aim : null;
+      g.s.aim = g.aim?.word || null;
+      const solve = style === 'solver' && g.s.aim && g.check(g.s.aim).afford && g.rng() < 0.3 ? g.s.aim : null;
       const w = solve || (style !== 'casual' ? g.hint()?.w : options[Math.floor(g.rng() * options.length)]?.w);
       if (w) {
         g.spell(w);

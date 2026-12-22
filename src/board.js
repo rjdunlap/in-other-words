@@ -1,83 +1,167 @@
-// Crossword geometry. A word is { id, w, x, y, d } with d 0 = across, 1 = down.
-// Coordinates are centred on 0,0 so the land can grow without moving anything.
-const key = (x, y) => x * 1000 + y;
+// The letter board. `cells` maps "x,y" to { c: letter, h: height of the stack }.
+// Words are not stored: they are whatever runs of two or more letters read across
+// or down, and every run must be a real word. Coordinates are centred on 0,0 so
+// the board can grow without moving anything.
+export const MAX_HEIGHT = 5;
+const key = (x, y) => `${x},${y}`;
+export const cellAt = (cells, x, y) => cells[key(x, y)];
 
-export function buildGrid(words) {
-  const cells = new Map();
-  for (const word of words) {
-    for (let i = 0; i < word.w.length; i++) {
-      const x = word.x + (word.d ? 0 : i);
-      const y = word.y + (word.d ? i : 0);
-      let c = cells.get(key(x, y));
-      if (!c) cells.set(key(x, y), (c = { x, y, ch: word.w[i], ids: [null, null] }));
-      c.ids[word.d] = word.id;
+// Trying every spot for a word looks up cells thousands of times, so keep a flat copy.
+const SPAN = 40; // wider than any board, so neighbours never wrap
+const flatCache = new WeakMap();
+function flat(cells) {
+  let f = flatCache.get(cells);
+  if (!f) {
+    f = new Array(SPAN * SPAN).fill(undefined);
+    for (const k in cells) { const [x, y] = k.split(',').map(Number); f[(y + SPAN / 2) * SPAN + x + SPAN / 2] = cells[k]; }
+    flatCache.set(cells, f);
+  }
+  return f;
+}
+
+/** The run through a cell in direction d (0 across, 1 down), or null for a lone letter. */
+function runAt(get, x, y, d) {
+  const dx = d ? 0 : 1;
+  const dy = d ? 1 : 0;
+  while (get(x - dx, y - dy)) { x -= dx; y -= dy; }
+  let w = '';
+  for (let cx = x, cy = y, c; (c = get(cx, cy)); cx += dx, cy += dy) w += c;
+  return w.length > 1 ? { w, x, y, d } : null;
+}
+
+/** Every word on the board, with its total stacked levels and the words it crosses. */
+export function readBoard(cells) {
+  const get = (x, y) => cells[key(x, y)]?.c;
+  const words = [];
+  const at = {}; // "x,y" -> [across word, down word]
+  for (const k in cells) {
+    const [x, y] = k.split(',').map(Number);
+    for (let d = 0; d < 2; d++) {
+      if (get(x - (d ? 0 : 1), y - (d ? 1 : 0))) continue;
+      const run = runAt(get, x, y, d);
+      if (!run) continue;
+      run.stack = 0;
+      run.crosses = [];
+      words.push(run);
+      for (let i = 0; i < run.w.length; i++) {
+        const ck = key(x + (d ? 0 : i), y + (d ? i : 0));
+        run.stack += cells[ck].h - 1;
+        (at[ck] ||= [null, null])[d] = run;
+      }
     }
   }
-  return cells;
-}
-export const cellAt = (grid, x, y) => grid.get(key(x, y));
-
-/** Pairs of words that cross, as [idA, idB]. */
-export function findLinks(grid) {
-  const out = [];
-  for (const c of grid.values()) if (c.ids[0] !== null && c.ids[1] !== null) out.push([c.ids[0], c.ids[1]]);
-  return out;
+  for (const k in at) { const [a, b] = at[k]; if (a && b) { a.crosses.push(b.w); b.crosses.push(a.w); } }
+  return { words, at };
 }
 
 /**
- * Try one position. Words may only touch by crossing. Returns null when the
- * position is illegal.
+ * Try a word in one position. Matching letters are used as they are, other letters are
+ * covered, and every word that results must be real. Returns null when it is not allowed.
  */
-export function checkPlacement(grid, w, x, y, d, radius) {
+export function tryPlace(cells, w, x, y, d, radius, isWord) {
   const dx = d ? 0 : 1;
   const dy = d ? 1 : 0;
   const n = w.length;
-  const ex = x + dx * (n - 1);
-  const ey = y + dy * (n - 1);
-  if (x < -radius || y < -radius || ex > radius || ey > radius) return null;
-  if (cellAt(grid, x - dx, y - dy) || cellAt(grid, ex + dx, ey + dy)) return null;
-  let fresh = 0;
+  if (x < -radius || y < -radius || x + dx * (n - 1) > radius || y + dy * (n - 1) > radius) return null;
+  const grid = flat(cells);
+  const cell = (cx, cy) => grid[(cy + SPAN / 2) * SPAN + cx + SPAN / 2];
+  const old = (cx, cy) => cell(cx, cy)?.c;
+  if (old(x - dx, y - dy) || old(x + dx * n, y + dy * n)) return null;
+  const needs = [];
+  const kept = [];
+  const changed = [];
+  let covers = 0;
+  let stack = 0;
+  let joined = false;
+  for (let i = 0; i < n; i++) {
+    const cx = x + dx * i;
+    const cy = y + dy * i;
+    const c = cell(cx, cy);
+    if (c || cell(cx + dy, cy + dx) || cell(cx - dy, cy - dx)) joined = true;
+    if (c?.c === w[i]) { kept.push(i); stack += c.h - 1; continue; }
+    if (c) { if (c.h >= MAX_HEIGHT) return null; covers++; stack += c.h; }
+    needs.push(w[i]);
+    changed.push(i);
+  }
+  if (!needs.length || (!joined && Object.keys(cells).length)) return null;
+  // Words along the same line: replaced, but never covered whole in one go.
+  const replaces = [];
+  for (let i = 0; i < n; i++) {
+    if (!old(x + dx * i, y + dy * i) || (i && old(x + dx * (i - 1), y + dy * (i - 1)))) continue;
+    const run = runAt(old, x + dx * i, y + dy * i, d);
+    if (!run) continue;
+    if (!kept.some((k) => k >= i && k < i + run.w.length)) return null;
+    replaces.push(run.w);
+  }
+  // Words across the line: new or changed by the letters just laid.
+  const now = (cx, cy) => {
+    const i = d ? (cx === x ? cy - y : -1) : (cy === y ? cx - x : -1);
+    return i >= 0 && i < n ? w[i] : old(cx, cy);
+  };
+  const made = [];
   const crosses = [];
   for (let i = 0; i < n; i++) {
     const cx = x + dx * i;
     const cy = y + dy * i;
-    const c = cellAt(grid, cx, cy);
-    if (c) {
-      if (c.ch !== w[i]) return null;
-      if (c.ids[d] !== null) return null;
-      crosses.push(c.ids[1 - d]);
-    } else {
-      if (cellAt(grid, cx + dy, cy + dx) || cellAt(grid, cx - dy, cy - dx)) return null;
-      fresh++;
-    }
+    const run = runAt(now, cx, cy, 1 - d);
+    if (!run) continue;
+    crosses.push(run.w);
+    if (!changed.includes(i)) continue;
+    if (!isWord(run.w)) return null;
+    made.push({ from: old(cx, cy) ? runAt(old, cx, cy, 1 - d)?.w || null : null, to: run.w });
   }
-  return fresh ? { w, x, y, d, crosses } : null;
+  return { w, x, y, d, needs, kept, covers, stack, replaces, made, crosses };
 }
 
-/** Every legal position for a word. */
-export function allPlacements(grid, w, radius) {
+/** Every allowed position for a word. */
+export function allPlacements(cells, w, radius, isWord) {
   const out = [];
-  if (!grid.size) {
+  if (!Object.keys(cells).length) {
     const start = -Math.floor((w.length - 1) / 2);
-    for (const d of [0, 1]) {
-      const p = checkPlacement(grid, w, d ? 0 : start, d ? start : 0, d, radius);
-      if (p) out.push(p);
-    }
+    for (const d of [0, 1]) { const p = tryPlace(cells, w, d ? 0 : start, d ? start : 0, d, radius, isWord); if (p) out.push(p); }
     return out;
   }
-  const seen = new Set();
-  for (const c of grid.values()) {
-    for (let i = w.indexOf(c.ch); i >= 0; i = w.indexOf(c.ch, i + 1)) {
-      for (let d = 0; d < 2; d++) {
-        const x = c.x - (d ? 0 : i);
-        const y = c.y - (d ? i : 0);
-        const k = key(x, y) * 2 + d;
-        if (seen.has(k)) continue;
-        seen.add(k);
-        const p = checkPlacement(grid, w, x, y, d, radius);
-        if (p) out.push(p);
-      }
+  for (let a = -radius; a <= radius; a++) {
+    for (let b = -radius; b <= radius - w.length + 1; b++) {
+      for (let d = 0; d < 2; d++) { const p = tryPlace(cells, w, d ? a : b, d ? b : a, d, radius, isWord); if (p) out.push(p); }
     }
   }
   return out;
+}
+
+/** The allowed positions that use a given letter already on the board. Much quicker than trying them all. */
+export function placementsUsing(cells, letter, w, radius, isWord) {
+  const out = [];
+  for (const k in cells) {
+    if (cells[k].c !== letter) continue;
+    const [x, y] = k.split(',').map(Number);
+    for (let i = w.indexOf(letter); i >= 0; i = w.indexOf(letter, i + 1)) {
+      for (let d = 0; d < 2; d++) { const p = tryPlace(cells, w, x - (d ? 0 : i), y - (d ? i : 0), d, radius, isWord); if (p) out.push(p); }
+    }
+  }
+  return out;
+}
+
+/** The board after a placement. */
+export function lay(cells, p) {
+  const next = { ...cells };
+  [...p.w].forEach((c, i) => {
+    if (p.kept.includes(i)) return;
+    const k = key(p.x + (p.d ? 0 : i), p.y + (p.d ? i : 0));
+    next[k] = { c, h: (cells[k]?.h || 0) + 1 };
+  });
+  return next;
+}
+
+/** The board without one word, keeping letters that other words use. Null if the rest would not hold up. */
+export function lift(cells, w, isWord) {
+  const { words, at } = readBoard(cells);
+  const run = words.find((r) => r.w === w);
+  if (!run) return null;
+  const next = { ...cells };
+  for (let i = 0; i < w.length; i++) {
+    const k = key(run.x + (run.d ? 0 : i), run.y + (run.d ? i : 0));
+    if (!at[k][1 - run.d]) delete next[k];
+  }
+  return readBoard(next).words.every((r) => isWord(r.w)) ? next : null;
 }
