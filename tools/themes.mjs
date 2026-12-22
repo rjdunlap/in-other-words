@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 export const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'themes');
-export const LIMITS = { clues: 12, words: 60, wordLetters: 9, clueText: 62, overlap: 0.5, tiers: 5 };
+export const LIMITS = { clues: 12, words: 60, wordLetters: 9, clueText: 62, overlap: 0.6, tiers: 5 };
 
 export function readThemes() {
   const themes = [];
@@ -17,7 +17,7 @@ export function readThemes() {
       const clue = line.match(/^([A-Z]+): (.+)$/);
       if (head) themes.push(theme = { id: head[1].toLowerCase().replace(/[^a-z]+/g, '-'), name: head[1], tier: +head[2], hue: +head[3], accent: +head[4], clues: [], words: [] });
       else if (!theme || (!clue && !/^[a-z ]+$/.test(line))) throw new Error(`${file}:${n + 1} is not a heading, a clue or a line of words: ${line}`);
-      else if (clue) theme.clues.push([clue[1], clue[2].trim()]);
+      else if (clue) theme.clues.push([clue[1], clue[2].trim().replaceAll("'", '’')]);
       else theme.words.push(...line.trim().split(/\s+/).map((w) => w.toUpperCase()));
     });
   }

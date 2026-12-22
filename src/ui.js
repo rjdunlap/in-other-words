@@ -337,8 +337,8 @@ function explain(r) {
   if (r.clues.length) why.push('clue ×3');
   if (r.fits) why.push(fitLabel());
   if (r.chain) why.push('chain ×2');
-  if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'deep')) why.push('long word ×2');
-  if (s().adj === 'giant' && r.w.length >= TUNING.giantLetters) why.push('giant ×3');
+  if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'deep')) why.push(`long word ×${TUNING.deep}`);
+  if (s().adj === 'giant' && r.w.length >= TUNING.giantLetters) why.push(`giant ×${TUNING.giant}`);
   if (tooShort(s(), r.w)) why.push('short ×½');
   if (r.w.includes(cursedLetter(s()))) why.push('cursed ×¼');
   if (spot.thaws?.length) why.push(`thaw ${pct(spot.thaws.length * TUNING.thaw)}`);

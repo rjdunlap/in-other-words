@@ -22,10 +22,10 @@ export const TUNING = {
   star: 0.05, // all ink, per star in the book
   // Adjectives:
   chain: 2, // Echoing
-  simmer: 2, simmerMinutes: 5, // Warm
-  deep: 2, deepLetters: 6, deepRack: 2, // Deep
+  simmer: 1, simmerMinutes: 5, // Warm
+  deep: 1.5, deepLetters: 6, deepRack: 2, // Deep
   ice: 0.35, thaw: 0.25, // Frozen: how much of the board, and what each thawed square adds to the pay
-  giant: 3, giantLetters: 6, giantShort: 5, // Giant
+  giant: 2, giantLetters: 6, giantShort: 5, // Giant
   windSwap: 4, windCraft: 1.5, // Windy
   hauntFits: 3, fadeSeconds: 180, fadeTo: 0.3, // Haunted
   tinyStack: 2, // Tiny

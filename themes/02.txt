@@ -1,0 +1,306 @@
+# Zoo | 1 | 120 40
+GIRAFFE: Its neck needs a very long scarf
+ZEBRA: A horse in striped pajamas
+MONKEY: It steals your banana and laughs
+PENGUIN: Always dressed for a formal dinner
+CAGE: Bars on every side
+LION: The one with the mane and the big yawn
+KEEPER: Carries the bucket at feeding time
+PANDA: Black, white, and full of bamboo
+HIPPO: Mostly mouth, mostly underwater
+PEACOCK: Shows off a fan of feathers
+CAMEL: One hump or two?
+PARROT: It repeats whatever you say
+SNAKE: No legs, no eyelids, lots of hiss
+KANGAROO: Mother with a built-in pocket
+OSTRICH: The biggest bird, and it can't fly
+GORILLA: It beats its chest
+animal ape antelope aviary baboon bamboo bat bear beak bird bison bobcat buffalo cheetah chimp claw cobra
+cougar crocodile crowd cub den eagle elephant elk emu exhibit eat enclosure falcon fang feather feed fence flamingo
+fur gate gazelle gibbon gnu growl guide habitat hoof horn hyena iguana jaguar jungle koala lemur leopard
+lizard llama lynx mammal mane map meerkat moose native nest otter owl panther paw peanut platypus pony
+python reptile rhino roar safari sanctuary seal sloth species spots stripes swan tail tapir ticket tiger toucan tour
+tortoise turtle tusk vet visitor vulture walrus warthog wild wing wolf yak
+
+# Garden | 1 | 100 330
+ROSE: Pretty, but watch the thorns
+SPADE: Dig with it, or find it in a deck of cards
+HOSE: A long green tube with water in it
+WEED: Pull it up and it comes right back
+TULIP: A cup-shaped bloom from Holland
+WORM: The early bird wants it
+GNOME: A little bearded man with a pointed hat
+SEED: It starts small, in a paper packet
+COMPOST: Last week's peelings, next year's soil
+MULCH: Wood chips tucked around the roots
+SHED: The mower lives here
+HEDGE: A wall you have to trim
+SNAIL: It carries its home and eats your lettuce
+PETAL: She loves me, she loves me not
+LADYBUG: Red with black spots, and good luck
+TROWEL: A small hand shovel
+MOWER: It gives the lawn a haircut
+annual aphid arbor aster bark basil bed bee beetle bench berry birdbath bloom blossom border bouquet bud bulb bush buttercup
+cactus carnation carrot clay clover crocus daffodil dahlia daisy dandelion dew dig dirt earth fence fern fertilize flower fountain
+fragrant fruit geranium glove gloves grass green grow herb hoe iris ivy jasmine kale lattice lavender lawn leaf leaves lettuce lilac lily
+marigold mint moss mud butterfly orchid pansy patch patio path peat peony perennial petunia plant pond poppy pot prune pumpkin rain rake roots
+rosebud sage seedling shade shears shoot shovel shrub slug soil sow spray sprinkler sprout stake stem sun sunflower sunlight thorn thyme tomato
+tree trellis trim vegetable vine violet water watering wilt zinnia
+
+# Bakery | 1 | 28 45
+BREAD: The best thing before it was sliced
+DOUGH: Punch it down and let it rise
+MUFFIN: A cupcake that calls itself breakfast
+YEAST: It makes the loaf puff up
+CAKE: It comes with candles once a year
+BAGEL: Boiled, baked, and missing its middle
+FLOUR: White powder that gets everywhere
+COOKIE: Best with chocolate chips and milk
+PRETZEL: Salty, twisted and proud of it
+DONUT: Glazed ring, often with sprinkles
+ICING: The sweet part on top
+PIE: Apple, cherry, or in the face
+WAFFLE: Little squares that hold the syrup
+PASTRY: Flaky, buttery, gone in two bites
+CRUST: The part kids leave on the plate
+TRAY: It slides in and out, full of rolls
+almond aroma bake baker baguette baste batch batter biscuit box bran brioche brown brownie bun butter buttery cannoli caramel cherry
+chocolate cinnamon coffee cool cream crisp croissant crumb crumbs crunchy cupcake custard cutter dessert display eclair egg fig filling flaky fluffy
+fresh frost frosting fruit ginger glaze golden grain honey hot jam knead lemon loaf macaroon malt maple meringue milk mitt mix mixer mold
+nut oat oven pan paper peach pecan pumpkin raisin raspberry recipe rise roll roller rye salt scone sesame sheet shelf shop sift
+sliced slice sourdough spatula spice sprinkle strudel sugar sugary sweet syrup tart taste tier timer toast topping truffle vanilla warm wedding wheat whisk yum
+
+# Camping | 1 | 160 28
+TENT: It sleeps four, if nobody rolls over
+LANTERN: It glows by the picnic table after dark
+BACKPACK: Everything you own, on your shoulders
+SMORES: Graham cracker, chocolate, marshmallow
+MOSQUITO: It whines in your ear all night
+CANOE: A narrow boat with two paddles
+STARS: More of them out here than in town
+COMPASS: The needle always points the same way
+FIRE: Rub two sticks together for hours
+HAMMOCK: A nap hung between two trees
+CANTEEN: Water you carry on your hip
+RACCOON: The masked thief who opened your cooler
+STAKE: Hammer it in or the wind takes your bedroom
+HIKE: A walk with better boots
+RANGER: Wears the hat and knows the trails
+MATCHES: Keep them dry, or there's no cooking tonight
+adventure ants ash axe bark bear bedroll beans birds blanket boil boots bug bugs burn cabin camp camper campfire campsite chair chill climb coals cook cooler
+creek dark dew dirt ember explore firefly fish fishing flame fly forest fox frog ghost gear grill guide guitar hatchet hiker hiking kayak kettle kindling knot lake
+leaf leaves log map mountain mud nature night outdoor outdoors owl paddle park path peg pillow pine pole poncho pot rain relax river roast rope rustic scout shelter sing skunk
+sleep sleeping smoke snack song spider spray squirrel stick stories story stream sunrise sunset swim tarp torch trail trailer tree trek trout twig wake water whittle wild wood woods zipper
+
+# Birthday | 1 | 300 50
+CAKE: Blow out what's on top of it
+CANDLE: One for every year
+BALLOON: Rub it on your hair and it sticks to the wall
+PRESENT: Shake it and guess what's inside
+WISH: Don't tell anyone or it won't come true
+PINATA: Hit it until candy falls out
+PARTY: Bring a gift, leave with a goody bag
+RIBBON: It curls when you run scissors along it
+GUEST: Someone on the list
+SURPRISE: Hide! Lights off! Here they come!
+CARD: Check inside it for money first
+AGE: It goes up by one today
+CLOWN: He makes animals out of balloons
+SINGING: Everyone does it badly, all together now
+FAVORS: Little gifts for everybody who came
+adult album banner bash blow bounce bow box boy celebrate celebrity cheer child children chocolate clap confetti cookie costume cream cupcake dance decorate dinner eat eighteen face family
+fifty flame food forty friend friends frosting fun funny game games gift giggle girl give glitter goody happy hat horn host hug ice icing invite joke joy juice kid laugh
+lemonade magic mask memory money month music noise old older open paint paper photo picnic pin pizza play please pop prank prize punch receive share shout sing smile snack soda
+song special sprinkles streamers sugar sweet sweets table teen ten thanks toast toy toys treat tricks unwrap video whistle wrap wrapper year years young
+
+# Office | 1 | 212 24
+MEETING: It could have been an email
+PRINTER: It jams when you're in a hurry
+STAPLER: It bites papers together
+COFFEE: What the whole building runs on
+BOSS: Knock before you go in
+CUBICLE: Three short walls and a chair
+KEYBOARD: It starts with QWERTY
+EMAIL: Reply all, and regret it
+DEADLINE: It was yesterday
+STAFF: Everybody on the payroll
+MEMO: A short note to all
+LUNCH: Somebody took yours from the fridge
+INTERN: Works for experience, and fetches things
+SALARY: What lands in the bank each month
+PROMOTE: Give someone a better title
+CALENDAR: Boxes for all your days
+account agenda agent apply assistant badge binder board boardroom break budget business call career chair chart client clip clipboard clock colleague commute
+company computer contract copier copy corporate data desk director document drawer elevator employ employee envelope executive fax file fire folder form goal headset hire hiring
+income ink interview invoice job label laptop letter lobby manager marker monitor mouse network notebook note notes number office overtime paper partner password pay payroll pen pencil pension phone plan plant
+print profit project raise recruit report resign resume retire ruler sales schedule scissors screen secretary security sign stamp strategy suit supplies table talk tape task team telephone tie title trainee type update vacation work worker workshop write
+
+# Laundry | 1 | 200 330
+SOCK: One of them always vanishes
+DRYER: Everything comes out warm and tumbled
+IRON: It presses out the wrinkles
+SOAP: It makes the suds
+STAIN: Spaghetti sauce leaves one
+HANGER: A shirt's shoulders when nobody's wearing it
+BLEACH: It turns whites whiter and darks ruined
+LINT: Gray fluff in the filter
+BASKET: Carry the dirty ones down in this
+FOLD: The part after drying that nobody does
+QUARTER: The machine at the corner eats these
+WRINKLE: A crease you didn't want
+TOWEL: Fluffy, and hung by the shower
+SHRINK: What wool does in hot water
+BUTTON: You find one loose at the bottom of the drum
+apron bag bedding blanket blouse blue bluejeans board bra bubbles bucket buttons cap chore clean cleaner clothes coat coins cold collar color colors cotton crease cuff cycle damp dark
+delicate denim detergent dirt dirty door dress drip drum dry fabric fade fluff fluffy foam folded fresh garment gentle gloves hamper hand hang heat hem hood hot jacket jeans
+laundry linen line load machine mud pair pajamas pants pillow pin pleat pocket polyester powder press rack rag rinse robe scarf scent scrub sheet shirt shorts silk skirt sleeve
+smell soak socks soften softener sort spin spot spray squeeze starch static steam stockings sud suit sweater tide timer tub tumble underwear uniform wash washer water wear wet white whites wool wring zipper
+
+# Pond | 1 | 170 75
+FROG: It starts as a tadpole
+DUCK: Mother, then six fluffy ones in a line
+LILY: Its pad is a floating seat
+RIPPLE: Rings that spread from a dropped stone
+TURTLE: It suns itself on a log, house and all
+REEDS: Tall stems at the water's edge
+SWAN: The ugly duckling, grown up
+MINNOW: A tiny silver swimmer
+ALGAE: Green slime on the surface
+TOAD: Like its hopping cousin, but bumpier
+SKIP: Do this with a flat stone
+NEWT: One eye of this for the witches' brew
+MUD: It takes your boot and keeps it
+HERON: Stands on one leg and waits for lunch
+beetle beaver bank bass bird bloom boat breeze bridge bubble bug bullfrog calm carp catfish cattail clear cold cool crane cricket croak dam damp deep dew dive dock dragonfly drake drift drip drop duckling eel
+eggs feather fin fish fishing float fly fog geese gill gnat goldfish goose grass hop insect jump koi lake larva leaf leap leech lotus marsh mist moss mosquito murky muskrat
+nest net otter pad paddle pebble perch pike plant plop plunge pool puddle quack rain reed reflect ribbit rock rush scum shallow shore skate slime slimy slug snail snake spawn splash spring
+stone stork swamp swim swimming tadpole trout vole wade water waterbug web wet wetland willow wings worm
+
+# Zodiac | 3 | 250 48
+SCORPIO: The one with the sting in its tail
+TWINS: Gemini, really
+CRAB: Cancer walks sideways
+BULL: Taurus sees red
+RAM: Aries has curly horns
+SCALES: Libra weighs things up
+ARCHER: Sagittarius takes aim
+FISHES: Pisces swims both ways
+STARS: What your fate is written in
+PLANET: Mercury, when it's in retrograde
+FORTUNE: A teller will read yours for a fee
+DESTINY: It was always going to happen
+CHART: A map of the sky at your birth
+MOON: Yours might be in Cancer
+BIRTH: The moment that decides your sign
+astrology astronomy balance bear belief bow cards celestial chance circle claws comet cosmic crystal cycle date dates divine dragon dream earth eclipse element energy
+fate feel fire future gemini goat guide heaven horn horns horoscope house influence instinct intuition jupiter karma leo libra lion love luck lucky lunar magic maiden mars match meaning mercury month
+mood mystic myth nature neptune omen oracle pair passion personal planets pluto predict prophecy psychic read reader rising romance sagittal saturn season secret seer sign signs sky soul spirit star starry
+sun symbol taurus trait trust truth twelve universe uranus venus vibe virgin virgo vision water wheel wisdom wish year
+
+# Farmers Market | 1 | 84 14
+PEACH: Fuzzy outside, stone inside
+HONEY: Bees made it, a jar holds it
+CARROT: It still has its green top on
+STALL: A table with an awning and a price list
+BARGAIN: More than you wanted, for less than you feared
+SQUASH: A vegetable, a sport, or what to do to a bug
+CIDER: Apples you can drink
+BUNCH: How radishes and bananas come
+ORGANIC: Grown without the chemicals
+CHEESE: The man with the wheel will let you try some
+PLUM: Purple, and dries into a prune
+WEIGH: Put it on the scale
+VENDOR: The person behind the table
+RIPE: Give it a gentle squeeze to check
+TOMATO: Is it a fruit? Yes. In a fruit salad? No
+apple apron asparagus artisan awning banana basil bag basket bean beans beet berry bin blueberry box bread broccoli browse butter buyer buy cabbage canopy carton cash celery change cherry chili
+chives corn crate crisp crowd cucumber dairy dill dozen dried egg eggs farm farmer fig flower flowers fresh fruit garlic grape green greens grow grower grown harvest haggle herb homemade jam jar juicy kale leek
+lemon lettuce local mango maple market melon milk mint money mushroom nectar nut onion orange pea pear pepper pickle pie plant potato price produce pumpkin radish raspberry raw relish rhubarb rosemary sage sale salad
+sample sauce scale season sell seller share shop sign soap spinach sprouts stand sunflower syrup taste tent thyme turnip vegetable vine walnut yam zucchini
+
+# Train Station | 2 | 18 52
+PLATFORM: Mind the gap at its edge
+TICKET: The inspector wants to see yours
+LUGGAGE: It has wheels and still won't fit
+WHISTLE: One long blast and we're off
+TRACKS: Two rails that never meet
+ENGINE: The little one thought it could
+DINING: The car with the tablecloths
+TUNNEL: Suddenly it's dark outside the window
+DELAY: The board says twenty more minutes
+CARRIAGE: You ride in this, behind the locomotive
+CLOCK: It hangs over the concourse, and everyone checks it
+STEAM: What the old locomotives puffed
+PORTER: Will carry your bags for a tip
+EXPRESS: It doesn't stop at the small towns
+CABOOSE: The last car of all
+RAILWAY: A line you travel along
+arrival arrive bag baggage bell bench board boarding booth bound brake bridge cab cabin car cargo case catch change coach coal commute commuter connect crew cross crossing crowd
+depart depot diesel conductor driver early electric exit fare farewell first freight gate goodbye horn hurry journey junction kiosk late leave line local map
+miss monorail newspaper onboard pass passenger passport post queue rail rails railroad ride route rush schedule seat shuttle signal sleeper smoke snack speed station stop
+subway suitcase switch terminal timetable track train transfer transit travel traveler trip trolley uniform vestibule wagon wait wheel wheels window
+
+# Airport | 2 | 205 48
+PILOT: Speaks from the cockpit, always calmly
+RUNWAY: A very long road with no traffic lights
+WINGS: One on each side, with an engine under it
+LUGGAGE: Yours is the last on the carousel
+PASSPORT: A little book of stamps and one bad photo
+GATE: B14, and it just changed
+DELAYED: The saddest word on the board
+JETLAG: Your body thinks it's three in the morning
+SECURITY: Shoes off, laptop out
+TAKEOFF: Seat backs up, tray tables stowed
+CUSTOMS: Anything to declare?
+WINDOW: The better seat, unless you need the aisle
+LANDING: Bump, bump, applause
+HANGAR: A garage for planes
+PEANUTS: Dinner, in a tiny bag
+air aircraft airline airplane aisle altitude announce arrival arrive attendant aviation bag baggage bags belt board boarding book cabin captain cargo carousel cart charter check clouds coach cockpit control copilot crew crowd
+delay depart departure descend engine escalator exit fare flight fly flyer fuel fuselage high island jet jetway journey land late lift lounge magazine metal meal miss nap
+nonstop oxygen passenger permit pillow plane propeller queue radar ramp route scan scanner screen seat seatbelt shuttle sky snack soar standby stamp steward stopover suitcase tag taxi terminal ticket time tourist tower transfer travel
+traveler tray trip turbine turbulent uniform vacation visa visit wait wheel wing zone
+
+# Library | 2 | 32 46
+BOOK: Check it out for three weeks
+SHELF: It holds the heavy ones, in order
+QUIET: Do I have to ask you again?
+NOVEL: A long made-up story
+FINE: Ten cents for every day overdue
+AUTHOR: The name on the spine
+POEM: It might rhyme, it might not
+CHAPTER: Just one more before bed
+MYSTERY: The butler probably did it
+SPINE: It has a title down it, or keeps you upright
+ATLAS: Page after page of maps
+BORROW: Take, but promise to return
+COMIC: Told in panels and speech balloons
+CATALOG: Look it up here before you hunt the stacks
+WHISPER: The loudest you may speak
+LADDER: It rolls along to reach the top row
+aisle alphabet archive article binding bookmark bookworm borrower browse card catalogue children classic code collect computer content copy cover culture digital
+document due edition editor essay fable fairytale fiction folio genre globe glossary hardcover history hush index ink journal kids knowledge label language lamp learn legend lend letter librarian
+library literary loan magazine manual map memoir microfilm myth newspaper overdue page pages paper paperback paragraph passage plot poetry print prose publish read reader reading record reference renew research
+return romance room science scroll search section sentence series shelve shelves shush silence silent sit stack stacks stamp story student study subject table tale text textbook thesaurus thriller title tome topic trilogy type verse volume word words write writer
+
+# Museum | 3 | 45 200
+DINOSAUR: All bones now, but it still draws the crowds
+STATUE: It hasn't moved in two thousand years
+MUMMY: Wrapped up and put in a glass case
+FOSSIL: An old creature, gone to stone
+PAINTING: It hangs there and people tilt their heads
+GUARD: Please step back from the exhibit
+ANCIENT: Very, very old
+RELIC: A holy or historic leftover
+CURATOR: Decides what goes on show
+ARMOR: An empty suit standing in the hall
+TOMB: Where the pharaoh was found
+SKELETON: Every bone, wired in place
+GALLERY: A long room with frames on the walls
+VASE: Greek, painted, and glued back together
+TOUR: Follow the person with the raised umbrella
+AUDIO: The sort of guide you wear on your ears
+antique archive arrow art artifact artist audience bone bones bronze bust canvas carving case cave century ceramic chariot coin coins collect culture
+dagger diorama discover display donate donation emperor empire engraving era ethnic exhibit experts explorer frame furniture genuine glass gold guide helmet heritage historic history hush
+idol inscribe iron ivory jade jewel jewelry knight label light lobby map marble mask meteor metal model modern mosaic museum myth native object old origin paint palace pharaoh photo picture plaque portrait pottery preserve priceless
+pyramid quiet raptor restore rock roman rope royal ruins scholar school science scroll sculpture shard shield sketch souvenir specimen spear sphinx stone sword tapestry temple ticket tools treasure tribe urn valuable velvet view viking visit visitor war weapon wing

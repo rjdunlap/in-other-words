@@ -1,0 +1,285 @@
+# Beehive | 2 | 40 50
+HONEY: Sweet, golden, and guarded by thousands
+QUEEN: She lays every egg in the building
+STING: The last thing a worker ever does
+DRONE: The lazy male, or a flying camera
+POLLEN: Yellow dust that rides on fuzzy legs
+SWARM: Thousands of them, looking for a new home
+NECTAR: Sipped from flowers, turned into something thicker
+WAGGLE: The dance that says where the flowers are
+SMOKE: The keeper puffs it to calm everyone down
+WAX: It becomes candles
+HEXAGON: Six sides, and every cell has them
+VEIL: Netting that hangs from the keeper's hat
+allergy ambrosia amber apiary bear bee beekeeper beeswax bloom blossom brood bumble busy buzz candle cell clover colony comb crawl dance egg entrance farm fields flight flower fly forage frame fuzzy
+garden gather gloves golden grub guard hat hive hornet hum insect jar jelly keeper labor larva lavender leg mead meadow nest nurse orchard pest petal pollinate pupa royal season sip spring
+sticky stinger stripes suit summer super sweet syrup tree venom wasp wild wing winter work worker yellow
+
+# Hair Salon | 2 | 310 20
+SCISSORS: Snip, snip
+SHAMPOO: Lather, rinse, repeat
+MIRROR: They hold one up so you can see the back
+BRAID: Three strands, over and under
+CURLS: Rollers and heat make these
+BLONDE: They say she has more fun
+BEARD: The barber will trim that too
+COMB: It has teeth and never bites
+GOSSIP: What you really come to the chair for
+FRINGE: Bangs, if you are British
+PERM: It keeps you wavy for months
+WIG: Somebody else's hair, on you
+SALON: Where you go for a new do
+afro apron balding bangs barber beauty bleach bob brown brunette brush bun buzz cape chair chin chop clip clipper color condition crimp crop cut dandruff dry dryer dye extension facial foam foil gel glamour
+gray grow hair haircut hairnet head heat iron layer lather layers length lock locks long magazine manicure massage mohawk mousse mustache nail oil part pin polish ponytail pretty razor red ribbon rinse roller roots scalp
+shave shine shiny short sideburns silky sink smooth snip spike split spray straight strand style stylist swivel tease texture thick tint tip towel trim volume wash wave wavy wax wet
+
+# Orchestra | 3 | 12 44
+VIOLIN: The smallest of the strings, tucked under the chin
+CELLO: Held between the knees and bowed
+BATON: The thin white stick that everyone watches
+FLUTE: Silver, and played sideways
+TRUMPET: Three valves and a bright brass voice
+DRUMS: Boom, at the back
+SYMPHONY: Beethoven wrote nine of them
+HARP: Forty-seven strings, and angels like it
+ENCORE: Clap long enough and you get one more
+TEMPO: How fast it goes
+OBOE: It gives the note for everyone to tune to
+BASSOON: The long, low, grumbling woodwind
+TROMBONE: It has a slide
+VIOLA: A little bigger and lower than its famous sister
+TUXEDO: Black tie, tails and all
+allegro applause audience bach bass beat blow bow bows brass cadence chair chamber choir chord clap clarinet classical compose composer concert concerto conduct conductor crescendo cymbal cymbals drum drummer duet ear
+ensemble fiddle finale flat forte french gong hall harmony horn key keys loud major march measure melody mezzo minor mozart movement mute music musician note notes octave opera opus organ overture pause perform piano
+piccolo pit pitch play player pluck prelude quartet quiet reed rehearse rest rhythm rosin sax scale score seat section sharp sheet silence solo soloist sonata song soprano sound stage staff stand string strings strum suite timpani
+tone treble triangle trio tuba tune tuning valve waltz wind woodwind
+
+# Hospital | 3 | 178 10
+DOCTOR: An apple a day keeps this one away
+NURSE: Here to check your blood pressure at 4 a.m.
+SURGEON: Scalpel, please
+CRUTCH: Lean on it while your leg mends
+BANDAGE: Wrap it around the cut
+PATIENT: In the bed, in the gown, and in no hurry
+XRAY: A picture of your insides
+FEVER: The thermometer says a hundred and two
+ambulance
+NEEDLE: You'll feel a little pinch
+MEDICINE: A spoonful of sugar helps it go down
+SCALPEL: The sharpest thing in the room
+BIRTH: A happy event, on the maternity floor
+VISITOR: Brings flowers and grapes
+CAST: Get your friends to sign it
+HEART: It beeps on the monitor
+ache admit alarm anatomy arm artery aspirin baby beds bed bill blood bone brain breath breathe bruise burn care check clamp clinic clipboard cold coma cough crash cure cut delivery dose drip drug emergency
+examine faint flu fluid fracture germs glove gloves gown gurney heal health healthy hip hurt ice ill illness infection injection injury intensive kidney labor leg limp lung mask medic monitor newborn numb operate
+organ oxygen pain paramedic pill pills poison prescribe pressure pulse rash recover recovery relief remedy rest room scar scan scrubs sick sling sneeze sore sprain stitch stitches stretcher surgery swab swell syringe tablet test
+theatre therapist therapy throat tissue tonsils treat triage tube vaccine vein virus vital vomit waiting ward wound wrist
+
+# Detective | 3 | 230 40
+CLUE: A small thing that gives the villain away
+SUSPECT: Don't leave town
+ALIBI: I was at the movies all night, honest
+MOTIVE: The reason why
+SLEUTH: Sherlock, for one
+WITNESS: Saw the whole thing
+MAGNIFY: Make the little print look bigger
+VILLAIN: Twirls a mustache and has a plan
+DISGUISE: A false beard and a funny hat
+EVIDENCE: Bag it, tag it, bring it to court
+MURDER: It was done in the library with a candlestick
+CULPRIT: The one who did it
+BUTLER: He's always the first one blamed
+STAKEOUT: All night in a parked car with donuts
+TRENCH: A sort of coat with a turned-up collar
+FOOTSTEP: You hear it behind you in the fog
+accuse arrest badge blackmail blood body briefcase bribe burglar camera case caught chase clever cold confess corpse cop crime criminal crook dagger dark deceive deduce deduction detect detective door
+enemy evil examine expose eye false felony file find fog follow footprint forensic forge fraud guilt guilty gun handcuffs hat heist hidden hide hunch hunt inspect inspector innocent interview jail jewel killer knife law lead lens liar
+lie lies loot magnifier manor midnight missing mystery notebook notes observe partner photo pipe plot poison police prison private prove proof puzzle question ransom riddle rob robber robbery scene search secret shadow shady sinister smoke sneak snoop solve spy
+steal steps strangle suspense suspicion theft theory thief tip trace track trail trap truth twist victim weapon
+
+# Ski Lodge | 2 | 208 190
+SLOPE: Green is easy, black is steep
+chairlift
+COCOA: Hot, chocolatey, with marshmallows
+GOGGLES: They keep the glare and snow out of your eyes
+MITTENS: Warmer than gloves, but no pointing
+avalanche
+fireplace
+CHALET: A wooden house with a pointy Swiss roof
+POLES: You hold one in each hand
+MOGUL: A bump on the hill, or a rich movie boss
+POWDER: Fresh, deep, fluffy snow
+SLALOM: Zigzag between the flags
+frostbite
+SCARF: Knit by grandma, wrapped twice
+SUMMIT: The very top
+GONDOLA: A glass cabin on a cable, or a boat in Venice
+HELMET: It saves your head when you meet a tree
+alpine altitude ankle balance beanie binding black blizzard blue board boot boots cabin chill cliff climb cold crash downhill edge expert fall fire flag flake fleece fondue freeze frost gear gloves hat heat
+hill hot ice icicle jacket jump lift lodge log mountain mug novice pass patrol peak pine race racer resort ride run sauna ski skier skiing skis sled sleigh slide slip slush snow snowball snowboard snowfall
+snowman snowplow snowsuit snowy socks speed stew sweater ticket toboggan toque tow trail trees tumble turn valley warm wax white winter wipeout wool
+
+# Pirate Ship | 2 | 195 42
+PARROT: It sits on a shoulder and swears
+PLANK: Walk it, ye scurvy dog
+TREASURE: Buried under a big red cross
+CANNON: Fire! says the captain, and this goes boom
+CUTLASS: A short, curved, seafaring sword
+EYEPATCH: Half a pair of glasses, sort of
+SKULL: It grins over two crossed bones
+RUM: Yo ho ho, and a bottle of it
+MUTINY: The crew has had enough of the captain
+COMPASS: A needle to steer by
+SCURVY: You get it if you never eat limes
+HOOK: The captain's replacement hand
+MAST: The tall pole that holds the sails
+PLUNDER: Take everything that shines
+DECK: Swab it till it gleams
+MAROON: Leave someone alone on an island, or a dark red
+adventure ahoy anchor aft arrr attack aye bandana barrel beard battle blade boat bone bones boot booty bounty bow brig buccaneer cabin captain capture cargo chest coast coin coins corsair crew crow dagger danger doubloon doubloons
+earring feather fight flag fleet galleon gem gems gold gun gunpowder hammock harbor hat helm hoist hold horizon hull island jewel jolly keel knot ladder legend loot map mate matey musket nautical navy
+oar ocean outlaw overboard patch peg pirate pistol port prisoner prow quarter raid rat rigging rope rudder sail sailor scar scoundrel sea seas shark ship shipwreck shore silver spyglass starboard steer stern storm sunken surrender swab sword tide trove vessel villain voyage wave waves wheel wind
+
+# Wild West | 2 | 22 38
+COWBOY: Boots, spurs, and a lonesome song
+SHERIFF: He wears the tin star
+SALOON: Swinging doors and a piano player who ducks
+LASSO: A loop of rope to catch a steer
+HOLSTER: Where the six-shooter sits
+OUTLAW: His face is on the poster
+STAMPEDE: The whole herd, running at once
+CACTUS: It's green, it's prickly, don't lean on it
+BANDIT: A red scarf over the nose, and he wants the payroll
+SPURS: They jingle when he walks
+WAGON: Circle them at nightfall
+CANYON: A deep one is Grand
+POSSE: A group of riders the lawman rounds up
+RODEO: Eight seconds on a bucking bull
+RANCH: Cattle country, or a salad dressing
+GALLOP: Faster than a trot
+badge bank bar barrel beans boot boots bounty branding bridle bronco buckle buffalo bull bullet camp campfire card cards cattle chaps chase corral cow cowgirl coyote creek dance denim deputy desert draw dude duel dust dusty
+fast feather fight fort frontier gambler gang gold gun gunfight gunman hat hay herd hero hideout hitch hoof horse horseshoe jail jeans justice law leather lone mesa mine miner mustang noon pan pistol pony poker prairie
+prospect quick railroad rattler revolver ride rider rifle rob robber rope rustler saddle sand settler shoot shot showdown silver spit stage steer stetson sunset telegraph town trail train vest vulture wanted whiskey whip
+
+# Movie Set | 3 | 260 50
+ACTOR: Knows the lines, wants a better trailer
+DIRECTOR: Yells action from a folding chair
+CAMERA: Look anywhere but into it
+SCRIPT: Everybody's words, in one stack of paper
+MAKEUP: Two hours in the chair to look like a zombie
+STUNT: The dangerous bit, done by a double
+SCENE: One small piece of the story
+COSTUME: Whatever wardrobe hands you
+OSCAR: A golden man for the mantelpiece
+EXTRA: Walks past in the background all day
+CREDITS: The names that roll at the end
+TRAILER: Two minutes that give away the whole plot
+PREMIERE: Red carpet, flashbulbs, opening night
+SEQUEL: Part two, rarely as good
+VILLAIN: The best part to play, and he loses in the end
+POPCORN: Buttered, in a bucket, for the audience
+acting action actress agent angle applause audition award backdrop backstage boom cable cameo carpet cartoon cast casting celebrity chair chase cinema clap clip closeup comedy crane crew critic cue cut dialogue digital
+double drama dub edit editor effects explosion fake fame famous film filming flash flop focus footage frame genre glamour hero hit hollywood horror lens light lighting lights limo lines location monster movie mystery part picture plot
+producer props rating record reel rehearse retake review role roll romance scare score screen set shoot shot silent smoke sound star starlet studio subtitle suspense take talent theater thriller ticket tuxedo western wig wrap zoom
+
+# Theater | 3 | 345 42
+STAGE: All the world's one, said Shakespeare
+CURTAIN: It rises at eight
+ACTRESS: She's playing Juliet tonight
+APPLAUSE: The sound of two thousand hands
+spotlight
+TRAGEDY: Everyone's dead by act five
+COMEDY: The laughing mask
+USHER: Shows you to your row with a flashlight
+SCRIPT: Learn it before opening night
+BALCONY: Cheap seats, or Romeo's problem
+REHEARSE: Do it again, and again, until it's right
+MUSICAL: They keep bursting into song
+OVATION: Better when it's a standing one
+PROP: Yorick's skull, for instance
+PROMPT: Whisper the forgotten line
+act acting actor aisle ancient audience audition backdrop backstage ballet bow box bravo broadway broken cast character cheer chorus clap company costume critic crowd cue dance dialogue director drama dress encore ensemble entrance exit
+farce finale flop fringe front hall hamlet hit improvise interval join juliet king leading leg lights lines lobby macbeth makeup mask matinee melodrama mime monologue opera orchestra pit play plot poster premiere preview
+producer program puppet role romeo row scene scenery seat seats set show silence singer soliloquy song star stalls ticket tickets trapdoor troupe velvet villain voice wardrobe west wig wings
+
+# Construction Site | 2 | 38 30
+CRANE: The tallest thing here, or a bird
+HAMMER: It hits the nail on the head, or your thumb
+HELMET: Hard, yellow, and required past this point
+CEMENT: It turns gray and never moves again
+BRICK: The third little pig had the right idea
+DRILL: It makes holes and a terrible noise
+LADDER: Bad luck to walk under one
+BULLDOZE: Flatten it all to make room
+SCAFFOLD: Pipes and planks up the side of the building
+GIRDER: A steel beam to eat your lunch on
+FOREMAN: The boss with the clipboard and the hard hat
+PLUMBER: Call one about the pipes
+CONCRETE: It spins in the truck on the way here
+WELDER: Sparks fly from under this one's mask
+DIGGER: A big yellow machine with a scoop
+architect asphalt beam beams blueprint board bolt boom boots bricks bridge build builder building cable carpenter chain chisel column crew cut demolish design dig dirt door dump dust electric engineer erect excavator
+fence fix floor frame gravel hard hardhat hoist hole house iron job joist labor level lift load loud lumber machine mason measure metal mix mixer mortar mud nail nails noise paint pillar pipe pipes plan plank plans plaster pour pulley
+ramp repair rivet road roof rope rubble sand saw screw shovel site steel stone story structure tape tar tile timber tool toolbox tools tower tractor trench trowel truck tunnel union vest wall weld wheel window wire wood work worker workman wrench
+
+# Gym | 2 | 0 50
+treadmill
+MUSCLE: Flex it and show off
+SWEAT: Wipe it off the bench, please
+SQUAT: Down like sitting, and up again
+WEIGHTS: Pick them up, put them down
+YOGA: Downward dog lives here
+LOCKER: You left your towel in it
+PUSHUP: Face down, arms straight, drop and give me twenty
+TRAINER: Paid to say one more rep
+BARBELL: Long, heavy, and round at both ends
+STRETCH: Do it first, or you'll be sore
+BICEPS: They bulge when you curl
+CARDIO: It gets your heart going
+PROTEIN: The powder in the shaker
+WHISTLE: The coach's favorite toy
+abs aerobics ankle arm arms athlete back balance ball bands bar bench bend bike boxing breathe burn calf calories chalk chest class climb coach core cramp crunch crunches curl deadlift diet dumbbell elbow energy exercise
+fast fit fitness flex flexible gain gloves grip grunt gym gymnast healthy heart heavy hips hoop incline jog jump kick knee lap leg legs lift lunge lunges machine mat member mirror neck pace pain partner pedal plank
+plate press pull pulse pump punch push race rack reps rest rope row rower run runner set shape shoes shorts shoulder shower situp skip slim sneakers socks sore spin sprint stair steam step strain strength strong sweaty swim tone torso towel train triceps tummy
+vest walk warmup water weight workout wrist
+
+# Toy Shop | 1 | 280 48
+TEDDY: A bear named for a president
+PUZZLE: A thousand pieces, one missing
+MARBLES: Glass ones you can lose
+ROBOT: Beep. Boop. Batteries not included
+DOLL: She has tiny shoes and a tiny house
+YOYO: Up and down on a string, round the world
+BLOCKS: Stack them up and knock them down
+TRAIN: Round and round the track, choo choo
+RATTLE: Baby's first noise maker
+CRAYON: It says burnt sienna on the wrapper
+PUPPET: Someone's hand is making it talk
+KITE: It's no use without wind
+DOMINO: Tip the first and they all fall
+SCOOTER: Two wheels and one pushing foot
+DRUM: The present that parents regret
+action airplane animal ball balloon batteries battery bear bicycle bike board boat box bounce bricks bubbles bucket build bunny car card cards castle checkers chess child children clay clown color crane cuddle dice dinosaur dolls dollhouse
+doodle dragon dress elf figure fire fluffy fun game games gift glue goo hobby hoop horse jack jacks jigsaw jump kid kids kit lego magnet marble mask model money monster music paint parachute pieces plane plastic play playful
+plush pony pretend price princess push racer rag rocket rocking roll rope rubber shelf shop skate skates sled slime slinky soft soldier spin spinner sticker store string stuffed sword tea top toy toys truck unicorn unwrap wagon wheels whistle wind wooden wrap yarn zoom
+
+# Bathroom | 1 | 190 160
+SHOWER: The best place in the house to sing
+TOILET: Please put the seat down
+MIRROR: It fogs up, so you can draw on it
+TOWEL: It hangs on the rail, damp
+SOAP: Slippery, and on the floor again
+SHAVE: Foam, razor, careful round the chin
+BUBBLES: They fill the tub right up to your chin
+FLUSH: Push the handle
+FAUCET: Drip. Drip. Drip
+DUCK: Yellow, rubber, and afloat
+PLUNGER: The tool nobody wants to need
+FLOSS: The dentist can tell you didn't
+COMB: A plastic one, missing two teeth
+SINK: Your toothpaste ends up in it
+SPONGE: It soaks it all up
+basin bath bathe bathrobe bathtub bleach blush bowl brush bubble bucket cabinet clean clog cologne cotton curtain dental deodorant drain drip drop dry dryer face floor foam fog gargle gel germs groom hair hairbrush hand hands
+hot lather lipstick lock lotion makeup mat medicine mist mop mouth mouthwash nail nozzle paper paste perfume pipe plug plumber polish powder privacy private puddle rag razor relax rinse robe rubber rug rust scale scent scrub seat shampoo shaver shelf slip slippers smell
+smooth soak soapy splash spray squeaky squeeze stall steam steamy stopper suds tap teeth tile tiles tissue toe tooth tub tube warm wash washcloth water weigh wet wipe
