@@ -41,23 +41,19 @@ test('off-theme words always work, fitting ones count double', () => {
   assert.ok(other.check('SAND').fits);
   close(other.payout('SAND'), 2 * letterPower('SAND'));
 });
-test('solving clues reveals more, opens the next world and finally keeps the rule', () => {
+test('solving clues reveals more, pays lead and finally keeps the rule', () => {
   const g = game();
-  const opened = [];
   for (let i = 0; i < 8; i++) {
     const c = g.openClues()[0];
     g.s.ink = 1e6;
     const r = g.spell(c.word);
     assert.deepEqual(r?.clues, [c.word]);
-    if (r.opened) opened.push(i, r.opened);
     if (i < 7) assert.equal(g.s.mastered.length, 0);
   }
-  assert.deepEqual(opened, [3, 'kitchen']);
+  assert.ok(g.leadNow() > 4);
   assert.deepEqual([g.s.mastered, g.openClues().length, g.s.solvedNow], [['playground'], 0, 8]);
-  g.startOver('kitchen');
-  assert.equal(g.s.world, 'kitchen');
-  g.goTo('seaside');
-  assert.equal(g.s.world, 'kitchen', 'still locked');
+  g.startOver();
+  assert.ok(g.buyWorld('kitchen'));
   g.s.prev = 'CAT';
   assert.ok(g.chains('TOP'), 'the playground rule came along');
 });
@@ -200,4 +196,27 @@ test('stacking never covers a whole word, and crossing words must stay real', ()
     board.swap();
     for (const b of board.ev.board.words) assert.ok(isWord(b.w) && board.s.words[b.w], b.w);
   }
+});
+test('worlds are bought with lead, in any order', () => {
+  const g = game({ rack: [...'CATXXXXX'], lead: 20 });
+  g.spell('CAT');
+  assert.ok(g.buyWorld('seaside'), 'can buy mid-board');
+  assert.deepEqual([g.s.world, g.s.lead], ['playground', 17]);
+  g.startOver();
+  g.goTo('kitchen');
+  assert.equal(g.s.world, 'playground', 'not bought yet');
+  const { lead } = g.s;
+  assert.ok(g.buyWorld('kitchen') && !g.buyWorld('kitchen'));
+  assert.equal(g.s.world, 'kitchen', 'buying between boards goes there');
+  close(g.s.lead, lead - 8);
+  g.startOver();
+  assert.deepEqual([g.s.worlds, g.s.world], [['playground', 'seaside', 'kitchen'], 'kitchen']);
+  const poor = game({ lead: 2.9 });
+  assert.equal(poor.buyWorld('kitchen'), false);
+});
+test('saves from before worlds cost lead keep the worlds they had', () => {
+  const old = (extra) => { const st = { ...newState(), ...extra }; delete st.worlds; return new Game(st).s.worlds; };
+  assert.deepEqual(old({ solved: ['SWING'] }), ['playground']);
+  assert.deepEqual(old({ solved: ['SWING', 'TAG', 'SLIDE', 'LADDER'] }), ['playground', 'kitchen']);
+  assert.deepEqual(old({ world: 'seaside', solved: ['SWING', 'TAG', 'SLIDE', 'LADDER', 'OVEN', 'SPOON', 'WHISK', 'APRON'] }), ['playground', 'kitchen', 'seaside']);
 });

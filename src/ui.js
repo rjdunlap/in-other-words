@@ -1,7 +1,7 @@
 // Everything the player sees and touches. Rules live in game.js.
 import dictionary from './dictionary.js';
 import { setDictionary, LETTER_POINTS } from './lexicon.js';
-import { WORLDS, WORLD_IDS, TO_OPEN_NEXT } from './worlds.js';
+import { WORLDS, WORLD_IDS } from './worlds.js';
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule } from './engine.js';
 import { Game, UPGRADES, FOUNDRY, SAVE_VERSION } from './game.js';
 
@@ -98,7 +98,6 @@ function spell() {
   chord(r.clues.length ? 'clue' : r.fits ? 'fit' : 'plain', r.w.length);
   payFloat(r.paid, r.fits);
   if (r.mastered) toast(`${WORLDS[r.mastered].name} complete. Its rule now works in every world.`, 4500);
-  else if (r.opened) toast(`${WORLDS[r.opened].name} is open. Start over when you want to go there.`, 4500);
   else if (r.clues.length) toast(`${r.clues.join(', ')}! Clue solved: +0.5 lead when you start over`);
   else if (before && before !== game.nextUnlock()) toast('The workshop is open');
   respell();
@@ -122,10 +121,8 @@ function drawTop() {
   if (!game.wordCount) goal = 'Spell any word. Longer is better.';
   else if (next) { const n = next.at - game.wordCount; goal = `${n} more word${n > 1 ? 's' : ''} to ${next.text}`; }
   else {
-    const here = game.solvedIn(s().world);
-    const to = WORLD_IDS[WORLD_IDS.indexOf(s().world) + 1];
-    const total = WORLDS[s().world].clues.length;
-    goal = to && here < TO_OPEN_NEXT ? `${TO_OPEN_NEXT - here} more clue${TO_OPEN_NEXT - here > 1 ? 's' : ''} to open ${WORLDS[to].name}` : here < total ? `${total - here} clues left to complete ${WORLDS[s().world].name}` : `${game.wordCount} words at work`;
+    const left = WORLDS[s().world].clues.length - game.solvedIn(s().world);
+    goal = left ? `${left} clue${left > 1 ? 's' : ''} left, then its rule is yours to keep` : `${game.wordCount} words at work`;
   }
   const line = `${WORLDS[s().world].name}  ${goal}`;
   if ($('goal').textContent !== line) $('goal').replaceChildren(el('b', { textContent: WORLDS[s().world].name }), `  ${goal}`);
@@ -214,7 +211,7 @@ function shop() {
     b.dataset.up = id;
     return b;
   });
-  if (s().board > 1) kids.push(el('button', { className: 'item', onclick: openFoundry }, el('b', { textContent: 'Foundry' }), el('small', { textContent: 'Spend lead on things you keep for good' }), el('span', { className: 'price', textContent: `${s().lead.toFixed(1)} lead` })));
+  if (s().board > 1) kids.push(el('button', { className: 'item', onclick: openFoundry }, el('b', { textContent: 'Foundry' }), el('small', { textContent: 'Spend lead on worlds and things you keep for good' }), el('span', { className: 'price', textContent: `${s().lead.toFixed(1)} lead` })));
   return kids;
 }
 
@@ -400,7 +397,7 @@ function openStartOver() {
   const { made, found, solvedNow } = s();
   dialog(el('h2', { textContent: 'Start a new board?' }),
     el('p', {}, 'This board melts down into ', el('b', { textContent: `${game.leadNow().toFixed(1)} lead` }), `, from ${fmt(made)} ink, ${found} new word${found === 1 ? '' : 's'} and ${solvedNow} clue${solvedNow === 1 ? '' : 's'}. You will have ${(s().lead + game.leadNow()).toFixed(1)}.`),
-    el('p', { textContent: 'Lead buys changes to how every later board plays: more letters, words that come with you, stronger endings. You also pick which world to play next.' }),
+    el('p', { textContent: 'Lead buys changes to how every later board plays: more letters, words that come with you, stronger endings, and new worlds.' }),
     el('p', { className: 'soft', textContent: `You lose this board's words, ink and workshop. Solved clues stay solved.${keep.length ? ` ${keep.join(', ')} will come with you.` : ''}` }),
     el('div', { className: 'row' }, closeBtn('Keep going'), el('button', { className: 'main', id: 'melt', textContent: 'Start over', onclick: () => {
       game.startOver();
@@ -415,17 +412,24 @@ function openFoundry() {
   const row = (id, name, text, level, max) => el('button', { className: 'item', disabled: game.foundryMaxed(id) || s().lead < game.foundryCost(id), onclick: () => { const y = $('dialog').scrollTop; if (game.forge(id)) { chord('fit', 4); save(); openFoundry(); $('dialog').scrollTop = y; } } },
     el('b', { textContent: name + (level ? ` ${level}` : '') }), el('small', { textContent: text }), el('span', { className: 'price', textContent: max ? 'Done' : `${game.foundryCost(id)} lead` }));
   const picking = !!s().last; // between boards: the next world can still be chosen
+  const price = game.worldPrice();
+  const reopen = () => { const y = $('dialog').scrollTop; openFoundry(); $('dialog').scrollTop = y; };
   const worlds = WORLD_IDS.map((id) => {
     const w = WORLDS[id];
     const open = game.worldOpen(id);
-    const b = el('button', { className: 'item world' + (s().world === id ? ' on' : ''), disabled: !open, onclick: () => { game.goTo(id); rackSeen = 0; dress(); save(); openFoundry(); } },
-      el('b', { textContent: w.name }), el('small', { textContent: open ? w.rule.text : `Solve ${TO_OPEN_NEXT} ${WORLDS[WORLD_IDS[WORLD_IDS.indexOf(id) - 1]].name} clues to open` }),
-      el('span', { className: 'price', textContent: open ? `${game.solvedIn(id)}/${w.clues.length}` : '' }));
+    const b = el('button', { className: 'item world' + (s().world === id ? ' on' : ''), disabled: open ? !picking : s().lead < price, onclick: () => {
+      if (open) game.goTo(id);
+      else if (game.buyWorld(id)) chord('clue', 6);
+      rackSeen = 0; dress(); save(); reopen();
+    } },
+      el('b', { textContent: w.name }), el('small', { textContent: open && !picking && s().world !== id ? 'Yours. Go there when you next start over.' : w.rule.text }),
+      el('span', { className: 'price', textContent: open ? `${game.solvedIn(id)}/${w.clues.length} clues` : `${price} lead` }));
     b.style.setProperty('--world', w.color);
     return b;
   });
-  dialog(...(picking ? [el('h2', { textContent: 'Where to next?' }), ...worlds] : []),
-    el('h2', { textContent: `Foundry: ${s().lead.toFixed(1)} lead` }),
+  dialog(el('h2', { textContent: `You have ${s().lead.toFixed(1)} lead` }),
+    el('h3', { textContent: picking ? 'Where to next?' : 'Worlds' }), ...worlds,
+    el('h3', { textContent: 'Foundry' }),
     el('p', { className: 'soft', textContent: 'Everything here is yours for good. Unspent lead is kept.' }),
     ...Object.entries(FOUNDRY).map(([id, f]) => row(id, f.name, f.text, s().perm[id], game.foundryMaxed(id))),
     ...Object.entries(ROOTS).map(([id, r]) => row(id, r.label, r.text, 0, game.foundryMaxed(id))),

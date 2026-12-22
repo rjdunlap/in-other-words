@@ -22,10 +22,16 @@ for (const style of ['casual', 'keen', 'solver']) {
     let longestIdle = 0;
     let swaps = 0;
     let start = 0;
-    while (boards.length < 5) {
+    while (boards.length < 10) {
       if (g.s.played - start >= minutes * 60) {
         boards.push(`${Math.round(g.s.made)} ink (${g.ev.rate.toFixed(0)}/s, ${g.wordCount} words) +${g.leadNow().toFixed(1)} lead, ${g.s.world} ${g.s.solvedNow} clues`);
-        g.startOver([...WORLD_IDS].reverse().find((w) => g.worldOpen(w)));
+        g.startOver();
+        // Buys one upgrade, then a world if it can, then whatever is left.
+        g.forge('keep');
+        for (const w of WORLD_IDS) g.buyWorld(w);
+        const bank = g.s.lead.toFixed(1);
+        boards.push(`   then ${g.s.worlds.length} worlds, ${bank} lead for upgrades`);
+        g.goTo(g.s.worlds.find((w) => g.solvedIn(w) < 8) || g.s.world);
         for (const id of ['keep', 'memory', 'rack', 'S', 'ER', 'draws', ...Object.keys(FOUNDRY)]) g.forge(id);
         start = g.s.played;
         next = start + think;

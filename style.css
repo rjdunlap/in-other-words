@@ -58,6 +58,9 @@ h1 { font-size: 21px; margin: 0 12px 0 0; }
 .solved b { color: var(--world); }
 .rule { font-size: 15px; line-height: 1.25; color: var(--soft); }
 .rule b { color: var(--text); }
+dialog h3 { font-size: 17px; margin: 12px 0 6px; }
+.item.world:disabled { opacity: .6; }
+.item.world.on:disabled { opacity: 1; }
 .world.on { box-shadow: inset 0 0 0 3px var(--world); }
 .world b, .world .price { color: var(--world); }
 

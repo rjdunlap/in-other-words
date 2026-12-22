@@ -88,7 +88,7 @@ export const WORLDS = {
   },
 };
 export const WORLD_IDS = Object.keys(WORLDS);
-export const TO_OPEN_NEXT = 4; // clues solved here open the next world
+export const WORLD_PRICES = [3, 8, 16, 30]; // lead for the first world you buy, the second, and so on
 
 /** Endings that only look like endings: SANDY is fine, but BUNNY is not a kind of BUN. */
 export const NOT_INFLECTED = new Set(list(`bunny bunnies bating baring bared barer funny funnier potter

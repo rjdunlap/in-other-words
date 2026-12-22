@@ -13,10 +13,10 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 ## Rules
 
 - **Any real word works.** Strength is letter points times a bonus that climbs steeply with length.
-- **Worlds:** Playground, Kitchen and Seaside. Words that fit the world count double. Each world has eight clues and one rule of its own. Four solved clues open the next world, and all eight make its rule work everywhere.
+- **Worlds:** Playground, Kitchen and Seaside. Words that fit the world count double. Each world has eight clues and one rule of its own. Worlds are bought with lead, in any order. Solved clues add to the lead a board pays, and all eight make that world's rule work everywhere.
 - **The board:** words join a letter board. Letters already there are free to use, and new letters can be stacked on old ones (KING, WING, SWING), as long as every word that results is real and no word is covered whole in one move. Crossings and stacks strengthen words. A word that gets changed, or finds no room, keeps working.
 - **Letters** refill by themselves, and a swap is free. Any missing letter can be crafted with ink; the price rises as you craft and cools down again.
-- **Starting over** is always allowed and always pays lead, which buys permanent changes such as a longer rack or words that come with you.
+- **Starting over** is always allowed and always pays lead, which buys permanent changes such as new worlds, a longer rack or words that come with you.
 
 ## Where things are
 

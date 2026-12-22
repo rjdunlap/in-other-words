@@ -2,7 +2,7 @@
 import { allPlacements, placementsUsing, lay, lift } from './board.js';
 import { evaluate, strength, hasRoot, hasRule, ROOTS, TUNING } from './engine.js';
 import { isWord, familiarWords, count, lacking, fits, isFamiliar, LETTER_POINTS } from './lexicon.js';
-import { WORLDS, WORLD_IDS, TO_OPEN_NEXT } from './worlds.js';
+import { WORLDS, WORLD_IDS, WORLD_PRICES } from './worlds.js';
 
 export const SAVE_VERSION = 3;
 const FREQ = { A: 8, B: 2, C: 3, D: 4, E: 11, F: 2, G: 3, H: 3, I: 7, J: 0.7, K: 2, L: 5, M: 3, N: 6, O: 7, P: 3, Q: 0.2, R: 6, S: 5, T: 6, U: 3, V: 1, W: 2.5, X: 0.7, Y: 2, Z: 0.5 };
@@ -42,7 +42,7 @@ export function newState() {
     up: { type: 0, pay: 0, rack: 0, post: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
     aim: null, prev: null, heat: 0, world: 'playground',
     // Kept from board to board:
-    lexicon: {}, solved: [], shown: {}, mastered: [], roots: [], lead: 0, board: 1,
+    lexicon: {}, worlds: ['playground'], solved: [], shown: {}, mastered: [], roots: [], lead: 0, board: 1,
     perm: { rack: 0, keep: 0, memory: 0, craft: 0, draws: 0, help: 0 }, played: 0, t: 0,
   };
 }
@@ -51,6 +51,7 @@ export class Game {
   constructor(state, rng = Math.random) {
     const fresh = newState();
     this.s = state ? { ...fresh, ...state, up: { ...fresh.up, ...state.up }, perm: { ...fresh.perm, ...state.perm } } : fresh;
+    if (state && !state.worlds) this.s.worlds = this.worldsBeforeLead();
     this.rng = rng;
     this.refresh();
     if (!Object.keys(this.s.cells).length) this.fillBoard();
@@ -120,9 +121,20 @@ export class Game {
   }
   openClues() { return this.clues().filter((c) => !c.solved); }
   solvedIn(world) { return WORLDS[world].clues.filter(([w]) => this.s.solved.includes(w)).length; }
-  worldOpen(world) {
-    const i = WORLD_IDS.indexOf(world);
-    return i === 0 || this.solvedIn(WORLD_IDS[i - 1]) >= TO_OPEN_NEXT;
+  /** Saves from when four clues opened the next world keep every world they had. */
+  worldsBeforeLead() {
+    return WORLD_IDS.filter((id, i) => i === 0 || id === this.s.world || this.solvedIn(id) || this.solvedIn(WORLD_IDS[i - 1]) >= 4);
+  }
+  worldOpen(world) { return this.s.worlds.includes(world); }
+  /** Worlds can be bought in any order. Each one costs more than the last. */
+  worldPrice() { return WORLD_PRICES[Math.min(this.s.worlds.length, WORLD_PRICES.length) - 1]; }
+  buyWorld(world) {
+    const price = this.worldPrice();
+    if (this.worldOpen(world) || this.s.lead < price) return false;
+    this.s.lead -= price;
+    this.s.worlds = [...this.s.worlds, world];
+    this.goTo(world);
+    return true;
   }
   /** The clue being worked on: letters lean toward it. */
   get aim() { const open = this.openClues(); return open.find((c) => c.word === this.s.aim) || open[0] || null; }
@@ -280,8 +292,6 @@ export class Game {
       s.solved.push(c);
       s.solvedNow++;
       const n = this.solvedIn(s.world);
-      const next = WORLD_IDS[WORLD_IDS.indexOf(s.world) + 1];
-      if (n === TO_OPEN_NEXT && next) r.opened = next;
       if (n === WORLDS[s.world].clues.length) { s.mastered.push(s.world); r.mastered = s.world; }
     }
     this.refresh();
@@ -329,11 +339,11 @@ export class Game {
   strongest() { return Object.keys(this.s.words).sort((a, b) => strength(this.s, b) - strength(this.s, a)); }
   keepsakes() { return this.strongest().slice(0, this.s.perm.keep * 3); }
   startOver(world = this.s.world) {
-    const { lexicon, solved, shown, mastered, roots, perm, board, played } = this.s;
+    const { lexicon, worlds, solved, shown, mastered, roots, perm, board, played } = this.s;
     const lead = this.s.lead + this.leadNow();
     const last = this.strongest().slice(0, 15); // so words can still be kept from the foundry afterwards
     const words = Object.fromEntries(this.keepsakes().map((w) => [w, 1]));
-    this.s = { ...newState(), lexicon, solved, shown, mastered, roots, perm, lead, world, played, board: board + 1, words, last };
+    this.s = { ...newState(), lexicon, worlds, solved, shown, mastered, roots, perm, lead, world, played, board: board + 1, words, last };
     this.s.up.help = perm.help;
     this.refresh();
     this.fillBoard();
