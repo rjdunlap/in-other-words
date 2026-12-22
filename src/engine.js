@@ -1,119 +1,64 @@
-// Turns the words on the board into production rates. Pure functions, so the
-// same code runs the game, the "what will this do" preview and the simulator.
+// Turns the words you own into ink. Pure functions, so the same code runs the
+// game, the "what will this do" preview and the simulator.
 import { buildGrid, findLinks } from './board.js';
-import { meaning, letterPower } from './lexicon.js';
+import { letterPower, fits } from './lexicon.js';
 
 export const TUNING = {
-  rate: 0.06, // units per second per point of power
-  feedLink: 0.5, // wood x fire, fire x ink
-  boostPerPower: 0.06,
-  plainPerPower: 0.015,
-  growthPerPower: 0.0006, // per second, per point of a water word
-  growthCap: 1, // each water link can add at most +100%
-  lightPerPower: 0.04,
-  repeat: 0.5, // each earlier word from the same root halves this one
-  grown: 0.5, // per shorter word it grew from
-  tool: 1.3, // per level of a family's tool
-  newWord: 0.02, // per meaningful word ever spelled
-  newPlainWord: 0.005,
+  rate: 0.015, // ink per second per point of strength
+  fits: 2, // a word that fits the world
+  clue: 3, // what solving a clue pays, on top of fitting
+  again: 0.5, // spelling a word again pays this much, and adds this much strength
+  cross: 0.25, // on the press, per crossing
+  crossFit: 0.5, // when both words fit the world
+  memory: 0.5, // per level of Good memory
+  type: 1.3,
+  pay: 1.4,
+  chain: 2, // Playground
+  simmer: 2, simmerMinutes: 5, // Kitchen
+  deep: 2, deepLetters: 6, deepRack: 2, // Seaside
 };
-const FEEDS = new Set(['wood fire', 'fire wood', 'fire ink', 'ink fire']);
 
 export const ROOTS = {
+  ER: { label: '-ER', text: 'Words ending in ER are twice as strong.', test: (w) => /..ER$/.test(w), power: 2 },
+  ING: { label: '-ING', text: 'Words ending in ING are two and a half times as strong.', test: (w) => /..ING$/.test(w), power: 2.5 },
+  S: { label: '-S', text: 'Words ending in S are 50% stronger.', test: (w) => /..S$/.test(w), power: 1.5 },
   RE: { label: 'RE-', text: 'Words starting with RE give their letters back.', test: (w) => /^RE./.test(w) },
-  ER: { label: '-ER', text: 'Words ending in ER are twice as strong.', test: (w) => /..ER$/.test(w) },
-  ING: { label: '-ING', text: 'Words ending in ING are three times as strong.', test: (w) => /..ING$/.test(w) },
-  S: { label: '-S', text: 'Plurals never count as repeats, and are 50% stronger.', test: (w) => /[^S]S$/.test(w) },
-  UN: { label: 'UN-', text: 'Any word starting with UN is a Boost, at double strength.', test: (w) => /^UN./.test(w) },
+  UN: { label: 'UN-', text: 'Words starting with UN are three times as strong.', test: (w) => /^UN./.test(w), power: 3 },
 };
 export const hasRoot = (state, id, w) => state.roots.includes(id) && ROOTS[id].test(w);
+/** A world's rule applies on its own boards, and everywhere once all its clues are solved. */
+export const hasRule = (state, world) => state.world === world || state.mastered.includes(world);
+/** A word first spelled on an earlier board. */
+export const isOldFriend = (state, w) => state.perm.memory > 0 && state.lexicon[w] < state.board;
 
-export function familyOf(state, w) {
-  return hasRoot(state, 'UN', w) ? 'boost' : meaning(w).family;
+/** A word's strength on its own, before the press. */
+export function strength(state, w, level = 1) {
+  let p = letterPower(w) * (1 + TUNING.again * (level - 1) ** 0.7);
+  if (fits(state.world, w)) p *= TUNING.fits;
+  if (isOldFriend(state, w)) p *= 1 + TUNING.memory * state.perm.memory;
+  if (w.length >= TUNING.deepLetters && hasRule(state, 'seaside')) p *= TUNING.deep;
+  for (const r of state.roots) if (ROOTS[r].power && ROOTS[r].test(w)) p *= ROOTS[r].power;
+  return p;
 }
-export function lexiconBonus(state) {
-  let b = 0;
-  for (const w in state.lexicon) b += state.lexicon[w] === 'plain' ? TUNING.newPlainWord : TUNING.newWord;
-  return b;
-}
+export const warmth = (state) => (hasRule(state, 'kitchen') ? 1 + TUNING.simmer * state.simmer : 1);
 
-/** Everything about every word: its strength, why, and what it produces. */
-export function evaluate(state, words = state.words) {
-  const links = findLinks(buildGrid(words));
+/** Everything the words produce. `words` maps each word to its level. */
+export function evaluate(state, words = state.words, press = state.press) {
   const info = new Map();
-  const roots = {};
-  for (const word of words) {
-    const m = meaning(word.w);
-    const family = familyOf(state, word.w);
-    const notes = [];
-    let base = letterPower(word.w);
-    if (hasRoot(state, 'ER', word.w)) { base *= 2; notes.push('-ER root ×2'); }
-    if (hasRoot(state, 'ING', word.w)) { base *= 3; notes.push('-ING root ×3'); }
-    if (hasRoot(state, 'UN', word.w)) { base *= 2; notes.push('UN- root ×2'); }
-    const plural = hasRoot(state, 'S', word.w);
-    if (plural) { base *= 1.5; notes.push('-S root ×1.5'); }
-    if (word.grown) { base *= 1 + TUNING.grown * word.grown; notes.push(`grew from a shorter word +${50 * word.grown}%`); }
-    const earlier = roots[m.root] || 0;
-    if (earlier && !plural) { base *= TUNING.repeat ** earlier; notes.push(`repeats the root ${m.root}, so weaker`); }
-    roots[m.root] = earlier + 1;
-    info.set(word.id, { word, family, root: m.root, base, bonus: 0, notes, links: [] });
+  for (const w in words) info.set(w, { w, fits: !!fits(state.world, w), level: words[w], power: strength(state, w, words[w]), cross: 0, links: [] });
+  for (const [a, b] of findLinks(buildGrid(press))) {
+    const A = info.get(a);
+    const B = info.get(b);
+    const v = A.fits && B.fits ? TUNING.crossFit : TUNING.cross;
+    A.cross += v; B.cross += v;
+    A.links.push(b); B.links.push(a);
   }
-  for (const [a, b] of links) { info.get(a).links.push(b); info.get(b).links.push(a); }
-
-  const addBonuses = (it, from) => {
-    for (const id of it.links) {
-      const o = info.get(id);
-      if (!from(o)) continue;
-      let v = 0;
-      if (o.family === 'boost') v = o.power * TUNING.boostPerPower;
-      else if (o.family === 'plain') v = o.base * TUNING.plainPerPower;
-      else if (FEEDS.has(it.family + ' ' + o.family)) v = TUNING.feedLink;
-      if (v) { it.bonus += v; it.notes.push(`${o.word.w} +${Math.round(v * 100)}%`); }
-    }
-    if (it.word.growth) { it.bonus += it.word.growth; it.notes.push(`watered +${Math.round(it.word.growth * 100)}%`); }
-    it.power = it.base * (1 + it.bonus);
-  };
-  // Boosts settle first (using only each other's base strength), then everyone else uses them.
-  for (const it of info.values()) it.power = it.base;
-  const boosts = [...info.values()].filter((i) => i.family === 'boost');
-  const settled = boosts.map((it) => { const c = { ...it, notes: it.notes }; addBonuses(c, () => true); return c.power; });
-  boosts.forEach((it, i) => { it.power = settled[i]; });
-  for (const it of info.values()) if (it.family !== 'boost') addBonuses(it, () => true);
-
-  const all = 1 + lexiconBonus(state);
-  const rate = { wood: 0, fire: 0, ink: 0, light: 0 };
+  const all = TUNING.type ** state.up.type * warmth(state);
+  let rate = 0;
   for (const it of info.values()) {
-    if (it.family === 'wood' || it.family === 'fire' || it.family === 'ink') {
-      it.rate = it.power * TUNING.rate * TUNING.tool ** (state.up[it.family] || 0) * all;
-      rate[it.family] += it.rate;
-    } else if (it.family === 'light') {
-      it.rate = it.power * TUNING.lightPerPower;
-      rate.light += it.rate;
-    }
+    it.power *= 1 + it.cross;
+    it.rate = it.power * TUNING.rate * all;
+    rate += it.rate;
   }
-  // What actually reaches the end of the chain once stockpiles run out.
-  const burn = state.hold.wood ? 0 : Math.min(rate.wood, rate.fire);
-  const flow = { wood: rate.wood, char: burn, ink: state.hold.char ? 0 : Math.min(burn, rate.ink) };
-  return { info, rate, flow, capacity: Math.min(rate.wood, rate.fire, rate.ink) };
-}
-
-/** The stage holding the chain back. */
-export function bottleneck(rate) {
-  return ['wood', 'fire', 'ink'].reduce((a, b) => (rate[b] < rate[a] - 1e-9 ? b : a));
-}
-
-/** Water words slowly raise the growth of whatever they cross. */
-export function growWords(ev, dt) {
-  let changed = false;
-  for (const it of ev.info.values()) {
-    const cap = it.links.filter((id) => ev.info.get(id).family === 'water').length * TUNING.growthCap;
-    if (!cap || it.family === 'water') continue;
-    const now = it.word.growth || 0;
-    if (now >= cap) continue;
-    let gain = 0;
-    for (const id of it.links) { const o = ev.info.get(id); if (o.family === 'water') gain += o.power * TUNING.growthPerPower * dt; }
-    it.word.growth = Math.min(cap, now + gain);
-    changed = true;
-  }
-  return changed;
+  return { info, rate, pay: all * TUNING.pay ** state.up.pay };
 }

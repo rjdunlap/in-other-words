@@ -25,8 +25,8 @@ export function findLinks(grid) {
 }
 
 /**
- * Try one position. Words may only touch by crossing, or by growing over a
- * shorter word (LOG becomes LOGGER). Returns null when the position is illegal.
+ * Try one position. Words may only touch by crossing. Returns null when the
+ * position is illegal.
  */
 export function checkPlacement(grid, w, x, y, d, radius) {
   const dx = d ? 0 : 1;
@@ -36,40 +36,25 @@ export function checkPlacement(grid, w, x, y, d, radius) {
   const ey = y + dy * (n - 1);
   if (x < -radius || y < -radius || ex > radius || ey > radius) return null;
   if (cellAt(grid, x - dx, y - dy) || cellAt(grid, ex + dx, ey + dy)) return null;
-  const needs = [];
+  let fresh = 0;
   const crosses = [];
-  const absorbs = new Set();
   for (let i = 0; i < n; i++) {
     const cx = x + dx * i;
     const cy = y + dy * i;
     const c = cellAt(grid, cx, cy);
     if (c) {
       if (c.ch !== w[i]) return null;
-      if (c.ids[d] !== null) absorbs.add(c.ids[d]);
-      if (c.ids[1 - d] !== null) crosses.push(c.ids[1 - d]);
+      if (c.ids[d] !== null) return null;
+      crosses.push(c.ids[1 - d]);
     } else {
       if (cellAt(grid, cx + dy, cy + dx) || cellAt(grid, cx - dy, cy - dx)) return null;
-      needs.push(w[i]);
+      fresh++;
     }
   }
-  if (!needs.length) return null;
-  return { w, x, y, d, needs, crosses, absorbs: [...absorbs] };
+  return fresh ? { w, x, y, d, crosses } : null;
 }
 
-export function countLetters(letters) {
-  const m = {};
-  for (const l of letters) m[l] = (m[l] || 0) + 1;
-  return m;
-}
-/** Letters in `needs` that `have` cannot supply. */
-export function missingLetters(needs, have) {
-  const left = { ...have };
-  const out = [];
-  for (const l of needs) { if (left[l] > 0) left[l]--; else out.push(l); }
-  return out;
-}
-
-/** Every legal position for a word, ignoring whether the rack can supply it. */
+/** Every legal position for a word. */
 export function allPlacements(grid, w, radius) {
   const out = [];
   if (!grid.size) {

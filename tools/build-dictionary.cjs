@@ -1,4 +1,4 @@
-// Regenerates src/dictionary.js. Run once after changing the vocabulary:
+// Regenerates src/dictionary.js. Run once after changing words.js or worlds.js:
 //   npm i --no-save an-array-of-english-words naughty-words && node tools/build-dictionary.cjs
 const fs = require('fs');
 const path = require('path');
@@ -9,10 +9,11 @@ const naughty = find('naughty-words').en.filter((w) => /^[a-z]+$/.test(w));
 const blocked = new Set(naughty.flatMap((w) => [w, w + 's', w + 'es', w + 'ed', w + 'ing', w + 'y']));
 
 (async () => {
-  const src = fs.readFileSync(path.join(dir, 'src/words.js'), 'utf8');
-  const { VOCAB } = await import('data:text/javascript,' + encodeURIComponent(src));
+  const load = async (f) => import('data:text/javascript,' + encodeURIComponent(fs.readFileSync(path.join(dir, f), 'utf8')));
+  const { COMMON } = await load('src/words.js');
+  const { WORLDS } = await load('src/worlds.js');
   const keep = new Set(words.filter((w) => /^[a-z]{2,9}$/.test(w) && !blocked.has(w)));
-  const all = Object.values(VOCAB).flat();
+  const all = [...COMMON, ...Object.values(WORLDS).flatMap((w) => [...w.fits, ...w.clues.map((c) => c[0])])].map((w) => w.toLowerCase());
   console.log('added by hand:', all.filter((w) => !keep.has(w)).join(' ') || 'none');
   all.forEach((w) => keep.add(w));
   const text = [...keep].sort().join(' ').toUpperCase();

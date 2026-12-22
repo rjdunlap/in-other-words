@@ -1,27 +1,27 @@
 // Everything the player sees and touches. Rules live in game.js.
 import dictionary from './dictionary.js';
-import { setDictionary, LETTER_POINTS, meaning } from './lexicon.js';
-import { FAMILIES } from './words.js';
+import { setDictionary, LETTER_POINTS } from './lexicon.js';
+import { WORLDS, WORLD_IDS, TO_OPEN_NEXT } from './worlds.js';
 import { cellAt } from './board.js';
-import { bottleneck, lexiconBonus, ROOTS, TUNING } from './engine.js';
-import { Game, GOALS, UPGRADES, SAVE_VERSION } from './game.js';
+import { ROOTS, isOldFriend, warmth, hasRule } from './engine.js';
+import { Game, UPGRADES, FOUNDRY, SAVE_VERSION } from './game.js';
 
 setDictionary(dictionary);
 const $ = (id) => document.getElementById(id);
 const SAVE_KEY = 'lampblack-save';
-const PLACE_KEY = { wood: 'wood', char: 'fire', ink: 'ink' };
-const CUR_COLOR = { wood: FAMILIES.wood.color, char: FAMILIES.fire.color, ink: FAMILIES.ink.color };
 
 // ---- save ----
+let storageWorks = true;
+let resetting = false;
+let oldSave = false;
 function load() {
   try {
     const s = JSON.parse(localStorage.getItem(SAVE_KEY));
     if (s?.v === SAVE_VERSION) return s;
+    oldSave = !!s;
   } catch { /* no storage, or an unreadable save: start fresh */ }
   return null;
 }
-let storageWorks = true;
-let resetting = false;
 function save() {
   if (resetting) return;
   game.s.t = Date.now();
@@ -31,70 +31,182 @@ const saved = load();
 const game = new Game(saved);
 const s = () => game.s;
 
-// ---- what the player is spelling: [{ ch, rack: index } | { ch, x, y } | { ch }] ----
-let typed = [];
-let plays = [];
-let pick = 0;
-let error = '';
-let hintStage = null;
-const word = () => typed.map((t) => t.ch).join('');
-
-function respell(keepHint) {
-  if (!keepHint) hintStage = null;
-  const anchors = typed.flatMap((t, i) => (t.x === undefined ? [] : [{ i, x: t.x, y: t.y }]));
-  const r = typed.length ? game.findPlays(word(), anchors) : { error: '' };
-  plays = r.options || [];
-  error = r.error || '';
-  pick = 0;
-  draw();
-}
-function typeLetter(ch) {
-  const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j));
-  if (i >= 0) typed.push({ ch, rack: i });
-  else if ([...game.grid.values()].some((c) => c.ch === ch)) typed.push({ ch });
-  else return toast(`No ${ch} on your rack or board`);
-  click(300 + typed.length * 40);
-  respell();
-}
-function clearTyped() { typed = []; respell(); }
-
-function place() {
-  const p = plays[pick];
-  if (!p) return;
-  const from = s().goal;
-  const { isNew } = game.place(p);
-  const family = p.preview.it.family;
-  dropCells = new Map([...p.w].map((_, i) => [`${p.x + (p.d ? 0 : i)},${p.y + (p.d ? i : 0)}`, i]));
-  typed = [];
-  chord(family, p.w.length);
-  if (isNew && Object.keys(s().lexicon).length > 3) toast(`${p.w} joins your lexicon: everything +${family === 'plain' ? '0.5' : '2'}%`);
-  if (game.advanceGoals()) goalMoved(from);
-  respell();
-  dropCells = null;
-  save();
-}
-
-// ---- drawing ----
-const fmt = (n) => (n < 10 ? n.toFixed(1) : n < 10000 ? Math.floor(n).toLocaleString('en') : n < 1e6 ? (n / 1000).toFixed(1) + 'k' : (n / 1e6).toFixed(2) + 'M');
-const rateText = (n) => (n > 0 && n < 10 ? n.toFixed(2) : fmt(n));
+// ---- small helpers ----
+const fmt = (n) => (n < 10 ? n.toFixed(1) : n < 10000 ? Math.floor(n).toLocaleString('en') : n < 1e6 ? (n / 1000).toFixed(1) + 'k' : n < 1e9 ? (n / 1e6).toFixed(2) + 'M' : (n / 1e9).toFixed(2) + 'B');
+const small = (n) => (n < 1 ? n.toFixed(2) : fmt(n));
+const pct = (n) => `+${Math.round(n * 100)}%`;
 const el = (tag, props = {}, ...kids) => {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(props)) {
     if (k === 'style') for (const [p, val] of Object.entries(v)) e.style.setProperty(p, val);
     else e[k] = v;
   }
-  e.append(...kids);
+  e.append(...kids.filter((k) => k !== null && k !== undefined));
   return e;
 };
-const familyColor = (id) => FAMILIES[game.ev.info.get(id).family].color;
-let dropCells = null;
+const PLAIN = '#c3cfca';
+const color = (isFit) => (isFit ? WORLDS[s().world].color : PLAIN);
+const setting = (k) => { try { return !!localStorage.getItem(`lampblack-${k}`); } catch { return false; } };
+const setSetting = (k, on) => { try { localStorage.setItem(`lampblack-${k}`, on ? 1 : ''); } catch { /* not remembered */ } };
+let muted = setting('muted');
+let blanksOnly = setting('blanks'); // clues show only their blanks, for comparing the two styles
+function dress() {
+  const { look, color: c } = WORLDS[s().world];
+  for (const [k, v] of Object.entries(look)) document.documentElement.style.setProperty(`--${k}`, v);
+  document.documentElement.style.setProperty('--world', c);
+}
 
-function drawBoard() {
+// ---- what the player is doing ----
+let tab = 'words';
+let typed = []; // rack positions, in spelling order
+let hinted = null;
+let picked = null; // a word being moved onto the press
+let spots = [];
+let spot = 0;
+let lastWord = null;
+const word = () => typed.map((i) => s().rack[i]).join('');
+
+function typeLetter(ch) {
+  const i = s().rack.findIndex((l, j) => l === ch && !typed.includes(j));
+  if (i < 0) return toast(`No ${typed.some((j) => s().rack[j] === ch) ? 'other ' : ''}${ch} on your rack`);
+  toggleTile(i);
+}
+function toggleTile(i) {
+  if (typed.includes(i)) typed.splice(typed.indexOf(i), 1); else { typed.push(i); click(300 + typed.length * 40); }
+  hinted = null;
+  drawMaker();
+}
+function clearTyped() { typed = []; hinted = null; drawMaker(); }
+
+function spell() {
+  const before = game.nextUnlock();
+  const r = game.spell(word());
+  if (!r) return;
+  typed = [];
+  hinted = null;
+  lastWord = r.w;
+  rackSeen = Math.min(rackSeen, s().rack.length);
+  chord(r.clue ? 'clue' : r.fits ? 'fit' : 'plain', r.w.length);
+  payFloat(r.paid, r.fits);
+  const now = game.nextUnlock();
+  if (r.mastered) toast(`${WORLDS[r.mastered].name} complete. Its rule now works in every world.`, 4500);
+  else if (r.opened) toast(`${WORLDS[r.opened].name} is open. Start over when you want to go there.`, 4500);
+  else if (r.clue) toast(`${r.clue.word}! Clue solved: +0.5 lead when you start over`);
+  else if (before && before !== now) toast({ shop: 'The workshop is open', press: 'The press is open: cross words you own for a bonus' }[before.id]);
+  draw();
+  save();
+}
+
+// ---- drawing ----
+function drawTop() {
+  $('board-no').textContent = WORLDS[s().world].name;
+  $('total').textContent = fmt(s().ink);
+  $('rate').textContent = game.wordCount ? `+${small(game.ev.rate)} a second` : '';
+  const next = game.nextUnlock();
+  const lead = game.leadNow();
+  const over = $('over-btn');
+  over.style.visibility = game.unlocked('shop') ? '' : 'hidden';
+  const text = `Start over: +${lead.toFixed(1)} lead`;
+  if (over.textContent !== text) over.textContent = text;
+  over.classList.toggle('good', lead >= 3);
+  let goal = '';
+  if (!game.wordCount) goal = 'Spell any word. Longer is better.';
+  else if (next) { const n = next.at - game.wordCount; goal = `${n} more word${n > 1 ? 's' : ''} to ${next.text}`; }
+  else {
+    const here = game.solvedIn(s().world);
+    const to = WORLD_IDS[WORLD_IDS.indexOf(s().world) + 1];
+    const total = WORLDS[s().world].clues.length;
+    goal = to && here < TO_OPEN_NEXT ? `${TO_OPEN_NEXT - here} more clue${TO_OPEN_NEXT - here > 1 ? 's' : ''} to open ${WORLDS[to].name}` : here < total ? `${total - here} clues left to complete ${WORLDS[s().world].name}` : `${game.wordCount} words at work`;
+  }
+  if ($('goal').textContent !== goal) $('goal').textContent = goal;
+}
+
+function drawTabs() {
+  const open = [['words', 'Clues']];
+  if (game.unlocked('shop')) open.push(['shop', 'Workshop']);
+  if (game.unlocked('press')) open.push(['press', 'Press']);
+  $('tabs').replaceChildren(...(open.length > 1 ? open : []).map(([id, name]) => el('button', { textContent: name, className: (tab === id ? 'on' : ''), id: `tab-${id}`, onclick: () => { tab = id; picked = null; draw(); $('view').scrollTop = 0; } })));
+}
+
+function drawView() {
+  const v = $('view');
+  v.className = tab;
+  if (tab === 'shop') v.replaceChildren(...shop());
+  else if (tab === 'press') v.replaceChildren(pressBoard());
+  else v.replaceChildren(...wall());
+}
+
+/** What the world's rule is doing right now. */
+function ruleText(id) {
+  const { rule } = WORLDS[id];
+  if (id === 'playground' && s().prev) return `${rule.text} Next: ${s().prev.at(-1)}.`;
+  if (id === 'kitchen') return `${rule.text} Now ×${warmth(s()).toFixed(1)}.`;
+  return rule.text;
+}
+function clueRow(c) {
+  const shown = s().shown[c.word] || 0;
+  const blanks = [...c.word].map((l, i) => el('span', { textContent: c.solved || i < shown ? l : '' }));
+  const row = el('button', { className: 'clue' + (c.solved ? ' done' : '') + (s().aim === c.word ? ' on' : ''), disabled: c.solved,
+    ariaLabel: c.solved ? `${c.word}, solved` : `${blanksOnly ? 'Clue' : c.text}, ${c.word.length} letters`, onclick: () => aim(c.word) },
+  blanksOnly && !c.solved ? null : el('span', { className: 'text', textContent: c.text }), el('span', { className: 'blanks' }, ...blanks));
+  return row;
+}
+function wall() {
+  const w = WORLDS[s().world];
+  const kids = [el('p', { className: 'intro' }, el('b', { textContent: `Words that fit the ${w.name.toLowerCase()} count double.` }), ' Any other real word works too.')];
+  const clues = game.clues();
+  kids.push(...clues.filter((c) => !c.solved).map(clueRow));
+  const done = clues.filter((c) => c.solved);
+  if (done.length) kids.push(el('p', { className: 'solved' }, 'Solved: ', el('b', { textContent: done.map((c) => c.word).join(', ') })));
+  for (const id of WORLD_IDS) if (hasRule(s(), id)) kids.push(el('p', { className: 'rule' }, el('b', { textContent: `${WORLDS[id].rule.name}. ` }), ruleText(id)));
+  const list = [...game.ev.info.values()].reverse();
+  if (lastWord) list.sort((a, b) => (b.w === lastWord) - (a.w === lastWord));
+  if (list.length) kids.push(el('div', { className: 'wall' }, ...list.map((it) => {
+    const c = el('button', { className: 'chip' + (it.w === lastWord ? ' new' : ''), onclick: () => showWord(it.w) }, it.w, it.level > 1 ? el('small', { textContent: `×${it.level}` }) : null);
+    c.style.setProperty('--c', color(it.fits));
+    return c;
+  })));
+  lastWord = null;
+  return kids;
+}
+/** Tap a clue to work on it. Tap it again to stop. */
+function aim(word) {
+  game.aimAt(word);
+  hinted = null;
+  if (s().aim) toast(s().swapWait > 0 ? 'Letters now lean toward this clue. Swap to be sure of them.' : 'Swap now, and its letters will be on your rack');
+  draw();
+  save();
+}
+function showWord(w) {
+  const it = game.ev.info.get(w);
+  const why = [`strength ${fmt(it.power)}`];
+  if (it.fits) why.push('fits this world, ×2');
+  if (it.level > 1) why.push(`spelled ${it.level} times`);
+  if (isOldFriend(s(), w)) why.push('an old friend');
+  if (it.links.length) why.push(`crosses ${it.links.join(', ')} for ${pct(it.cross)}`);
+  $('info').replaceChildren(el('b', { textContent: w }), ` · ${small(it.rate)} ink a second`, el('div', { className: 'soft', textContent: why.join('; ') }));
+}
+
+function shop() {
+  const kids = Object.keys(UPGRADES).filter((id) => game.upgradeOpen(id)).map((id) => {
+    const u = UPGRADES[id];
+    const max = game.upgradeMaxed(id);
+    const b = el('button', { className: 'item', disabled: !game.canBuy(id), onclick: () => { if (game.buy(id)) { chord('fit', 3); draw(); save(); } } },
+      el('b', { textContent: u.name + (s().up[id] ? ` ${s().up[id]}` : '') }), el('small', { textContent: u.text }),
+      el('span', { className: 'price', textContent: max ? 'Done' : `${fmt(game.upgradeCost(id)).replace('.0', '')} ink` }));
+    b.dataset.up = id;
+    return b;
+  });
+  if (s().board > 1) kids.push(el('button', { className: 'item', onclick: openFoundry }, el('b', { textContent: 'Foundry' }), el('small', { textContent: 'Spend lead on things you keep for good' }), el('span', { className: 'price', textContent: `${s().lead.toFixed(1)} lead` })));
+  return kids;
+}
+
+function pressBoard() {
   const r = game.radius;
   const size = r * 2 + 1;
-  const p = plays[pick];
+  const p = spots[spot];
   const ghost = new Map();
-  if (p) for (let i = 0; i < p.w.length; i++) ghost.set(`${p.x + (p.d ? 0 : i)},${p.y + (p.d ? i : 0)}`, p.w[i]);
+  if (picked && p) [...p.w].forEach((ch, i) => ghost.set(`${p.x + (p.d ? 0 : i)},${p.y + (p.d ? i : 0)}`, ch));
   const out = [];
   for (let y = -r; y <= r; y++) {
     for (let x = -r; x <= r; x++) {
@@ -102,310 +214,207 @@ function drawBoard() {
       const c = cellAt(game.grid, x, y);
       let e;
       if (c) {
-        const colors = c.ids.filter((id) => id !== null).map(familyColor);
-        e = el('button', { textContent: c.ch, tabIndex: -1 });
+        const ids = c.ids.filter((id) => id !== null);
+        const colors = ids.map((id) => color(game.ev.info.get(id).fits));
+        e = el('button', { textContent: c.ch, ariaLabel: `${c.ch}, in ${ids.join(' and ')}`, className: ghost.has(k) || (picked && ids.includes(picked)) ? 'on' : '' });
         e.style.background = colors.length > 1 ? `linear-gradient(135deg, ${colors[0]} 50%, ${colors[1]} 50%)` : colors[0];
-        e.ariaLabel = `${c.ch}, in ${c.ids.filter((id) => id !== null).map((id) => game.ev.info.get(id).word.w).join(' and ')}`;
-        if (typed.some((t) => t.x === x && t.y === y)) e.className = 'picked';
-        if (ghost.has(k)) e.classList.add('ghosted');
-        if (dropCells?.has(k)) { e.classList.add('drop'); e.style.animationDelay = dropCells.get(k) * 45 + 'ms'; }
-      } else if (ghost.has(k)) {
-        e = el('i', { textContent: ghost.get(k), className: 'ghost', style: { '--c': FAMILIES[p.preview.it.family].color } });
-      } else e = el('i');
-      e.dataset.x = x;
-      e.dataset.y = y;
+        e.onclick = () => { const next = ids[(ids.indexOf(picked) + 1) % ids.length]; pickUp(next); };
+      } else {
+        e = el('i', ghost.has(k) ? { textContent: ghost.get(k), className: 'ghost', style: { '--c': color(game.ev.info.get(picked).fits) } } : {});
+        e.onclick = () => {
+          if (!picked || !spots.length) return;
+          const dist = (q) => Math.min(...[...q.w].map((_, i) => Math.abs(q.x + (q.d ? 0 : i) - x) + Math.abs(q.y + (q.d ? i : 0) - y)));
+          spot = spots.reduce((b, q, i) => (dist(q) < dist(spots[b]) ? i : b), 0);
+          draw();
+        };
+      }
       out.push(e);
     }
   }
-  $('board').style.gridTemplate = `repeat(${size}, 1fr) / repeat(${size}, 1fr)`;
-  $('board').style.setProperty('--fs', `clamp(13px, ${(size > 11 ? 3.9 : 5) }vmin, ${Math.round(290 / size)}px)`);
-  $('board').replaceChildren(...out);
+  const b = el('div', { id: 'board', role: 'group', ariaLabel: 'The press' }, ...out);
+  b.style.gridTemplate = `repeat(${size}, 1fr) / repeat(${size}, 1fr)`;
+  b.style.setProperty('--fs', `min(${(52 / size).toFixed(1)}cqw, ${(52 / size).toFixed(1)}cqh)`);
+  return b;
+}
+function pickUp(w) {
+  picked = w;
+  spots = w ? game.spots(w) : [];
+  spot = 0;
+  draw();
 }
 
-function drawStrip() {
-  const kids = typed.map((t, i) => el('button', {
-    className: 't' + (t.rack === undefined ? ' on-board' : ''), textContent: t.ch, ariaLabel: `Remove ${t.ch}`,
-    onclick: () => { typed.splice(i, 1); respell(); },
-  }));
-  if (!typed.length) kids.push(s().words.length ? 'Tap letters below, and one on the board to cross' : 'Tap your letters to spell a word');
-  if (plays.length > 1) {
-    const step = (n) => () => { pick = (pick + n + plays.length) % plays.length; draw(); };
-    kids.unshift(el('button', { className: 'nav', textContent: '‹', ariaLabel: 'Previous spot', onclick: step(-1) }));
-    kids.push(el('span', { className: 'count', textContent: `${pick + 1}/${plays.length}` }), el('button', { className: 'nav', textContent: '›', ariaLabel: 'Next spot', onclick: step(1) }));
-  }
-  $('strip').replaceChildren(...kids);
-}
+let rackSeen = 0;
+function drawMaker() {
+  if (tab === 'press') return drawPressMaker();
+  $('rack').hidden = false;
+  $('strip').className = '';
+  const w = word();
+  $('strip').replaceChildren(...(typed.length ? typed.map((i) => el('button', { className: 't', textContent: s().rack[i], ariaLabel: `Remove ${s().rack[i]}`, onclick: () => toggleTile(i) })) : ['Tap letters to spell']));
 
-const famTag = (f) => el('span', { className: 'fam', style: { '--c': FAMILIES[f].color }, textContent: `${FAMILIES[f].icon} ${FAMILIES[f].name}` });
-const pct = (n) => `+${Math.round(n * 100)}%`;
-
-/** One plain sentence on what a word does, with its real numbers. */
-function effect(it) {
-  if (it.family === 'wood') return `gathers ${rateText(it.rate)} wood a second`;
-  if (it.family === 'fire') return `burns up to ${rateText(it.rate)} wood a second into char`;
-  if (it.family === 'ink') return `turns up to ${rateText(it.rate)} char a second into ink`;
-  if (it.family === 'light') return `letters arrive ${pct(it.rate)} faster`;
-  if (it.family === 'boost') return `each word it crosses gets ${pct(it.power * TUNING.boostPerPower)}`;
-  if (it.family === 'water') return `each word it crosses grows ${pct(it.power * TUNING.growthPerPower * 60)} a minute, up to +100%`;
-  return `no special meaning; each word it crosses gets ${pct(it.base * TUNING.plainPerPower)}`;
-}
-function drawInfo() {
+  const r = typed.length ? game.check(w) : null;
   const box = $('info');
-  const p = plays[pick];
-  if (hintStage) {
-    const { o, full } = hintStage;
-    if (!full) {
-      box.replaceChildren(el('button', { textContent: 'Show me', onclick: useHint }), 'You can spell a ', famTag(o.family), ` word: ${o.w.length} letters, starting with ${o.w[0]}.`);
-      return;
-    }
-  }
-  if (p) {
-    const { it, before, after, linkedTo } = p.preview;
-    const line = [el('b', { textContent: p.w }), ' · ', famTag(it.family), ` · ${effect(it)}.`];
-    if (it.root !== p.w && it.family !== 'plain') line.push(el('span', { className: 'soft', textContent: ` (from ${it.root})` }));
-    const change = [];
-    const show = (name, a, b) => { if (Math.abs(b - a) > 0.004) change.push(`${name} ${rateText(a)} → ${rateText(b)}/s`); };
-    show('Wood', before.rate.wood, after.rate.wood);
-    show('Burning', before.rate.fire, after.rate.fire);
-    show('Pressing', before.rate.ink, after.rate.ink);
-    const l2 = el('div', { className: 'up', textContent: change.join(', ') });
-    const why = [...it.notes];
-    if (linkedTo.length) why.unshift(`crosses ${linkedTo.map((l) => l.word.w).join(', ')}`);
-    if (p.absorbs.length) why.unshift(`grows over ${p.absorbs.map((id) => game.ev.info.get(id).word.w).join(', ')}`);
-    box.replaceChildren(el('div', {}, ...line), l2, el('div', { className: 'soft', textContent: why.join('; ') }));
-    return;
-  }
-  if (typed.length === 1 && typed[0].x !== undefined) {
-    const c = cellAt(game.grid, typed[0].x, typed[0].y);
-    if (c) {
-      box.replaceChildren(...c.ids.filter((id) => id !== null).map((id) => {
-        const it = game.ev.info.get(id);
-        return el('div', {}, el('button', { textContent: 'Remove', ariaLabel: `Remove ${it.word.w}`, onclick: () => removeWord(id) }),
-          el('b', { textContent: it.word.w }), ' · ', famTag(it.family), ` · ${effect(it)}.`, el('div', { className: 'soft', textContent: it.notes.join('; ') }));
-      }));
-      return;
-    }
-  }
-  if (typed.length > 1) {
-    const f = meaning(word()).family;
-    const kids = [el('span', { className: 'bad', textContent: error })];
-    if (f !== 'plain') kids.push(' ', famTag(f));
+  if (hinted && !hinted.shown) {
+    box.replaceChildren(el('button', { textContent: 'Show me', onclick: showHint }), `Try a ${hinted.w.length}-letter word starting with ${hinted.w[0]}`);
+  } else if (r?.w) {
+    const gain = r.after.rate - game.ev.rate;
+    const line = [el('span', { className: 'big up', textContent: `+${fmt(r.paid)} ink` }), ` now, and +${small(gain)} a second`];
+    const kids = [el('div', {}, ...line)];
+    const why = [];
+    if (r.clue) why.push('solves a clue! ×3');
+    if (r.fits) why.push(`fits the ${WORLDS[s().world].name.toLowerCase()}, ×2`);
+    if (r.chain) why.push('word chain, ×2');
+    if (w.length >= 6 && hasRule(s(), 'seaside')) why.push('deep water, ×2');
+    if (r.level > 1) why.push('again, so it pays half and gets stronger');
+    else if (isOldFriend(s(), w)) why.push('old friend');
+    for (const id of s().roots) if (ROOTS[id].test(w)) why.push(ROOTS[id].label);
+    kids.push(el('div', { className: r.fits ? 'fit' : 'soft', textContent: why.join(' · ') }));
     box.replaceChildren(...kids);
-    return;
-  }
-  box.replaceChildren(...advice());
-}
-function advice() {
-  const { rate } = game.ev;
-  if (s().goal < 3) return [el('span', { className: 'soft', textContent: 'A word does what it means. You will see exactly what before you place it.' })];
-  const b = bottleneck(rate);
-  const text = { wood: 'Wood is your slowest stage.', fire: 'Burning is your slowest stage.', ink: 'Pressing ink is your slowest stage.' }[b];
-  return [`${text} `, 'Try another ', famTag(b), ' word, or cross one with a ', famTag('boost'), '.'];
-}
+  } else if (r) box.replaceChildren(el('span', { className: 'bad', textContent: r.error }));
+  else box.replaceChildren(el('span', { className: 'soft', textContent: game.wordCount < 3 ? 'You will see what a word pays before you set it.' : s().aim ? 'Working on a clue: Swap fetches its letters, Hint uncovers one.' : 'Tap a clue to work on it. Swap is always free.' }));
 
-let rackSeen = [];
-function drawRack() {
   const { rack } = s();
-  const kids = rack.map((l, i) => el('button', {
-    className: (typed.some((t) => t.rack === i) ? 'used' : '') + (i >= rackSeen.length ? ' fresh' : ''),
-    ariaLabel: `Letter ${l}`,
-    onclick: () => {
-      const at = typed.findIndex((t) => t.rack === i);
-      if (at >= 0) typed.splice(at, 1); else { typed.push({ ch: l, rack: i }); click(300 + typed.length * 40); }
-      respell();
-    },
-  }, l, el('small', { textContent: LETTER_POINTS[l] })));
-  for (let i = rack.length; i < game.rackSize; i++) kids.push(el('div', { className: 'slot' }));
-  rackSeen = [...rack];
-  $('rack').replaceChildren(...kids);
+  const tiles = rack.map((l, i) => el('button', { className: (typed.includes(i) ? 'used' : '') + (i >= rackSeen ? ' fresh' : ''), ariaLabel: `Letter ${l}`, onclick: () => toggleTile(i) }, l, el('small', { textContent: LETTER_POINTS[l] })));
+  for (let i = rack.length; i < game.rackSize; i++) tiles.push(el('div', { className: 'slot' }));
+  rackSeen = rack.length;
+  $('rack').replaceChildren(...tiles);
+  $('actions').replaceChildren(
+    el('button', { id: 'hint', textContent: 'Hint', onclick: askHint }),
+    el('button', { id: 'swap', textContent: 'Swap', disabled: s().swapWait > 0, onclick: swap }),
+    el('button', { id: 'clear', textContent: 'Clear', disabled: !typed.length, onclick: clearTyped }),
+    el('button', { id: 'place', className: 'main', textContent: 'Set word', disabled: !r?.w, onclick: spell }));
 }
 
-const chips = {};
-function buildChain() {
-  $('chain').replaceChildren(...['wood', 'char', 'ink'].map((k) => {
-    const n = el('b');
-    const sub = el('small');
-    const b = el('button', { onclick: () => {
-      if (k === 'ink' || s().goal < 3) return;
-      game.toggleHold(k);
-      toast(s().hold[k] ? `Holding ${k}: nothing uses it up` : `${k === 'wood' ? 'Wood' : 'Char'} flows on again`);
-      draw();
-    } }, n, ` ${k}`, sub);
-    b.style.setProperty('--c', CUR_COLOR[k]);
-    chips[k] = { b, n, sub };
-    return b;
-  }));
+function drawPressMaker() {
+  $('rack').hidden = true;
+  const on = new Set(s().press.map((p) => p.w));
+  const free = [...game.ev.info.values()].filter((i) => !on.has(i.w)).sort((a, b) => b.power - a.power);
+  const strip = $('strip');
+  const at = strip.className === 'tray' ? strip.scrollLeft : 0;
+  strip.className = 'tray';
+  strip.replaceChildren(...(free.length ? free.map((it) => { const c = el('button', { className: 'chip press' + (picked === it.w ? ' on' : ''), textContent: it.w, onclick: () => pickUp(picked === it.w ? null : it.w) }); c.style.setProperty('--c', color(it.fits)); return c; }) : ['Every word is on the press']));
+  strip.scrollLeft = at;
+  const box = $('info');
+  const p = spots[spot];
+  let main = null;
+  if (picked && on.has(picked)) {
+    showWord(picked);
+    main = el('button', { textContent: 'Take off', onclick: () => { game.takeOff(picked); pickUp(null); save(); } });
+  } else if (picked) {
+    if (p) {
+      const gain = p.after.rate - game.ev.rate;
+      box.replaceChildren(el('span', { className: 'big up', textContent: gain > 0.0005 ? `+${small(gain)} ink a second` : 'No bonus yet' }), el('div', { className: 'soft', textContent: p.crosses.length ? `${picked} crosses ${p.crosses.join(', ')}` : 'The first word. The next one can cross it.' }));
+    } else box.replaceChildren(el('span', { className: 'bad', textContent: `No room for ${picked}. Words must cross, and may not touch side by side.` }));
+    main = el('button', { className: 'main', textContent: 'Place', disabled: !p, onclick: () => { game.setOnPress(p); click(500); pickUp(null); save(); } });
+  } else box.replaceChildren(el('span', { className: 'soft', textContent: 'Optional. Cross words you own: +25% for both, or +50% if both fit this world. Your letters are not used.' }));
+  const step = (n) => () => { spot = (spot + n + spots.length) % spots.length; draw(); };
+  $('actions').replaceChildren(
+    el('button', { textContent: '‹', ariaLabel: 'Previous spot', disabled: spots.length < 2, onclick: step(-1) }),
+    el('button', { textContent: '›', ariaLabel: 'Next spot', disabled: spots.length < 2, onclick: step(1) }),
+    el('button', { textContent: 'Clear all', disabled: !on.size, onclick: () => { s().press = []; game.refresh(); pickUp(null); save(); } }),
+    main || el('button', { className: 'main', id: 'fill', textContent: 'Arrange for me', disabled: !free.length, onclick: () => { const before = game.ev.rate; game.fillPress(); pickUp(null); toast(`${pct(game.ev.rate / before - 1)} ink a second`); save(); } }));
 }
-function drawChain() {
-  const { res, hold, goal } = s();
-  const { rate, flow } = game.ev;
-  const slow = goal >= 3 ? bottleneck(rate) : null;
-  for (const k of ['wood', 'char', 'ink']) {
-    const { b, n, sub } = chips[k];
-    const stage = PLACE_KEY[k];
-    b.className = (hold[k] ? 'held' : slow === stage ? 'slow' : '') + (goal < { wood: 1, char: 2, ink: 3 }[k] ? ' off' : '');
-    n.textContent = fmt(res[k]);
-    const made = k === 'wood' ? rate.wood : k === 'char' ? (hold.wood ? 0 : res.wood > 1 ? rate.fire : flow.char) : (hold.char ? 0 : res.char > 1 ? rate.ink : Math.min(flow.char, rate.ink));
-    sub.textContent = hold[k] ? `+${rateText(made)}/s, held` : `+${rateText(made)}/s${slow === stage ? ' slowest' : ''}`;
-    b.ariaLabel = `${fmt(res[k])} ${k}, ${sub.textContent}${k === 'ink' ? '' : hold[k] ? '. Tap to release' : '. Tap to hold'}`;
-  }
-}
-function drawGoal() {
-  const g = GOALS[s().goal];
-  const box = $('goal');
-  $('volume').textContent = s().volume > 1 ? `Volume ${s().volume}` : '';
-  const progress = `${fmt(Math.min(s().inkMade, game.publishAt))} of ${fmt(game.publishAt)} ink`;
-  if (game.canPublish()) {
-    if (!box.querySelector('button')) box.replaceChildren(el('button', { className: 'main', textContent: `Publish volume ${s().volume}`, onclick: openPublish }));
-    return;
-  }
-  let text = g ? g.text : `Volume ${s().volume}`;
-  if (s().goal >= 9) text = `${s().volume > 1 ? `Volume ${s().volume}` : text}: ${progress}`;
-  if (box.textContent !== text) box.textContent = text;
-}
-
-function shopItems() {
-  const open = Object.entries(UPGRADES).filter(([, u]) => s().goal >= u.after);
-  const kids = [el('h2', { textContent: 'Workshop' })];
-  if (!open.length) kids.push(el('p', { textContent: 'Opens once you are making ink.' }));
-  for (const [id, u] of open) {
-    const max = game.upgradeMaxed(id);
-    const cost = game.upgradeCost(id);
-    const b = el('button', { className: 'item', disabled: max || s().res[u.cur] < cost, onclick: () => buy(id) },
-      el('b', { textContent: u.name + (s().up[id] ? ` ${s().up[id]}` : '') }), el('small', { textContent: u.text }),
-      el('span', { className: 'price', textContent: max ? 'Done' : `${fmt(cost).replace('.0', '')} ${u.cur}` }));
-    b.style.setProperty('--c', CUR_COLOR[u.cur]);
-    b.dataset.up = id;
-    kids.push(b);
-  }
-  if (s().roots.length) {
-    kids.push(el('h3', { textContent: 'Your roots' }));
-    for (const r of s().roots) kids.push(el('p', {}, el('b', { textContent: ROOTS[r].label }), ` ${ROOTS[r].text}`));
-  }
-  kids.push(el('h3', { textContent: 'What words do' }));
-  const dl = el('dl', { className: 'key' });
-  for (const [f, v] of Object.entries(FAMILIES)) dl.append(el('dt', { textContent: `${v.icon} ${v.name}`, style: { '--c': v.color } }), el('dd', { textContent: v.does }));
-  kids.push(dl);
-  return kids;
-}
-let shopOpen = false;
-function drawShop() {
-  const items = shopItems();
-  if (shopOpen) $('dialog').querySelector('.shop')?.replaceChildren(...items);
-  else $('shop').replaceChildren(...items);
-  $('shop').className = 'shop';
-}
-/** Cheap refresh each tick: only what can change as numbers move. */
-function tickShop() {
+function draw() { drawTop(); drawTabs(); drawView(); drawMaker(); tickButtons(); }
+function tickButtons() {
   let ready = false;
-  for (const [id, u] of Object.entries(UPGRADES)) {
-    const can = s().goal >= u.after && !game.upgradeMaxed(id) && s().res[u.cur] >= game.upgradeCost(id);
+  for (const id of Object.keys(UPGRADES)) {
+    const can = game.canBuy(id);
     ready ||= can;
-    for (const b of document.querySelectorAll(`[data-up=${id}]`)) b.disabled = !can;
+    const b = document.querySelector(`[data-up=${id}]`);
+    if (b) b.disabled = !can;
   }
-  $('shop-btn').classList.toggle('ready', ready);
-  $('shop-btn').style.visibility = s().goal < 3 ? 'hidden' : '';
-  const cost = game.redrawCost();
-  $('redraw').textContent = cost ? `Redraw (${cost} ink)` : 'Redraw';
-  $('redraw').disabled = s().res.ink < cost;
+  $('tab-shop')?.classList.toggle('ready', ready && tab !== 'shop');
+  const sw = $('swap');
+  if (sw) { sw.disabled = s().swapWait > 0; sw.style.setProperty('--p', `${100 - (s().swapWait / game.swapSeconds) * 100}%`); }
+  $('rack').querySelector('.slot')?.style.setProperty('--p', `${Math.min(100, (s().letterTimer / game.letterSeconds) * 100)}%`);
 }
-function draw() { drawBoard(); drawStrip(); drawInfo(); drawRack(); drawChain(); drawGoal(); drawShop(); tickShop(); $('place').disabled = !plays.length; $('clear').textContent = typed.length ? 'Clear' : 'Undo'; $('clear').disabled = !typed.length && !game.history.length; }
 
 // ---- actions ----
-function buy(id) {
-  const from = s().goal;
-  if (!game.buy(id)) return;
-  chord('boost', 3);
-  if (game.advanceGoals()) goalMoved(from);
-  respell();
-  save();
-}
-function undo() {
-  const w = game.undo();
-  if (!w) return;
-  toast(`Took back ${w}`);
-  respell();
-  save();
-}
-function removeWord(id) {
-  const w = game.remove(id);
-  toast(`${w.w} removed. It stays in your lexicon.`);
-  typed = [];
-  respell();
-  save();
-}
-function goalMoved(from) {
-  if (from === 3) toast('You can now hold wood or char by tapping its counter');
-  else if (from < 3) click(700);
-}
+function swap() { if (game.swap()) { typed = []; hinted = null; rackSeen = 0; click(220); drawMaker(); save(); } }
 function askHint() {
-  const o = game.hint();
-  if (!o) return toast(game.isStuck() ? 'Nothing fits these letters. A redraw is free.' : 'Nothing yet. Wait for a letter or redraw.');
+  const c = game.openClues().find((o) => o.word === s().aim);
+  if (c) { game.reveal(c.word); click(500); draw(); save(); return; }
+  const h = game.hint();
+  if (!h) return toast(s().rack.length < game.rackSize ? 'A letter is on its way' : 'Nothing common here. Swap is free.');
   typed = [];
-  hintStage = { o, full: false };
-  respell(true);
+  hinted = { w: h.w, shown: false };
+  drawMaker();
 }
-function useHint() {
-  const { w } = hintStage.o;
-  hintStage = null;
+function showHint() {
+  const { w } = hinted;
+  hinted = null;
   typed = [];
-  for (const ch of w) {
-    const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j));
-    typed.push(i >= 0 ? { ch, rack: i } : { ch });
-  }
-  respell();
+  for (const ch of w) typed.push(s().rack.findIndex((l, j) => l === ch && !typed.includes(j)));
+  drawMaker();
 }
 
-function dialog(...kids) { shopOpen = false; $('dialog').replaceChildren(...kids); if (!$('dialog').open) $('dialog').showModal(); }
+function dialog(...kids) { $('dialog').replaceChildren(...kids); if (!$('dialog').open) $('dialog').showModal(); $('dialog').scrollTop = 0; }
 const closeBtn = (text = 'Close') => el('button', { textContent: text, onclick: () => $('dialog').close() });
-$('dialog').addEventListener('close', () => { shopOpen = false; draw(); });
+$('dialog').addEventListener('close', () => draw());
 $('dialog').addEventListener('click', (e) => { if (e.target === $('dialog')) $('dialog').close(); });
 
-function openShop() {
-  dialog(el('div', { className: 'shop' }), el('div', { className: 'row' }, closeBtn()));
-  shopOpen = true;
-  drawShop();
+function openStartOver() {
+  const keep = game.keepsakes();
+  const { made, found, solvedNow } = s();
+  dialog(el('h2', { textContent: 'Start a new board?' }),
+    el('p', {}, 'This board melts down into ', el('b', { textContent: `${game.leadNow().toFixed(1)} lead` }), `, from ${fmt(made)} ink, ${found} new word${found === 1 ? '' : 's'} and ${solvedNow} clue${solvedNow === 1 ? '' : 's'}. You will have ${(s().lead + game.leadNow()).toFixed(1)}.`),
+    el('p', { textContent: 'Lead buys changes to how every later board plays: more letters, words that come with you, stronger endings. You also pick which world to play next.' }),
+    el('p', { className: 'soft', textContent: `You lose this board's words, ink and workshop. Solved clues stay solved.${keep.length ? ` ${keep.join(', ')} will come with you.` : ''}` }),
+    el('div', { className: 'row' }, closeBtn('Keep going'), el('button', { className: 'main', id: 'melt', textContent: 'Start over', onclick: () => {
+      game.startOver();
+      typed = []; hinted = null; picked = null; spots = []; tab = 'words'; rackSeen = 0;
+      dress();
+      chord('clue', 8);
+      save();
+      openFoundry();
+    } })));
 }
-function openLexicon() {
-  const kids = [el('h2', { textContent: 'Lexicon' }), el('p', { textContent: `${Object.keys(s().lexicon).length} words spelled. Everything you make is ${pct(lexiconBonus(s()))} faster because of them, in every volume.` })];
-  for (const [f, v] of Object.entries(FAMILIES)) {
-    const ws = Object.keys(s().lexicon).filter((w) => s().lexicon[w] === f).sort();
-    if (ws.length) kids.push(el('b', { textContent: `${v.icon} ${v.name}`, style: { color: v.color } }), el('div', { className: 'words' }, ...ws.map((w) => el('span', { textContent: w }))));
-  }
-  dialog(...kids, el('div', { className: 'row' }, closeBtn()));
+function openFoundry() {
+  const row = (id, name, text, level, max) => el('button', { className: 'item', disabled: game.foundryMaxed(id) || s().lead < game.foundryCost(id), onclick: () => { const y = $('dialog').scrollTop; if (game.forge(id)) { chord('fit', 4); save(); openFoundry(); $('dialog').scrollTop = y; } } },
+    el('b', { textContent: name + (level ? ` ${level}` : '') }), el('small', { textContent: text }), el('span', { className: 'price', textContent: max ? 'Done' : `${game.foundryCost(id)} lead` }));
+  const picking = !!s().last; // between boards: the next world can still be chosen
+  const worlds = WORLD_IDS.map((id) => {
+    const w = WORLDS[id];
+    const open = game.worldOpen(id);
+    const b = el('button', { className: 'item world' + (s().world === id ? ' on' : ''), disabled: !open, onclick: () => { game.goTo(id); rackSeen = 0; dress(); save(); openFoundry(); } },
+      el('b', { textContent: w.name }), el('small', { textContent: open ? w.rule.text : `Solve ${TO_OPEN_NEXT} ${WORLDS[WORLD_IDS[WORLD_IDS.indexOf(id) - 1]].name} clues to open` }),
+      el('span', { className: 'price', textContent: open ? `${game.solvedIn(id)}/${w.clues.length}` : '' }));
+    b.style.setProperty('--world', w.color);
+    return b;
+  });
+  dialog(...(picking ? [el('h2', { textContent: 'Where to next?' }), ...worlds] : []),
+    el('h2', { textContent: `Foundry: ${s().lead.toFixed(1)} lead` }),
+    el('p', { className: 'soft', textContent: 'Everything here is yours for good. Unspent lead is kept.' }),
+    ...Object.entries(FOUNDRY).map(([id, f]) => row(id, f.name, f.text, s().perm[id], game.foundryMaxed(id))),
+    ...Object.entries(ROOTS).map(([id, r]) => row(id, r.label, r.text, 0, game.foundryMaxed(id))),
+    el('div', { className: 'row sticky' }, el('button', { className: 'main', id: 'begin', textContent: 'Play', onclick: () => $('dialog').close() })));
 }
 function openMenu() {
-  const reset = el('button', { textContent: 'Start over', onclick: () => {
+  const reset = el('button', { textContent: 'Erase everything', onclick: () => {
     if (reset.dataset.sure) { resetting = true; try { localStorage.removeItem(SAVE_KEY); } catch { /* nothing saved */ } location.reload(); }
     reset.dataset.sure = 1;
-    reset.textContent = 'Tap again to erase everything';
+    reset.textContent = 'Tap again to erase';
   } });
   dialog(el('h2', { textContent: 'Lampblack' }),
-    el('p', { textContent: 'An early prototype. Words become machines, crossings connect them, and wood becomes char becomes ink.' }),
-    el('p', { textContent: `Played ${Math.floor(s().played / 60)} minutes, ${s().words.length} words on the board. ${storageWorks ? 'Your game saves in this browser and keeps working for up to 8 hours while you are away.' : 'This browser is not letting the game save.'}` }),
-    el('p', { textContent: 'Keyboard: type to spell, Enter to place, arrow keys to change the spot, Escape to clear.' }),
-    el('div', { className: 'row' }, el('button', { textContent: muted ? 'Sound on' : 'Sound off', onclick: (e) => { muted = !muted; try { localStorage.setItem('lampblack-muted', muted ? 1 : ''); } catch { /* fine */ } e.target.textContent = muted ? 'Sound on' : 'Sound off'; } }), reset, closeBtn()));
-}
-function openPublish() {
-  const choose = (r) => () => { game.publish(r); $('dialog').close(); typed = []; rackSeen = []; respell(); chord('ink', 8); toast(`Volume ${s().volume}. A blank page.`); save(); };
-  const choices = game.rootChoices();
-  dialog(el('h2', { textContent: `Publish volume ${s().volume}` }),
-    el('p', { textContent: 'Your board, stock and workshop are melted down. Your lexicon stays, and one root stays with you for good:' }),
-    ...choices.map((r) => el('button', { className: 'root', onclick: choose(r) }, el('b', { textContent: ROOTS[r].label }), ROOTS[r].text)),
-    el('div', { className: 'row' }, ...(choices.length ? [] : [el('button', { className: 'main', textContent: 'Publish', onclick: choose(null) })]), closeBtn('Not yet')));
+    el('p', { textContent: 'An early prototype. Spell any real word: it pays ink at once and keeps making more. Words that fit the world count double, and clues earn lead.' }),
+    el('p', { textContent: `Played ${Math.floor(s().played / 60)} minutes. ${Object.keys(s().lexicon).length} different words spelled in all. ${storageWorks ? 'Your game saves in this browser and keeps working for up to 8 hours while you are away.' : 'This browser is not letting the game save.'}` }),
+    el('p', { textContent: 'Keyboard: type to spell, Enter to set the word, Escape to clear, Space to swap.' }),
+    el('div', { className: 'row' }, el('button', { textContent: muted ? 'Sound on' : 'Sound off', onclick: (e) => { muted = !muted; setSetting('muted', muted); e.target.textContent = muted ? 'Sound on' : 'Sound off'; } }),
+      el('button', { id: 'clue-style', textContent: blanksOnly ? 'Show written clues' : 'Show only blanks', onclick: (e) => { blanksOnly = !blanksOnly; setSetting('blanks', blanksOnly); e.target.textContent = blanksOnly ? 'Show written clues' : 'Show only blanks'; } }), reset, closeBtn()));
 }
 
 let toastTimer;
-function toast(text) {
+function toast(text, ms = 2600) {
   $('toast').textContent = text;
   $('toast').classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => $('toast').classList.remove('show'), 2200);
+  toastTimer = setTimeout(() => $('toast').classList.remove('show'), ms);
+}
+function payFloat(n, isFit) {
+  const f = el('span', { className: 'pay', textContent: `+${fmt(n)}`, style: { '--c': color(isFit) }, onanimationend: () => f.remove() });
+  $('ink').append(f);
 }
 
 // ---- sound ----
-let muted = false;
-try { muted = !!localStorage.getItem('lampblack-muted'); } catch { /* default on */ }
 let audio;
 function note(freq, at = 0, len = 0.12, type = 'triangle', vol = 0.08) {
   if (muted) return;
@@ -425,108 +434,60 @@ function note(freq, at = 0, len = 0.12, type = 'triangle', vol = 0.08) {
   } catch { /* no audio here */ }
 }
 const click = (f) => note(f, 0, 0.05, 'square', 0.02);
-function chord(family, n) {
-  const root = { wood: 196, fire: 220, ink: 247, boost: 294, water: 262, light: 330, plain: 175 }[family];
+function chord(kind, n) {
+  const root = { plain: 196, fit: 262, clue: 330 }[kind];
   for (let i = 0; i < Math.min(n, 9); i++) note(root * [1, 1.25, 1.5, 2, 2.5, 3, 4, 5, 6][i], i * 0.045, 0.22);
 }
 
 // ---- input ----
-$('board').addEventListener('click', (e) => {
-  const t = e.target.closest('[data-x]');
-  if (!t) return;
-  const x = Number(t.dataset.x);
-  const y = Number(t.dataset.y);
-  const c = cellAt(game.grid, x, y);
-  if (c) {
-    const at = typed.findIndex((l) => l.x === x && l.y === y);
-    if (at >= 0) typed.splice(at, 1);
-    else if (hintStage) typed = [{ ch: c.ch, x, y }];
-    else typed.push({ ch: c.ch, x, y });
-    respell();
-  } else if (plays.length > 1) {
-    // Tap empty land to move the word to the nearest spot it can go.
-    const dist = (p) => Math.min(...[...p.w].map((_, i) => Math.abs(p.x + (p.d ? 0 : i) - x) + Math.abs(p.y + (p.d ? i : 0) - y)));
-    pick = plays.reduce((b, p, i) => (dist(p) < dist(plays[b]) ? i : b), pick);
-    draw();
-  }
-});
-$('place').onclick = place;
-$('clear').onclick = () => (typed.length ? clearTyped() : undo());
-$('hint').onclick = askHint;
-$('redraw').onclick = () => { if (game.redraw()) { typed = []; rackSeen = []; respell(); save(); } };
-$('shop-btn').onclick = openShop;
-$('book-btn').onclick = openLexicon;
+$('over-btn').onclick = openStartOver;
 $('menu-btn').onclick = openMenu;
 addEventListener('keydown', (e) => {
-  if (e.ctrlKey || e.metaKey || e.altKey || $('dialog').open) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || $('dialog').open || tab === 'press') return;
   if (/^[a-z]$/i.test(e.key)) typeLetter(e.key.toUpperCase());
-  else if (e.key === 'Backspace') { typed.pop(); respell(); } else if (e.key === 'Escape') clearTyped();
-  else if (e.key === 'Enter' && (plays.length || !(document.activeElement instanceof HTMLButtonElement))) place();
-  else if (/^Arrow/.test(e.key) && plays.length) { pick = (pick + (/Right|Down/.test(e.key) ? 1 : -1) + plays.length) % plays.length; draw(); } else return;
+  else if (e.key === 'Backspace') { typed.pop(); hinted = null; drawMaker(); } else if (e.key === 'Escape') clearTyped();
+  else if (e.key === 'Enter' && typed.length) spell();
+  else if (e.key === ' ' && !(document.activeElement instanceof HTMLButtonElement)) swap();
+  else return;
   e.preventDefault();
 });
-
-// ---- the engine at work: words pop up what they make ----
-let floatTimer = 0;
-function floats(dt) {
-  floatTimer += dt;
-  if (floatTimer < 0.45 || document.hidden) return;
-  floatTimer = 0;
-  const working = [...game.ev.info.values()].filter((i) => i.rate && i.family !== 'light');
-  if (!working.length) return;
-  const it = working[Math.floor(Math.random() * working.length)];
-  const { flow, rate } = game.ev;
-  const stock = { wood: 1, fire: s().hold.wood ? 0 : s().res.wood, ink: s().hold.char ? 0 : s().res.char }[it.family];
-  const out = { wood: flow.wood, fire: flow.char, ink: flow.ink }[it.family];
-  const share = stock > 1 ? 1 : out / rate[it.family];
-  if (!share) return;
-  const { word: w } = it;
-  const size = game.radius * 2 + 1;
-  const mid = (w.w.length - 1) / 2;
-  const cx = w.x + (w.d ? 0 : mid) + game.radius + 0.5;
-  const cy = w.y + (w.d ? mid : 0) + game.radius + 0.5;
-  const span = el('span', { textContent: `+${rateText(it.rate * share)}`, style: { left: `${(cx / size) * 100}%`, top: `${(cy / size) * 100 - 3}%`, '--c': FAMILIES[it.family].color }, onanimationend: () => span.remove() });
-  $('floats').append(span);
-  for (let i = 0; i < w.w.length; i++) {
-    const c = $('board').children[(w.y + (w.d ? i : 0) + game.radius) * size + w.x + (w.d ? 0 : i) + game.radius];
-    c?.classList.remove('drop');
-    c?.classList.add('pulse');
-    setTimeout(() => c?.classList.remove('pulse'), 500);
-  }
-}
 
 // ---- loop ----
 let last = Date.now();
 let saveIn = 5;
+let pulseIn = 1;
 function frame() {
   const now = Date.now();
   const dt = Math.max(0, (now - last) / 1000);
   last = now;
-  if (dt > 30) { welcomeBack(dt); return; }
-  const dealt = game.tick(dt);
-  const from = s().goal;
-  if (game.advanceGoals()) { goalMoved(from); draw(); }
+  if (dt > 30) return welcomeBack(dt);
+  const did = game.tick(dt);
   // New letters only ever join the end of the rack, so what is being spelled stays valid.
-  if (dealt) { const keep = pick; const spot = plays[pick]; const h = hintStage; respell(h); const same = plays.findIndex((p) => spot && p.x === spot.x && p.y === spot.y && p.d === spot.d); pick = same >= 0 ? same : Math.min(keep, Math.max(0, plays.length - 1)); draw(); }
-  const slot = $('rack').querySelector('.slot');
-  slot?.style.setProperty('--p', `${Math.min(100, (s().letterTimer / game.letterSeconds) * 100)}%`);
-  drawChain();
-  drawGoal();
-  tickShop();
-  floats(dt);
+  if (did.dealt && tab !== 'press') drawMaker();
+  if (did.helped) { payFloat(did.helped.paid, game.ev.info.get(did.helped.w).fits); if (tab === 'words') drawView(); }
+  drawTop();
+  tickButtons();
+  if ((pulseIn -= dt) < 0 && tab === 'words') {
+    pulseIn = 0.4;
+    const chips = document.querySelectorAll('.chip');
+    const c = chips[Math.floor(Math.random() * chips.length)];
+    if (c) { c.classList.remove('new'); c.classList.add('pulse'); setTimeout(() => c.classList.remove('pulse'), 500); }
+  }
   if ((saveIn -= dt) < 0) { saveIn = 5; save(); }
 }
 function welcomeBack(seconds) {
   const got = game.away(seconds);
+  typed = [];
   draw();
-  if (seconds > 120 && got.ink > 1) dialog(el('h2', { textContent: 'While you were away' }), el('p', { textContent: `Your words made ${fmt(got.ink)} ink.` }), el('div', { className: 'row' }, closeBtn('Carry on')));
+  if (seconds > 120 && got > 1) dialog(el('h2', { textContent: 'While you were away' }), el('p', { textContent: `Your words made ${fmt(got)} ink.` }), el('div', { className: 'row' }, closeBtn('Carry on')));
   save();
 }
 addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 addEventListener('pagehide', save);
 
-buildChain();
+dress();
 draw();
+if (oldSave) toast('The rules changed, so this is a fresh start');
 if (saved?.t) { const gone = (Date.now() - saved.t) / 1000; if (gone > 5) welcomeBack(gone); }
 last = Date.now();
 setInterval(frame, 100);

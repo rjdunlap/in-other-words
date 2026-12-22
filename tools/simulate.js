@@ -1,35 +1,52 @@
-// Plays the game with a simple bot, to check pacing. Usage: node tools/simulate.js [seconds per word] [runs]
+// Plays five boards of six minutes each with simple bots, to check pacing and that nobody gets stuck.
+// Usage: node tools/simulate.js [seconds per word] [runs] [minutes per board]
 import dictionary from '../src/dictionary.js';
 import { setDictionary } from '../src/lexicon.js';
-import { Game, GOALS, UPGRADES } from '../src/game.js';
+import { WORLD_IDS } from '../src/worlds.js';
+import { Game, UPGRADES, FOUNDRY, newState } from '../src/game.js';
 
 setDictionary(dictionary);
-const think = Number(process.argv[2] || 15);
+const think = Number(process.argv[2] || 12);
 const runs = Number(process.argv[3] || 3);
-function rng(seed) { return () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 2 ** 32; }; }
+const minutes = Number(process.argv[4] || 6);
+const rng = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 2 ** 32; };
 
-for (let run = 1; run <= runs; run++) {
-  const g = new Game(null, rng(run * 977));
-  const log = [];
-  const at = () => `${Math.floor(g.s.played / 60)}:${String(Math.floor(g.s.played % 60)).padStart(2, '0')}`;
-  let nextWord = think;
-  let redraws = 0;
-  while (g.s.played < 45 * 60 && g.s.volume === 1) {
-    g.tick(0.5);
-    const from = g.s.goal;
-    if (g.advanceGoals()) for (let i = from; i < g.s.goal; i++) log.push(`${at()} ${GOALS[i].text.slice(0, 34)}`);
-    g.s.hold.wood = g.s.goal === 5 && g.s.up.land === 0;
-    for (const id of Object.keys(UPGRADES)) if (g.s.goal >= UPGRADES[id].after) g.buy(id);
-    if (g.s.played >= nextWord) {
-      nextWord = g.s.played + think;
-      let h = g.hint();
-      if (!h && g.s.res.ink >= g.redrawCost()) { g.redraw(); redraws++; h = g.hint(); }
-      if (h) {
-        const plays = g.findPlays(h.w).options;
-        g.place(plays[0]);
+// casual: three- and four-letter words, never looks for a kind, never uses the press. keen: takes the best word.
+// solver: aims at clues and solves one after a few tries.
+for (const style of ['casual', 'keen', 'solver']) {
+  for (let run = 1; run <= runs; run++) {
+    const g = new Game({ ...newState(), rack: run % 2 ? [...'TAREXEOS'] : [...'VVWJQXKZ'] }, rng(run * 977));
+    const boards = [];
+    let next = think;
+    let idle = 0;
+    let longestIdle = 0;
+    let swaps = 0;
+    let start = 0;
+    while (boards.length < 5) {
+      if (g.s.played - start >= minutes * 60) {
+        boards.push(`${Math.round(g.s.made)} ink (${g.ev.rate.toFixed(0)}/s, ${g.wordCount} words) +${g.leadNow().toFixed(1)} lead, ${g.s.world} ${g.s.solvedNow} clues`);
+        g.startOver([...WORLD_IDS].reverse().find((w) => g.worldOpen(w)));
+        for (const id of ['keep', 'memory', 'rack', 'S', 'ER', 'draws', ...Object.keys(FOUNDRY)]) g.forge(id);
+        start = g.s.played;
+        next = start + think;
       }
+      g.tick(0.5);
+      for (const id of Object.keys(UPGRADES)) g.buy(id);
+      if (style === 'keen' && g.unlocked('press') && !(g.wordCount % 5)) g.fillPress();
+      idle += 0.5;
+      if (g.s.played < next) continue;
+      let options = g.spellable();
+      if (style === 'casual') options = options.filter((o) => o.w.length <= 4);
+      if (style === 'solver' && !g.s.aim) g.s.aim = g.openClues()[0]?.word || null;
+      const solve = style === 'solver' && g.s.aim && g.check(g.s.aim).w && g.rng() < 0.3 ? g.s.aim : null;
+      const w = solve || (style !== 'casual' ? g.hint()?.w : options[Math.floor(g.rng() * options.length)]?.w);
+      if (w) {
+        g.spell(w);
+        longestIdle = Math.max(longestIdle, idle);
+        idle = 0;
+        next = g.s.played + think;
+      } else if (g.swap()) swaps++;
     }
-    if (g.canPublish()) { const words = g.s.words.map((w) => w.w).join(' '); log.push(`${at()} PUBLISH with ${g.s.words.length} words, radius ${g.radius}: ${words}`); g.advanceGoals(); g.publish('ER'); }
+    console.log([`${style} ${run}: longest gap ${longestIdle}s, ${swaps} swaps`, ...boards].join('\n   '));
   }
-  console.log(`--- run ${run}, redraws ${redraws}\n` + log.join('\n'));
 }
