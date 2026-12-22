@@ -1,6 +1,6 @@
-# Lampblack (working title)
+# In Other Words
 
-An early prototype of a word-powered incremental game. You spell any real words from a rack of letters. Each one pays ink at once and keeps making more. Boards are set in themed worlds with clues to solve, and starting over earns lead that changes how later boards play.
+A word-powered incremental game. You spell any real words from a rack of letters. Each one pays ink at once and keeps making more. Boards are set in themed worlds with clues to solve, and starting over earns lead that changes how later boards play.
 
 ## Play
 

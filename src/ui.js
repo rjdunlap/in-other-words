@@ -8,7 +8,7 @@ import { Game, UPGRADES, FOUNDRY, SAVE_VERSION } from './game.js';
 
 setDictionary(dictionary);
 const $ = (id) => document.getElementById(id);
-const SAVE_KEY = 'lampblack-save';
+const SAVE_KEY = 'lampblack-save'; // the game's first name; changing it would lose everyone's save
 
 // ---- save ----
 let storageWorks = true;
@@ -432,7 +432,7 @@ function openMenu() {
     reset.dataset.sure = 1;
     reset.textContent = 'Tap again to erase';
   } });
-  dialog(el('h2', { textContent: 'Lampblack' }),
+  dialog(el('h2', { textContent: 'In Other Words' }),
     storageWorks ? null : el('p', { textContent: 'This browser is not letting the game save.' }),
     desktop.matches ? el('p', { className: 'soft', textContent: 'Type to spell. Enter sets, arrows move, Escape clears, Space swaps.' }) : null,
     el('div', { className: 'row' }, el('button', { textContent: muted ? 'Sound on' : 'Sound off', onclick: (e) => { muted = !muted; setSetting('muted', muted); e.target.textContent = muted ? 'Sound on' : 'Sound off'; } }),
