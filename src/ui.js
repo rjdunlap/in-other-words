@@ -122,7 +122,7 @@ function drawTop() {
   else if (next) { const n = next.at - game.wordCount; goal = `${n} more word${n > 1 ? 's' : ''} to ${next.text}`; }
   else {
     const left = WORLDS[s().world].clues.length - game.solvedIn(s().world);
-    goal = left ? `${left} clue${left > 1 ? 's' : ''} left, then its rule is yours to keep` : `${game.wordCount} words at work`;
+    goal = left ? `${left} clue${left > 1 ? 's' : ''} left to keep its rule` : `${game.wordCount} words at work`;
   }
   const line = `${WORLDS[s().world].name}  ${goal}`;
   if ($('goal').textContent !== line) $('goal').replaceChildren(el('b', { textContent: WORLDS[s().world].name }), `  ${goal}`);
