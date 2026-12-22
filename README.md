@@ -25,6 +25,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 | --- | --- |
 | `themes/*.txt` | Every place, with its clues and words. Add places here (see `themes/README.md`), then `npm run build`. |
 | `src/adjectives.js` | The adjectives and their words. Their rules are in `engine.js` and `game.js`. |
+| `src/labels.js` | What players see the clues called (now "sayings"). |
 | `src/worlds.js` | Tiers, prices and how worlds are put together. |
 | `src/words.js` | Everyday words, used for hints and to keep every rack playable. |
 | `src/engine.js` | Production rates, and most balance numbers (`TUNING`). |

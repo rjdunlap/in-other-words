@@ -1,6 +1,7 @@
 // The one place the game teaches. A line shows only while its move is unused and would help now.
 import { TUNING } from './engine.js';
 import { isFamiliar } from './lexicon.js';
+import { MANY } from './labels.js';
 import { PLACES, ADJECTIVES, ADJ_IDS } from './worlds.js';
 
 const SECONDS = 20; // how long a line stays before the next one gets a turn
@@ -28,7 +29,7 @@ const HINTS = [
   { id: 'stack', text: (g) => { const t = g.wordCount > 2 && stackable(g); return t && `Put ${t.l} on ${t.w} to make ${t.to}`; } },
   { id: 'move', text: (g) => g.wordCount > 2 && 'Tap the board to move a word before you set it' },
   { id: 'craft', text: (g) => g.wordCount > 3 && g.s.ink > 3 * TUNING.craftBase && 'Missing a letter? Craft it with ink' },
-  { id: 'clue', text: (g) => g.wordCount > 3 && 'Solved clues earn lead' },
+  { id: 'clue', text: (g) => g.wordCount > 3 && `Solve ${MANY} for lead` },
   { id: 'buy', text: (g) => Object.keys(g.s.up).some((id) => g.canBuy(id)) && 'You can afford an upgrade in the Workshop' },
   { id: 'swap', text: (g) => g.wordCount > 0 && g.s.swapWait <= 0 && 'Stuck? Swap your letters, it’s free' },
   { id: 'over', text: (g) => g.leadNow() >= 3 && 'Start over for lead and a new world' },

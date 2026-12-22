@@ -1,0 +1,326 @@
+# Aquarium | 2 | 200 170
+SHARK: Everyone crowds round the tank with this in it
+STINGRAY: Flat, whiskery, and you may touch its back
+SEAHORSE: The dad has the babies
+JELLY: No brain, no bones, just drifts
+OTTER: It floats on its back and cracks clams
+GUPPY: Small, cheap, and always having babies
+PIRANHA: Don't dip a finger in this tank
+CORAL: It looks like a plant but it's alive
+BUBBLES: They stream up from the little plastic diver
+TANK: Glass walls, full of water
+CLOWN: This fish hides in an anemone, like Nemo
+SQUID: Ten arms and a squirt of ink
+EEL: Long, slippery, and some are electric
+angel algae anemone barracuda bass blue bowl carp catfish cod crab deep dive diver dolphin exhibit feed filter fin fins fish flipper float flounder gill gills glass glow glub goldfish gravel guide hatch
+kelp koi krill lobster manatee marine minnow net ocean octopus orca oyster pebble penguin perch plankton pool puffer pump reef salmon sand scale scales school sea seal seaweed shell shoal shrimp skate snail species splash sponge starfish swim tail
+tentacle ticket touch trout tuna tunnel turtle urchin visit visitor walrus water wave wet whale
+
+# Attic | 2 | 30 265
+TRUNK: Grandpa's old uniform is folded up in it
+COBWEB: A spider's work, long abandoned
+DUST: Write your name in it with a finger
+RAFTERS: Mind your head on these
+MOTHS: They ate holes in the winter coats
+LADDER: Pull it down through the hatch to get up here
+ANTIQUE: Old enough to be worth something
+CHEST: A big wooden box with a lid, or your ribs
+ALBUM: Everyone you're related to, squinting at the sun
+HEIRLOOM: Passed down from your great-grandmother
+CREAK: What the third floorboard does
+mannequin
+INSULATE: Lay pink fluff between the beams
+JOURNAL: Aunt Rose's secrets, tied up with ribbon
+albums baby bags bat bats bear beam birdcage board boots boxes box broken bulb cane carton chair chimney christmas clock clothes coat costume cradle crate creaky crib dark dim discover doll dress dusty eaves fan forgotten
+frame furniture gable ghost hat hatch hats hidden history hoard hot house junk keepsake lace lamp leak letter letters lost map medal memory mice mirror moth mouse musty old ornament owl painting past photo photos picture postcard quilt radio records
+relic rocking roof rusty scrapbook shadow sheet skylight spider squirrel stairs storage store string suitcase tape toy toys treasure uniform veil vent vintage violin web wedding window wood wool yarn
+
+# Autumn | 1 | 22 36
+LEAVES: They turn red and fall
+PUMPKIN: Scoop it out and give it a grin
+RAKE: Make a big pile, then jump in
+ACORN: The squirrel buries one and forgets it
+HARVEST: Bring in the crops
+SCARF: Around the neck when the wind turns cool
+CIDER: Warm and spicy, pressed from apples
+MAPLE: Its leaf is on a flag
+TURKEY: The guest of honor on a Thursday in November
+SWEATER: Pumpkin spice weather calls for one
+CORN: A maze is cut through a field of it
+CHESTNUT: Roasted on an open fire
+GEESE: They fly south in a V
+apple apples bake bird blanket blow blue bonfire boots breeze brisk brown candy cap chilly chill cinnamon coat cocoa cold color colors cool costume cozy cranberry crisp crow crunch crunchy dry equinox fall farm feast field fire flannel fog football forest
+frost gather ghost gold golden gourd grain grateful gray hay hayride hike jacket jam leaf migrate mist moon mushroom nut nuts oak orange orchard owl pear pecan pie pile pinecone potato quilt rain raincoat red reap ripe roast rust school season spice spooky
+squash squirrel straw stew sunset swirl thanks tree umbrella vest walk walnut warm wet wheat wind windy wood wool yam yellow
+
+# Haunted House | 3 | 268 100
+GHOST: Boo! says the white sheet
+VAMPIRE: No garlic bread for this guest
+SKELETON: Someone's in the closet, and he's very thin
+COFFIN: A bed with a lid, six feet under
+WEREWOLF: Fine all month, then the moon comes up
+BAT: It hangs upside down from the rafters
+ZOMBIE: Shuffles, groans, wants brains
+SHADOW: It follows you down the hall, and has no face
+SCREAM: What everyone does when the lights go out
+POTION: It bubbles green in a cauldron
+CREAKY: How the stairs sound at midnight
+PHANTOM: It haunts the opera
+TRAPDOOR: One wrong step, and down you go
+WITCH: She parks her broom by the door
+afraid attic basement black blood bone bones brain broom candle candles cape castle cat cauldron cellar chain chains claw cloak clown cobweb corpse crawl creak creep creepy crow crypt curse dark dead death demon devil doll door dungeon dusty eerie evil eye eyes
+fangs fear flicker fog fright gargoyle ghoul gloom gloomy goblin gore grave graveyard groan hall haunt hex hide horror howl hunt lantern lightning mansion mask midnight mirror moan monster moon mummy night nightmare noise organ owl portrait possess rat raven
+rattle scare scary shriek skull slime spell spider spirit spook spooky tomb trap undead wail web whisper wicked wind window
+
+# Wizard School | 3 | 285 52
+WAND: Eleven inches, holly, with a feather inside
+CAULDRON: Eye of newt goes in this
+BROOM: Sweep with it, or fly on it
+DRAGON: The care of magical creatures gets dangerous with this
+SPELL: Say it wrong and you're a toad
+POTION: Drink it and turn into someone else
+OWL: It delivers the mail
+WIZARD: Merlin was one
+SORCERER: A fancier name for one who does magic
+UNICORN: One horn, pure white, very shy
+ALCHEMY: Turning lead into gold
+PHOENIX: It bursts into flames and rises from the ash
+GOBLIN: Runs the bank, never smiles
+CLOAK: Put it on and vanish
+TURBAN: A professor might hide something under this
+amulet banish bat beard beast book bottle brew castle cast cat chant charm chess class conjure creature crystal curse dark dormitory duel dungeon dwarf elf elixir enchant enchanted evil exam fairy feather fire flame fly forest frog ghost giant
+glow gnome gryphon hall hat herb hex homework illusion invisible jinx key lesson levitate library light magic magical mandrake map mask mirror monster moon mystic mystical oracle orb parchment powder power professor prophecy pupil quill raven ring robe rune runes
+sage school scroll secret serpent shield skull smoke snake sorcery spark staff star stars stone student swirl sword talisman toad tower transform troll vanish vial warlock witch
+
+# Fairy Tale | 2 | 325 180
+PRINCESS: She felt a pea through twenty mattresses
+GIANT: Fee, fi, fo, fum
+WOLF: What big teeth you have, Grandma
+SLIPPER: A glass one, left on the stairs at midnight
+FROG: Kiss it and hope for a prince
+BEANS: Jack got five magic ones for a cow
+DWARF: There are seven of them, and one's always sneezing
+TOWER: Let down your hair!
+SPINDLE: One prick and she slept a hundred years
+CARRIAGE: It was a pumpkin until this evening
+PORRIDGE: Too hot, too cold, just right
+MERMAID: She swapped her voice for legs
+STRAW: The first little pig built with it
+TROLL: He lives under the bridge and wants a toll
+CRUMBS: A trail of bread that the birds ate
+apple ball basket beanstalk bear bears beast beautiful beauty bewitch brave bread brick bridge broom castle cat charm charming chimney cinder clock coach cottage crown curse dance dragon dream duckling elf elves enchant evil fable fairy feast fiddle forest fox
+gold golden goose grandma hair happily happy harp hero hood horse house huff hunter jewel king kingdom kiss knight lamp magic maiden mice midnight mirror monster orphan oven palace pea peasant pig pigs pixie poison prince puff puppet queen quest rags rescue
+ring rose royal shoe shoemaker sleep spell spin story sword tale three thorn throne ugly unicorn villain wand wicked wish witch witches wood woods wooden
+
+# Diner | 2 | 5 175
+WAFFLE: Batter in the iron, close the lid
+PANCAKE: A short stack has three of them
+KETCHUP: Hit the bottom of the bottle
+BURGER: Two buns with something in the middle
+milkshake
+WAITRESS: She calls you hon and fills your cup
+BACON: It sizzles next to the eggs
+JUKEBOX: Drop in a coin and pick a song
+COUNTER: Sit up at this on a spinning stool
+BOOTH: A cozy corner with vinyl seats
+PICKLE: A sour green spear on the side
+SYRUP: Sticky, from a maple tree
+OMELET: Eggs folded over cheese
+TIP: Leave it under the saucer
+HASH: Chopped-up potato, or a mess
+bagel bar beans beef bell biscuit breakfast brunch bun cafe cherry chips chrome cola cup decaf deli dessert dine diner dinner donut eat eggs float food fork fried fries fry fryer
+greasy griddle grill grits ham home hot hungry juice lettuce lid lunch malt mayo meatloaf menu milk muffin mug mustard napkin neon onion orange order patty pepper pie plate potato refill rye salt sandwich sauce sausage scramble serve shake side skillet soda soup special
+spoon stack steak stool straw sugar sundae toast tomato truck tuna vinyl
+
+# Ice Cream Shop | 1 | 320 160
+SCOOP: One, two, or three on top
+CONE: Lick fast or it drips down this
+VANILLA: The plainest flavor, and still the best seller
+SUNDAE: It comes in a tall glass with a long spoon
+SPRINKLE: Shake on some rainbow bits
+CHERRY: The red thing on the very top
+FUDGE: Thick, hot, chocolate, poured over
+MELT: What it does in the sun
+BANANA: Split it lengthwise for a famous dessert
+FREEZER: Close the lid, or it all turns to soup
+WAFFLE: The fancier, crunchier kind of cone
+SORBET: All fruit and no milk
+MINT: Green, with chocolate chips in it
+almond berry blueberry bowl brain bubblegum butter candy caramel chill chilly chocolate chip chips churn coconut coffee cold cookie cool counter cow cream creamy crunch cup dairy dessert dip dish dough drip drop eat favorite flavor flavors float freeze freezing fresh frozen fruit
+gelato glass hot ice kid kids lemon lick lime malt mango maple menu milk mocha napkin nut nuts order parlor peach peanut pecan pint pistachio pop price raspberry ripple rocky sauce scoops shake shop smooth soda soft spoon sprinkles sticky straw sugar
+summer sweet swirl syrup taste tasty toffee topping treat truck tub walnut whipped yogurt yum yummy
+
+# Candy Store | 1 | 334 52
+LOLLIPOP: Hard and round, on a stick
+GUM: Chew it, blow it, don't swallow it
+CARAMEL: Chewy, golden, sticks to your teeth
+TOFFEE: Brown, brittle, and good on apples
+LICORICE: Black twists that some love and some spit out
+FUDGE: Soft squares from a seaside shop
+MINTS: They freshen your breath
+TRUFFLE: A rich chocolate ball, or a pig's fungus
+JAWS: What you'd need strong ones of for a breaker of these
+CAVITY: What the dentist says you'll get
+GUMMY: Bears and worms are this
+WRAPPER: It crinkles as you open it
+PEANUT: It goes with butter in a little cup
+SUGAR: What it's nearly all made of
+almond apple bag bar bean bears bite bonbon box brittle bubble butter cane cherry chew chewy chocolate cinnamon coconut coin color colors cookie corn cotton counter cream crunch crunchy dentist drop eat factory flavor foil fruit grape hard heart honey
+jar jelly jellybean kid kiss lemon lick lime marzipan melt milk mint nougat nut nutty orange pastel penny pink pop popcorn pound praline rainbow red ribbon rock root rope scale scoop shop smarties snack soft sour spearmint sprinkle stick sticky stripe
+sweet swirl taffy tart taste teeth tongue tooth treat treats twist wax worm wrap yum yummy
+
+# Harbor | 2 | 206 18
+ANCHOR: Drop it and stay where you are
+DOCK: Tie up here
+FERRY: It takes cars across the water, all day long
+TUGBOAT: Small, stubborn, and pulls giants
+CRANE: It lifts containers off the deck
+BUOY: It bobs, it clangs, it marks the channel
+CARGO: What's inside all those metal boxes
+SEAGULL: It will take that sandwich
+NET: Mend it, cast it, haul it in
+LANTERN: The old way to signal from the pier
+CAPTAIN: Goes down with the ship
+YACHT: A rich person's boat
+ROPE: Coiled up on deck, thick as your arm
+MOORING: A ring or post to tie a boat to
+LOBSTER: It's in the pot, and it isn't happy
+bait barge barnacle barrel beacon bell bollard bow breeze bridge canal catch channel chain charter clam coast cod container crate creel customs deck dinghy dockyard fisherman fleet float flag freight freighter gangway
+gull harpoon haul helm hold hook horn hull jetty kayak knot ladder land launch line load lock marina mariner mast mist moor mussel navy oar ocean oil oyster paddle pier pilot plank pole port quay raft row rudder sail sailboat sailor salt sea shell ship
+shipyard shore shrimp smuggle stern storage storm tackle tanker tide timber trade trawler tug unload vessel warehouse water wave waves wharf whistle winch wind
+
+# Swimming Pool | 1 | 188 48
+SPLASH: What a cannonball makes
+DIVING: Off the high board, hands first
+FLOAT: Lie on your back and do nothing
+GOGGLES: They leave rings round your eyes
+lifeguard
+TOWEL: Grab one as you climb out, shivering
+SNORKEL: Breathe through it with your face under
+DEEP: The end where you can't touch the floor
+KICK: What your legs do while your arms pull
+WHISTLE: Two blasts mean everybody out
+LADDER: Steel steps at the edge to climb out
+CHLORINE: It keeps the water clean and stings your eyes
+LANES: Ropes divide the water into these
+LAPS: Up and back, up and back
+armband armbands ball bathe bathing belly bikini blow blue board bob breath breathe bubble bubbles butterfly cap child class clean coach cold cool crawl cream dive diver dip dog drain dry dunk edge ear exercise fast filter fin fins fish flippers flop fun gutter
+heat hold hot ice inflate jump kid kids lesson lilo locker lotion marco medal noodle paddle play plunge polo pool push race raft relax rescue ring rinse robe rubber safe shade shallow shower sink slide slip slippery speedo sport stroke summer sun sunburn sunny surface swim swimmer
+swimming swimsuit tan team tile tiles tread tube umbrella warm water wave wear wet
+
+# Baseball Park | 2 | 110 12
+PITCHER: Winds up and throws a curve
+HOMER: Out of the park, and trot round all four
+CATCHER: Squats behind the plate in a mask
+UMPIRE: You need glasses! yells the crowd
+INNING: There are nine, unless it's tied
+GLOVE: Leather, and it smells better with age
+STRIKE: Three and you're out
+BUNT: Just a tap down the line
+DUGOUT: Where the team sits and spits seeds
+shortstop
+BLEACHER: A cheap seat out in the sun
+PENNANT: A pointed flag, and what the best team wins
+FOUL: Outside the lines
+MASCOT: Someone's very hot inside that chicken suit
+STEAL: Run for second while nobody's looking
+announcer anthem ball ballpark base bases bat bats batter beer bench big bullpen cap card catch champion change cheer cleats clean coach count crack crowd curve diamond dirt double dust error fan fans fast fastball field fielder first flag fly game grand grass ground
+hit hitter home hot dog jersey league left lineup mitt mound mustard national nine out outfield peanuts pitch pitches play player plate pop popcorn run runner safe score season seat second series shirt sign single slam slide slider slugger socks spit stadium stands
+stretch sun swing tag team third throw ticket tie triple walk warning wave win windup
+
+# Soccer Match | 2 | 128 60
+GOALIE: The only one who can use hands
+PENALTY: Twelve yards out, just you and the keeper
+REFEREE: Blows the whistle and gets shouted at
+HEADER: Use your skull to score
+STRIKER: Up front, and hungry for goals
+CORNER: Kick it in from beside the little flag
+TROPHY: Lift it, kiss it, drink out of it
+DEFENDER: Stays back and stops the attack
+STADIUM: Eighty thousand seats and one patch of grass
+OFFSIDE: The rule nobody can explain
+JERSEY: Your favorite player's name is on the back
+TACKLE: Slide in and win the ball
+DRIBBLE: Run with the ball at your feet, or drool
+SCARF: Fans hold theirs up and sing
+CUP: The whole world plays for this every four years
+arena assist attack away ball banner bench bicycle boot boots captain card champion chant cheer cleats club coach crossbar crowd cross defend defense draw drum equalize extra fan fans field final flag flip football forward foul free game goal goals grass
+half hand injury keeper kick knee league leg lines lose manager mark mascot match medal midfield miss national net nil opponent pass penalties pitch player play point post practice pressure pride press red ref replay rival run save score shin shirt shoot shootout shot shout side sing
+skill socks song spectator sport stand stands studs supporter swap sweat team throw tie time touch train training turf victory volley wave whistle win wing winger world yellow
+
+# Dance Class | 2 | 315 200
+BALLET: Tutus and tiptoes
+TANGO: It takes two, and a rose in the teeth
+WALTZ: One two three, one two three
+RHYTHM: Two left feet means you don't have it
+PARTNER: Try not to step on theirs
+TWIRL: Spin round until your skirt flies out
+DISCO: Mirror ball, white suit, one finger up
+LEOTARD: Stretchy, one-piece, worn at the barre
+SALSA: Hot steps from Cuba, or dip for your chips
+MIRROR: A whole wall of it, so you can see your mistakes
+TIPTOE: Up on the ends of your feet
+SPLITS: Legs go east and west. Ouch
+GRACE: Moving as if it's easy
+TUTU: A stiff, frilly, sticking-out skirt
+arm arms ballerina balance ballroom bar barefoot beat bend boogie bounce bow chorus clap class club conga count couple cramp cue curtsy dance dancer dip dress elegant exercise feet flamenco flex float floor flow foot footwork foxtrot fun glide graceful groove group hand
+heel heels hip hiphop hips hop hustle jazz jig jive jump kick knee lead leap learn left leg legs lift limber line lunge march modern motion move moves music pair perform pivot plie point polka pop pose practice prance quick recital rehearse right rock rumba
+samba shake shimmy shoes show shuffle side skip slide slippers slow song spin stage step steps strap stretch strut studio style sway sweat swing swirl tap teacher tights toe toes turn twist video warm
+
+# Art Studio | 2 | 48 325
+EASEL: Three legs that hold up a masterpiece
+CANVAS: Blank, white, and waiting
+PALETTE: The board with a thumb hole
+SKETCH: A quick one, in pencil
+MODEL: Sits very still for hours
+CLAY: Squash it, shape it, fire it
+BRUSH: Rinse it before the next color
+PORTRAIT: Somebody's face, framed
+SCULPTOR: Has a chisel, and a statue in mind
+ABSTRACT: Is it upside down? Nobody knows
+PURPLE: Mix red and blue
+CHARCOAL: Burnt wood that draws, and gets everywhere
+MURAL: It covers the whole wall
+COLLAGE: Cut, tear, paste, overlap
+SMOCK: Wear it so the splatters don't matter
+acrylic apron art artist beige black blend blot blue bright brown brushes cardboard carve chalk chisel class color colors contrast craft crayon create creative cubism cut dab dark design detail doodle drape draw drawing drip dry dye edge erase eraser exhibit
+fresco fruit frame gallery glaze glitter glue gold gray green hang hue image ink kiln landscape layer light line lines marble marker mask medium mix mosaic muse object oil orange outline paint paper pastel paste pencil pink pigment pose pottery primer print red render rub
+ruler scissors scribble sculpt sculpture shade shadow shape sign smear smudge splash splatter sponge spray statue stencil still stool stroke studio style subject tape texture tint tone trace varnish vase view wax white wood yellow
+
+# Rock Concert | 2 | 290 20
+GUITAR: Six strings, very loud, sometimes smashed
+DRUMMER: Hits things at the back
+ENCORE: They always come back out for one of these
+LYRICS: The words that everybody shouts along to
+AMPLIFY: Turn it up to eleven
+ROADIE: Carries the gear and tunes the strings
+MOSHPIT: Jumping, shoving, elbows, right at the front
+SINGER: Holds out the mike so you can do the chorus
+BASS: You feel it in your chest
+TICKET: It cost a fortune, and says row Z
+GROUPIE: Follows the band from town to town
+EARPLUGS: Bring these if you want to hear tomorrow
+TATTOO: The band's logo, on your arm, forever
+album applause amp arena audience backstage ballad band bassist beat black blast blues boots bouncer bus cable chant cheer chord chorus clap concert crowd dance denim deafen drum drums drumstick electric fame fan fans festival fingers flame guitarist hair hall hands headbang heavy hit
+idol jacket jam jeans jump key keyboard label laser leather legend light lighter lights live long loud lyric merch metal mike mob music musician neck noise note opener outfit piano pick play plug poster pop punk record rebel rhythm riff riot rock roar rocker roll scream
+security set shirt shout sing smash smoke solo song songs soul sound speaker speakers spotlight stadium stage star strings strobe strum studio style sweat tempo tour track tune van video vocal voice volume wail wild wire yell
+
+# Safari | 2 | 44 20
+LION: King of the grassland, asleep under a tree
+JEEP: It bounces over the plains with the roof off
+RHINO: One horn, bad eyesight, short temper
+CHEETAH: Nothing on legs is faster
+ELEPHANT: Big ears, long nose, longer memory
+GIRAFFE: It eats from the top of the tree
+HYENA: It laughs at jokes nobody told
+ZEBRA: It's hard to pick just one out of the herd
+RANGER: Protects the animals from poachers
+SAVANNA: Miles of dry grass, dotted with trees
+WARTHOG: Tusks, bumps, and a tail held straight up
+TRACKS: The guide reads these in the mud
+VULTURE: It waits until the lions are done
+STAMPEDE: Get off the path, they're all running
+binocular
+acacia adventure africa animal antelope ant baboon bird buffalo bull bush camera camp canopy canvas claw crocodile cub dawn drum dry dusk dust explore flamingo gazelle gnu grass graze grassland guide hat heat herd hide hippo hoof horn horizon hot hunt hunter impala ivory jackal jungle
+khaki lake lens leopard lodge lioness look mane map meerkat migrate monkey mud native oasis ostrich pack paw photo picture plain plains poach poacher predator prey pride river roam roar run scavenger shade snake species spear speed spots spotted stripe stripes sun sunrise sunset swamp tail
+tent termite thorn tour trek tribe truck trunk tusk tusks water watering wild wildlife

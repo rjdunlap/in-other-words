@@ -3,6 +3,7 @@ import dictionary from './dictionary.js';
 import { setDictionary, LETTER_POINTS } from './lexicon.js';
 import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldLead, look } from './worlds.js';
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
+import { ONE, MANY, TITLE } from './labels.js';
 import { Hints } from './hints.js';
 import { Game, UPGRADES, FOUNDRY, REROLL_COST, SAVE_VERSION } from './game.js';
 
@@ -98,8 +99,12 @@ function spell() {
   chord(r.clues.length ? 'clue' : r.fits ? 'fit' : 'plain', r.w.length);
   payFloat(r.paid, r.fits);
   hints.refresh();
-  if (r.cleared) toast(`Every clue solved! +${r.lead.toFixed(1)} lead${r.mastered ? `. ${ADJECTIVES[r.mastered].name} now works everywhere` : ''}`, 4500);
-  else if (r.clues.length) toast(`${r.clues.join(', ')}! +${r.lead.toFixed(1)} lead`);
+  if (r.clues.length) {
+    const lines = r.clues.flatMap((c) => [el('i', { textContent: PLACES[s().place].clues.find(([a]) => a === c)[1] }), el('div', {}, 'In other words, ', el('b', { textContent: c }))]);
+    const all = r.cleared ? `, all ${MANY} solved` : '';
+    const kept = r.mastered ? `. ${ADJECTIVES[r.mastered].name} now works everywhere` : '';
+    toast([...lines, el('small', { textContent: `+${r.lead.toFixed(1)} lead${all}${kept}` })], r.cleared ? 6000 : 4000);
+  }
   else if (r.star) toast(`★ ${PLACES[s().place].name}: all ink +${TUNING.star * 100}%`);
   respell();
   draw();
@@ -119,12 +124,12 @@ function drawTop() {
   over.classList.toggle('good', lead >= 3);
   const name = worldName(s());
   const curse = cursedLetter(s());
-  const goal = `${s().here.length}/${s().clues.length} clues${curse ? ` · ${curse} is cursed` : ''}`;
+  const goal = `${s().here.length}/${s().clues.length} ${MANY}${curse ? ` · ${curse} is cursed` : ''}`;
   if ($('goal').textContent !== `${name}  ${goal}`) $('goal').replaceChildren(el('b', { textContent: name }), `  ${goal}`);
 }
 
 function drawTabs() {
-  const open = [['board', 'Board'], ['clues', 'Clues']];
+  const open = [['board', 'Board'], ['clues', TITLE]];
   if (game.unlocked('shop')) open.push(['shop', 'Workshop']);
   $('tabs').replaceChildren(...open.map(([id, name]) => el('button', { textContent: name, className: (tab === id ? 'on' : ''), id: `tab-${id}`, onclick: () => { tab = id; draw(); $('view').scrollTop = 0; } })));
 }
@@ -178,7 +183,7 @@ function wall() {
 function aim(w) { game.aimAt(w); click(400); draw(); save(); }
 function drawClueBar() {
   const c = game.aim;
-  if (!c) return $('clue-bar').replaceChildren(el('span', { className: 'text soft', textContent: 'All clues solved' }));
+  if (!c) return $('clue-bar').replaceChildren(el('span', { className: 'text soft', textContent: `All ${MANY} solved` }));
   const shown = s().shown[c.word] || 0;
   const cost = game.revealCost(c.word);
   $('clue-bar').replaceChildren(
@@ -334,7 +339,7 @@ function explain(r) {
   const gain = r.after.rate - game.ev.rate;
   const { spot } = r;
   const why = [];
-  if (r.clues.length) why.push('clue ×3');
+  if (r.clues.length) why.push(`${ONE} ×3`);
   if (r.fits) why.push(fitLabel());
   if (r.chain) why.push('chain ×2');
   if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'deep')) why.push(`long word ×${TUNING.deep}`);
@@ -459,7 +464,8 @@ function openMenu() {
 
 let toastTimer;
 function toast(text, ms = 2600) {
-  $('toast').textContent = text;
+  $('toast').replaceChildren(...[text].flat());
+  $('toast').classList.toggle('moment', typeof text !== 'string');
   $('toast').classList.add('show');
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => $('toast').classList.remove('show'), ms);
