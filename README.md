@@ -12,7 +12,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 
 ## Rules
 
-- **Families:** Wood, Fire, Ink, Boost, Water, Light. About 450 root words are sorted by hand, and inflections follow their root (BIG and BIGGER behave alike). Any other real word is Plain, with a small bonus to what it crosses.
+- **Families:** Wood, Fire, Ink, Boost, Water, Light. About 350 root words are sorted by hand, and inflections follow their root (BIG and BIGGER behave alike). Any other real word is Plain, with a small bonus to what it crosses.
 - **Strength:** letter points, plus 15% per letter after the third.
 - **Crossings:** neighbours in the chain (Wood with Fire, Fire with Ink) give each other +50%. Boost, Water and Plain words help whatever they cross.
 - **Growing:** a longer word can be spelled over a shorter one.

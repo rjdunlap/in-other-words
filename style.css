@@ -105,3 +105,5 @@ dialog .row button { flex: 1; }
   #actions { grid-template-columns: auto auto auto 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } #floats { display: none; } }
+#redraw { white-space: normal !important; }
+@media (max-width: 400px) { #actions { gap: 4px; } #actions button { font-size: 14px; padding: 0 5px; } }
