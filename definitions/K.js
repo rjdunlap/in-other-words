@@ -134,6 +134,8 @@ KATABATIC	of an air current or wind
 KATABOLIC	relating to or characterized by catabolism
 KATAKANA	the angular Japanese letters
 KATAKANAS	=KATAKANA
+KATANA	a long, curved Japanese sword
+KATANAS	=KATANA
 KATHARSIS	purging the body by the use of a cathartic to stimulate evacuation of the bowels
 KATS	=KAT
 KATYDID	large green long-horned grasshopper of North America

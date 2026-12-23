@@ -3950,6 +3950,8 @@ CODDLERS	=CODDLER
 CODDLES	=CODDLE
 CODDLING	=CODDLE
 CODE	a set of rules or principles or laws (especially written ones)
+CODEBOOK	a list of what each secret word or sign stands for
+CODEBOOKS	=CODEBOOK
 CODED	=CODE
 CODEINE	derivative of opium
 CODEINES	=CODEINE

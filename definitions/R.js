@@ -4825,6 +4825,8 @@ RONEO	make copies on a Roneograph
 RONEOED	=RONEO
 RONEOING	=RONEO
 RONEOS	=RONEO
+RONIN	a samurai with no master
+RONINS	=RONIN
 RONTGEN	German physicist who discovered x-rays and developed roentgenography (1845-1923)
 RONTGENS	=RONTGEN
 ROO	a kangaroo

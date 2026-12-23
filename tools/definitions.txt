@@ -2479,3 +2479,7 @@ OCTOBER: the tenth month of the year
 HALLOWEEN: the last night of October, for costumes and candy
 SENSEI: a teacher of karate or another martial art
 AXEL: a jump in skating, with an extra half turn
+CODEBOOK: a list of what each secret word or sign stands for
+KATANA: a long, curved Japanese sword
+DAIMYO: a great lord in old Japan
+RONIN: a samurai with no master
