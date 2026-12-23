@@ -37,7 +37,6 @@ hints.tick(0);
 // ---- small helpers ----
 const fmt = (n) => (n < 10 ? n.toFixed(1) : n < 10000 ? Math.floor(n).toLocaleString('en') : n < 1e6 ? (n / 1000).toFixed(1) + 'k' : n < 1e9 ? (n / 1e6).toFixed(2) + 'M' : (n / 1e9).toFixed(2) + 'B');
 const small = (n) => (n < 1 ? n.toFixed(2) : fmt(n));
-const short = (n) => fmt(n).replace('.0', '');
 const pct = (n) => `+${Math.round(n * 100)}%`;
 const el = (tag, props = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -371,9 +370,10 @@ function tickButtons() {
   if (sw) { sw.disabled = s().swapWait > 0; sw.style.setProperty('--p', `${100 - (s().swapWait / game.swapSeconds) * 100}%`); }
   const hint = $('hint');
   if (hint) {
-    const cost = game.hintPrice();
-    hint.disabled = s().ink < cost;
-    hint.lastChild.textContent = cost ? short(cost) : 'free';
+    const wait = game.hintHolds() ? 0 : Math.ceil(s().hintWait);
+    hint.disabled = wait > 0;
+    hint.lastChild.textContent = wait ? `${Math.floor(wait / 60)}:${String(wait % 60).padStart(2, '0')}` : '';
+    hint.style.setProperty('--p', `${100 - (wait / game.hintSeconds) * 100}%`);
   }
   const go = $('place');
   if (go && result?.w) { const now = s().ink >= result.cost; if (now !== result.afford) { result.afford = now; drawMaker(); } }
@@ -382,14 +382,13 @@ function tickButtons() {
 
 // ---- actions ----
 function swap() { if (game.swap()) { s().did.swap = 1; typed = []; crafting = false; rackSeen = 0; click(220); respell(); save(); } }
-/** Buy a word and lay it out, ready to set. */
+/** Lay out a word, ready to set. */
 function askHint() {
-  const w = game.buyHint();
+  const w = game.takeHint();
   if (!w) return toast(s().rack.length < game.rackSize ? 'Wait for a letter' : 'Nothing here. Swap.');
   typed = [];
   for (const ch of w) { const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j)); typed.push(i >= 0 ? { ch, rack: i } : { ch }); }
   respell();
-  drawTop();
   save();
 }
 

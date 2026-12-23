@@ -285,22 +285,24 @@ test('hints stop once a move has been used, and only offer stacks that work', ()
   assert.equal(hints.tick(21), '');
 });
 
-test('hints cost ink that keeps up with income, once per word, and nobody gets stuck without', () => {
-  const g = game({ rack: [...'TABLESAN'] });
-  assert.equal(g.hintPrice(), 0, 'the first word is free');
-  g.spell(g.buyHint());
-  g.s.rack = [...'TOPSECRA'];
-  g.s.ink = 0;
-  assert.ok(g.hintPrice() > 0);
-  assert.equal(g.buyHint(), null);
-  assert.ok(g.swap(), 'a swap is still free');
-  g.s.ink = 1000;
-  const cost = g.hintPrice();
-  const w = g.buyHint();
-  close(g.s.ink, 1000 - cost);
-  assert.deepEqual([g.hintPrice(), g.buyHint()], [0, w], 'and it is not charged again');
-  close(g.s.ink, 1000 - cost);
+test('hints take longer to come back each time, until a new board', () => {
+  const g = game({ rack: [...'TABLESAN'], ink: 1000 });
+  const w = g.takeHint();
+  assert.deepEqual([g.s.ink, g.s.hintWait, g.takeHint()], [1000, 60, w], 'free, and the same word stays');
   g.spell(w);
-  g.ev.rate = 1e5;
-  assert.equal(g.hintPrice(), 12e5);
+  assert.equal(g.takeHint(), null, 'still waiting');
+  for (let i = 0; i < 60; i++) g.tick(1);
+  g.s.swapWait = 0;
+  g.swap();
+  assert.ok(g.takeHint());
+  close(g.s.hintWait, 78);
+  g.spell('CAT');
+  for (let i = 0; i < 3; i++) g.spell(g.hint()?.w || 'CAT');
+  g.s.ink = 1000;
+  assert.ok(g.buy('hint'));
+  close(g.s.hintWait, 78 / 1.25);
+  g.s.hints = 50;
+  close(g.hintSeconds, 300 / 1.25);
+  g.startOver();
+  assert.deepEqual([g.s.hints, g.s.hintWait], [0, 0]);
 });

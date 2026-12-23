@@ -14,6 +14,7 @@ export const UPGRADES = {
   pay: { name: 'Spelling pays ×1.4', cost: 60, grow: 2.4 },
   rack: { name: '+1 rack letter', cost: 80, grow: 2.6, max: 4 },
   post: { name: 'Letters and swaps 25% faster', cost: 50, grow: 2, max: 6 },
+  hint: { name: 'Hints 25% faster', cost: 60, grow: 2.2, max: 6 },
   help: { name: 'Respell words automatically', cost: 300, grow: 2.5, max: 6 },
   land: { name: 'Bigger board', cost: 150, grow: 4, max: 3 },
 };
@@ -44,8 +45,8 @@ export function newState() {
     // This board:
     words: {}, cells: {}, rack: [...'TAREXEOS'], ink: 0, made: 0, found: 0, simmer: 0, last: null,
     place: 'playground', adj: 'echoing', clues: PLACES.playground.clues.slice(0, BOARD_CLUES).map((c) => c[0]), here: [], clueLead: 0,
-    ice: {}, touched: {}, clock: 0, spelt: 0, choices: null, hinted: null,
-    up: { type: 0, pay: 0, rack: 0, post: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
+    ice: {}, touched: {}, clock: 0, spelt: 0, choices: null, hinted: null, hints: 0, hintWait: 0,
+    up: { type: 0, pay: 0, rack: 0, post: 0, hint: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
     aim: null, prev: null, heat: 0,
     // Kept from board to board:
     lexicon: {}, tier: 1, book: {}, stars: 0, seen: {}, did: {}, solved: [], mastered: [], roots: [], lead: 0, board: 1,
@@ -111,6 +112,7 @@ export class Game {
     const second = Math.floor(s.clock);
     s.clock += dt;
     s.swapWait = Math.max(0, s.swapWait - dt);
+    s.hintWait = Math.max(0, s.hintWait - dt);
     s.heat = Math.max(0, s.heat - dt / TUNING.craftCool);
     if (s.simmer < 1 && hasRule(s, 'warm')) {
       s.simmer = Math.min(1, s.simmer + dt / 60 / TUNING.simmerMinutes);
@@ -275,22 +277,21 @@ export class Game {
     return null;
   }
 
-  /** A hint costs a little ink, or some seconds of income once that is more. The first word is free. */
-  hintPrice() {
-    if (!this.wordCount || this.hintHolds()) return 0;
-    return Math.ceil(Math.max(TUNING.hint * this.ev.pay, TUNING.hintSeconds * this.ev.rate));
+  /** Hints are free, but each one on a board takes longer to come back than the last. */
+  get hintSeconds() {
+    return Math.min(TUNING.hintMost, TUNING.hintFirst * TUNING.hintGrow ** Math.max(0, this.s.hints - 1)) / 1.25 ** this.s.up.hint;
   }
-  /** A word already paid for stays yours while the rack and board can still spell it. */
+  /** The last word hinted stays yours while the rack and board can still spell it. */
   hintHolds() {
     const w = this.s.hinted;
     return !!w && !(w in this.s.words) && !this.check(w).cost;
   }
-  buyHint() {
+  takeHint() {
     if (this.hintHolds()) return this.s.hinted;
-    const cost = this.hintPrice();
-    const h = this.s.ink >= cost && this.hint();
+    const h = this.s.hintWait <= 0 && this.hint();
     if (!h) return null;
-    this.s.ink -= cost;
+    this.s.hints++;
+    this.s.hintWait = this.hintSeconds;
     this.s.hinted = h.w;
     return h.w;
   }
@@ -421,6 +422,7 @@ export class Game {
   buy(id) {
     if (!this.canBuy(id)) return false;
     this.s.ink -= this.upgradeCost(id);
+    if (id === 'hint') this.s.hintWait /= 1.25;
     this.s.up[id]++;
     this.s.did.buy = 1;
     this.refresh();
