@@ -1726,9 +1726,7 @@ GOLIATH	someone or something that is abnormally large and powerful
 GOLIATHS	=GOLIATH
 GOLLIED	=GOLLY
 GOLLIES	=GOLLY
-GOLLIWOG	a grotesque black doll
 GOLLIWOGG	a grotesque black doll
-GOLLIWOGS	=GOLLIWOG
 GOLLY	a mild cry of surprise
 GOLLYING	=GOLLY
 GOLOSH	a waterproof overshoe that protects shoes from water or snow
@@ -1807,8 +1805,6 @@ GOOGOL	a cardinal number represented as 1 followed by 100 zeros
 GOOGOLS	=GOOGOL
 GOOIER	=GO
 GOOIEST	=GO
-GOOK	any thick, viscous matter
-GOOKS	=GOOK
 GOON	an awkward stupid person
 GOONEY	a variety of albatross with black feet
 GOONEYS	=GOONEY
@@ -3054,12 +3050,7 @@ GYMSLIPS	=GYMSLIP
 GYNARCHY	a political system governed by a woman
 GYNOECIUM	a female gametoecium
 GYNOPHORE	the stalk of a pistil that raises it above the receptacle
-GYP	an act of swindling or cheating
-GYPPED	=GYP
-GYPPER	=GYP
-GYPPERS	=GYP
-GYPPING	=GYP
-GYPS	=GYP
+GYPS	a genus of Accipitridae
 GYPSIES	=GYPSY
 GYPSUM	a common white or colorless mineral used to make cements and plasters
 GYPSUMS	=GYPSUM

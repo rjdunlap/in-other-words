@@ -22,6 +22,10 @@ const CRUDE = new RegExp(`\\b(${[
 // Meanings WordNet marks as slurs, insults or dirty words in general.
 const CRUDE_TOPICS = new Set(['06731706', '07139048', '06730109', '06301181']);
 
+// Slurs that WordNet lacks, or does not mark.
+const SLURS = new Set(`ABO BOONG CHINAMAN CHINAMEN CHINK CHOLO COOLIE COOLY COON DAGO DAGOES DARKY DARKIE DARKIES FAGGY FAGOT GINZO GOLLIWOG GOLLYWOG GOOK GRINGO GYP GYPPO GYPPIE GYPPY GYPSTER HOMO HONKY HONKEY HONKIE HUNKIE INJUN JAP JEWED JEWING KAFFIR KAFIR KIKE KRAUT
+LEZ LEZZA LEZZIE LEZZY LESBO MAMMY MICK MONGOLOID NEGRO NEGROES NIGGAZ NONWHITE PAKI PALEFACE PICKANINNY POLACK POOFTAH POOFTER POOVE PIKEY PIKIE RAGHEAD REDSKIN SAMBO SHEENY SHEENIE SHIKSA SHVARTZE SKIMO SPAZ SPIC SPICK SPIK SQUAW TRANNY TRANNIE WETBACK WHITEY WOG WOP YID ZHID`.split(/\s+/));
+
 /** Written for this game, where WordNet has nothing or puts an odd meaning first. */
 const OURS = new Map(fs.readFileSync(path.join(ROOT, 'tools/definitions.txt'), 'utf8').split('\n').filter((l) => /^[A-Z]+: /.test(l)).map((l) => l.split(/: (.*)/s)));
 
@@ -39,7 +43,7 @@ for (const [file, pos] of [['noun', 'n'], ['verb', 'v'], ['adj', 'a'], ['adv', '
     const f = data.split(' ');
     const offset = f[0];
     const crude = CRUDE.test(gloss) || (data.match(/;u (\d{8})/g) || []).some((t) => CRUDE_TOPICS.has(t.slice(3)));
-    const slur = /\boffensive (?:term|name|word|slang|terms|and|for)|\b(?:is|are|considered|usually|now|often) offensive|\bslurs?\b|disparaging/i.test(gloss) || data.includes(';u 06731706');
+    const slur = /\boffensive (?:term|name|word|slang|terms)|\b(?:is|are|considered|usually|now|often) offensive\b|\bslurs?\b|disparaging/i.test(gloss) || data.includes(';u 06731706');
     const text = tidy(gloss);
     for (let i = 0; i < parseInt(f[3], 16); i++) {
       const name = f[4 + i * 2].replace(/\(.*\)$/, '');
@@ -73,7 +77,7 @@ function fromWordNet(w, only) {
   let list = senses.get(w) || [];
   const wholesome = themeWords.has(w); // chosen by hand, so there is always a clean meaning to show
   if (SKIP.has(w.toLowerCase()) && !wholesome) return [];
-  if (!wholesome && list.some((s) => s.slur)) return [];
+  if (!wholesome && (SLURS.has(w) || list.some((s) => s.slur))) return [];
   if (only) list = list.filter((s) => only.includes(s.pos));
   if (list.some((s) => !s.proper)) list = list.filter((s) => !s.proper);
   // An ordinary word keeps its plain meaning, however blunt. Otherwise say nothing rather than offer an odd one.
@@ -176,6 +180,11 @@ function base(w) {
 }
 const used = (w, pos) => (senses.get(w) || []).filter((s) => !pos || pos.includes(s.pos)).reduce((n, s) => n + 1 + s.count, 0);
 
+/** Never to be accepted, whichever word list is chosen. */
+export function isSlur(w) {
+  return [w, w.replace(/(ED|ING)$/, ''), w.replace(/(.)\1(ED|ING)$/, '$1'), w.replace(/S$/, ''), w.replace(/ES$/, ''), w.replace(/IES$/, 'Y'), base(w)[0]].some((t) => t && (SLURS.has(t) || (!OURS.has(t) && (senses.get(t) || []).some((s) => s.slur))));
+}
+
 /**
  * Writes the meanings of as many of `words` as it can, and returns those words.
  * `themed` words were chosen by hand, and `usual` ones are in everyday use: both get the benefit of the doubt.
@@ -187,6 +196,7 @@ export function writeDefinitions(words, themed, usual) {
   const entries = new Map();
   const forms = [];
   for (const w of words) {
+    if (SLURS.has(w) && !themeWords.has(w)) continue;
     const [root, , loose] = base(w);
     const mine = meanings(w);
     // Its own entry wins unless that is a rare one: SWINGING is a rare adjective, but GLASSES are for reading.

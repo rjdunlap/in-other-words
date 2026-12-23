@@ -8,7 +8,6 @@ import { Hints } from './hints.js';
 import { define } from './definitions.js';
 import { Game, UPGRADES, LASTING, REROLL_COST, SAVE_VERSION } from './game.js';
 
-setDictionary(dictionary);
 const $ = (id) => document.getElementById(id);
 const SAVE_KEY = 'lampblack-save'; // the game's first name; changing it would lose everyone's save
 
@@ -55,6 +54,18 @@ const color = (isFit) => (isFit ? PLACES[s().place].color : PLAIN);
 const setting = (k) => { try { return !!localStorage.getItem(`lampblack-${k}`); } catch { return false; } };
 const setSetting = (k, on) => { try { localStorage.setItem(`lampblack-${k}`, on ? 1 : ''); } catch { /* not remembered */ } };
 let muted = setting('muted');
+setDictionary(dictionary);
+let expanded = false;
+/** The expanded list is large, so it is loaded the first time it is wanted. Words already made stay made. */
+async function chooseDictionary(big) {
+  try {
+    setDictionary(big ? `${dictionary} ${(await import('./expanded.js')).default}` : dictionary);
+    expanded = big;
+    setSetting('expanded', big);
+  } catch { toast('That needs a connection'); }
+  result = typed.length ? game.check(word(), pins(), pick) : null;
+  draw();
+}
 function dress() {
   for (const [k, v] of Object.entries(look(s().place))) document.documentElement.style.setProperty(`--${k}`, v);
   document.documentElement.style.setProperty('--world', PLACES[s().place].color);
@@ -531,8 +542,11 @@ function openMenu() {
     reset.dataset.sure = 1;
     reset.textContent = 'Tap again to erase';
   } });
+  const name = () => `Dictionary: ${expanded ? 'Expanded' : 'Everyday'}`;
+  const words = el('button', { textContent: name(), onclick: async () => { words.disabled = true; await chooseDictionary(!expanded); words.disabled = false; words.textContent = name(); } });
   dialog(desktop.matches ? null : el('h2', { textContent: 'In Other Words' }), // a wide screen has it in the header
     storageWorks ? null : el('p', { textContent: 'This browser is not letting the game save.' }),
+    el('div', { className: 'row' }, words),
     el('div', { className: 'row' }, el('button', { textContent: muted ? 'Sound on' : 'Sound off', onclick: (e) => { muted = !muted; setSetting('muted', muted); e.target.textContent = muted ? 'Sound on' : 'Sound off'; } }),
       reset, closeBtn()));
 }
@@ -657,6 +671,7 @@ addEventListener('pagehide', save);
 dress();
 desktop.addEventListener('change', draw);
 draw();
+if (setting('expanded')) chooseDictionary(true);
 if (oldSave) toast('New rules, fresh start');
 if (saved?.t) { const gone = (Date.now() - saved.t) / 1000; if (gone > 5) welcomeBack(gone); }
 last = Date.now();

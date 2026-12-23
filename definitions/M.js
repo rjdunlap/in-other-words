@@ -401,6 +401,10 @@ MALLOWS	=MALLOW
 MALLS	=MALL
 MALMSEY	sweet Madeira wine
 MALMSEYS	=MALMSEY
+MALODOR	a distinctive odor that is offensively unpleasant
+MALODORS	=MALODOR
+MALODOUR	a distinctive odor that is offensively unpleasant
+MALODOURS	=MALODOUR
 MALPIGHIA	type genus of the Malpighiaceae
 MALPOSED	characterized by malposition
 MALS	=MAL
@@ -1646,6 +1650,7 @@ MEOWING	=MEOW
 MEOWS	=MEOW
 MEPACRINE	a drug used to treat certain worm infestations and once used to treat malaria
 MEPHITIC	of noxious stench from atmospheric pollution
+MEPHITIS	a poisonous or foul smelling gas emitted from the earth
 MERCENARY	a person hired to fight for another country than their own
 MERCER	a dealer in textiles (especially silks)
 MERCERISE	treat to strengthen and improve the luster

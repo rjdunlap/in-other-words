@@ -2072,7 +2072,6 @@ HOMINOIDS	=HOMINOID
 HOMINY	hulled corn with the bran and germ removed
 HOMMOS	a thick spread made from mashed chickpeas, tahini, lemon juice and garlic
 HOMMOSES	=HOMMOS
-HOMO	any living or extinct member of the family Hominidae characterized by superior intelligence, articulate speech, and erect carriage
 HOMOGENY	similarity because of common evolution
 HOMOGRAFT	tissue or organ transplanted from a donor of the same species but different genetic makeup
 HOMOGRAPH	two words are homographs if they are spelled the same way but differ in meaning
@@ -2084,7 +2083,6 @@ HOMONYMS	=HOMONYM
 HOMONYMY	the relation between two words that are spelled the same way but differ in meaning or the relation between two words that are pronounced the same way but differ in meaning
 HOMOPHONE	two words are homophones if they are pronounced the same way but differ in meaning or spelling or both
 HOMOPHONY	the same pronunciation for words of different origins
-HOMOS	=HOMO
 HOMOSPORY	the development of a single kind of asexual spores
 HOMS	=HOM
 HOMY	having a feeling of home
@@ -2125,7 +2123,6 @@ HONKER	a driver who causes his car’s horn to make a loud honking sound
 HONKERS	=HONKER
 HONKING	=HONK
 HONKS	=HONK
-HONKY	=HONK
 HONOR	bestow honor or rewards upon|a tangible symbol signifying approval or distinction
 HONORABLE	not disposed to cheat or defraud
 HONORABLY	in an honorable manner

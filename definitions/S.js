@@ -2787,7 +2787,6 @@ SHEEN	the visual property of something that shines with reflected light
 SHEENIER	=SHEEN
 SHEENIEST	=SHEEN
 SHEENS	=SHEEN
-SHEENY	=SHEEN
 SHEEP	woolly usually horned ruminant mammal related to the goat
 SHEEPCOTE	a pen for sheep
 SHEEPDOG	any of various usually long-haired breeds of dog reared to herd and guard sheep
@@ -4896,8 +4895,8 @@ SMIRCHES	=SMIRCH
 SMIRCHING	=SMIRCH
 SMIRK	smile affectedly or derisively
 SMIRKED	=SMIRK
-SMIRKER	=SMIRK
-SMIRKERS	=SMIRK
+SMIRKER	a smiler whose smile is offensively self-satisfied
+SMIRKERS	=SMIRKER
 SMIRKING	=SMIRK
 SMIRKS	=SMIRK
 SMITE	inflict a heavy blow on, with the hand, a tool, or a weapon
@@ -6912,7 +6911,6 @@ SQUATTEST	=SQUAT
 SQUATTIER	=SQUATTY
 SQUATTING	exercising by repeatedly assuming a crouching position with the knees bent
 SQUATTY	short and thick
-SQUAW	derogatory terms for an American Indian woman
 SQUAWBUSH	deciduous shrub of California with unpleasantly scented usually trifoliate leaves and edible fruit
 SQUAWK	utter a harsh abrupt scream
 SQUAWKED	=SQUAWK
@@ -6923,7 +6921,6 @@ SQUAWKING	=SQUAWK
 SQUAWKS	=SQUAWK
 SQUAWKY	like the cackles or squawks a hen makes especially after laying an egg
 SQUAWROOT	tall herb of eastern North America and Asia having blue berrylike fruit and a thick knotty rootstock formerly used medicinally
-SQUAWS	=SQUAW
 SQUEAK	make a high-pitched, screeching noise
 SQUEAKED	=SQUEAK
 SQUEAKER	any artifact that makes a squeaking sound when used

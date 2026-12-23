@@ -913,8 +913,8 @@ FETISHIZE	make a fetish of
 FETLOCK	the joint between the cannon bone and the pastern
 FETLOCKS	=FETLOCK
 FETOLOGY	the branch of medicine concerned with the fetus in the uterus
-FETOR	=FETE
-FETORS	=FETE
+FETOR	a distinctive odor that is offensively unpleasant
+FETORS	=FETOR
 FETOSCOPE	a stethoscope placed on the pregnant woman’s abdomen to listen for the fetal heartbeat
 FETOSCOPY	prenatal diagnosis that allows direct observation of a fetus in the uterus and the withdrawal of fetal blood
 FETS	=FET
@@ -2255,6 +2255,8 @@ FOETAL	of or relating to a fetus
 FOETID	offensively malodorous
 FOETIDER	=FOETID
 FOETIDEST	=FOETID
+FOETOR	a distinctive odor that is offensively unpleasant
+FOETORS	=FOETOR
 FOETUS	an unborn or unhatched vertebrate in the later stages of development showing the main recognizable features of the mature animal
 FOETUSES	=FOETUS
 FOG	droplets of water vapor suspended in the air near the ground|an atmosphere in which visibility is reduced because of a cloud of some substance

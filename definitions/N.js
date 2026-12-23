@@ -1217,7 +1217,6 @@ NONVOCAL	not vocal
 NONVOTER	a person who does not vote
 NONVOTERS	=NONVOTER
 NONVOTING	without the right to vote
-NONWHITE	not white
 NONWOODY	not woody
 NONWORKER	a person who does nothing
 NONWOVEN	not woven

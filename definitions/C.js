@@ -2521,11 +2521,8 @@ CHINED	=CHIN
 CHINES	=CHINE
 CHINESE	of or pertaining to China or its peoples or cultures
 CHINING	=CHIN
-CHINK	a narrow gap or crack|the sound of glasses touching
 CHINKAPIN	small nut of either of two small chestnut trees of the southern United States
 CHINKED	having narrow opening filled
-CHINKING	=CHINK
-CHINKS	=CHINK
 CHINLESS	having a receding chin
 CHINNED	=CHIN
 CHINNING	=CHIN
@@ -2684,8 +2681,6 @@ CHOLINE	a B-complex vitamin that is a constituent of lecithin
 CHOLINES	=CHOLINE
 CHOLLA	arborescent cacti having very spiny cylindrical stem segments
 CHOLLAS	=CHOLLA
-CHOLO	a young Mexican American man
-CHOLOS	=CHOLO
 CHOMP	the act of gripping or chewing off with the teeth and jaws
 CHOMPED	=CHOMP
 CHOMPING	=CHOMP

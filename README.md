@@ -27,7 +27,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 | `src/adjectives.js` | The adjectives and their words. Their rules are in `engine.js` and `game.js`. |
 | `src/labels.js` | Names players see that may change: the currencies, starting over, the clue heading and tab. |
 | `src/worlds.js` | Tiers, prices and how worlds are put together. |
-| `definitions/` | What words mean, by first letter, shortened from WordNet (see its `LICENSE.txt`). Better or missing ones go in `tools/definitions.txt`, then `npm run build`. A word with no meaning is not in the game. |
+| `definitions/` | What words mean, by first letter, shortened from WordNet (see its `LICENSE.txt`). Better or missing ones go in `tools/definitions.txt`, then `npm run build`. A word with no meaning is not in the Everyday dictionary. |
 | `src/words.js` | Everyday words, used for hints and to keep every rack playable. |
 | `src/engine.js` | Production rates, and most balance numbers (`TUNING`). |
 | `src/hints.js` | The single hint line: what to suggest, and when. |
@@ -38,5 +38,5 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 
 ## Before any release
 
-- The dictionary starts from the `an-array-of-english-words` npm package, whose source list needs a proper licence check, plus everyday words from SCOWL. Only words with a meaning are kept.
+- The dictionary starts from the `an-array-of-english-words` npm package, whose source list needs a proper licence check, plus everyday words from SCOWL. Only words with a meaning are in the Everyday dictionary. The menu can switch to Expanded, which adds the rest (`src/expanded.js`), apart from slurs.
 - The font is Zilla Slab (SIL Open Font License, in `assets/`).

@@ -1235,7 +1235,6 @@ WHITETAIL	common North American deer
 WHITEWALL	a tyre with a white band
 WHITEWASH	a defeat in which the losing person or team fails to score
 WHITEWOOD	light easily worked wood of a tulip tree
-WHITEY	=WHITE
 WHITHER	to what place, in old writing
 WHITHERED	=WHITHER
 WHITHERS	=WHITHER
@@ -1823,8 +1822,6 @@ WOEFULLY	in an unfortunate or deplorable manner
 WOES	=WOE
 WOF	a check that a car is safe, in New Zealand
 WOFS	=WOF
-WOG	term used by the British to refer to people of color from Africa or Asia
-WOGS	=WOG
 WOK	pan with a convex bottom
 WOKE	alert to unfairness in society
 WOKEN	=WAKE

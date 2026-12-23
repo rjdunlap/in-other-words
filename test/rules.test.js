@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import dictionary from '../src/dictionary.js';
+import expanded from '../src/expanded.js';
 import { setDictionary, fits, isWord, letterPower } from '../src/lexicon.js';
 import { COMMON } from '../src/words.js';
 import { PLACES, PLACE_IDS, ADJ_IDS, themeWords } from '../src/worlds.js';
@@ -382,4 +383,12 @@ test('a word the dictionary has dropped stays on a board in play', () => {
   assert.ok(g.ev.info.get('WISHA').onBoard);
   const p = g.spots('TREES').find((q) => q.crosses.includes('WISHA'));
   assert.ok(p, 'others can still cross it');
+});
+
+test('the expanded dictionary adds the rest, but no slurs', () => {
+  setDictionary(`${dictionary} ${expanded}`);
+  for (const w of ['THE', 'WISHA', 'PERJINK', 'SNARRED']) assert.ok(isWord(w), w);
+  for (const w of ['ZZXQ', 'KAFFIR', 'YIDS', 'DAGOES', 'WOPS']) assert.ok(!isWord(w), w);
+  setDictionary(dictionary);
+  assert.ok(!isWord('WISHA'));
 });

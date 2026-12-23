@@ -326,7 +326,7 @@ ODE	a lyric poem with complex stanza forms
 ODES	=ODE
 ODIN	ruler of the Aesir
 ODIOUS	unequivocally detestable
-ODIOUSLY	=ODIOUS
+ODIOUSLY	in an offensive and hateful manner
 ODIST	a poet who writes odes
 ODISTS	=ODIST
 ODIUM	state of disgrace resulting from detestable behavior
