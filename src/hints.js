@@ -25,7 +25,7 @@ function stackable(game) {
 const HINTS = [
   { id: 'spell', text: () => 'Tap letters to spell a word' },
   { id: 'reuse', text: (g) => g.wordCount > 0 && 'Letters on the board can be used again' },
-  { id: 'fits', text: (g) => g.wordCount > 1 && `${PLACES[g.s.place].name} words pay double` },
+  { id: 'fits', text: (g) => g.wordCount > 1 && `${PLACES[g.s.place].name} words pay ×${TUNING.fits}` },
   { id: 'stack', text: (g) => { const t = g.wordCount > 2 && stackable(g); return t && `Put ${t.l} on ${t.w} to make ${t.to}`; } },
   { id: 'move', text: (g) => g.wordCount > 2 && 'Tap the board to move a word before you set it' },
   { id: 'craft', text: (g) => g.wordCount > 3 && g.s.ink > 3 * TUNING.craftBase && `Missing a letter? Craft it with ${INK}` },

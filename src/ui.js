@@ -1,6 +1,6 @@
 // Everything the player sees and touches. Rules live in game.js.
 import dictionary from './dictionary.js';
-import { setDictionary, LETTER_POINTS } from './lexicon.js';
+import { setDictionary, LETTER_POINTS, fitting } from './lexicon.js';
 import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldPages, look } from './worlds.js';
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
 import { HEADING, TAB, INK, PAGE, PAGES, START_OVER, cap } from './labels.js';
@@ -38,7 +38,7 @@ hints.tick(0);
 // ---- small helpers ----
 const fmt = (n) => (n < 10000 ? Math.floor(n).toLocaleString('en') : n < 1e6 ? (n / 1000).toFixed(1) + 'k' : n < 1e9 ? (n / 1e6).toFixed(2) + 'M' : (n / 1e9).toFixed(2) + 'B');
 /** By the minute, so that even a first word earns whole numbers. */
-const perMinute = (n) => `+${fmt(Math.round(n * 60))}/min`;
+const perMinute = (n) => { const m = Math.round(n * 60); return `${m < 0 ? '−' : '+'}${fmt(Math.abs(m))}/min`; };
 const pages = (n) => `${fmt(n)} ${n === 1 ? PAGE : PAGES}`;
 const pct = (n) => `+${Math.round(n * 100)}%`;
 const el = (tag, props = {}, ...kids) => {
@@ -158,8 +158,8 @@ const NOW = {
   giant: () => `${TUNING.giantLetters}+ letters for ×${TUNING.giant}`,
   windy: () => 'Fast redraws, dear crafting',
   haunted: () => 'Words fade until used again',
-  tiny: () => `Stacks ×${TUNING.tinyStack}`,
-  tangled: () => `Crossings ×${TUNING.tangle}, off the board ×½`,
+  tiny: () => `Under ${TUNING.tinyShort} letters for ×${TUNING.tiny}`,
+  tangled: () => `Crossings ×${TUNING.tangle}, words without one ×½`,
   cursed: () => '', // the letter is by the world's name
   secret: () => `Solve for double ${PAGES}`,
 };
@@ -190,10 +190,10 @@ function clueList() {
 }
 /** Every word at work, on the board or not. */
 function wall() {
-  const list = [...game.ev.info.values()].sort((a, b) => b.rate - a.rate);
+  const list = [...game.ev.info.values()].sort((a, b) => b.onBoard - a.onBoard || b.rate - a.rate);
   if (!list.length) return [];
   return [el('h3', { textContent: `${list.length} word${list.length > 1 ? 's' : ''}` }), el('div', { className: 'wall' }, ...list.map((it) => {
-    const c = el('button', { className: 'chip', onclick: () => showWord(it.w) }, it.w, it.level > 1 ? el('small', { textContent: `×${it.level}` }) : null);
+    const c = el('button', { className: it.onBoard ? 'chip' : 'chip off', onclick: () => showWord(it.w) }, it.w, it.level > 1 ? el('small', { textContent: `×${it.level}` }) : null);
     c.style.setProperty('--c', color(it.fits));
     return c;
   }))];
@@ -207,11 +207,15 @@ function drawClueBar() {
     el('span', { className: 'text', textContent: clueText(c) }),
     el('span', { className: 'blanks' }, ...[...c.word].map((l, i) => el('span', { textContent: i < known() ? l : '' }))));
 }
-const fitLabel = () => (s().adj === 'haunted' ? `theme ×${TUNING.hauntFits}` : `theme ×${TUNING.fits}`);
+/** Why a word fits: `Kitchen ×4`, `Frozen ×4`. */
+const fitLabels = (w) => {
+  const names = fitting(s(), w).map((id) => `${(PLACES[id] || ADJECTIVES[id]).name} ×${TUNING.fits}`);
+  return names.length && s().adj === 'haunted' ? [...names, `haunted ×${TUNING.hauntFits}`] : names;
+};
 function describe(w) {
   const it = game.ev.info.get(w);
   const why = [];
-  if (it.fits) why.push(fitLabel());
+  why.push(...fitLabels(w));
   if (it.level > 1) why.push(`spelled ${it.level} times`);
   if (isOldFriend(s(), w)) why.push('past board');
   if (it.crosses.length) why.push(`crosses ${it.crosses.join(', ')}`);
@@ -319,7 +323,8 @@ function sources() {
 }
 
 let rackSeen = 0;
-const craftLabel = (l) => fmt(game.letterPrice(l)).replace('.0', '');
+/** The price of a letter now, which goes up with each one already being crafted for this word. */
+const craftLabel = (l) => fmt(game.letterPrice(l, sources().filter((f) => f.from === 'craft').length)).replace('.0', '');
 function drawMaker() {
   const from = sources();
   const r = result;
@@ -369,9 +374,10 @@ function explain(r) {
   const { spot } = r;
   const why = [];
   if (r.clues.length) why.push('solved ×3');
-  if (r.fits) why.push(fitLabel());
+  why.push(...fitLabels(r.w));
   if (r.chain) why.push('chain ×2');
   if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'deep')) why.push(`long word ×${TUNING.deep}`);
+  if (s().adj === 'tiny' && r.w.length < TUNING.tinyShort) why.push(`tiny ×${TUNING.tiny}`);
   if (s().adj === 'giant' && r.w.length >= TUNING.giantLetters) why.push(`giant ×${TUNING.giant}`);
   if (tooShort(s(), r.w)) why.push('short ×½');
   if (r.w.includes(cursedLetter(s()))) why.push('cursed ×¼');
@@ -383,7 +389,7 @@ function explain(r) {
   for (const id of s().roots) if (ROOTS[id].test(r.w)) why.push(ROOTS[id].label);
   const changes = [...spot.replaces.map((w) => `${w} → ${r.w}`), ...spot.made.map((m) => (m.from ? `${m.from} → ${m.to}` : `+ ${m.to}`))];
   if (spot.missing.length) changes.push(`craft ${spot.missing.join(', ')}`);
-  if (spot.loose && !game.onBoard(r.w)) changes.push('off the board');
+  if (spot.loose && !game.onBoard(r.w)) changes.push(`no room: ×${TUNING.offBoard}`);
   return [el('div', {}, el('span', { className: 'big up', textContent: `+${fmt(r.paid)} ${INK}` }), ` ${perMinute(gain)}`),
     changes.length ? el('div', { textContent: changes.join(', ') }) : null,
     el('div', { className: r.fits ? 'fit' : 'soft', textContent: why.join(' · ') })].filter(Boolean);

@@ -11,8 +11,8 @@ const FREQ = { A: 8, B: 2, C: 3, D: 4, E: 11, F: 2, G: 3, H: 3, I: 7, J: 0.7, K:
 const VOWELS = 'AEIOU';
 
 export const UPGRADES = {
-  type: { name: `All ${INK} ×1.3`, cost: 40, grow: 2.2 },
-  pay: { name: 'Spelling pays ×1.4', cost: 60, grow: 2.4 },
+  type: { name: `All ${INK} ×1.3`, cost: 40, grow: 2.6 },
+  pay: { name: 'Spelling pays ×1.4', cost: 60, grow: 3 },
   rack: { name: '+1 rack letter', cost: 80, grow: 2.6, max: 4 },
   post: { name: 'Letters and redraws 25% faster', cost: 50, grow: 2, max: 6 },
   hint: { name: 'Hints 25% faster', cost: 60, grow: 2.2, max: 6 },
@@ -142,7 +142,9 @@ export class Game {
       s.helpTimer += dt;
       while (s.helpTimer >= this.helpSeconds) {
         s.helpTimer -= this.helpSeconds;
-        const known = Object.keys(s.words);
+        const all = Object.keys(s.words);
+        const laid = all.filter((o) => this.onBoard(o));
+        const known = laid.length ? laid : all;
         const w = known[Math.floor(this.rng() * known.length)];
         did.helped = { w, paid: Math.max(1, Math.round(this.payout(w))) };
         this.earn(did.helped.paid);
@@ -262,13 +264,13 @@ export class Game {
     this.s.letterTimer = 0;
     return true;
   }
-  /** What a letter costs to craft. It rises once a word is set, never while you are still spelling it. */
-  letterPrice(l) {
+  /** What a letter costs to craft, after `already` others in the same word. Nothing is paid until the word is set. */
+  letterPrice(l, already = 0) {
     return Math.ceil((TUNING.craftBase + TUNING.craftPoint * LETTER_POINTS[l]) * this.ev.pay
-      * TUNING.craftHeat ** this.s.heat * TUNING.craftSkill ** this.s.perm.craft
+      * TUNING.craftHeat ** (this.s.heat + already) * TUNING.craftSkill ** this.s.perm.craft
       * TIERS[PLACES[this.s.place].tier].craft * (this.s.adj === 'windy' ? TUNING.windCraft : 1) - 1e-6);
   }
-  priceOf(letters) { return letters.reduce((sum, l) => sum + this.letterPrice(l), 0); }
+  priceOf(letters) { return letters.reduce((sum, l, i) => sum + this.letterPrice(l, i), 0); }
   /** Rearranges the rack. Returns where each letter went, by its old position. */
   shuffle() {
     const old = this.s.rack;
@@ -337,7 +339,12 @@ export class Game {
     if (pinned.length) all = pinned;
     if (!all.length) all = [{ w, loose: true, needs: [...w], kept: [], made: [], crosses: [], replaces: [], stack: 0 }];
     if (Object.keys(this.s.ice).length) all = all.map((p) => (p.loose ? p : { ...p, thaws: thawedBy(this.s.ice, p) }));
-    const value = (p) => p.stack * TUNING.stack + p.crosses.length * TUNING.cross + (p.thaws?.length || 0) * TUNING.thaw + p.made.reduce((n, m) => n + (isFamiliar(m.to) ? 0.1 : -1), 0);
+    // What the board gains from each spot: the word itself, words it makes, and words it takes off the board.
+    const own = strength(this.s, w);
+    const lost = (o) => (o && this.ev.info.has(o) ? this.ev.info.get(o).power * (1 - TUNING.offBoard) : 0);
+    const value = (p) => own * (1 + p.stack * TUNING.stack + p.crosses.length * TUNING.cross + (p.thaws?.length || 0) * TUNING.thaw)
+      - p.replaces.reduce((n, o) => n + lost(o), 0)
+      + p.made.reduce((n, m) => n + strength(this.s, m.to) - lost(m.from) - (isFamiliar(m.to) ? 0 : own), 0);
     return all.map((p) => { const missing = lacking(count(p.needs), have); return { ...p, missing, cost: this.priceOf(missing) }; })
       .sort((a, b) => a.cost - b.cost || value(b) - value(a) || a.needs.length - b.needs.length || Math.abs(a.x) + Math.abs(a.y) - Math.abs(b.x) - Math.abs(b.y));
   }
@@ -357,7 +364,7 @@ export class Game {
     for (const o of [...spelled, ...spot.crosses]) touched[o] = this.s.clock;
     const after = evaluate({ ...this.s, touched }, words, cells);
     const thaw = 1 + TUNING.thaw * (spot.thaws?.length || 0);
-    const loose = this.s.adj === 'tangled' && !after.info.get(w).onBoard ? TUNING.loose : 1;
+    const loose = this.s.adj === 'tangled' && !after.info.get(w).crosses.length ? TUNING.loose : 1;
     const chain = this.chains(w);
     const clues = [];
     let paid = 0;

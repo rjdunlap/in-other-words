@@ -28,6 +28,8 @@ export function fits(id, word) {
   if (!cache.has(word)) cache.set(word, rootIn(words, word));
   return cache.get(word);
 }
+/** Which halves of a world's name a word fits: its place, its adjective, both or neither. */
+export const fitting = (world, word) => [world.place, world.adj].filter((id) => fits(id, word));
 /** Does a word fit this world, by its place or its adjective? */
 export const themed = (world, word) => fits(world.place, word) || fits(world.adj, word);
 const SUFFIXES = ['ING', 'ERS', 'ES', 'ED', 'ER', 'S', 'Y'];

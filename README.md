@@ -13,10 +13,10 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 ## Rules
 
 - **Any real word works.** Strength is letter points times a bonus that climbs steeply with length.
-- **Worlds** are an adjective and a place, such as Frozen Kitchen. Words that fit either one count double. The adjective changes the rules, and harder places ask for longer words. Each board draws eight of its place's clues; solving them earns pages, and solving all eight in an Echoing, Warm or Deep world makes that rule work everywhere.
+- **Worlds** are an adjective and a place, such as Frozen Kitchen. Words that fit either one count four times over, and sixteen times if they fit both. The adjective changes the rules, and harder places ask for longer words. Each board draws eight of its place's clues; solving them earns pages, and solving all eight in an Echoing, Warm or Deep world makes that rule work everywhere.
 - **Stars**, by the world’s name, come from the theme words found in each place: at 10, 20 and 35. Each one raises all ink for good, and tapping them lists every word found.
 - **The board:** words join a letter board. Letters already there are free to use, and new letters can be stacked on old ones (KING, WING, SWING), as long as every word that results is real and no word is covered whole in one move. Crossings and stacks strengthen words. A word that gets changed, or finds no room, keeps working.
-- **Letters** refill by themselves, and redrawing or shuffling them is free. A hint lays out a word for you, and takes longer to come back each time you use it on a board. Any missing letter can be crafted with ink; the price rises after each word you craft for, and cools down again.
+- **Letters** refill by themselves, and redrawing or shuffling them is free. A hint lays out a word for you, and takes longer to come back each time you use it on a board. Any missing letter can be crafted with ink; the price rises with each one and cools down again.
 - **Turning the page** ends a board for a new one. It is always allowed and always pays pages. You then pick one of three worlds. Pages open harder worlds and buy permanent upgrades.
 
 ## Where things are

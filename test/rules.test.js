@@ -39,12 +39,14 @@ test('any real word pays and keeps earning, gibberish does not', () => {
   assert.equal(g.s.rack.join(''), 'QZX');
   assert.ok(letterPower('TABLES') > letterPower('TABLE'));
 });
-test('off-theme words always work, fitting ones count double', () => {
+test('off-theme words always work, fitting ones count four times, for the place and for the adjective', () => {
   const g = game({ rack: [...'TABLESAND'] });
   assert.ok(g.check('TABLE').paid > 0 && !g.check('TABLE').fits);
   const other = game({ rack: [...'TABLESAND'], place: 'seaside' });
   assert.ok(other.check('SAND').fits);
-  close(other.payout('SAND'), 2 * letterPower('SAND'));
+  close(other.payout('SAND'), 4 * letterPower('SAND'));
+  assert.ok(game({ place: 'seaside' }).payout('SAND') > game({ place: 'seaside' }).payout('TABLES'), 'a short theme word beats a longer one');
+  close(game({ adj: 'frozen', place: 'ski-lodge' }).payout('SNOW'), 16 * letterPower('SNOW'));
 });
 test('solving clues shows more, pays pages and finally keeps the rule', () => {
   const g = game();
@@ -132,7 +134,7 @@ test('missing letters can be crafted, and the price rises and cools', () => {
   assert.ok(g.letterPrice('W') > 20 && g.letterPrice('E') < g.letterPrice('Q'));
   for (let i = 0; i < 40; i++) g.tick(1);
   close(g.letterPrice('W'), 20);
-  assert.equal(game({ rack: [...'XXXXXXXX'], ink: 500 }).check('CAT').cost, ['C', 'A', 'T'].reduce((n, l) => n + g.letterPrice(l), 0), 'the prices shown add up');
+  assert.equal(game({ rack: [...'XXXXXXXX'], ink: 500 }).check('CAT').cost, ['C', 'A', 'T'].reduce((n, l, i) => n + g.letterPrice(l, i), 0), 'the prices shown add up');
 });
 test('a word with nowhere to go still works', () => {
   const g = game({ rack: [...'QUIZXXXX'], up: { land: -3 }, words: { TREES: 1 }, cells: across('TREES') });
@@ -176,9 +178,9 @@ test('stacking: KING, WING, SWING', () => {
   assert.deepEqual([r.spots[i].needs, r.spots[i].replaces, r.spots[i].stack], [['W'], ['KING'], 1]);
   const plain = g.payout('WING');
   g.spell('WING', [], i);
-  close(g.ev.info.get('WING').bonus, 0.2);
+  close(g.ev.info.get('WING').bonus, 0.1);
   assert.ok(g.s.made > plain, 'a stack pays more');
-  assert.ok(g.s.words.KING, 'the old word keeps working');
+  close(g.ev.info.get('KING').power, 0.1 * letterPower('KING'));
   r = g.check('SWING');
   i = onLine(r);
   assert.deepEqual(r.spots[i].needs, ['S']);
@@ -228,7 +230,7 @@ test('adjectives do what they say', () => {
   const cells = across('KING');
   const words = { KING: 1 };
   const base = game({ adj: 'tangled', rack: [...'WSXXXXXX'], words, cells });
-  close(game({ adj: 'tiny', cells: { ...cells, '-2,0': { c: 'K', h: 2 } }, words }).ev.info.get('KING').bonus, 0.4);
+  close(game({ adj: 'tiny' }).payout('TOP'), 2 * letterPower('TOP'));
   assert.equal(base.check('WING').spot.replaces[0], 'KING');
   // Frozen: iced squares are out of bounds until a word lands beside them.
   const cold = game({ adj: 'frozen', rack: [...'TOPXXXXX'], ice: { '0,1': 1, '3,3': 1 } });

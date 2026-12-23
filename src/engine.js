@@ -1,16 +1,17 @@
 // Turns the words you own into ink. Pure functions, so the same code runs the
 // game, the "what will this do" preview and the simulator.
 import { readBoard } from './board.js';
-import { letterPower, themed } from './lexicon.js';
+import { letterPower, themed, fitting } from './lexicon.js';
 import { PLACES, TIERS } from './worlds.js';
 
 export const TUNING = {
   rate: 0.012, // ink per second per point of strength
-  fits: 2, // a word that fits the world
+  fits: 4, // a word that fits the place, and again if it fits the adjective
   clue: 3, // what solving a clue pays, on top of fitting
   again: 0.5, // spelling a word again pays this much, and adds this much strength
   cross: 0.25, // per crossing on the board, to both words
-  stack: 0.2, // per level a word's letters are raised above the board
+  stack: 0.1, // per level a word's letters are raised above the board: a small thanks, not a goal
+  offBoard: 0.1, // what a word earns once it is not on the board, such as KING after it became WING
   crossFit: 0.5, // when both words fit the world
   memory: 0.5, // per level of Good memory
   craftBase: 8, craftPoint: 3, // ink for a missing letter: base + points x this
@@ -28,9 +29,9 @@ export const TUNING = {
   ice: 0.35, thaw: 0.25, // Frozen: how much of the board, and what each thawed square adds to the pay
   giant: 2, giantLetters: 6, giantShort: 5, // Giant
   windSwap: 4, windCraft: 1.5, // Windy
-  hauntFits: 3, fadeSeconds: 180, fadeTo: 0.3, // Haunted
-  tinyStack: 2, // Tiny
-  tangle: 2, loose: 0.5, // Tangled
+  hauntFits: 2, fadeSeconds: 180, fadeTo: 0.3, // Haunted
+  tiny: 2, tinyShort: 5, // Tiny
+  tangle: 2, loose: 0.5, // Tangled: crossings, and words that cross nothing
   curse: 0.25, curseWords: 4, // Cursed
 };
 
@@ -56,10 +57,13 @@ const faded = (state, w) => Math.max(TUNING.fadeTo, 1 - (1 - TUNING.fadeTo) * (s
 /** A word's strength on its own, before crossings. */
 export function strength(state, w, level = 1) {
   let p = letterPower(w) * (1 + TUNING.again * (level - 1) ** 0.7);
-  if (themed(state, w)) p *= state.adj === 'haunted' ? TUNING.hauntFits : TUNING.fits;
+  const fit = fitting(state, w);
+  p *= TUNING.fits ** fit.length;
+  if (fit.length && state.adj === 'haunted') p *= TUNING.hauntFits;
   if (isOldFriend(state, w)) p *= 1 + TUNING.memory * state.perm.memory;
   if (w.length >= TUNING.deepLetters && hasRule(state, 'deep')) p *= TUNING.deep;
   if (tooShort(state, w)) p *= TUNING.short;
+  if (state.adj === 'tiny' && w.length < TUNING.tinyShort) p *= TUNING.tiny;
   if (state.adj === 'giant' && w.length >= TUNING.giantLetters) p *= TUNING.giant;
   for (const r of state.roots) if (ROOTS[r].power && ROOTS[r].test(w)) p *= ROOTS[r].power;
   return p;
@@ -71,7 +75,6 @@ export function evaluate(state, words = state.words, cells = state.cells) {
   const info = new Map();
   for (const w in words) info.set(w, { w, fits: !!themed(state, w), level: words[w], power: strength(state, w, words[w]), bonus: 0, crosses: [], stack: 0, onBoard: false });
   const board = readBoard(cells);
-  const stack = TUNING.stack * (state.adj === 'tiny' ? TUNING.tinyStack : 1);
   const tangle = state.adj === 'tangled' ? TUNING.tangle : 1;
   for (const run of board.words) {
     const it = info.get(run.w);
@@ -79,14 +82,15 @@ export function evaluate(state, words = state.words, cells = state.cells) {
     it.onBoard = true;
     it.stack += run.stack;
     it.crosses.push(...run.crosses);
-    it.bonus += run.stack * stack;
+    it.bonus += run.stack * TUNING.stack;
     for (const o of run.crosses) it.bonus += (it.fits && themed(state, o) ? TUNING.crossFit : TUNING.cross) * tangle;
   }
   const all = TUNING.type ** state.up.type * warmth(state) * (1 + TUNING.star * state.stars);
   let rate = 0;
   for (const it of info.values()) {
     it.power *= 1 + it.bonus;
-    if (state.adj === 'tangled' && !it.onBoard) it.power *= TUNING.loose;
+    if (!it.onBoard) it.power *= TUNING.offBoard;
+    if (state.adj === 'tangled' && !it.crosses.length) it.power *= TUNING.loose;
     if (state.adj === 'haunted') { it.fade = faded(state, it.w); it.power *= it.fade; }
     it.rate = it.power * TUNING.rate * all;
     rate += it.rate;
