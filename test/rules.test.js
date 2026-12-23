@@ -45,7 +45,7 @@ test('off-theme words always work, fitting ones count double', () => {
   assert.ok(other.check('SAND').fits);
   close(other.payout('SAND'), 2 * letterPower('SAND'));
 });
-test('solving clues reveals more, pays lead and finally keeps the rule', () => {
+test('solving clues shows more, pays lead and finally keeps the rule', () => {
   const g = game();
   for (let i = 0; i < 8; i++) {
     const c = g.openClues()[0];
@@ -283,4 +283,24 @@ test('hints stop once a move has been used, and only offer stacks that work', ()
   for (const id of HINT_IDS) game.s.did[id] = 1;
   hints.tick(21);
   assert.equal(hints.tick(21), '');
+});
+
+test('hints cost ink that keeps up with income, once per word, and nobody gets stuck without', () => {
+  const g = game({ rack: [...'TABLESAN'] });
+  assert.equal(g.hintPrice(), 0, 'the first word is free');
+  g.spell(g.buyHint());
+  g.s.rack = [...'TOPSECRA'];
+  g.s.ink = 0;
+  assert.ok(g.hintPrice() > 0);
+  assert.equal(g.buyHint(), null);
+  assert.ok(g.swap(), 'a swap is still free');
+  g.s.ink = 1000;
+  const cost = g.hintPrice();
+  const w = g.buyHint();
+  close(g.s.ink, 1000 - cost);
+  assert.deepEqual([g.hintPrice(), g.buyHint()], [0, w], 'and it is not charged again');
+  close(g.s.ink, 1000 - cost);
+  g.spell(w);
+  g.ev.rate = 1e5;
+  assert.equal(g.hintPrice(), 12e5);
 });

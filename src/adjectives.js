@@ -35,7 +35,7 @@ export const ADJECTIVES = {
     rule: 'Words with the cursed letter pay ¼',
     fits: list('bad bane blight charm cruel curse dagger danger dark doom dread evil fate fear foul gloom grim grudge hag harm hex idol jinx luck magic mummy omen pain peril plague poison potion rot ruin sin spell toad trouble unlucky vile warlock wicked witch woe wrath') },
   secret: { name: 'Secret', tier: 4, lead: 2.6,
-    rule: 'Only blanks to go on, but double lead for solving',
+    rule: 'Only first letters to go on, but double lead for solving',
     fits: list('agent alias cipher clue code covert crypt cryptic decode detective disguise door encrypt hidden hide hint hush key lock map mask message mystery password private puzzle quiet riddle safe secret shadow silent sleuth sly sneak sneaky spy stealth trap unknown vault veil whisper') },
 };
 export const ADJ_IDS = Object.keys(ADJECTIVES);

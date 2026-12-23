@@ -16,7 +16,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 - **Worlds** are an adjective and a place, such as Frozen Kitchen. Words that fit either one count double. The adjective changes the rules, and harder places ask for longer words. Each board draws eight of its place's clues; solving them earns lead, and solving all eight in an Echoing, Warm or Deep world makes that rule work everywhere.
 - **The book** collects the theme words found in each place. Stars at 10, 20 and 35 words raise all ink for good.
 - **The board:** words join a letter board. Letters already there are free to use, and new letters can be stacked on old ones (KING, WING, SWING), as long as every word that results is real and no word is covered whole in one move. Crossings and stacks strengthen words. A word that gets changed, or finds no room, keeps working.
-- **Letters** refill by themselves, and a swap is free. Any missing letter can be crafted with ink; the price rises as you craft and cools down again.
+- **Letters** refill by themselves, and a swap is free. A hint lays out a word for some ink. Any missing letter can be crafted with ink; the price rises as you craft and cools down again.
 - **Starting over** is always allowed and always pays lead. You then pick one of three worlds. Lead opens harder worlds and buys permanent upgrades.
 
 ## Where things are

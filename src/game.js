@@ -43,8 +43,8 @@ export function newState() {
     v: SAVE_VERSION,
     // This board:
     words: {}, cells: {}, rack: [...'TAREXEOS'], ink: 0, made: 0, found: 0, simmer: 0, last: null,
-    place: 'playground', adj: 'echoing', clues: PLACES.playground.clues.slice(0, BOARD_CLUES).map((c) => c[0]), here: [], clueLead: 0, shown: {},
-    ice: {}, touched: {}, clock: 0, spelt: 0, choices: null,
+    place: 'playground', adj: 'echoing', clues: PLACES.playground.clues.slice(0, BOARD_CLUES).map((c) => c[0]), here: [], clueLead: 0,
+    ice: {}, touched: {}, clock: 0, spelt: 0, choices: null, hinted: null,
     up: { type: 0, pay: 0, rack: 0, post: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
     aim: null, prev: null, heat: 0,
     // Kept from board to board:
@@ -200,19 +200,6 @@ export class Game {
   /** The clue being worked on: letters lean toward it. */
   get aim() { const open = this.openClues(); return open.find((c) => c.word === this.s.aim) || open[0] || null; }
   aimAt(word) { this.s.aim = word; }
-  /** Uncover one more letter of a clue, for ink. */
-  revealCost(word) {
-    const next = word[this.s.shown[word] || 0];
-    return next ? Math.ceil(this.letterPrice(next, 0)) : 0;
-  }
-  reveal(word) {
-    const cost = this.revealCost(word);
-    if (!cost || this.s.ink < cost) return false;
-    this.s.ink -= cost;
-    this.s.shown[word] = (this.s.shown[word] || 0) + 1;
-    return true;
-  }
-
   // ---- letters ----
   /** Familiar words the rack can spell right now. */
   spellable() {
@@ -258,6 +245,7 @@ export class Game {
     this.s.rack = [...from[Math.floor(this.rng() * from.length)].w];
     while (this.s.rack.length < this.rackSize) this.s.rack.push(this.pickLetter());
     this.shuffle();
+    this.s.hinted = null;
     this.s.swapWait = this.swapSeconds;
     this.s.letterTimer = 0;
     return true;
@@ -285,6 +273,26 @@ export class Game {
       if (!this.onBoard(f.w) && placementsUsing(this.s.cells, missing, f.w, this.radius, isWord, this.s.ice).some((p) => !lacking(count(p.needs), have).length)) return f;
     }
     return null;
+  }
+
+  /** A hint costs a little ink, or some seconds of income once that is more. The first word is free. */
+  hintPrice() {
+    if (!this.wordCount || this.hintHolds()) return 0;
+    return Math.ceil(Math.max(TUNING.hint * this.ev.pay, TUNING.hintSeconds * this.ev.rate));
+  }
+  /** A word already paid for stays yours while the rack and board can still spell it. */
+  hintHolds() {
+    const w = this.s.hinted;
+    return !!w && !(w in this.s.words) && !this.check(w).cost;
+  }
+  buyHint() {
+    if (this.hintHolds()) return this.s.hinted;
+    const cost = this.hintPrice();
+    const h = this.s.ink >= cost && this.hint();
+    if (!h) return null;
+    this.s.ink -= cost;
+    this.s.hinted = h.w;
+    return h.w;
   }
 
   // ---- words ----
@@ -361,6 +369,7 @@ export class Game {
     s.last = null; // the new board has begun
     s.choices = null;
     s.prev = w;
+    s.hinted = null;
     s.spelt++;
     const used = { spell: true, reuse: r.spot.kept.length, stack: r.spot.stack, craft: r.spot.missing.length, fits: r.fits, clue: r.clues.length, 'rule-echoing': r.chain };
     for (const id in used) if (used[id]) s.did[id] = 1;

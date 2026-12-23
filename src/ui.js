@@ -37,6 +37,7 @@ hints.tick(0);
 // ---- small helpers ----
 const fmt = (n) => (n < 10 ? n.toFixed(1) : n < 10000 ? Math.floor(n).toLocaleString('en') : n < 1e6 ? (n / 1000).toFixed(1) + 'k' : n < 1e9 ? (n / 1e6).toFixed(2) + 'M' : (n / 1e9).toFixed(2) + 'B');
 const small = (n) => (n < 1 ? n.toFixed(2) : fmt(n));
+const short = (n) => fmt(n).replace('.0', '');
 const pct = (n) => `+${Math.round(n * 100)}%`;
 const el = (tag, props = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -62,7 +63,6 @@ let tab = 'board';
 let typed = []; // letters in spelling order: { ch }, plus rack: position, or x and y for a board letter
 let pick = 0; // which spot
 let result = null; // what game.check says about the word so far
-let hinted = null;
 let crafting = false; // the letter picker is open
 let lastWord = null;
 let lastCells = null; // for dropping in only the new letters
@@ -81,9 +81,9 @@ function typeLetter(ch) {
   const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j));
   add(i >= 0 ? { ch, rack: i } : { ch });
 }
-function add(t) { hinted = null; typed.push(t); click(300 + typed.length * 40); respell(); }
-function removeAt(i) { typed.splice(i, 1); hinted = null; respell(); }
-function clearTyped() { typed = []; hinted = null; respell(); }
+function add(t) { typed.push(t); click(300 + typed.length * 40); respell(); }
+function removeAt(i) { typed.splice(i, 1); respell(); }
+function clearTyped() { typed = []; respell(); }
 
 function spell() {
   if (!result?.w) return;
@@ -92,7 +92,7 @@ function spell() {
   const r = game.spell(result.w, pins(), pick);
   if (!r) return;
   typed = [];
-  hinted = null;
+ 
   crafting = false;
   lastWord = r.w;
   rackSeen = Math.min(rackSeen, s().rack.length);
@@ -150,9 +150,10 @@ function ruleText(id) {
 const tierRule = (place) => { const { short } = TIERS[PLACES[place].tier]; return short ? `Under ${short} letters ×½` : ''; };
 /** Clue text, or nothing in a secret world. */
 const clueText = (c) => (s().adj === 'secret' && !c.solved ? '' : c.text);
+/** Letters given away: only the first, and only in a secret world. */
+const known = () => (s().adj === 'secret' ? 1 : 0);
 function clueRow(c) {
-  const shown = s().shown[c.word] || 0;
-  const blanks = [...c.word].map((l, i) => el('span', { textContent: c.solved || i < shown ? l : '' }));
+  const blanks = [...c.word].map((l, i) => el('span', { textContent: c.solved || i < known() ? l : '' }));
   const row = el('button', { className: 'clue' + (c.solved ? ' done' : '') + (game.aim?.word === c.word ? ' on' : ''), disabled: c.solved,
     ariaLabel: c.solved ? `${c.word}, solved` : `${clueText(c)}, ${c.word.length} letters`, onclick: () => aim(c.word) },
   el('span', { className: 'text', textContent: clueText(c) }), el('span', { className: 'blanks' }, ...blanks));
@@ -185,12 +186,9 @@ function aim(w) { game.aimAt(w); click(400); draw(); save(); }
 function drawClueBar() {
   const c = game.aim;
   if (!c) return $('clue-bar').replaceChildren(el('span', { className: 'text soft', textContent: 'All solved' }));
-  const shown = s().shown[c.word] || 0;
-  const cost = game.revealCost(c.word);
   $('clue-bar').replaceChildren(
     el('span', { className: 'text', textContent: clueText(c) }),
-    el('span', { className: 'blanks' }, ...[...c.word].map((l, i) => el('span', { textContent: i < shown ? l : '' }))),
-    el('button', { id: 'reveal', ariaLabel: `Reveal a letter for ${cost} ink`, disabled: !cost || s().ink < cost, onclick: () => { if (game.reveal(c.word)) { click(500); draw(); save(); } } }, 'Reveal', el('small', { textContent: cost ? `${fmt(cost).replace('.0', '')} ink` : '' })));
+    el('span', { className: 'blanks' }, ...[...c.word].map((l, i) => el('span', { textContent: i < known() ? l : '' }))));
 }
 const fitLabel = () => (s().adj === 'haunted' ? `theme ×${TUNING.hauntFits}` : `theme ×${TUNING.fits}`);
 function describe(w) {
@@ -307,8 +305,7 @@ function drawMaker() {
     : []));
 
   const box = $('info');
-  if (hinted) box.replaceChildren(el('button', { textContent: 'Show me', onclick: showHint }), `${hinted.length} letters, starts with ${hinted[0]}`);
-  else if (r?.w) box.replaceChildren(...explain(r));
+  if (r?.w) box.replaceChildren(...explain(r));
   else if (typed.length === 1 && typed[0].x !== undefined) {
     const runs = (game.ev.board.at[`${typed[0].x},${typed[0].y}`] || []).filter(Boolean);
     box.replaceChildren(...runs.map((q) => el('div', {}, el('button', { textContent: 'Take off', ariaLabel: `Take ${q.w} off the board`, onclick: () => { if (game.takeOff(q.w)) { clearTyped(); draw(); save(); } else toast('Other words need it'); } }), ...describe(q.w))));
@@ -330,7 +327,7 @@ function drawMaker() {
   }
   rackSeen = rack.length;
   $('actions').replaceChildren(
-    typed.length ? el('button', { id: 'clear', textContent: 'Clear', onclick: clearTyped }) : el('button', { id: 'hint', textContent: 'Hint', onclick: askHint }),
+    typed.length ? el('button', { id: 'clear', textContent: 'Clear', onclick: clearTyped }) : el('button', { id: 'hint', onclick: askHint }, 'Hint', el('small')),
     el('button', { id: 'swap', textContent: 'Swap', disabled: s().swapWait > 0, onclick: swap }),
     el('button', { id: 'craft', textContent: crafting ? 'Rack' : 'Craft', onclick: () => { crafting = !crafting; drawMaker(); } }),
     el('button', { id: 'place', className: 'main', textContent: r?.cost ? `Set: ${fmt(r.cost).replace('.0', '')} ink` : 'Set', disabled: !r?.w || !r.afford, onclick: spell }));
@@ -372,29 +369,28 @@ function tickButtons() {
   $('tab-shop')?.classList.toggle('ready', ready && tab !== 'shop');
   const sw = $('swap');
   if (sw) { sw.disabled = s().swapWait > 0; sw.style.setProperty('--p', `${100 - (s().swapWait / game.swapSeconds) * 100}%`); }
-  const rv = $('reveal');
-  if (rv && game.aim) { const cost = game.revealCost(game.aim.word); rv.disabled = !cost || s().ink < cost; }
+  const hint = $('hint');
+  if (hint) {
+    const cost = game.hintPrice();
+    hint.disabled = s().ink < cost;
+    hint.lastChild.textContent = cost ? short(cost) : 'free';
+  }
   const go = $('place');
   if (go && result?.w) { const now = s().ink >= result.cost; if (now !== result.afford) { result.afford = now; drawMaker(); } }
   $('rack').querySelector('.slot')?.style.setProperty('--p', `${Math.min(100, (s().letterTimer / game.letterSeconds) * 100)}%`);
 }
 
 // ---- actions ----
-function swap() { if (game.swap()) { s().did.swap = 1; typed = []; hinted = null; crafting = false; rackSeen = 0; click(220); respell(); save(); } }
+function swap() { if (game.swap()) { s().did.swap = 1; typed = []; crafting = false; rackSeen = 0; click(220); respell(); save(); } }
+/** Buy a word and lay it out, ready to set. */
 function askHint() {
-  const h = game.hint();
-  if (!h) return toast(s().rack.length < game.rackSize ? 'Wait for a letter' : 'Nothing here. Swap.');
-  typed = [];
-  result = null;
-  hinted = h.w;
-  drawMaker();
-}
-function showHint() {
-  const w = hinted;
+  const w = game.buyHint();
+  if (!w) return toast(s().rack.length < game.rackSize ? 'Wait for a letter' : 'Nothing here. Swap.');
   typed = [];
   for (const ch of w) { const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j)); typed.push(i >= 0 ? { ch, rack: i } : { ch }); }
-  hinted = null;
   respell();
+  drawTop();
+  save();
 }
 
 function dialog(...kids) { $('dialog').replaceChildren(...kids.filter(Boolean)); if (!$('dialog').open) $('dialog').showModal(); $('dialog').scrollTop = 0; }
@@ -409,7 +405,7 @@ function openStartOver() {
     el('p', { className: 'soft', textContent: `You lose this board, its ink and its workshop.${keep.length ? ` You keep ${keep.join(', ')}.` : ''}` }),
     el('div', { className: 'row' }, closeBtn('Cancel'), el('button', { className: 'main', id: 'melt', textContent: 'Start over', onclick: () => {
       game.startOver();
-      typed = []; result = null; hinted = null; crafting = false; tab = 'board'; rackSeen = 0;
+      typed = []; result = null; crafting = false; tab = 'board'; rackSeen = 0;
       dress();
       chord('clue', 8);
       save();

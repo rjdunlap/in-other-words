@@ -1,0 +1,281 @@
+# University | 4 | 225 40
+professor
+LECTURE: An hour of someone talking and me trying to stay awake
+CAMPUS: The lawns, the halls, the whole place
+THESIS: Three years of my life in one bound book
+DEGREE: A piece of paper that cost a fortune
+TUITION: What it costs to be here
+SCHOLAR: Reads all day and loves it
+DORMS: Tiny rooms, shared showers, loud music
+FRESHMAN: Lost, on the first day, with a map
+GRADUATE: Throw your square hat in the air
+SEMINAR: A small class where you can't hide
+DIPLOMA: Roll it up, tie a ribbon on it, frame it
+ALUMNI: Once students here, now asked for donations
+SYLLABUS: Everything we'll cover this term
+SORORITY: A house full of sisters who aren't related
+academic academy admission advisor algebra apply arts athlete attend bachelor bench bicycle biology book bookstore bursar cafe cafeteria calculus chapel chemistry class club coffee college course cram credit dean debate debt discuss doctor dormitory economics education elective english essay exam
+examine exchange faculty fail fees fellow finals friend geology gown grade grant hall hat history honors housing intern journal junior knowledge lab language laptop law learn lecturer library loan major mascot math medicine mentor midterm minor notebook notes pass physics provost pupil question quiz read rector
+research residence ivy roommate science semester senior sophomore stadium student studious study subject teach team tenure term test textbook theology theory topic tower tutor undergrad write yearbook
+
+# Mythology | 5 | 42 285
+OLYMPUS: The mountain where the gods live
+MINOTAUR: Half man, half bull, lost in a maze
+MEDUSA: One look at her hair and you turn to stone
+CENTAUR: A man down to the waist, a horse below it
+PEGASUS: The horse with wings
+CYCLOPS: One eye, right in the middle
+HERCULES: Twelve labors and very big arms
+ORACLE: Ask me about the future, get a riddle
+TRIDENT: Neptune's three-pointed fork
+labyrinth
+NECTAR: What the gods drink
+PANDORA: She opened the box
+ACHILLES: Mighty all over, except for one heel
+IMMORTAL: I will never, ever die
+THUNDER: Thor's hammer makes this
+altar ambrosia ancient apollo ares arrow athena atlas aurora banshee battle beast bow bull chaos chariot chimera cupid curse deity demigod demon diana divine doom dragon dwarf echo elf epic eros eternal evil fable faith fate fates fire flood fury ghost giant giants god goddess gods golden gorgon greek griffin hades hammer harp harpy heaven hell hera hermes
+hero heroes heroic horn hydra icarus immortals jupiter kraken legend legendary lightning lyre lute magic maze mermaid mortal muse muses mystic myth mythical mythology narcissus nymph odin odyssey omen pan phoenix poseidon priest prophecy quest ragnarok riddle roman sacred sacrifice satyr saturn serpent shield siren sirens sorceress sphinx spirit spear statue sword temple thor titan titans
+trojan troll troy unicorn valhalla valkyrie venus viking vulcan wings wisdom wrath zeus
+
+# Spy Agency | 5 | 170 350
+AGENT: Bond, James Bond
+CIPHER: A message only we can read
+DEFECT: Switch sides and bring the secrets with you
+DOSSIER: Everything we know about you, in one folder
+SABOTAGE: Break their machine and blame the weather
+CONTACT: He'll be on the bench, with a newspaper
+CODENAME: Call me Nightingale
+microchip
+SURVEIL: Watch the house from a van across the street
+INFORMER: He tells us things, for money
+DOUBLE: This agent works for both sides
+COVERT: We were never here
+GADGETS: A pen that shoots, a watch that cuts
+PASSPORT: I have six, all with different names
+LISTENER: Someone with headphones on the other end of the bug
+alias alibi ally ambush assassin base betray blackmail border briefcase briefing bug camera capture chase cloak code coded codes cold conceal courier cover cryptic cyanide dagger danger dark dead deceive decode decoy decrypt defector disguise diplomat document drop elite embassy encrypt enemy escape espionage evade exchange exile
+exposed eye fake file files follow foreign forged gadget gun handler hidden hide identity intercept kidnap kill leak license lie listen lookout martini mask master message microfilm mission mole mystery network operative operation patrol phone plot poison risk safe safehouse satellite scramble secret shadow signal silent sleeper sniper
+snoop source spies spy steal stealth suspect swap tail tap target telescope top traitor trap treason trust truth vault war watch weapon wire wiretap
+
+# Philosophy | 5 | 280 90
+SOCRATES: All I know is that I know nothing
+PLATO: He told the one about the cave
+LOGIC: If A then B. A. Therefore B
+WISDOM: Knowing what to do with what you know
+PARADOX: This sentence is false
+ETHICS: Is it right, or is it only legal?
+DESTINY: You were always going to do that
+THEORY: Here's how I think it works
+STOIC: Whatever happens, I shall not complain
+REASON: Think it through, step by step
+VIRTUE: Honesty is one, and so is courage
+DILEMMA: Whichever one I choose, I lose
+SKEPTIC: I'll believe it when I see it
+
+MORALITY: Good, bad, and how to tell them apart
+absolute abstract absurd aesthetic argue argument aristotle atheist axiom beauty being belief body cause certain choice claim cogito concept conclude cynic deduce define dialogue discourse doubt dream dualism duty effect ego essay essence eternal evil exist existence fact faith fallacy false fate free freedom god good greek happiness human
+humanism idea ideal identity illusion infinite infinity inquiry insight instinct intellect justice kant knowledge language law liberty life matter meaning memory metaphor method mind moral mortal mystery nature nietzsche nihilism nothing object opinion passion perceive pleasure ponder power premise principle prove pure purpose question rational real realism reality right rule sage
+sense soul spirit subject suffer syllogism symbol thesis think thinker thought time true truth universal universe utopia value values vice will wise wonder world
+
+# Shakespeare | 5 | 18 340
+MACBETH: Is this a dagger which I see before me?
+OTHELLO: A handkerchief and a liar made him jealous
+JULIET: Wherefore art thou, Romeo?
+HAMLET: To be, or not to be
+TEMPEST: A storm, a wizard, and a shipwreck
+SONNET: Fourteen lines, and shall I compare thee
+TRAGEDY: The stage is covered in bodies at the end
+POISON: Romeo drinks some too soon
+DAGGER: Et tu, Brute? said the man with one in him
+WITCHES: Double, double, toil and trouble
+PROLOGUE: Two households, both alike in dignity
+SHYLOCK: He wants his pound of flesh
+soliloquy
+BALCONY: She's up there, he's down in the garden
+VERONA: Fair city, where we lay our scene
+FALSTAFF: Fat, funny, drunk, and a friend of the prince
+act actor antony ariel avon banquo bard battle betray blood brutus caesar caliban cast cauldron cleopatra comedy cordelia couplet court cruel crown curse curtain death denmark desdemona doom doth doublet drama duel duke england exeunt exit fairy fate feud folly fool fools forest forsooth ghost globe grave greek hath heir hero history honor horatio iago iambic
+jealous jest jester king kingdom knave lady lear lord love lover lovers macduff madness maiden masque merchant midsummer mischief monologue moor murder noble nurse oberon ophelia passion play player plot poet poetry portia prince prospero puck queen quill rapier revenge rhyme richard romeo rose scene scotland script skull sleep soldier spirit stage star storm stratford sword
+theater thee thou throne thy tomb tragic traitor twelfth twin twins tybalt venice verse villain will wit witch woe wound yorick
+
+# Ancient Egypt | 4 | 40 195
+PYRAMID: Thousands of us hauled the blocks for this
+PHARAOH: Worship me, I'm a god and a king
+MUMMY: Take out the brain, wrap the rest
+SPHINX: I ask riddles, and my nose is missing
+cleopatra
+PAPYRUS: Reeds, beaten flat, to write on
+SCARAB: A lucky beetle
+OBELISK: A tall stone needle
+CHARIOT: Two horses, two wheels, one archer
+SCRIBE: I write everything down for the king
+TEMPLE: Statues at the door, priests within
+FLOOD: The Nile does it every summer
+CURSE: Death shall come to whoever opens this tomb
+ANKH: A cross with a loop, meaning life
+EMBALM: Salt, oils, and a lot of linen
+afterlife amulet ancient anubis barley boat bronze builder burial camel canal canopic carve carving cat cats chamber cobra coffin crocodile crown date dead delta desert dig dynasty eternal eye falcon farmer fertile gem ghost giza goddess gods gold grain harvest heart heaven hippo history horus ibis incense irrigate isis jackal jar jewel jewels
+king kohl limestone linen loot lotus luxor mask maze myth necklace nile oasis osiris palace palm paint plague pillar pole priest prince quarry queen ramses reed reeds river robber rope rosetta royal ruin ruins ruler sacred sail sand sandal sandstone seal secret shrine slave slaves snake spirit statue stone sun symbol throne tomb tombs torch trap treasure triangle
+tunnel tut vault vessel wall worship wrap wrapped
+
+# Ancient Rome | 4 | 352 48
+gladiator
+EMPEROR: Thumbs up, or thumbs down?
+TOGA: A white sheet, worn to work
+LEGION: Five thousand soldiers, one eagle
+SENATE: Old men in white, arguing about Caesar
+AQUEDUCT: Water crosses the valley on top of this
+CHARIOT: Round the track, whipping four horses
+CAESAR: I came, I saw, I conquered
+FORUM: Meet me where the speeches are made
+LATIN: Nobody speaks it now but doctors and priests
+MOSAIC: Tiny tiles that make a floor into a picture
+ARENA: Sand on the floor, for the blood
+VILLA: A rich man's house in the country
+CENTURY: A hundred years, or a hundred soldiers
+LAUREL: A wreath of leaves for the winner
+altar ancient antony apollo arch armor army augustus barbarian basilica bath baths battle brutus bronze bust carthage catapult cavalry centurion circus citizen column columns concrete conquer consul crown crucify dagger decree dictator dome eagle empire fall feast fiddle fight fountain galley gaul general gods grape grapes gravel hannibal helmet ides italy javelin
+jupiter lion lions march marble mars merchant mercury minerva neptune nero noble numeral olive orator palace pantheon patrician pillar plebeian poet pompeii pottery praetor province republic revolt rhetoric ring river road roads roman ruin ruins sandal sandals sculpture senator shield siege slave slaves soldier spartacus spear stadium standard statue stoic sword temple tiber toll tomb
+trident triumph triumphs tunic vandal venus veto victor victory virgil volcano vulcan wall war wine wreath
+
+# Fashion Show | 3 | 316 215
+RUNWAY: Walk down it, stop, pout, turn, walk back
+MODEL: Cheekbones, long legs, never smiles
+DESIGNER: It's my name on the label
+STILETTO: A heel like a dagger
+SEQUINS: Little shiny discs sewn on by the thousand
+VELVET: Soft, dark, and it shows every hair
+TAILOR: Hold still while I pin your sleeve
+COUTURE: Handmade in Paris, and it costs more than a car
+VOGUE: In style right now, or a thick glossy magazine
+PLEATS: Neat folds all the way round a skirt
+CORSET: Laced so tight I can't breathe
+TREND: Everyone will be wearing it next year
+SCARVES: Silk squares tied at the neck
+GLAMOUR: Sparkle, poise and very good lighting
+accessory agent backstage bag beads beauty belt beret bikini black blazer blouse boots bow bracelet brand buckle buckles button camera cape cardigan casual catwalk celebrity chic chiffon cloak clothes coat collar color cotton cuff cut denim diamond diva drape dress earring elegant embroider eyeliner fabric fad fashion feather fitting flash flounce fringe front fur garment gems gloves gown
+hair handbag hat heel heels hem jacket jean jeans jewel jewelry jumper lace lapel layer leather leggings linen lipstick look makeup mannequin measure mirror muse music neckline necklace needle nylon outfit paris pattern pearl perfume photo pink pins plaid pocket polish pose print purse retro ribbon robe row ruffle sash satin seam season sew shawl shirt shoe shoes shoulder silk
+silver sketch skirt sleek sleeve spotlight spring stitch strap strut stripes style stylish stylist suede suit sweater tan thread tie tights top trousers tulle tutu tuxedo veil vest vintage wardrobe wear wool wrap zipper
+
+# Nursery | 1 | 184 345
+CRIB: Lay her down in it, very, very quietly
+DIAPER: Time to change it, hold your nose
+BOTTLE: Warm the milk and test it on your wrist
+LULLABY: Rock-a-bye, hush now, go to sleep
+RATTLE: Shake it and he stops crying
+STROLLER: Four wheels, a hood, and a walk in the park
+TEETHING: That's why he's chewing everything
+BONNET: A little hat tied under the chin
+CRAWL: Hands and knees, right across the carpet
+BLANKET: Wrap her up in it, nice and snug
+BURP: Pat, pat, pat, there it is!
+TWINS: Two for the price of one
+PACIFIER: Pop it in and enjoy the silence
+MOBILE: Little felt sheep turning over the bed
+aunt awake baby babble babies basket bath bathe bear bed bib birth blue booties bounce boy bubble bunny buggy calm carry cereal chair child clean coo cot cradle cry crying cuddle cute cotton daddy doll drool duck eyes father feed feeding finger formula giggle girl gentle grandma gurgle high hold hug hush infant jumper kick kiss laugh lap little love lotion mama milk mom mother
+name nanny nap newborn night noise nurse pajamas pat pillow pink play potty powder pram puree quiet quilt rock rocker sing sister sleep sleepy sling small smile snooze soap sock socks soft song spit spoon story swaddle sweet teddy teeth thumb tickle tiny tired toe toes toy toys towel tub warm wash weigh wipe wipes wrap yawn young
+
+# Sewing Box | 3 | 292 160
+NEEDLE: It has an eye but cannot see
+THREAD: Lick the end and poke it through
+BUTTON: One's missing from my coat
+THIMBLE: A tiny metal hat for your finger
+ZIPPER: It's stuck, and I'm late
+BOBBIN: A little spool under the sewing machine
+VELCRO: Rrrrip! goes the strap on my shoe
+PATTERN: Paper shapes to pin and cut round
+ELASTIC: Stretch it, and it snaps right back
+RIBBON: Satin, by the yard, for bows
+STITCH: One in time saves nine
+SCISSORS: Never, ever use my good ones on paper
+YARN: A ball of this and two needles make a sock
+PATCH: Sew it over the hole in the knee
+applique band bead beads bias braid buckle calico canvas chalk cloth cord cotton craft crease crochet cuff cushion cut darn denim design dress dye edge embroider eyelet fabric fasten felt fiber flannel fold frill fringe gather gauze gingham hem hems hoop hook iron jute knit knitting knot knots lace lapel leather linen lining loom loop machine material measure mend muslin needles nylon
+pad pin pins pinking pleat pocket polyester pom quilt quilting reel rickrack ruler ruffle sash satin seam seams sequin sew sewing shears shirt silk skein skirt sleeve snap snaps spindle spool stitches string suede tailor tape tassel texture tie trim trims tulle tweed twill velvet weave weaver wool yard zigzag
+
+# Weather Station | 3 | 212 60
+THUNDER: Count the seconds after the flash
+RAINBOW: Seven colors, and no gold at the end so far
+TORNADO: It picked up Dorothy's house
+FORECAST: Sunny tomorrow, but don't hold me to it
+HAIL: Ice balls bouncing off the car
+DROUGHT: It hasn't rained since March
+HUMID: So sticky that my shirt won't let go
+MONSOON: Weeks and weeks of pouring rain
+DRIZZLE: It's hardly raining, really
+barometer
+GALE: It took the umbrella right out of my hands
+FROST: Scrape it off the windshield
+lightning
+CYCLONE: A great wheel of wind over the ocean
+FLOOD: The river's in the living room
+air alert arctic autumn balloon balmy blast blizzard blow blustery breeze breezy bright celsius chart chill chilly clear climate cloud clouds cloudy cold cool damp data degree degrees dew dry dust evaporate fair fog foggy freeze freezing front frosty gauge gray gust gusty haze heat heatwave high hot hurricane ice icy jet low map measure melt
+mercury mild mist misty moisture mud muggy north ocean outlook overcast ozone parched polar pour predict pressure puddle radar rain raincoat raindrop rainfall rainy record report satellite scale season shade shine shower sky sleet slush smog snow snowfall snowflake snowstorm south spring sprinkle squall steam storm stormy stratus summer sun sunny sunrise sunset sunshine swelter
+thaw thermal tide torrent trend tropical twister umbrella vane vapor vortex warm warning water weather wet wind windy winter
+
+# Grammar Class | 4 | 58 240
+adjective
+COMMA: Pause here, then go on
+PRONOUN: Say he, she, or it, and skip the name
+PLURAL: More than one of them
+ADVERB: Quickly, softly, badly, and words like that
+SYLLABLE: Banana has three of them
+VOWELS: A, E, I, O and U
+SIMILE: As busy as a bee, for example
+METAPHOR: My heart is a stone, and I don't mean really
+SPELLING: I before E, except after C
+CAPITAL: A big letter, or a big city
+QUESTION: Is this one?
+TENSE: Past, present, or future?
+ANTONYM: Hot is this for cold
+PREFIX: The un in undo
+SUFFIX: The ing in going
+accent acronym active alphabet anagram analogy article bracket brackets clause cliche colon compose compound conjugate consonant copy correct define dialect diphthong edit ellipsis english error essay example exclaim first future genitive gerund glossary grammar homonym homophone hyphen idiom indent
+inflect irony italics language latin letter letters lexicon linguist literal logic meaning mistake modifier narrative negative neuter noun nouns object paragraph passage passive past pedant period person phrase poem poetry predicate present pronounce proofread proper prose proverb punctuate quotation quote read rhyme root rule rules
+second semicolon sentence singular slang speech spell stanza style subject summary synonym syntax tenses text third thesaurus title tongue topic translate typo utter verb verbs verse voice vowel word words write writing
+
+# Engineering | 5 | 195 32
+BRIDGE: Hang it from cables or hold it on arches
+blueprint
+TURBINE: Steam, wind or water makes it spin
+PISTON: Up and down, up and down, inside the cylinder
+CIRCUIT: If there's a gap in it, the light won't come on
+TORQUE: Twisting force, as every wrench knows
+
+LEVER: Give me one long enough and I'll move the world
+PULLEY: A wheel and a rope, to lift what I can't
+FRICTION: Rub your hands together and feel it
+VOLTAGE: The push behind the electric current
+GEARS: Toothed wheels that turn each other
+prototype
+ROBOTICS: The art of making machines that move by themselves
+AXLE: The rod through the middle of two wheels
+hydraulic
+WELDING: Join steel to steel with a very hot spark
+DYNAMO: Pedal, and it powers the bike lamp
+aerospace alloy angle arch automate battery beam bearing belt bolt boiler brake build cable calculate calibrate cam capacitor carbon cement chain chip civil clutch coil column component compress computer concrete conductor construct control conveyor copper crane crank current cylinder dam data derrick design device diagram diameter diesel diode drill electric electron energy
+engine engineer erosion excavate fatigue flange flow frame fuel fuse gasket gauge generator girder gravity grid heat hinge hose hydro input insulate invent inventor iron jet joint kinetic laser load lubricate machine magnet material math measure mechanic mechanism metal meter microchip mill model modulus motor nut output patent physics pipe pivot plan plumb plastic power precision pressure project propel pump
+ratchet ratio reactor refine relay repair resistor rivet robot rocket rotary rotor rust scale schematic screw sensor shaft signal solar solder span spring static steam steel stress structure support switch system tank technical tension test thermal thrust tolerance tool tower truss tube tunnel valve vector velocity vibrate volt watt wedge weight weld wheel winch wind wire
+
+# Royal Palace | 4 | 255 48
+MONARCH: Uneasy lies my head, for it wears the crown
+CORGI: Her Majesty's favorite sort of dog
+THRONE: Kneel before the person on this
+FOOTMAN: He opens the carriage door and says nothing
+JEWELS: Locked in the Tower, and worth a kingdom
+DUCHESS: Married to a duke
+HEIR: I'm next, when mother goes
+CURTSY: One foot back, bend the knees, Your Highness
+SCEPTER: A golden rod to hold while being crowned
+BUTLER: You rang, sir?
+BANQUET: Forty at the table, and nine forks each
+CROWN: Heavy, gold, and full of diamonds
+CHAMBER: A grand old word for a bedroom
+REGAL: Fit for a king or queen
+SERVANTS: They have their own staircase
+TIARA: A small sparkly one for a princess
+ABDICATE: I don't want to be king any more
+advisor anthem antique armor audience balcony ball ballroom baron baroness bow brocade carpet carriage castle ceremony chef coach coat consort count countess courtier crest dance decree diamond diamonds dignity dinner dress duke dynasty earl elegant emerald emperor empire empress ermine estate family fanfare feast flag formal fountain
+gala garden gate gates gem gems gilded glove gloves gold golden goblet gown grand guard guards guest hall herald highness honor horse horses hunt inherit invite jewel jubilee king kingdom kneel knight lace lady ladies library lineage lord lords loyal maid majesty mansion marble marquis marriage mirror noble nobility orb ornate page palace parade pearl pedigree pillar pomp portrait prince princess
+protocol queen realm red regent reign rich robe robes room royal royalty rubies ruby ruler sapphire sash scandal seal servant silk silver sir sovereign staff staircase statue subject tapestry tea title toast tower tradition treasure trumpet uniform valet vault velvet viscount wave wealth wedding wig wine

@@ -16,6 +16,7 @@ export const TUNING = {
   craftBase: 8, craftPoint: 3, // ink for a missing letter: base + points x this
   craftHeat: 1.2, craftCool: 12, // each one raises the price, which cools again (seconds per step)
   craftSkill: 0.75, // per level of Cheap sorts
+  hint: 12, hintSeconds: 12, // ink for a hint: whichever is more, this much or this many seconds of income
   type: 1.3,
   pay: 1.4,
   short: 0.5, // words too short for a harder place
