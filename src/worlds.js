@@ -12,22 +12,22 @@ export const PLACE_IDS = Object.keys(PLACES);
 export { ADJECTIVES, ADJ_IDS };
 
 /**
- * Harder places pay more lead and ask for more: words shorter than `short` pay half, and
+ * Harder places pay more pages and ask for more: words shorter than `short` pay half, and
  * crafting costs more. Nothing is ever refused, only worth less. `price` opens the tier.
  */
 export const TIERS = [null,
-  { price: 0, lead: 1, short: 0, craft: 1 },
-  { price: 6, lead: 1.4, short: 4, craft: 1 },
-  { price: 25, lead: 2, short: 5, craft: 1.25 },
-  { price: 80, lead: 3, short: 5, craft: 1.6 },
-  { price: 220, lead: 4.5, short: 6, craft: 2 },
+  { price: 0, pages: 1, short: 0, craft: 1 },
+  { price: 120, pages: 1.4, short: 4, craft: 1 },
+  { price: 500, pages: 2, short: 5, craft: 1.25 },
+  { price: 1600, pages: 3, short: 5, craft: 1.6 },
+  { price: 4400, pages: 4.5, short: 6, craft: 2 },
 ];
 export const MAX_TIER = Math.max(...PLACE_IDS.map((id) => PLACES[id].tier), ...ADJ_IDS.map((id) => ADJECTIVES[id].tier));
 export const BOARD_CLUES = 8;
 export const STARS = [10, 20, 35]; // different theme words found for each star in the book
 
 export const worldName = (w) => `${ADJECTIVES[w.adj].name} ${PLACES[w.place].name}`;
-export const worldLead = (w) => ADJECTIVES[w.adj].lead * TIERS[PLACES[w.place].tier].lead;
+export const worldPages = (w) => ADJECTIVES[w.adj].pages * TIERS[PLACES[w.place].tier].pages;
 /** Screen colours for a place, all from its one hue. */
 export function look(place) {
   const { hue } = PLACES[place];

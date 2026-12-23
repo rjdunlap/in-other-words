@@ -15,7 +15,7 @@ export const TUNING = {
   memory: 0.5, // per level of Good memory
   craftBase: 8, craftPoint: 3, // ink for a missing letter: base + points x this
   craftHeat: 1.2, craftCool: 12, // each one raises the price, which cools again (seconds per step)
-  craftSkill: 0.75, // per level of Cheap sorts
+  craftSkill: 0.75, // per level of cheaper crafting
   hintFirst: 60, hintGrow: 1.3, hintMost: 300, // seconds before the next hint: after the first, times this each time, at most
   type: 1.3,
   pay: 1.4,

@@ -3,7 +3,7 @@
 import dictionary from '../src/dictionary.js';
 import { setDictionary } from '../src/lexicon.js';
 import { worldName } from '../src/worlds.js';
-import { Game, UPGRADES, FOUNDRY, newState } from '../src/game.js';
+import { Game, UPGRADES, LASTING, newState } from '../src/game.js';
 
 setDictionary(dictionary);
 const think = Number(process.argv[2] || 12);
@@ -24,15 +24,15 @@ for (const style of ['casual', 'keen', 'solver']) {
     let start = 0;
     while (boards.length < 16) {
       if (g.s.played - start >= minutes * 60) {
-        boards.push(`${Math.round(g.s.made)} ink (${g.ev.rate.toFixed(0)}/s, ${g.wordCount} words) +${g.leadNow().toFixed(1)} lead, ${worldName(g.s)} ${g.s.here.length} clues`);
+        boards.push(`${Math.round(g.s.made)} ink (${g.ev.rate.toFixed(0)}/s, ${g.wordCount} words) +${g.pagesNow()} pages, ${worldName(g.s)} ${g.s.here.length} clues`);
         g.startOver();
         // Buys one upgrade, then harder worlds if it can, then whatever is left.
-        g.forge('keep');
-        const bank = g.s.lead.toFixed(1);
+        g.buyLasting('keep');
+        const bank = g.s.pages;
         g.openTier();
-        boards.push(`   ${bank} lead, tier ${g.s.tier}, ${g.s.stars} stars`);
+        boards.push(`   ${bank} pages, tier ${g.s.tier}, ${g.s.stars} stars`);
         g.goTo(g.s.choices.at(-1));
-        for (const id of ['keep', 'memory', 'rack', 'S', 'ER', 'draws', ...Object.keys(FOUNDRY)]) g.forge(id);
+        for (const id of ['keep', 'memory', 'rack', 'S', 'ER', 'draws', ...Object.keys(LASTING)]) g.buyLasting(id);
         start = g.s.played;
         next = start + think;
       }

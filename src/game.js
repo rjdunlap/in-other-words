@@ -3,14 +3,15 @@ import { allPlacements, placementsUsing, lay, lift, thawedBy } from './board.js'
 import { evaluate, strength, hasRoot, hasRule, cursedLetter, ROOTS, TUNING } from './engine.js';
 import { isWord, familiarWords, count, lacking, fits, themed, isFamiliar, LETTER_POINTS } from './lexicon.js';
 import { HINT_IDS } from './hints.js';
-import { PLACES, PLACE_IDS, ADJECTIVES, ADJ_IDS, TIERS, MAX_TIER, BOARD_CLUES, STARS, worldLead } from './worlds.js';
+import { INK } from './labels.js';
+import { PLACES, PLACE_IDS, ADJECTIVES, ADJ_IDS, TIERS, MAX_TIER, BOARD_CLUES, STARS, worldPages } from './worlds.js';
 
-export const SAVE_VERSION = 3;
+export const SAVE_VERSION = 4;
 const FREQ = { A: 8, B: 2, C: 3, D: 4, E: 11, F: 2, G: 3, H: 3, I: 7, J: 0.7, K: 2, L: 5, M: 3, N: 6, O: 7, P: 3, Q: 0.2, R: 6, S: 5, T: 6, U: 3, V: 1, W: 2.5, X: 0.7, Y: 2, Z: 0.5 };
 const VOWELS = 'AEIOU';
 
 export const UPGRADES = {
-  type: { name: 'All ink ×1.3', cost: 40, grow: 2.2 },
+  type: { name: `All ${INK} ×1.3`, cost: 40, grow: 2.2 },
   pay: { name: 'Spelling pays ×1.4', cost: 60, grow: 2.4 },
   rack: { name: '+1 rack letter', cost: 80, grow: 2.6, max: 4 },
   post: { name: 'Letters and swaps 25% faster', cost: 50, grow: 2, max: 6 },
@@ -18,17 +19,17 @@ export const UPGRADES = {
   help: { name: 'Respell words automatically', cost: 300, grow: 2.5, max: 6 },
   land: { name: 'Bigger board', cost: 150, grow: 4, max: 3 },
 };
-/** Bought with lead, kept for good. Each one changes how a board plays, not just its numbers. */
-export const FOUNDRY = {
-  rack: { name: '+1 rack letter', cost: 2, grow: 2, max: 3 },
-  keep: { name: 'Bring 3 more words to each board', cost: 1, grow: 2, max: 5 },
-  memory: { name: 'Words from past boards +50%', cost: 1, grow: 2, max: 4 },
-  craft: { name: 'Crafting 25% cheaper', cost: 2, grow: 2, max: 4 },
-  draws: { name: 'Swaps hide longer words', cost: 2, grow: 2.2, max: 3 },
-  help: { name: 'Start with automatic respelling', cost: 4, grow: 2, max: 2 },
+/** Bought with pages, kept for good. Each one changes how a board plays, not just its numbers. */
+export const LASTING = {
+  rack: { name: '+1 rack letter', cost: 40, grow: 2, max: 3 },
+  keep: { name: 'Bring 3 more words to each board', cost: 20, grow: 2, max: 5 },
+  memory: { name: 'Words from past boards +50%', cost: 20, grow: 2, max: 4 },
+  craft: { name: 'Crafting 25% cheaper', cost: 40, grow: 2, max: 4 },
+  draws: { name: 'Swaps hide longer words', cost: 40, grow: 2.2, max: 3 },
+  help: { name: 'Start with automatic respelling', cost: 80, grow: 2, max: 2 },
 };
-const ROOT_COST = 3;
-export const REROLL_COST = 0.5;
+const ROOT_COST = 60;
+export const REROLL_COST = 10;
 
 /** What opens as you spell. Any words count. */
 export const UNLOCKS = [
@@ -36,20 +37,20 @@ export const UNLOCKS = [
 ];
 
 export const CLUES_SHOWN = 4;
-const CLUE_LEAD = 0.5; // half as much the second time
-const CLEAR_LEAD = 1; // for solving every clue on a board
+const CLUE_PAGES = 10; // half as much the second time
+const CLEAR_PAGES = 20; // for solving every clue on a board
 
 export function newState() {
   return {
     v: SAVE_VERSION,
     // This board:
     words: {}, cells: {}, rack: [...'TAREXEOS'], ink: 0, made: 0, found: 0, simmer: 0, last: null,
-    place: 'playground', adj: 'echoing', clues: PLACES.playground.clues.slice(0, BOARD_CLUES).map((c) => c[0]), here: [], clueLead: 0,
-    ice: {}, touched: {}, clock: 0, spelt: 0, choices: null, hinted: null, hints: 0, hintWait: 0,
+    place: 'playground', adj: 'echoing', clues: PLACES.playground.clues.slice(0, BOARD_CLUES).map((c) => c[0]), here: [], cluePages: 0,
+    ice: {}, touched: {}, clock: 0, spelt: 0, choices: null, hinted: null, hints: 0, hintWait: 0, swapClicks: 0,
     up: { type: 0, pay: 0, rack: 0, post: 0, hint: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
     aim: null, prev: null, heat: 0,
     // Kept from board to board:
-    lexicon: {}, tier: 1, book: {}, stars: 0, seen: {}, did: {}, solved: [], mastered: [], roots: [], lead: 0, board: 1,
+    lexicon: {}, tier: 1, book: {}, stars: 0, seen: {}, did: {}, solved: [], mastered: [], roots: [], pages: 0, board: 1,
     perm: { rack: 0, keep: 0, memory: 0, craft: 0, draws: 0, help: 0 }, played: 0, t: 0,
   };
 }
@@ -61,7 +62,7 @@ function fromOldWorlds(old) {
   const first = (place) => PLACES[place].clues.slice(0, BOARD_CLUES).map((c) => c[0]);
   const ids = Object.keys(OLD_WORLDS);
   const solvedIn = (id) => first(id).filter((w) => solved.includes(w));
-  // Before worlds cost lead, four clues opened the next one.
+  // Before worlds were bought, four clues opened the next one.
   const had = worlds || ids.filter((id, i) => i === 0 || id === world || solvedIn(id).length || solvedIn(ids[i - 1]).length >= 4);
   const book = {};
   for (const id of ids) {
@@ -70,17 +71,25 @@ function fromOldWorlds(old) {
   }
   return {
     ...rest, place: world, adj: OLD_WORLDS[world], clues: first(world), here: solvedIn(world), clueLead: solvedNow / 2, book,
-    // Lead spent on worlds goes to harder ones: both extra worlds open tier 2, a single one is paid back.
+    // What was spent on worlds goes to harder ones: both extra worlds open tier 2, a single one is paid back.
     tier: had.length > 2 ? 2 : 1, lead: (old.lead || 0) + (worlds && had.length === 2 ? 3 : 0),
     seen: Object.fromEntries(had.map((id) => [id, 1])), solved: ids.flatMap((id) => solvedIn(id).map((w) => `${id}:${w}`)),
     mastered: (old.mastered || []).map((id) => OLD_WORLDS[id]),
   };
 }
 
+/** Pages were once called lead, and came in fractions of a twentieth. */
+function fromLead({ lead = 0, clueLead = 0, ...rest }) {
+  return { ...rest, v: SAVE_VERSION, pages: whole(lead * 20), cluePages: clueLead * 20 };
+}
+/** Rounds up, but not for what only floating point left over. */
+const whole = (n) => Math.max(0, Math.ceil(n - 1e-6));
+
 export class Game {
   constructor(state, rng = Math.random) {
     const fresh = newState();
     if (state?.world) state = fromOldWorlds(state);
+    if (state && state.v < 4) state = fromLead(state);
     this.s = state ? { ...fresh, ...state, up: { ...fresh.up, ...state.up }, perm: { ...fresh.perm, ...state.perm } } : fresh;
     // Saves from before hints: someone this far in has used everything already.
     if (state && !state.did && Object.keys(this.s.lexicon).length > 20) this.s.did = Object.fromEntries(HINT_IDS.filter((id) => !/^rule|^tier/.test(id)).map((id) => [id, 1]));
@@ -135,7 +144,7 @@ export class Game {
         s.helpTimer -= this.helpSeconds;
         const known = Object.keys(s.words);
         const w = known[Math.floor(this.rng() * known.length)];
-        did.helped = { w, paid: this.payout(w) };
+        did.helped = { w, paid: Math.max(1, Math.round(this.payout(w))) };
         this.earn(did.helped.paid);
         s.words[w]++;
         s.touched[w] = s.clock;
@@ -177,11 +186,11 @@ export class Game {
     const hard = places.findIndex((id) => PLACES[id].tier === tier);
     if (hard > 2) places.unshift(...places.splice(hard, 1));
     const adjs = mix(ADJ_IDS.filter((id) => ADJECTIVES[id].tier <= tier), (id) => (id === this.s.adj ? 1 : 0));
-    this.s.choices = places.slice(0, 3).map((p, i) => ({ place: p, adj: adjs[i] })).sort((a, b) => worldLead(a) - worldLead(b));
+    this.s.choices = places.slice(0, 3).map((p, i) => ({ place: p, adj: adjs[i] })).sort((a, b) => worldPages(a) - worldPages(b));
   }
   reroll() {
-    if (!this.s.last || this.s.lead < REROLL_COST) return false;
-    this.s.lead -= REROLL_COST;
+    if (!this.s.last || this.s.pages < REROLL_COST) return false;
+    this.s.pages -= REROLL_COST;
     this.drawChoices();
     this.goTo(this.s.choices[0]);
     return true;
@@ -189,8 +198,8 @@ export class Game {
   /** What the next tier of worlds costs. Infinity once all are open. */
   tierPrice() { return this.s.tier < MAX_TIER ? TIERS[this.s.tier + 1].price : Infinity; }
   openTier() {
-    if (this.s.lead < this.tierPrice()) return false;
-    this.s.lead -= this.tierPrice();
+    if (this.s.pages < this.tierPrice()) return false;
+    this.s.pages -= this.tierPrice();
     this.s.tier++;
     this.s.did.tier = 1;
     if (this.s.last) { this.drawChoices(); this.goTo(this.s.choices.at(-1)); }
@@ -350,6 +359,7 @@ export class Game {
       if (first) clues.push(clue.word);
       paid += this.payout(o, first ? clue : null, after.info.get(o).bonus) * (o === w ? (chain ? TUNING.chain : 1) * thaw * loose : 1);
     }
+    paid = Math.max(1, Math.round(paid));
     return { w, level: words[w], clues, fits: !!themed(this.s, w), chain, touched, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink >= spot.cost };
   }
   spell(w, pins, pick) {
@@ -382,19 +392,19 @@ export class Game {
       if (root && !(s.book[s.place] ||= []).includes(root)) s.book[s.place].push(root);
     }
     if (this.starsFor(s.place) > stars) { r.star = this.starsFor(s.place); s.stars = this.countStars(); }
-    r.lead = 0;
+    r.pages = 0;
     for (const c of r.clues) {
       const id = `${s.place}:${c}`;
-      r.lead += (s.solved.includes(id) ? CLUE_LEAD / 2 : CLUE_LEAD) * (s.adj === 'secret' ? 2 : 1);
+      r.pages += (s.solved.includes(id) ? CLUE_PAGES / 2 : CLUE_PAGES) * (s.adj === 'secret' ? 2 : 1);
       if (!s.solved.includes(id)) s.solved.push(id);
       s.here.push(c);
       if (s.here.length < s.clues.length) continue;
       r.cleared = true;
-      r.lead += CLEAR_LEAD;
+      r.pages += CLEAR_PAGES;
       if (ADJECTIVES[s.adj].keepsRule && !s.mastered.includes(s.adj)) { s.mastered.push(s.adj); r.mastered = s.adj; }
     }
-    s.clueLead += r.lead;
-    r.lead *= worldLead(s);
+    s.cluePages += r.pages;
+    r.pages *= worldPages(s);
     this.refresh();
     return r;
   }
@@ -432,21 +442,21 @@ export class Game {
 
   // ---- starting over ----
   /**
-   * Lead this board is worth if you start over now. Fractions are kept, so even a
-   * poor board pays. Straight-line at first, so quitting early is never a trick.
+   * Pages this board is worth if you start over now: some for ink made, one for each
+   * word that is new to you, and more for clues. Straight-line at first, so quitting early is never a trick.
    */
-  leadNow() {
-    const { made, found, clueLead } = this.s;
-    return ((made < 100 ? made / 100 : (made / 100) ** 0.27) + found / 20 + clueLead) * worldLead(this.s);
+  pagesNow() {
+    const { made, found, cluePages } = this.s;
+    return whole(((made < 100 ? made / 100 : (made / 100) ** 0.27) * 20 + found + cluePages) * worldPages(this.s));
   }
   strongest() { return Object.keys(this.s.words).sort((a, b) => strength(this.s, b) - strength(this.s, a)); }
   keepsakes() { return this.strongest().slice(0, this.s.perm.keep * 3); }
   startOver() {
     const { did, lexicon, tier, book, stars, seen, solved, mastered, roots, perm, board, played, place, adj } = this.s;
-    const lead = this.s.lead + this.leadNow();
-    const last = this.strongest().slice(0, 15); // so words can still be kept from the foundry afterwards
+    const pages = this.s.pages + this.pagesNow();
+    const last = this.strongest().slice(0, 15); // so words can still be kept with an upgrade bought afterwards
     const words = Object.fromEntries(this.keepsakes().map((w) => [w, 1]));
-    this.s = { ...newState(), did: { ...did, over: 1 }, lexicon, tier, book, stars, seen, solved, mastered, roots, perm, lead, played, place, adj, board: board + 1, words, last };
+    this.s = { ...newState(), did: { ...did, over: 1 }, lexicon, tier, book, stars, seen, solved, mastered, roots, perm, pages, played, place, adj, board: board + 1, words, last };
     this.s.up.help = perm.help;
     this.drawChoices();
     this.goTo(this.s.choices[0]);
@@ -483,12 +493,12 @@ export class Game {
       }
     }
   }
-  foundryCost(id) { return ROOTS[id] ? ROOT_COST + 2 * this.s.roots.length : Math.round(FOUNDRY[id].cost * FOUNDRY[id].grow ** this.s.perm[id]); }
-  foundryMaxed(id) { return ROOTS[id] ? this.s.roots.includes(id) : this.s.perm[id] >= FOUNDRY[id].max; }
-  forge(id) {
-    const cost = this.foundryCost(id);
-    if (this.foundryMaxed(id) || this.s.lead < cost) return false;
-    this.s.lead -= cost;
+  lastingCost(id) { return ROOTS[id] ? ROOT_COST + 40 * this.s.roots.length : Math.round(LASTING[id].cost * LASTING[id].grow ** this.s.perm[id] / 10) * 10; }
+  lastingMaxed(id) { return ROOTS[id] ? this.s.roots.includes(id) : this.s.perm[id] >= LASTING[id].max; }
+  buyLasting(id) {
+    const cost = this.lastingCost(id);
+    if (this.lastingMaxed(id) || this.s.pages < cost) return false;
+    this.s.pages -= cost;
     if (ROOTS[id]) this.s.roots.push(id); else this.s.perm[id]++;
     if (id === 'help') this.s.up.help++;
     if (id === 'keep') for (const w of (this.s.last || []).slice(0, this.s.perm.keep * 3)) this.s.words[w] ||= 1;

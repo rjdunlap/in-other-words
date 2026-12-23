@@ -1,7 +1,7 @@
 // The one place the game teaches. A line shows only while its move is unused and would help now.
 import { TUNING } from './engine.js';
 import { isFamiliar } from './lexicon.js';
-import { TAB } from './labels.js';
+import { TAB, INK, PAGES, START_OVER } from './labels.js';
 import { PLACES, ADJECTIVES, ADJ_IDS } from './worlds.js';
 
 const SECONDS = 20; // how long a line stays before the next one gets a turn
@@ -28,13 +28,14 @@ const HINTS = [
   { id: 'fits', text: (g) => g.wordCount > 1 && `${PLACES[g.s.place].name} words pay double` },
   { id: 'stack', text: (g) => { const t = g.wordCount > 2 && stackable(g); return t && `Put ${t.l} on ${t.w} to make ${t.to}`; } },
   { id: 'move', text: (g) => g.wordCount > 2 && 'Tap the board to move a word before you set it' },
-  { id: 'craft', text: (g) => g.wordCount > 3 && g.s.ink > 3 * TUNING.craftBase && 'Missing a letter? Craft it with ink' },
-  { id: 'clue', text: (g) => g.wordCount > 3 && `Solve one under ${TAB} for lead` },
+  { id: 'craft', text: (g) => g.wordCount > 3 && g.s.ink > 3 * TUNING.craftBase && `Missing a letter? Craft it with ${INK}` },
+  { id: 'clue', text: (g) => g.wordCount > 3 && `Solve one under ${TAB} for ${PAGES}` },
   { id: 'buy', text: (g) => Object.keys(g.s.up).some((id) => g.canBuy(id)) && 'You can afford an upgrade in the Workshop' },
   { id: 'swap', text: (g) => g.wordCount > 0 && g.s.swapWait <= 0 && 'Stuck? Swap your letters, it’s free' },
-  { id: 'over', text: (g) => g.leadNow() >= 3 && 'Start over for lead and a new world' },
-  { id: 'tier', text: (g) => !g.s.last && g.s.lead >= g.tierPrice() && 'You have the lead to open harder worlds' },
-  ...ADJ_IDS.map((adj) => ({ id: `rule-${adj}`, adj, once: adj !== 'echoing', text: (g) => (adj !== 'echoing' ? ADJECTIVES[adj].rule : g.s.prev && `Start with ${g.s.prev.at(-1)} for double ink`) })),
+  { id: 'space', text: (g) => g.s.swapClicks >= 3 && 'Space swaps too' }, // only counted on a wide screen
+  { id: 'over', text: (g) => g.pagesNow() >= 60 && `${START_OVER} for ${PAGES} and a new world` },
+  { id: 'tier', text: (g) => !g.s.last && g.s.pages >= g.tierPrice() && `You have the ${PAGES} to open harder worlds` },
+  ...ADJ_IDS.map((adj) => ({ id: `rule-${adj}`, adj, once: adj !== 'echoing', text: (g) => (adj !== 'echoing' ? ADJECTIVES[adj].rule : g.s.prev && `Start with ${g.s.prev.at(-1)} for double ${INK}`) })),
 ];
 export const HINT_IDS = HINTS.map((h) => h.id);
 

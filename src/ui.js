@@ -1,11 +1,11 @@
 // Everything the player sees and touches. Rules live in game.js.
 import dictionary from './dictionary.js';
 import { setDictionary, LETTER_POINTS } from './lexicon.js';
-import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldLead, look } from './worlds.js';
+import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldPages, look } from './worlds.js';
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
-import { HEADING, TAB } from './labels.js';
+import { HEADING, TAB, INK, PAGE, PAGES, START_OVER, cap } from './labels.js';
 import { Hints } from './hints.js';
-import { Game, UPGRADES, FOUNDRY, REROLL_COST, SAVE_VERSION } from './game.js';
+import { Game, UPGRADES, LASTING, REROLL_COST, SAVE_VERSION } from './game.js';
 
 setDictionary(dictionary);
 const $ = (id) => document.getElementById(id);
@@ -18,7 +18,7 @@ let oldSave = false;
 function load() {
   try {
     const s = JSON.parse(localStorage.getItem(SAVE_KEY));
-    if (s?.v === SAVE_VERSION) return s;
+    if (s?.v === SAVE_VERSION || s?.v === 3) return s;
     oldSave = !!s;
   } catch { /* no storage, or an unreadable save: start fresh */ }
   return null;
@@ -35,8 +35,10 @@ const hints = new Hints(game);
 hints.tick(0);
 
 // ---- small helpers ----
-const fmt = (n) => (n < 10 ? n.toFixed(1) : n < 10000 ? Math.floor(n).toLocaleString('en') : n < 1e6 ? (n / 1000).toFixed(1) + 'k' : n < 1e9 ? (n / 1e6).toFixed(2) + 'M' : (n / 1e9).toFixed(2) + 'B');
-const small = (n) => (n < 1 ? n.toFixed(2) : fmt(n));
+const fmt = (n) => (n < 10000 ? Math.floor(n).toLocaleString('en') : n < 1e6 ? (n / 1000).toFixed(1) + 'k' : n < 1e9 ? (n / 1e6).toFixed(2) + 'M' : (n / 1e9).toFixed(2) + 'B');
+/** By the minute, so that even a first word earns whole numbers. */
+const perMinute = (n) => `+${fmt(Math.round(n * 60))}/min`;
+const pages = (n) => `${fmt(n)} ${n === 1 ? PAGE : PAGES}`;
 const pct = (n) => `+${Math.round(n * 100)}%`;
 const el = (tag, props = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -86,7 +88,7 @@ function clearTyped() { typed = []; respell(); }
 
 function spell() {
   if (!result?.w) return;
-  if (!result.afford) return toast(`Crafting needs ${fmt(result.cost)} ink`);
+  if (!result.afford) return toast(`Crafting needs ${fmt(result.cost)} ${INK}`);
   lastCells = s().cells;
   const r = game.spell(result.w, pins(), pick);
   if (!r) return;
@@ -102,9 +104,9 @@ function spell() {
     const lines = r.clues.flatMap((c) => [el('i', { textContent: PLACES[s().place].clues.find(([a]) => a === c)[1] }), el('div', {}, 'In other words, ', el('b', { textContent: c }))]);
     const all = r.cleared ? ', all solved' : '';
     const kept = r.mastered ? `. ${ADJECTIVES[r.mastered].name} now works everywhere` : '';
-    toast([...lines, el('small', { textContent: `+${r.lead.toFixed(1)} lead${all}${kept}` })], r.cleared ? 6000 : 4000);
+    toast([...lines, el('small', { textContent: `+${pages(Math.round(r.pages))}${all}${kept}` })], r.cleared ? 6000 : 4000);
   }
-  else if (r.star) toast(`★ ${PLACES[s().place].name}: all ink +${TUNING.star * 100}%`);
+  else if (r.star) toast(`★ ${PLACES[s().place].name}: all ${INK} +${TUNING.star * 100}%`);
   respell();
   draw();
   lastCells = null;
@@ -114,13 +116,13 @@ function spell() {
 // ---- drawing ----
 function drawTop() {
   $('total').textContent = fmt(s().ink);
-  $('rate').textContent = game.wordCount ? `+${small(game.ev.rate)}/s` : '';
-  const lead = game.leadNow();
+  $('rate').textContent = game.wordCount ? perMinute(game.ev.rate) : '';
+  const worth = game.pagesNow();
   const over = $('over-btn');
   over.style.visibility = game.unlocked('shop') ? '' : 'hidden';
-  const text = `Start over: +${lead.toFixed(1)} lead`;
+  const text = `${START_OVER}: +${fmt(worth)}`;
   if (over.textContent !== text) over.textContent = text;
-  over.classList.toggle('good', lead >= 3);
+  over.classList.toggle('good', worth >= 60);
   // Arrives with the first star.
   $('stars-btn').hidden = !s().stars;
   if ($('stars-btn').textContent !== `★ ${s().stars}`) $('stars-btn').textContent = `★ ${s().stars}`;
@@ -148,16 +150,16 @@ function drawView() {
 /** What each adjective asks for right now, in as few words as will do. The full rule is shown where worlds are chosen. */
 const NOW = {
   echoing: () => (s().prev ? `Start with ${s().prev.at(-1)} for ×${TUNING.chain}` : ''),
-  warm: () => `Ink ×${warmth(s()).toFixed(1)}${s().simmer < 1 ? ' and warming' : ''}`,
+  warm: () => `${cap(INK)} ×${warmth(s()).toFixed(1)}${s().simmer < 1 ? ' and warming' : ''}`,
   deep: () => `${TUNING.deepLetters}+ letters for ×${TUNING.deep}`,
-  frozen: () => (Object.keys(s().ice).length ? 'Spell beside ice for extra ink' : ''),
+  frozen: () => (Object.keys(s().ice).length ? `Spell beside ice for extra ${INK}` : ''),
   giant: () => `${TUNING.giantLetters}+ letters for ×${TUNING.giant}`,
   windy: () => 'Fast swaps, dear crafting',
   haunted: () => 'Words fade until used again',
   tiny: () => `Stacks ×${TUNING.tinyStack}`,
   tangled: () => `Crossings ×${TUNING.tangle}, off the board ×½`,
   cursed: () => '', // the letter is by the world's name
-  secret: () => 'Solve for double lead',
+  secret: () => `Solve for double ${PAGES}`,
 };
 function ruleNow() {
   const short = Math.max(TIERS[PLACES[s().place].tier].short, s().adj === 'giant' ? TUNING.giantShort : 0);
@@ -213,7 +215,7 @@ function describe(w) {
   if (it.crosses.length) why.push(`crosses ${it.crosses.join(', ')}`);
   if (it.stack) why.push(`stack ${it.stack}`);
   if (it.bonus) why.push(`board ${pct(it.bonus)}`);
-  return [el('b', { textContent: w }), ` +${small(it.rate)}/s`, el('div', { className: 'soft', textContent: why.join(' · ') })];
+  return [el('b', { textContent: w }), ` ${perMinute(it.rate)}`, el('div', { className: 'soft', textContent: why.join(' · ') })];
 }
 function showWord(w) { $('info').replaceChildren(...describe(w)); }
 
@@ -223,11 +225,11 @@ function shop() {
     const max = game.upgradeMaxed(id);
     const b = el('button', { className: 'item', disabled: !game.canBuy(id), onclick: () => { if (game.buy(id)) { chord('fit', 3); draw(); save(); } } },
       el('b', { textContent: u.name }), s().up[id] ? el('small', { textContent: `Level ${s().up[id]}` }) : null,
-      el('span', { className: 'price', textContent: max ? 'Done' : `${fmt(game.upgradeCost(id)).replace('.0', '')} ink` }));
+      el('span', { className: 'price', textContent: max ? 'Done' : `${fmt(game.upgradeCost(id)).replace('.0', '')} ${INK}` }));
     b.dataset.up = id;
     return b;
   });
-  if (s().board > 1) kids.push(el('button', { className: 'item', onclick: openFoundry }, el('b', { textContent: 'Spend lead' }), el('span', { className: 'price', textContent: `${s().lead.toFixed(1)} lead` })));
+  if (s().board > 1) kids.push(el('button', { className: 'item', onclick: openPages }, el('b', { textContent: `Spend ${PAGES}` }), el('span', { className: 'price', textContent: pages(s().pages) })));
   return kids;
 }
 
@@ -341,9 +343,9 @@ function drawMaker() {
   rackSeen = rack.length;
   $('actions').replaceChildren(
     typed.length ? el('button', { id: 'clear', textContent: 'Clear', onclick: clearTyped }) : el('button', { id: 'hint', onclick: askHint }, 'Hint', el('small')),
-    el('button', { id: 'swap', textContent: 'Swap', disabled: s().swapWait > 0, onclick: swap }),
+    el('button', { id: 'swap', textContent: 'Swap', disabled: s().swapWait > 0, onclick: () => { if (desktop.matches) s().swapClicks++; swap(); } }),
     el('button', { id: 'craft', textContent: crafting ? 'Rack' : 'Craft', onclick: () => { crafting = !crafting; drawMaker(); } }),
-    el('button', { id: 'place', className: 'main', textContent: r?.cost ? `Set: ${fmt(r.cost).replace('.0', '')} ink` : 'Set', disabled: !r?.w || !r.afford, onclick: spell }));
+    el('button', { id: 'place', className: 'main', textContent: r?.cost ? `Set: ${fmt(r.cost).replace('.0', '')} ${INK}` : 'Set', disabled: !r?.w || !r.afford, onclick: spell }));
 }
 /** What will happen, in up to three short lines. */
 function explain(r) {
@@ -366,7 +368,7 @@ function explain(r) {
   const changes = [...spot.replaces.map((w) => `${w} → ${r.w}`), ...spot.made.map((m) => (m.from ? `${m.from} → ${m.to}` : `+ ${m.to}`))];
   if (spot.missing.length) changes.push(`craft ${spot.missing.join(', ')}`);
   if (spot.loose && !game.onBoard(r.w)) changes.push('off the board');
-  return [el('div', {}, el('span', { className: 'big up', textContent: `+${fmt(r.paid)} ink` }), ` +${small(gain)}/s`),
+  return [el('div', {}, el('span', { className: 'big up', textContent: `+${fmt(r.paid)} ${INK}` }), ` ${perMinute(gain)}`),
     changes.length ? el('div', { textContent: changes.join(', ') }) : null,
     el('div', { className: r.fits ? 'fit' : 'soft', textContent: why.join(' · ') })].filter(Boolean);
 }
@@ -419,23 +421,23 @@ $('dialog').addEventListener('click', (e) => { if (e.target === $('dialog')) $('
 
 function openStartOver() {
   const keep = game.keepsakes();
-  dialog(el('h2', { textContent: 'Start over?' }),
-    el('p', {}, el('b', { textContent: `+${game.leadNow().toFixed(1)} lead` }), ' to spend on new worlds and lasting upgrades.'),
-    el('p', { className: 'soft', textContent: `You lose this board, its ink and its workshop.${keep.length ? ` You keep ${keep.join(', ')}.` : ''}` }),
-    el('div', { className: 'row' }, closeBtn('Cancel'), el('button', { className: 'main', id: 'melt', textContent: 'Start over', onclick: () => {
+  dialog(el('h2', { textContent: `${START_OVER}?` }),
+    el('p', {}, el('b', { textContent: `+${pages(game.pagesNow())}` }), ' to spend on new worlds and lasting upgrades.'),
+    el('p', { className: 'soft', textContent: `You lose this board, its ${INK} and its workshop.${keep.length ? ` You keep ${keep.join(', ')}.` : ''}` }),
+    el('div', { className: 'row' }, closeBtn('Cancel'), el('button', { className: 'main', id: 'melt', textContent: START_OVER, onclick: () => {
       game.startOver();
       typed = []; result = null; crafting = false; tab = 'board'; rackSeen = 0;
       dress();
       chord('clue', 8);
       save();
-      openFoundry();
+      openPages();
     } })));
 }
-/** The most lead a tier of worlds can multiply by. */
-const topLead = (tier) => Math.max(...Object.values(ADJECTIVES).filter((a) => a.tier <= tier).map((a) => a.lead)) * Math.max(...Object.values(PLACES).filter((p) => p.tier <= tier).map((p) => TIERS[p.tier].lead));
+/** The most pages a tier of worlds can multiply by. */
+const topPages = (tier) => Math.max(...Object.values(ADJECTIVES).filter((a) => a.tier <= tier).map((a) => a.pages)) * Math.max(...Object.values(PLACES).filter((p) => p.tier <= tier).map((p) => TIERS[p.tier].pages));
 /** Every theme word found so far, by place, and the stars they have earned. */
 function openStars() {
-  const percent = (n) => `+${Math.round(n * TUNING.star * 100)}% ink`;
+  const percent = (n) => `+${Math.round(n * TUNING.star * 100)}% ${INK}`;
   dialog(el('h2', { textContent: 'Words you’ve found' }), el('p', { textContent: `★ ${s().stars}, ${percent(s().stars)}` }),
     ...Object.entries(s().book).sort((a, b) => b[1].length - a[1].length).map(([id, found]) => {
       const n = game.starsFor(id);
@@ -447,26 +449,26 @@ function openStars() {
       return page;
     }), el('div', { className: 'row sticky' }, closeBtn()));
 }
-function openFoundry() {
-  const row = (id, name, level, max) => el('button', { className: 'item', disabled: game.foundryMaxed(id) || s().lead < game.foundryCost(id), onclick: () => { const y = $('dialog').scrollTop; if (game.forge(id)) { chord('fit', 4); save(); openFoundry(); $('dialog').scrollTop = y; } } },
-    el('b', { textContent: name }), level && !max ? el('small', { textContent: `Level ${level}` }) : null, el('span', { className: 'price', textContent: max ? 'Done' : `${game.foundryCost(id)} lead` }));
+function openPages() {
+  const row = (id, name, level, max) => el('button', { className: 'item', disabled: game.lastingMaxed(id) || s().pages < game.lastingCost(id), onclick: () => { const y = $('dialog').scrollTop; if (game.buyLasting(id)) { chord('fit', 4); save(); openPages(); $('dialog').scrollTop = y; } } },
+    el('b', { textContent: name }), level && !max ? el('small', { textContent: `Level ${level}` }) : null, el('span', { className: 'price', textContent: max ? 'Done' : pages(game.lastingCost(id)) }));
   const picking = !!s().last; // between boards: the next world can still be chosen
-  const reopen = () => { const y = $('dialog').scrollTop; rackSeen = 0; dress(); save(); openFoundry(); $('dialog').scrollTop = y; };
+  const reopen = () => { const y = $('dialog').scrollTop; rackSeen = 0; dress(); save(); openPages(); $('dialog').scrollTop = y; };
   const worlds = !picking ? [] : s().choices.map((c) => {
     const on = c.place === s().place && c.adj === s().adj;
     const b = el('button', { className: 'item world' + (on ? ' on' : ''), ariaPressed: on, onclick: () => { game.goTo(c); reopen(); } },
       el('b', { textContent: worldName(c) }), el('small', { textContent: [ADJECTIVES[c.adj].rule, tierRule(c.place)].filter(Boolean).join('. ') }),
-      el('span', { className: 'price', textContent: `lead ×${+worldLead(c).toFixed(1)}` }));
+      el('span', { className: 'price', textContent: `${PAGES} ×${+worldPages(c).toFixed(1)}` }));
     b.style.setProperty('--world', PLACES[c.place].color);
     return b;
   });
-  if (picking) worlds.push(el('button', { className: 'item', id: 'reroll', disabled: s().lead < REROLL_COST, onclick: () => { if (game.reroll()) { chord('plain', 3); reopen(); } } }, el('b', { textContent: 'Other worlds' }), el('span', { className: 'price', textContent: `${REROLL_COST} lead` })));
-  if (game.tierPrice() < Infinity) worlds.push(el('button', { className: 'item', id: 'tier', disabled: s().lead < game.tierPrice(), onclick: () => { if (game.openTier()) { chord('clue', 7); reopen(); } } }, el('b', { textContent: 'Open harder worlds' }), el('small', { textContent: `Up to lead ×${+topLead(s().tier + 1).toFixed(1)}` }), el('span', { className: 'price', textContent: `${game.tierPrice()} lead` })));
-  dialog(el('h2', { textContent: `${s().lead.toFixed(1)} lead` }),
+  if (picking) worlds.push(el('button', { className: 'item', id: 'reroll', disabled: s().pages < REROLL_COST, onclick: () => { if (game.reroll()) { chord('plain', 3); reopen(); } } }, el('b', { textContent: 'Other worlds' }), el('span', { className: 'price', textContent: pages(REROLL_COST) })));
+  if (game.tierPrice() < Infinity) worlds.push(el('button', { className: 'item', id: 'tier', disabled: s().pages < game.tierPrice(), onclick: () => { if (game.openTier()) { chord('clue', 7); reopen(); } } }, el('b', { textContent: 'Open harder worlds' }), el('small', { textContent: `Up to ${PAGES} ×${+topPages(s().tier + 1).toFixed(1)}` }), el('span', { className: 'price', textContent: pages(game.tierPrice()) })));
+  dialog(el('h2', { textContent: pages(s().pages) }),
     el('h3', { textContent: picking ? 'Next world' : 'Worlds' }), ...worlds,
     el('h3', { textContent: 'Upgrades' }),
-    ...Object.entries(FOUNDRY).map(([id, f]) => row(id, f.name, s().perm[id], game.foundryMaxed(id))),
-    ...Object.entries(ROOTS).map(([id, r]) => row(id, `${r.label} ${r.text}`, 0, game.foundryMaxed(id))),
+    ...Object.entries(LASTING).map(([id, f]) => row(id, f.name, s().perm[id], game.lastingMaxed(id))),
+    ...Object.entries(ROOTS).map(([id, r]) => row(id, `${r.label} ${r.text}`, 0, game.lastingMaxed(id))),
     el('div', { className: 'row sticky' }, el('button', { className: 'main', id: 'begin', textContent: 'Play', onclick: () => $('dialog').close() })));
 }
 function openMenu() {
@@ -475,9 +477,8 @@ function openMenu() {
     reset.dataset.sure = 1;
     reset.textContent = 'Tap again to erase';
   } });
-  dialog(el('h2', { textContent: 'In Other Words' }),
+  dialog(desktop.matches ? null : el('h2', { textContent: 'In Other Words' }), // a wide screen has it in the header
     storageWorks ? null : el('p', { textContent: 'This browser is not letting the game save.' }),
-    desktop.matches ? el('p', { className: 'soft', textContent: 'Type to spell. Enter sets, arrows move, Escape clears, Space swaps.' }) : null,
     el('div', { className: 'row' }, el('button', { textContent: muted ? 'Sound on' : 'Sound off', onclick: (e) => { muted = !muted; setSetting('muted', muted); e.target.textContent = muted ? 'Sound on' : 'Sound off'; } }),
       reset, closeBtn()));
 }
@@ -530,7 +531,7 @@ addEventListener('keydown', (e) => {
   else if (e.key === 'Backspace') { if (typed.length) removeAt(typed.length - 1); } else if (e.key === 'Escape') clearTyped();
   else if (e.key === 'Enter' && typed.length) spell();
   else if (/^Arrow/.test(e.key) && result?.w) { pick = (pick + (/Right|Down/.test(e.key) ? 1 : -1) + result.spots.length) % result.spots.length; s().did.move = 1; respell(true); }
-  else if (e.key === ' ' && !(document.activeElement instanceof HTMLButtonElement)) swap();
+  else if (e.key === ' ' && !(document.activeElement instanceof HTMLButtonElement)) { s().did.space = 1; swap(); }
   else return;
   e.preventDefault();
 });
@@ -576,7 +577,7 @@ function welcomeBack(seconds) {
   typed = [];
   result = null;
   draw();
-  if (seconds > 120 && got > 1) dialog(el('h2', { textContent: `+${fmt(got)} ink while away` }), el('div', { className: 'row' }, closeBtn('OK')));
+  if (seconds > 120 && got > 1) dialog(el('h2', { textContent: `+${fmt(got)} ${INK} while away` }), el('div', { className: 'row' }, closeBtn('OK')));
   save();
 }
 addEventListener('visibilitychange', () => { if (document.hidden) save(); });
