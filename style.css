@@ -55,6 +55,7 @@ h1 { font-size: 21px; margin: 0 12px 0 0; }
 .blanks { display: flex; gap: 3px; }
 .blanks span { width: 19px; height: 24px; border-bottom: 3px solid var(--world); text-align: center; font-weight: 700; line-height: 22px; }
 .solved b { color: var(--world); }
+.rule:empty { display: none; }
 .rule { font-size: 15px; line-height: 1.25; color: var(--soft); }
 .rule b { color: var(--text); }
 dialog h3 { font-size: 17px; margin: 12px 0 6px; }
@@ -129,7 +130,8 @@ dialog h2 + p { margin-top: 0; }
   #view { grid-column: 1; grid-row: 4 / 6; }
   #maker { grid-column: 2; grid-row: 3 / 5; gap: 8px; align-content: start; }
   #info { height: 92px; font-size: 16px; }
-  #side { display: block; grid-column: 2; grid-row: 5; overflow-y: auto; max-height: calc(100dvh - 470px); }
+  #clue-bar { display: none; }
+  #side { display: block; grid-column: 2; grid-row: 5; overflow-y: auto; max-height: calc(100dvh - 356px); }
   #side p { margin: 0 0 8px; }
 }
 @media (max-width: 380px) { #actions button { padding: 0 9px; } #rack, #strip { gap: 3px; } #over-btn { font-size: 15px; } }
@@ -143,3 +145,5 @@ div.item b, div.item .price { color: var(--world); }
 #toast.moment i { display: block; font-style: normal; font-size: 18px; margin-bottom: 6px; opacity: .75; }
 #toast.moment div + i { margin-top: 10px; }
 #toast.moment small { display: block; margin-top: 8px; font-size: 15px; opacity: .75; }
+/* The list already shows the chosen clue. */
+#view.clues ~ #maker #clue-bar { display: none; }
