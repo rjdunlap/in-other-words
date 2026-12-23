@@ -265,3 +265,2211 @@ YORICK: the jester whose skull Hamlet holds
 YOYO: a toy that rolls up and down on a string
 YUM: what you say when something tastes good
 IGLOO: a dome-shaped house built from blocks of snow
+
+Little words, and everyday ones that WordNet leaves out or explains badly.
+
+AGAINST: opposed to|touching and leaning on
+ALTHOUGH: in spite of the fact that
+AM: exist or have a quality, as in “I am”
+AN: one, used before a vowel sound
+AND: as well as
+ANYBODY: any person at all
+ANYONE: any person at all
+ANYTHING: any thing at all
+ARE: exist or have a quality, as in “you are”
+AS: to the same degree|while
+AT: in the place or time of
+BE: exist|have a quality or a place
+BECAUSE: for the reason that
+BUT: except|on the other hand
+BY: next to|through the work of
+CANNOT: be unable to
+COULD: was able to|might
+DO: carry out an action
+DURING: at some time in, or all through
+ELSE: other than what was mentioned
+EVERYBODY: all people
+EVERYONE: all people
+FOR: meant to help or be given to|in favor of
+FROM: starting at
+HAVE: own or hold
+HE: that man, boy or male animal
+HER: that woman or girl|belonging to her
+HERS: the one that belongs to her
+HERSELF: her own self
+HIM: that man or boy
+HIMSELF: his own self
+HIS: belonging to him
+HOW: in what way
+IF: on condition that|whether
+IN: inside|during
+INTO: to the inside of
+IT: the thing already mentioned
+ITS: belonging to it
+ITSELF: its own self
+MAY: be allowed to|will perhaps
+ME: the person who is speaking
+MIGHT: great strength|will perhaps
+MUST: have to
+MY: belonging to me
+MYSELF: my own self
+NOR: and not either
+OF: belonging to or made from
+OH: a cry of surprise
+ON: resting on top of|working, not switched off
+ONTO: to a place on top of
+OR: used between two choices
+OUGHT: be supposed to
+OUR: belonging to us
+OURS: the one that belongs to us
+OURSELF: our own self
+PER: for each
+PI: the distance round a circle divided by the distance across, about 3.14
+SHALL: will, said firmly
+SHE: that woman, girl or female animal
+SHOULD: ought to
+SINCE: from that time until now|because
+SO: to such a degree|therefore
+SOMETHING: a thing that is not named
+THAN: compared with
+THAT: the one over there or already mentioned
+THE: used before a particular thing
+THEIR: belonging to them
+THEIRS: the one that belongs to them
+THEM: those people or things
+THEN: at that time|after that
+THESE: the ones here
+THEY: those people or things
+THIS: the one here
+THOSE: the ones there
+TO: in the direction of
+TOWARD: in the direction of
+TOWARDS: in the direction of
+UNTIL: up to the time that
+UNTO: to, in old writing
+UPON: on top of
+US: the people including the speaker
+VIA: by way of
+WE: the speaker and others together
+WHAT: which thing
+WHEN: at what time
+WHENEVER: at any time that
+WHERE: in what place
+WHEREAS: but on the other hand
+WHEREBY: by which
+WHEREIN: in which
+WHEREOF: of which
+WHEREON: on which
+WHEREUPON: and right after that
+WHETHER: used to show a choice between things
+WHICH: what one out of several
+WHICHEVER: any one that
+WHILST: while
+WHITHER: to what place, in old writing
+WHO: what person
+WHOEVER: any person who
+WHOM: what person, when something is done to them
+WHOMEVER: any person whom
+WHOSE: belonging to which person
+WITH: in the company of|using
+WITHOUT: not having
+WOULD: was willing to|used to talk about what might happen
+YOU: the person being spoken to
+YOUR: belonging to you
+YOURS: the one that belongs to you
+YOURSELF: your own self
+YE: you, in old writing
+YOUS: you, when speaking to several people
+THOU: you, in old writing
+THINE: yours, in old writing
+THYSELF: yourself, in old writing
+SHALT: shall, in old writing
+HAST: have, in old writing
+DOST: do, in old writing
+SAITH: says, in old writing
+WOULDST: would, in old writing
+CANST: can, in old writing
+DIDST: did, in old writing
+TWAS: it was, in old writing
+TWIXT: between, in old writing
+YOURN: yours, in some dialects
+YON: over there, in old writing
+ERE: before, in old writing
+ALBEIT: even though
+AMID: in the middle of
+BESIDE: next to
+CIRCA: at about that date
+EX: a former husband, wife or partner
+LEST: for fear that
+ONESELF: a person’s own self
+THEREUPON: right after that
+VERSUS: against, in a contest
+INASMUCH: to the degree that, before “as”
+HOWSOEVER: in whatever way
+WHOSOEVER: any person who
+WHEREAT: at which
+NEATH: under, in poems
+FRO: back, as in “to and fro”
+QUA: in the role of
+SANS: without
+CUZ: because, said casually
+COS: a crisp kind of lettuce
+TIL: until
+THRU: through, spelled short
+NAE: no or not, in Scotland
+NOWT: nothing, in northern England
+OUTWITH: outside or beyond, in Scotland
+WOT: what, spelled as it sounds
+QUOTH: said, in old writing
+METHINKS: it seems to me, in old writing
+PRITHEE: please, in old writing
+BEGONE: go away
+AFORE: before, in old speech
+AGIN: against, in some dialects
+SUMMAT: something, in northern England
+AHA: a cry when something is found or understood
+AH: a sigh of pleasure or understanding
+AHEM: a small cough to get attention
+AW: a sound of sympathy or disappointment
+AY: yes, in old or northern speech
+ACHOO: the sound of a sneeze
+AHCHOO: the sound of a sneeze
+ATISHOO: the sound of a sneeze
+ARGH: a cry of frustration
+AARGH: a cry of frustration
+AAH: make a sound of delight
+OOH: make a sound of wonder
+AWW: a sound made at something cute
+ARF: the sound of a dog’s bark
+BAH: a sound of scorn
+BLAM: the sound of a shot or a slam
+BLIMEY: a cry of surprise, in Britain
+BOING: the sound of a spring
+BOOHOO: cry noisily
+BRR: a sound made when cold
+BRRR: a sound made when cold
+CRIKEY: a cry of surprise
+CRIPES: a cry of surprise
+DAMMIT: a cry of annoyance
+DANG: a mild word for damn
+DOGGONE: a mild word for damned
+DRAT: a mild cry of annoyance
+DUH: a sound made at something obvious
+EEK: a squeal of fright
+EH: a sound that asks for something again
+ER: a sound made while thinking
+ERM: a sound made while thinking
+EW: a sound of disgust
+FEH: a sound of disgust
+FIE: a cry of disapproval, in old writing
+GAH: a sound of annoyance
+GEEZ: a mild cry of surprise or annoyance
+GOLLY: a mild cry of surprise
+GOSH: a mild cry of surprise
+HA: a cry of triumph, or a laugh
+HAH: a cry of triumph, or a laugh
+HAHA: a laugh
+HECK: a mild word for hell
+HEH: a small laugh
+HEY: a call for attention
+HI: a friendly greeting
+HIYA: a friendly greeting
+HM: a sound made while thinking
+HMM: a sound made while thinking
+HO: a call for attention, or part of a deep laugh
+HUH: a sound of surprise or doubt
+HUMPH: a snort of doubt or annoyance
+HARRUMPH: clear the throat with a show of displeasure
+HUP: a call to get moving or keep in step
+HURRAY: a cry of joy
+HUZZAH: a cry of joy
+JEEZ: a mild cry of surprise or annoyance
+JEEPERS: a mild cry of surprise
+KABOOM: the sound of a big explosion
+MEH: a sound that shows no interest
+MKAY: okay, said casually
+MM: a sound of pleasure or agreement
+MMM: a sound of pleasure
+NAH: no, said casually
+NATCH: naturally, said casually
+NAW: no, said casually
+NOPE: no, said casually
+NOWAY: in no way at all
+OCH: a cry of surprise or regret, in Scotland
+OHO: a cry of surprise or triumph
+OI: a rough call for attention
+OOF: the sound of a blow to the stomach
+OOPS: said after a small mistake
+OUCH: a cry of pain
+OW: a cry of pain
+OY: a groan of dismay
+OYEZ: a town crier’s call for silence
+PAH: a sound of scorn
+PFFT: the sound of something fizzling out
+PHEW: a sound of relief
+PHOOEY: a cry of disbelief or disgust
+POOH: a sound of scorn, or make one
+PSHAW: a sound of scorn, or make one
+PST: a sound to get attention quietly
+PSST: a sound to get attention quietly
+SH: a sound that asks for quiet
+SHH: a sound that asks for quiet
+SKOL: a drinking toast
+TA: thank you, in Britain
+TSK: a click of the tongue in disapproval
+TUT: a click of the tongue in disapproval
+UGH: a sound of disgust
+UH: a sound made while thinking
+UM: a sound made while thinking
+UMM: a sound made while thinking
+VOILA: there it is
+WHEW: a sound of relief
+WHOA: a call to stop
+YA: you, said casually
+YAH: yes, said casually
+YAY: a cry of joy
+YEOW: a cry of pain
+YEP: yes, said casually
+YIKES: a cry of alarm
+YIPPEE: a cry of joy
+YO: a casual call for attention
+YOW: a cry of pain or surprise
+YUCK: a sound of disgust
+YUK: a sound of disgust, or laugh loudly
+YUP: yes, said casually
+ZZZ: the sound of snoring
+BETCHA: bet you, said quickly
+DUNNO: do not know, said quickly
+GIMME: give me, said quickly
+GONNA: going to, said quickly
+GOTCHA: got you, said quickly
+GOTTA: got to, said quickly
+INNIT: isn’t it, said quickly
+LEMME: let me, said quickly
+OUTTA: out of, said quickly
+SORTA: sort of, said quickly
+WANNA: want to, said quickly
+WHATCHA: what are you, said quickly
+KINDA: kind of, said quickly
+COULDA: could have, said quickly
+SHOULDA: should have, said quickly
+WOULDA: would have, said quickly
+DARESAY: suppose, after “I”
+HELLUVA: hell of a, said quickly
+OKE: okay
+AA: rough, jagged lava
+AE: one, in Scotland
+AI: a three-toed sloth
+ALA: a wing, or a part shaped like one
+ALOE: a plant whose juice soothes the skin
+APP: a program for a phone or computer
+AMI: a friend, in French
+AVA: at all, in Scotland
+AVE: a greeting or a prayer
+AWK: a simple computer language for text
+AX: a tool with a heavy blade for chopping
+BAE: a sweetheart
+BI: having two of something, for short
+BIO: a short account of someone’s life
+BO: a fighting staff|a pal, as a form of address
+BOH: a cry to startle someone
+BRO: a brother, or a friend like one
+BRU: a friend, in South Africa
+BUB: a casual name for a man or boy
+CEE: the letter C
+CEL: a clear sheet painted for a cartoon film
+CH: I, in very old dialect
+CHA: tea
+CHAI: spiced milky tea
+CHE: I, in very old dialect
+COZ: a cousin
+DA: a father
+DAE: do, in Scotland
+DE: of or from, in names
+DEE: the letter D
+DEF: excellent, in old slang
+DEV: a person who writes software
+DI: gods, in Latin
+DIB: fish by bobbing the bait
+DIF: a difference, for short
+DIFF: a difference, for short
+DOH: the first note of a musical scale
+DOW: a sailing boat with one slanting sail
+ECH: use sparingly and stretch out, an old form of eke
+ECO: concerned for the environment
+ECU: an old European money unit
+ED: education, for short
+EDH: a letter once used in English for the sound “th”
+EF: the letter F
+EFF: the letter F
+EL: a railway raised above the street
+ELL: an old measure for cloth
+EM: a printer’s measure, as wide as the letter M
+EMO: a kind of emotional rock music
+EN: a printer’s measure, half as wide as an em
+ENG: a letter for the sound at the end of “sing”
+EKE: make something last by using it sparingly
+ES: the letter S
+ESS: the letter S
+ET: ate, in some dialects
+ETA: a letter of the Greek alphabet
+ETH: a letter once used in English for the sound “th”
+FA: the fourth note of a musical scale
+FAB: wonderful
+FAH: the fourth note of a musical scale
+FAVE: favorite
+FE: a letter of the Hebrew alphabet
+FEM: feminine
+FER: for, in some dialects
+FEST: a gathering or festival
+FRA: a title for an Italian monk
+FUD: a fussy, old-fashioned person
+GI: a suit worn for judo or karate
+GID: a disease of sheep
+GIF: a short moving picture on a screen
+GIE: give, in Scotland
+GO: move from one place to another|a turn in a game
+GOR: a mild oath
+GOV: a governor or boss
+GU: a kind of violin from Shetland
+GUL: a design in some rugs
+GUV: a boss, in Britain
+HAE: have, in Scotland
+HET: heated, as in “het up”
+HIC: the sound of a hiccup
+HOC: made for this purpose, as in “ad hoc”
+HON: a sweetheart, for short
+HOO: an owl’s call, or a whoop
+HUN: a member of a warlike people of long ago
+HYP: the longest side of a right triangle, for short
+HYPE: loud talk meant to sell something
+ICH: a disease of fish
+ICK: a sound of disgust
+ID: proof of who someone is|the part of the mind with basic urges
+IDE: a silvery freshwater fish
+IFF: if and only if
+ING: a meadow near a river
+IO: a cry of joy, in old writing
+ISH: more or less
+ISO: one of a set of film replays
+JA: yes, in German
+JAI: victory, in India
+JEU: a game, in French
+JIN: a spirit in Arab stories
+JINN: a spirit in Arab stories
+JO: a sweetheart, in Scotland
+JOE: a cup of coffee|an ordinary man
+KA: the spirit of a person, in ancient Egypt
+KAB: an old Hebrew measure
+KAE: a jackdaw, in Scotland
+KAF: a letter of the Hebrew alphabet
+KAY: the letter K
+KEF: a dreamy state
+KI: life energy, in Japanese thought
+KIR: white wine with blackcurrant liqueur
+KO: a digging stick used in New Zealand
+KOA: a Hawaiian tree with hard wood
+KOR: an old Hebrew measure
+KY: cows, in Scotland
+KYE: cows, in Scotland
+KYU: a beginner’s grade in judo
+LA: the sixth note of a musical scale
+LAR: a household god of ancient Rome
+LEU: the money of Romania
+LEV: the money of Bulgaria
+LEX: law, in Latin
+LI: a Chinese measure of distance
+LIB: freedom and equal rights, for short
+LO: look, in old writing
+LUD: a lord, when speaking to a judge
+LUM: a chimney, in Scotland
+LUR: a long bronze horn
+LUV: love, said fondly
+MA: a mother
+MAC: a raincoat
+MAE: more, in Scotland
+MED: a medicine or medical student, for short
+MEE: a noodle dish
+MEL: honey, in medicine
+MHO: a unit for how well something carries electricity
+MI: the third note of a musical scale
+MIC: a microphone
+MIG: a playing marble
+MIM: prim, in some dialects
+MIR: a Russian village community
+MO: a moment
+MOA: a huge extinct bird that could not fly
+MOI: me, said jokingly
+MOL: a chemist’s unit of amount
+MU: a letter of the Greek alphabet
+MUN: must, in some dialects
+MUT: a printer’s measure, as wide as the letter M
+NA: no, in some dialects
+NAM: took, in very old writing
+NE: born with the name
+NEE: born with the name
+NEF: a table ornament shaped like a ship
+NEG: a photographic negative
+NIP: a small sharp bite|a tiny drink
+NOM: a name, in French
+NOO: now, in Scotland
+NTH: the latest in a long series
+NU: a letter of the Greek alphabet
+OBE: an African form of magic
+OBI: a wide sash for a kimono
+OD: a force once thought to run through nature
+ODA: a room in a harem
+OE: a whirlwind near the Faroe Islands
+OHM: a unit of electrical resistance
+OKA: a Turkish measure of weight
+OLE: a shout of approval at a bullfight
+OM: a sound chanted in meditation
+ONO: a tasty Pacific fish, the wahoo
+OOT: out, in Scotland
+OP: a surgical operation|a style of art that tricks the eye
+OPE: open, in poems
+ORA: mouths, in Latin
+ORC: a goblin-like monster in fantasy tales
+ORE: rock that holds metal
+ORT: a scrap of leftover food
+OS: a bone|a mouth or opening
+OSE: a kind of sugar
+OUD: a pear-shaped stringed instrument
+OXO: containing oxygen
+OXY: containing oxygen
+OYE: a grandchild, in Scotland
+PA: a father
+PAC: a warm boot liner
+PAM: the jack of clubs in some card games
+PAV: a meringue dessert, for short
+PE: a letter of the Hebrew alphabet
+PEC: a chest muscle
+PED: a pedestrian, for short
+PEH: a letter of the Hebrew alphabet
+PERP: a person who commits a crime
+PERV: a creepy person
+PHO: a Vietnamese noodle soup
+PHT: a sound of mild annoyance
+PIA: a thin layer around the brain
+PIC: a picture or film
+PIU: more, in music
+PO: a chamber pot
+POH: a sound of disgust
+POL: a politician
+POO: droppings
+PRE: before
+PRO: an expert who is paid|a point in favor
+PUR: make a low happy sound, as a cat does
+PYE: a book of church rules
+PYA: a coin of Myanmar
+QI: life energy, in Chinese thought
+QIS: life energies, in Chinese thought
+QUO: something, as in “quid pro quo”
+RAH: a cheer for a team
+RAI: a kind of North African pop music
+RAS: an Ethiopian prince
+RE: about|the second note of a musical scale
+REC: play and leisure, for short
+REE: a fenced yard, in Scotland
+REG: a regulation, for short
+REI: a name for an old Portuguese coin
+REM: a unit for a dose of radiation
+REO: a language, in Maori
+REP: a person who sells for a company
+RES: a thing, in law
+REV: speed up an engine
+RHO: a letter of the Greek alphabet
+RIA: a long narrow inlet of the sea
+RIF: lay off workers to save money
+RIN: a tiny old Japanese coin
+ROM: a computer’s permanent memory
+ROO: a kangaroo
+SAE: so, in Scotland
+SAU: a coin once used in Vietnam
+SEI: a large grey whale
+SEL: self, in Scotland
+SEN: a small coin of Japan
+SER: an old Indian measure of weight
+SHA: a wild sheep of Asia
+SI: the seventh note of a musical scale
+SIM: a game that imitates real life
+SIS: a sister
+SKA: a lively dance music from Jamaica
+SOH: the fifth note of a musical scale
+SOX: socks
+SRI: a title of respect in India
+ST: a sound to get attention quietly
+SUI: of itself, in Latin
+SUK: a market in an Arab city
+SUQ: a market in an Arab city
+SYN: since, in Scotland
+TAE: to, in Scotland
+TAJ: a tall cone-shaped cap
+TAO: the way of nature, in Chinese thought
+TAV: a letter of the Hebrew alphabet
+TAW: a large playing marble
+TE: the seventh note of a musical scale
+TEC: a detective
+TEL: an ancient mound of ruins
+TET: a letter of the Hebrew alphabet
+TEW: work hard, in some dialects
+TI: the seventh note of a musical scale
+TIC: a small twitch
+TIX: tickets
+TIZ: a state of worry
+TOC: the letter T, in an old signaling code
+TWA: two, in Scotland
+TWP: stupid, in Wales
+TYE: a chain on a ship
+UDO: a Japanese vegetable
+UDON: a thick Japanese noodle
+UKE: a small guitar with four strings
+ULU: an Inuit knife with a curved blade
+UNI: a university
+UPO: upon, in old writing
+URB: a town area
+URD: a kind of bean
+UT: the first note of the old musical scale
+UTA: a kind of small lizard
+UVA: a grape
+VAC: a vacation or a vacuum cleaner
+VAG: a homeless wanderer, for short
+VAR: an electrical unit
+VAS: a tube in the body
+VAU: a letter of the Hebrew alphabet
+VAV: a letter of the Hebrew alphabet
+VEE: the letter V
+VEG: vegetables
+VEX: annoy
+VID: a video
+VIG: a gambling house’s cut
+VIS: force, in Latin
+VOE: a small bay in Shetland
+VOR: warn, in old writing
+VOX: a voice
+VUG: a small hole in a rock lined with crystals
+WAB: a web, in Scotland
+WAE: woe, in Scotland
+WAP: wrap or fold, in some dialects
+WAT: a Buddhist temple
+WEN: a harmless lump under the skin
+WHA: who, in Scotland
+WO: sorrow, in old writing
+WYE: the letter Y
+WYN: a letter once used in English for the sound “w”
+XI: a letter of the Greek alphabet
+XU: a coin of Vietnam
+YAE: one, in Scotland
+YAR: easy to steer, said of a boat
+YEH: yes, said casually
+YER: your, said casually
+YEX: hiccup, in old speech
+YOD: a letter of the Hebrew alphabet
+YOK: a loud laugh
+YOM: a day, in Hebrew
+YU: jade, in Chinese
+ZA: a pizza
+ZAG: turn sharply after a zig
+ZAX: a tool for cutting slates
+ZED: the letter Z
+ZEE: the letter Z
+ZEK: a prisoner in a Soviet camp
+ZIG: turn sharply one way
+ZIN: a red wine from California
+ZIT: a pimple
+ZO: a cross between a yak and a cow
+ZHO: a cross between a yak and a cow
+DZO: a cross between a yak and a cow
+ZOA: whole animals that form from one egg
+ZUZ: an old Hebrew silver coin
+AIT: a small island in a river
+AKA: a climbing vine of New Zealand
+AL: an Indian tree used for dye
+ALU: potato, in Indian cooking
+AMU: a tiny unit for the weight of atoms
+ANN: a payment to a minister’s widow, in old Scottish law
+ARD: an early kind of plough
+ARS: the letters R
+AWA: away, in Scotland
+AYU: a small Japanese fish
+KAK: worthless rubbish, in South Africa
+KEP: catch, in Scotland
+KEX: a dry hollow stalk
+SAL: salt, in chemistry
+SAN: a school’s sick room
+SEG: a metal stud for a shoe
+SEZ: says, spelled as it sounds
+SOG: soak
+TAK: take, in Scotland
+SMA: small, in Scotland
+SNY: a side channel of a river
+WUD: mad, in Scotland
+ABDUCTEE: a person who has been carried off
+ADWARE: software that shows unwanted ads
+AEROBATIC: to do with daring flying tricks
+AFTERWORD: a short piece at the end of a book
+AGEIST: unfair to people because of their age
+AGRARIAN: to do with farming land
+AIRBAG: a bag that inflates to protect people in a car crash
+AIRBASE: a military airport
+AIRBED: an inflatable mattress
+AIRPLAY: the times a song is played on the radio
+AIRSHOW: a public display of flying
+AIRSTRIKE: an attack by aircraft
+AIRTIME: time during a broadcast
+AITCH: the letter H
+ALIAS: another name someone goes by
+ALLELUIA: a cry of praise
+ALMSHOUSE: a house built by charity for the poor
+AMAZONIAN: to do with the Amazon river or forest
+AMORAL: with no sense of right or wrong
+ANYTIME: at any time
+APLENTY: in large amounts
+ARCHENEMY: a chief enemy
+ARMLOAD: as much as the arms can carry
+ASPERSION: a nasty remark that harms someone’s name
+AVAST: stop, to a sailor
+BACKCOMB: comb hair towards the scalp to fluff it up
+BACKSLASH: the character \
+BACKSTORY: what happened to a character before the story
+BALLGIRL: a girl who fetches balls at tennis
+BALLGOWN: a long formal dress for dances
+BALLSY: brave and bold
+BANJOIST: a person who plays the banjo
+BARFLY: a person who is always in bars
+BARISTA: a person who makes coffee in a café
+BARNEY: a noisy argument
+BASEMAN: a baseball player who guards a base
+BATHMAT: a mat to stand on after a bath
+BATHWATER: the water in a bath
+BEANPOLE: a tall, thin person
+BEDHEAD: messy hair after sleep
+BEVVY: an alcoholic drink, in Britain
+BHAJI: an Indian vegetable fritter
+BIATHLON: a race on skis with rifle shooting
+BICARB: baking soda, for short
+BICEP: the large muscle at the front of the upper arm
+BIGGIE: something big or important
+BIGMOUTH: a person who boasts or gives away secrets
+BINMAN: a person who collects trash, in Britain
+BIOPIC: a film about a real person’s life
+BIORHYTHM: a natural cycle in the body
+BIRTHER: one who doubted a president’s place of birth
+BISECTOR: a line that cuts something in half
+BITCOIN: a kind of digital money
+BLAG: get something by clever talk, in Britain
+BLEEPER: a pager
+BLINGY: flashy and full of jewelry
+BLOG: an online diary
+BODYSUIT: a tight one-piece garment
+BOLTHOLE: a place to escape to
+BOOGALOO: a dance with swinging hips
+BOONIES: a place far from any town
+BOREHOLE: a deep narrow hole drilled in the ground
+BOSSY: fond of giving orders
+BOTNET: a group of hijacked computers
+BREASTFED: fed with a mother’s milk
+BRICKIE: a bricklayer, in Britain
+BRIDLEWAY: a path for horse riders
+BULLWHIP: a long heavy whip
+BUMBAG: a small bag worn round the waist
+BUNKHOUSE: a building where workers sleep
+BURNOUT: exhaustion from too much work
+BURBS: the suburbs
+BUTCH: tough and manly
+BUZZKILL: a person or thing that spoils the fun
+CAFETIERE: a coffee pot with a plunger
+CAPLET: a smooth oval pill
+CARBS: starchy or sugary foods
+CARBOLIC: a kind of strong disinfectant
+CARDIE: a cardigan
+CARJACKER: a person who steals a car from its driver
+CARPOOL: share car journeys
+CARRYOUT: food to eat somewhere else
+CARVERY: a restaurant that serves roast meat
+CASELOAD: the cases a doctor or social worker has
+CASHBACK: money returned to a buyer
+CASTANET: one of a pair of wooden clickers used in dancing
+CASTOFF: something thrown away or handed on
+CATSUIT: a tight garment from neck to feet
+CATTERY: a place that looks after cats
+CAVER: a person who explores caves
+CELEB: a famous person
+CENTIGRAM: a hundredth of a gram
+CHAKRA: a centre of energy in the body, in yoga
+CHAMPERS: champagne, in Britain
+CHARBROIL: grill over charcoal
+CHEAPO: cheap and poorly made
+CHEMO: treatment with chemicals for cancer
+CHIA: a plant with tiny seeds that are eaten
+CHINK: a narrow gap or crack|the sound of glasses touching
+CHINSTRAP: a strap under the chin
+CHINWAG: a friendly chat
+CHIPPIE: a fish and chip shop, in Britain
+CHUNDER: be sick, in slang
+CHUNTER: mutter on and on
+CIABATTA: a flat Italian bread
+CINE: to do with films
+CLIFFTOP: the top of a cliff
+CLONK: make a dull hollow sound
+CLUBBER: a person who goes to nightclubs
+CLUNKER: an old worn-out car
+COACHLOAD: as many people as a coach can carry
+COALMINE: a place where coal is dug up
+COED: for both boys and girls
+COMEDIC: to do with comedy
+COMPACTOR: a machine that crushes trash
+CONGRATS: congratulations, for short
+CONNIVER: a person who plots in secret
+COPTER: a helicopter
+CORNBALL: old-fashioned and silly
+CORNROW: a flat braid close to the head
+COSPLAY: dress up as a character
+COSTAR: a performer who shares the main role
+COULIS: a thin fruit sauce
+COWORKER: a person who works with another
+COWPAT: a flat round lump of cow dung
+CRACKUP: a crash or a breakdown
+CRAY: a crayfish
+CROC: a crocodile
+CROWDFUND: raise money from many people online
+CRUMBY: full of crumbs
+CURATE: a priest’s assistant|choose things for a show
+CUTESY: cute in a forced way
+CUTIE: a sweet or attractive person
+CUTEY: a sweet or attractive person
+CUTUP: a person who clowns around
+CUTDOWN: made shorter or smaller
+DAFFY: silly in a harmless way
+DATATYPE: a kind of value in a computer program
+DATEBOOK: a book for noting appointments
+DECAFF: coffee without caffeine
+DECAF: coffee without caffeine
+DECKCHAIR: a folding canvas chair
+DEEJAY: a person who plays music at a dance
+DEFOGGER: a device that clears mist from a window
+DEPROGRAM: free from strict beliefs once taught
+DESELECT: remove from a choice
+DESKILL: make a job need less skill
+DEVIANCY: behavior that is far from normal
+DICTIONARY: a book that lists words and their meanings
+DIKE: a wall that holds back water
+DIKTAT: an order that cannot be argued with
+DILLY: something remarkable
+DIMWITTED: not clever
+DIVVY: share out
+DOB: tell on someone, in Australia
+DOCKLAND: the area around docks
+DOODLER: a person who draws idly
+DOODAH: a thing whose name is forgotten
+DOOLALLY: crazy, in Britain
+DOOMSTER: a person who always expects the worst
+DOOMSAYER: a person who always expects the worst
+DOOZY: something remarkable
+DORKY: awkward and uncool
+DOSH: money, in slang
+DOTCOM: a company that works on the internet
+DOUGHTY: brave and determined
+DOVECOT: a house for pigeons
+DOWNSPOUT: a pipe that carries rain from a roof
+DOWNSTATE: in the southern part of a state
+DOWNTREND: a gradual fall
+DRAGSTER: a car built for short fast races
+DREAMBOAT: a very attractive person
+DUMBO: a silly person
+DUOPOLY: a market with only two sellers
+DUSTSHEET: a cloth that keeps dust off furniture
+DYKE: a wall that holds back water
+EARBUD: a tiny earphone
+EARTHWARD: towards the earth
+EAVE: the edge of a roof that sticks out
+EDAMAME: young green soybeans
+EDUCABLE: able to be taught
+ELBOWROOM: space to move around in
+ELDERCARE: care for old people
+ELECTRO: a style of electronic music
+ELEVENSES: a mid-morning snack, in Britain
+EMOJI: a tiny picture used in messages
+ENCODER: a device that turns data into code
+ESCALOPE: a thin slice of meat
+EUPHEMISM: a mild word used in place of a harsh one
+EVERGLADE: a large grassy swamp
+EXOPLANET: a planet that circles another star
+EXOTICA: strange and unusual things
+FACECLOTH: a small cloth for washing the face
+FACTIONAL: to do with rival groups
+FAFF: waste time fussing, in Britain
+FAJITA: grilled meat strips in a tortilla
+FANBOY: a very eager male fan
+FANZINE: a magazine made by fans
+FEELGOOD: making people feel happy
+FESS: confess, as in “fess up”
+FETA: a crumbly white Greek cheese
+FICHE: a sheet of tiny photographs of pages
+FILMSTRIP: a strip of still pictures to project
+FILO: very thin pastry
+FINNY: having fins
+FIREFIGHT: a battle with guns
+FISHCAKE: a small fried cake of fish and potato
+FLEABITE: the bite of a flea
+FLEXTIME: working hours that the worker can choose
+FLIRTY: behaving in a playful, romantic way
+FOODIE: a person who loves good food
+FOOTIE: soccer, in Britain
+FOOTSIE: touching feet under a table
+FORKFUL: as much as a fork holds
+FRACK: crack rock with water to get gas out
+FRAUDSTER: a person who cheats others of money
+FREEPHONE: a phone number that is free to call
+FRENEMY: a friend who is also a rival
+FROGSPAWN: a mass of frogs’ eggs
+FROSH: a first-year student
+FUNNYMAN: a comedian
+FUTZ: waste time
+GAFF: a pole with a hook for landing fish
+GATECRASH: go to a party without being invited
+GEARWHEEL: a wheel with teeth
+GEEKY: very keen on technology, or awkward
+GEOCACHE: a hidden box that people find by satellite
+GIMMICKY: using tricks to get attention
+GINORMOUS: extremely big
+GIRLY: like or for a girl
+GIRLIE: a girl, or for a girl
+GITE: a holiday house in France
+GLAM: glamorous
+GLITZY: showy and glamorous
+GOATEE: a small pointed beard
+GODAWFUL: extremely bad
+GODHOOD: the state of being a god
+GOODIE: something nice
+GOODNIGHT: said when parting at night
+GOOEY: soft and sticky
+GOTH: a fan of dark clothes and gloomy music
+GRANDE: large, said of a coffee
+GRATIN: a dish with a browned cheesy crust
+GRAVESIDE: the area beside a grave
+GRITTER: a truck that spreads salt on icy roads
+GROOVY: fashionable and exciting
+GRUNGE: dirt|a style of rough rock music
+GUINEA: an old British gold coin
+GUMBALL: a ball of chewing gum
+GUMBOOT: a rubber boot
+GUNGE: soft sticky dirt, in Britain
+GUSSET: a piece sewn in to make clothes stronger
+HAIRBAND: a band worn to hold hair back
+HAIRDRYER: a machine that dries hair with hot air
+HAIRSPRAY: a spray that holds hair in place
+HALFWIT: a stupid person
+HANDBRAKE: a brake worked by hand
+HANDHELD: small enough to hold in the hand
+HANDPICK: choose with care
+HANDPRINT: the mark left by a hand
+HASHTAG: a word after # that labels a message
+HATSTAND: a stand for hanging hats on
+HEADCASE: a crazy person
+HEADHUNT: find and hire people from other companies
+HEATPROOF: not damaged by heat
+HEEHAW: the sound a donkey makes
+HEGEMONIC: ruling over others
+HELIPAD: a landing place for helicopters
+HELPLINE: a phone number to call for advice
+HENPECK: nag a husband
+HILLBILLY: a person from the backwoods
+HOEDOWN: a lively country dance
+HOICK: lift with a jerk
+HOKEY: corny or fake
+HOLS: holidays, in Britain
+HOMEY: cozy, like home|a friend from the same place
+HOMIE: a friend from the same place
+HOMEYNESS: a cozy, homelike feeling
+HOODIE: a sweatshirt with a hood
+HOSTEL: a cheap place for travelers to stay
+HOTKEY: a key that gives a quick command
+HOTLINE: a direct phone line for quick help
+HOTTIE: an attractive person
+HUMIDOR: a box that keeps cigars moist
+HUNGOVER: ill after drinking too much
+HUNKY: big, strong and handsome
+HYPER: overexcited
+IMMERSIVE: seeming to surround you
+INBOX: the place where new messages arrive
+INBREED: breed from close relatives
+INCINERATE: burn to ashes
+INCOMER: a person who comes to live in a place
+INFILL: fill a gap
+INLINE: in a straight row
+INSEAM: the inner seam of a trouser leg
+INTERCITY: going from one city to another
+INTERWAR: between two wars
+INTERWEAVE: weave together
+IONIZER: a device that gives air an electric charge
+IRONSTONE: rock that contains iron
+ITERATOR: something that repeats steps one by one
+JAPE: a joke or prank
+JAWLINE: the outline of the lower face
+JERRYCAN: a flat-sided can for fuel or water
+JIGGY: excited and full of energy
+JINK: change direction quickly
+JOEY: a young kangaroo
+JOJOBA: a desert shrub whose seeds give oil
+JOURNO: a journalist
+JOYRIDE: a fast ride for fun, often in a stolen car
+JOYRIDER: a person who takes a car for a joyride
+JUMBO: very large
+KABUKI: a style of Japanese theater
+KART: a small low racing car
+KEELHAUL: drag under a ship as a punishment
+KENDO: Japanese fencing with bamboo swords
+KEYWORD: a word used to search for something
+KIDDO: a friendly name for a child
+KIELBASA: a smoked Polish sausage
+KIMCHI: spicy Korean pickled cabbage
+KLUTZY: clumsy
+KORMA: a mild creamy curry
+KRONOR: the money of Sweden
+KRONER: the money of Denmark and Norway
+LAMBADA: a fast close dance from Brazil
+LAMEBRAIN: a stupid person
+LANDMINE: a bomb hidden in the ground
+LAWNMOWER: a machine for cutting grass
+LAYAWAY: a way to buy something by paying in parts
+LAYPERSON: a person who is not an expert
+LAYWOMAN: a woman who is not a priest or expert
+LEGIT: honest or legal, for short
+LEGROOM: space for the legs
+LEGWORK: work that needs a lot of walking about
+LETTERBOX: a slot or box for mail
+LIFEBELT: a ring that keeps a person afloat
+LIFEFORM: any living thing
+LIGATURE: something used to tie
+LIGHTHOUSE: a tower with a light to guide ships
+LIMESCALE: white crust left by hard water
+LIMY: like limes
+LOANER: something lent while another is fixed
+LOCAVORE: a person who eats local food
+LOGIN: the steps to get into a computer system
+LOGOFF: the end of a session on a computer
+LOGON: the steps to get into a computer system
+LOGOUT: the end of a session on a computer
+LONGHAIR: a person or cat with long hair
+LONGHOUSE: a long wooden house shared by families
+LOOKALIKE: a person who looks like another
+LOVEY: a sweetheart
+LOWDOWN: the important facts
+LOWLIFE: a nasty or criminal person
+LUNGFUL: as much air as the lungs hold
+LURGY: a made-up illness
+MAFIOSO: a member of the Mafia
+MAGE: a wizard
+MAILSHOT: ads sent by mail to many people
+MAJORDOMO: the head servant of a great house
+MANGETOUT: a pea eaten in its pod
+MARKDOWN: a cut in price
+MASHUP: a mix of two or more songs
+MATEY: friendly|a pal, to a pirate
+MATZOT: flat breads eaten at Passover
+MAX: reach the limit
+MEGA: huge or excellent
+MEGAPIXEL: a million dots in a digital picture
+MEGASTAR: a very famous performer
+MEME: a joke or idea that spreads online
+MENFOLK: the men of a family or place
+MENSWEAR: clothes for men
+META: aware of itself, as a film about films is
+MICRO: very small
+MICKEY: a drink secretly drugged
+MIDLIFE: the middle years of life
+MIDSIZE: neither large nor small
+MIDTOWN: the central part of a city
+MIDYEAR: the middle of the year
+MIMIC: copy the way someone speaks or acts
+MINICAM: a small video camera
+MINUTIA: a tiny detail
+MISCUE: a mistake
+MISDO: do wrongly
+MISDEAL: deal cards wrongly
+MISDOING: something done wrong
+MISFORTUNE: bad luck
+MOD: change a game or a machine|a stylish youth of the 1960s
+MOONSCAPE: a view of the moon’s surface
+MOONSHOT: the launch of a spacecraft to the moon
+MOPEY: gloomy and sulky
+MOREISH: so tasty that you want more
+MOTOCROSS: motorcycle racing over rough ground
+MOTLEY: made of many different kinds
+MUDFLAP: a flap behind a wheel that stops mud
+MUDFLAT: muddy land left bare at low tide
+MUDPACK: a paste of mud for the face
+MUGGLE: a person without magic
+MUKLUK: a soft warm boot of the Arctic
+MULTI: many
+MUNCHIES: snacks, or a sudden wish for them
+MUNCHKIN: a small person
+MUSICALE: a private concert
+MUZAK: dull background music
+NAFF: tasteless, in Britain
+NARC: a police officer who hunts drug dealers
+NARKY: irritable, in Britain
+NEMESIS: a rival who cannot be beaten
+NERDY: very keen on study or technology
+NETBOOK: a small light laptop
+NEWBIE: a beginner
+NEWSGROUP: an online place to discuss a topic
+NEWSHOUND: a keen reporter
+NITRO: an explosive liquid, for short
+NODAL: to do with a point where lines meet
+NONDAIRY: made without milk
+NONUSER: a person who does not use something
+NONVOTING: without the right to vote
+NOONTIME: the middle of the day
+NOTELET: a small folded card for a short letter
+NUCLEIC: to do with the acids in living cells
+NUISANCE: an annoying person or thing
+NUTMEAT: the part of a nut that is eaten
+OBEISANT: showing deep respect
+OFFLINE: not connected to the internet
+OIK: a rude person, in Britain
+ONLINE: connected to the internet
+OUTDO: do better than
+OUTGUN: have more or better guns than
+OUTLAY: money spent
+OUTWEAR: last longer than
+OVENPROOF: not damaged by the heat of an oven
+OVERBEAR: crush by force
+OVEREAT: eat too much
+OVERFLY: fly over
+OVERGROW: cover with plants
+OVERHANG: stick out above
+OVERLIE: lie on top of
+OVERRIDE: use power to cancel
+OVERSELL: sell more than there is
+OVERSPEND: spend too much
+OVERWRITE: write on top of
+PAINTWORK: a painted surface
+PAIRWISE: in pairs
+PALAZZO: a grand Italian house
+PALMTOP: a computer that fits in the hand
+PALP: a feeler near an insect’s mouth
+PAPARAZZI: photographers who chase famous people
+PAPERBARK: an Australian tree with peeling bark
+PAPERGIRL: a girl who delivers newspapers
+PARKOUR: running, jumping and climbing through a city
+PARTWAY: some of the way
+PAYOUT: a large sum paid
+PAYPHONE: a public phone that takes money
+PAYWALL: a block on a website for those who have not paid
+PEDALO: a small boat moved by pedals
+PEEWEE: a small person or thing
+PENCE: more than one penny, in Britain
+PENFRIEND: a friend you write letters to
+PEND: wait to be decided
+PHENOM: a person with amazing talent
+PHISH: trick people online into giving secrets
+PHOBIC: having a strong fear
+PHONECARD: a card used to pay for calls
+PHYSIO: treatment of the body with exercise
+PICANTE: hot and spicy
+PIKER: a stingy person
+PINEWOOD: a wood of pine trees
+PINUP: a picture of an attractive person
+PIPSQUEAK: a small person who does not matter
+PIXEL: one of the tiny dots in a screen’s picture
+PLANTAR: to do with the sole of the foot
+PLAYLIST: a list of songs to play
+PLUGIN: a small program added to a larger one
+PODCAST: a radio-like show to download
+POLYAMORY: having more than one partner, openly
+POMPOM: a fluffy ball on a hat or for cheering
+POPPA: a father
+PORTSIDE: the left side of a ship
+POSTHASTE: as fast as possible
+POSTIE: a person who delivers mail
+POUTY: sulky, with lips pushed out
+PRENUP: a contract made before a wedding
+PREP: get ready
+PREPPY: neat and like a private school student
+PREPPIE: neat and like a private school student
+PREQUEL: a story set before an earlier one
+PRESHRINK: shrink cloth before it is made into clothes
+PREVIEWER: a person or program that shows something early
+PROFILER: a person who works out what a criminal is like
+PROVOLONE: a firm Italian cheese
+PSYCH: prepare the mind|psychology, for short
+PUFFA: a thick padded jacket
+PUNCHLINE: the words that make a joke funny
+PWN: beat completely, in a game
+PYRO: a person who loves lighting fires
+QUEER: strange|not heterosexual
+QUILTER: a person who makes quilts
+QUOKKA: a small smiling Australian animal
+RABBLE: a noisy crowd
+RAGA: a pattern of notes in Indian music
+RAGGEDY: torn and untidy
+RAGTAG: untidy and mixed
+RAGU: a meat sauce for pasta
+RAMEN: Japanese noodle soup
+REBOOT: start again
+RECON: a look at enemy land, for short
+REEK: smell very bad
+REF: a referee
+REFORMAT: arrange data in a new way
+REGIFT: give away a present you were given
+REHAB: treatment to beat an addiction
+RELAX: rest and be calm
+REMIX: a new version of a song
+REMAKE: make again
+REORG: a change in how a company is run, for short
+REROUTE: send a different way
+RETAKE: take again
+RETREAD: put a new surface on a tyre
+RETURNEE: a person who comes back
+RETWEET: share someone else’s tweet
+RIFFRAFF: people thought to be worthless
+RINGTONE: the sound a phone makes for a call
+RIVERBOAT: a boat used on a river
+ROADSHOW: a show that travels around
+ROADWORK: repairs to a road
+ROBOCALL: a phone call made by a machine
+ROMCOM: a funny film about love
+ROUST: force out of bed
+RUGRAT: a small child
+RUNAROUND: a set of excuses
+RUNT: the smallest animal in a litter
+SAFARI: a trip to see wild animals
+SAGGY: hanging loosely
+SAILBOARD: a board with a sail
+SAMBUCA: an Italian liqueur that tastes of aniseed
+SANGFROID: calm in danger
+SARGE: a sergeant
+SARNIE: a sandwich, in Britain
+SATAY: meat on sticks with peanut sauce
+SAVVY: clever about practical things
+SCOOCH: slide along a seat
+SCRUNCHY: a cloth-covered band for hair
+SCUBA: gear for breathing under water
+SCUMBAG: a nasty person
+SCUZZY: dirty and unpleasant
+SELFIE: a photo you take of yourself
+SEQUITUR: something that follows logically
+SHALOM: a Hebrew greeting that means peace
+SHEAVE: a wheel with a groove for a rope
+SHOPPE: a shop, spelled the old way
+SHOPTALK: talk about work
+SHORTWAVE: a kind of radio that reaches far
+SHOWBIZ: the world of entertainment
+SHOWOFF: a person who wants to be admired
+SHRED: cut into thin strips
+SHRIVE: hear a confession, in the old church
+SICKO: a cruel or disturbed person
+SIDEARM: a weapon worn at the side
+SIMP: a person who is too eager to please
+SIMPATICO: easy to get along with
+SITCOM: a funny TV series
+SITH: since, in old writing
+SKEETER: a mosquito
+SKIVVY: a servant who does dirty work
+SKYJACKER: a person who takes over a plane by force
+SKYWRITER: a pilot who writes in smoke
+SLIDESHOW: a series of pictures shown in turn
+SLINK: move in a quiet, sneaky way
+SLUMLORD: a person who rents out awful homes
+SLUR: speak unclearly|an insulting remark
+SMACKDOWN: a hard fight or defeat
+SMARTEN: make neater
+SMARTY: a person who thinks they are clever
+SMIDGE: a tiny amount
+SMOOT: a jokey unit of length, about 1.7 meters
+SMOOSH: squash
+SNAFU: a mix-up
+SNARK: sharp, mocking humor
+SNARKY: sharp and mocking
+SNORKELER: a person who swims with a breathing tube
+SNOWPLOW: a vehicle that clears snow
+SNUG: warm and cozy
+SOULMATE: a person perfectly suited to another
+SPEEDSTER: a very fast person or car
+SPLOTCHY: covered in uneven marks
+SPORK: a spoon and fork in one
+SPUMONI: Italian ice cream in layers
+SQUEE: squeal with delight
+SQUIGGLE: a short wavy line
+SQUIRREL: a bushy-tailed animal that hides nuts
+SRIRACHA: a hot chili sauce from Thailand
+STANCH: stop the flow of blood
+STANDOUT: a person or thing better than the rest
+STANDUP: comedy told alone on a stage
+STAT: a number that sums something up|at once, in a hospital
+STATEHOOD: being a state
+STATESIDE: in or to the United States
+STENCH: a very bad smell
+STEPDAD: a stepfather
+STEPMOM: a stepmother
+STICKY: tending to hold on to things it touches
+STINK: smell very bad
+STRIVE: try very hard
+STUNNER: a very attractive person
+STUNTMAN: a person who does dangerous scenes in films
+SUBPLOT: a smaller story within a story
+SUBPRIME: lent to people who may not pay back
+SUBTEEN: a child not yet thirteen
+SUBTEXT: a meaning that is not said outright
+SUDOKU: a puzzle of numbers in a grid
+SUPERHERO: a hero with amazing powers
+SUPERSIZE: very large
+SUREFIRE: certain to succeed
+SURCEASE: a stop or a rest
+SWOLE: very muscular
+TALLYHO: a hunter’s cry
+TASER: a gun that gives an electric shock
+TATTOOIST: a person who makes tattoos
+TEABAG: a small bag of tea leaves
+TEALIGHT: a small candle in a metal cup
+TELETHON: a long TV show that raises money
+TELETYPE: an old machine that sent typed messages
+TEMP: a worker hired for a short time
+TEXTUAL: to do with written words
+TEXTURAL: to do with how a surface feels
+THESAURUS: a book of words with similar meanings
+THINGY: a thing whose name is forgotten
+TIFF: a small quarrel
+TIMEOUT: a short break in play
+TIMESCALE: the length of time something takes
+TIMESTAMP: a record of when something happened
+TIMEZONE: an area where all clocks agree
+TITMOUSE: a small songbird
+TOFU: soft white food made from soybeans
+TOKENISM: doing the least possible for show
+TOKE: a puff on a cigarette
+TONG: one arm of a tool for gripping things
+TOOLBAR: a row of buttons on a screen
+TOOLKIT: a set of tools
+TOWNHOUSE: a tall house joined to others
+TRANS: living as a different gender from that given at birth
+TRASHCAN: a container for trash
+TRENDY: very fashionable
+TRIATHLON: a race of swimming, cycling and running
+TRIFECTA: a bet on the first three, in order
+TRIFOCALS: glasses with three strengths of lens
+TROLL: a giant or dwarf in Norse tales
+TROMP: walk heavily
+TRUCKLOAD: as much as a truck can carry
+TRUTHER: a person who doubts the official story
+TURBO: a fan that gives an engine more power
+TURDUCKEN: a chicken in a duck in a turkey
+TWEAKER: a person who makes small changes
+TWEEN: a child almost in their teens
+TWEEP: a person who follows another on Twitter
+TWERK: dance with fast hip shakes
+TWITCHY: nervous and restless
+TYPEWRITE: write with a typewriter
+UMBILICUS: the navel
+UMIAK: a large open Inuit boat
+UNBIDDEN: without being asked
+UNDERARM: the armpit
+UNDERFEED: give too little food
+UNDERFLOW: a current below the surface
+UNDERGO: go through an experience
+UNDERLIE: be beneath or be the cause of
+UNDERMOST: lowest of all
+UNDERPAY: pay too little
+UNDERSELL: sell at a lower price than
+UNDERTAKE: agree to do
+UNDERUSED: not used enough
+UNEATEN: not eaten
+UNFETTER: set free from chains
+UNFRIEND: remove from an online list of friends
+UNGLUED: very upset
+UNINSTALL: remove a program from a computer
+UNLATCH: open by lifting a latch
+UNQUOTE: said at the end of someone’s words
+UNSNAP: open the snaps of
+UNSTOP: remove a blockage from
+UPCYCLE: turn waste into something better
+UPSELL: persuade a buyer to spend more
+UPSURGE: a sudden rise
+UPSWING: an improvement
+USERNAME: a name used to log in
+VAPE: breathe in mist from an electronic cigarette
+VEEP: a vice president
+VEGGIE: a vegetable
+VITTLES: food, in old speech
+VIBE: a mood or feeling a place gives off
+VIBEY: with a good mood
+VLOG: a video diary online
+VUVUZELA: a loud plastic horn blown at soccer games
+WACK: very bad, in slang
+WALE: a raised line on cloth or skin
+WATERBED: a bed with a water-filled mattress
+WEBCAST: a broadcast over the internet
+WEBCAM: a camera linked to a computer
+WEBINAR: a class held over the internet
+WEBISODE: an episode shown online
+WEEPIE: a sad film
+WELP: said when giving up on something
+WETSUIT: a rubber suit for cold water
+WHITEWALL: a tyre with a white band
+WIFI: a wireless link to the internet
+WIKI: a website that readers can edit
+WINGNUT: a nut with two wings to turn by hand
+WINGTIP: the end of a wing
+WINGSPAN: the distance from one wing tip to the other
+WIST: knew, in old writing
+WOKE: alert to unfairness in society
+WOMENFOLK: the women of a family or place
+WONKY: crooked or shaky
+WOOF: the sound a dog makes
+WOOLLY: made of wool, or like it
+WOOT: a cheer
+WORKFARE: a system where people work for benefits
+WORKUP: a full medical check
+WUSS: a weak or timid person
+WUSSY: a weak or timid person
+WYVERN: a two-legged dragon
+YACHTIE: a person who sails yachts
+YEAH: yes, said casually
+YEST: yeast, in old spelling
+ZIPLINE: a cable for sliding down
+ZING: a lively quality|move fast with a hum
+ZINE: a homemade magazine
+ZOMBIE: a dead body that walks
+ZONK: tire out
+ZOOM: move very fast
+ZULU: the letter Z, over the radio
+
+Forms that don't follow the usual pattern.
+
+= BEEN=BE WAS=BE WERE=BE IS=BE HAS=HAVE HAD=HAVE DID=DO DONE=DO DOES=DO OVERRODE=OVERRIDE UNDERGONE=UNDERGO UNDERWENT=UNDERGO UNDERTOOK=UNDERTAKE UNDERLAIN=UNDERLIE
+= PHENOMENA=PHENOMENON FORBORNE=FORBEAR FROLICKED=FROLIC HAMSTRUNG=HAMSTRING MIMICKED=MIMIC MIMICKING=MIMIC PANICKED=PANIC PANICKING=PANIC PICNICKED=PICNIC MAGICKED=MAGIC MESDAMES=MADAM MONIES=MONEY OUTLAID=OUTLAY OVERBORNE=OVERBEAR OVEREATEN=OVEREAT OVERGREW=OVERGROW OVERGROWN=OVERGROW OVERHUNG=OVERHANG OVERLAIN=OVERLIE
+= RELAID=RELAY REMADE=REMAKE RETOOK=RETAKE RETAKEN=RETAKE RETROD=RETREAD SLUNK=SLINK STANK=STINK STUNK=STINK STROVE=STRIVE STRIVEN=STRIVE JOYRODE=JOYRIDE JOYRIDDEN=JOYRIDE UNDERPAID=UNDERPAY UNDERSOLD=UNDERSELL TYPEWROTE=TYPEWRITE OVERSOLD=OVERSELL OVERSPENT=OVERSPEND OVERFLEW=OVERFLY OVERFLOWN=OVERFLY OVERWROTE=OVERWRITE
+= OUTWORE=OUTWEAR OUTWORN=OUTWEAR MISDID=MISDO MISDONE=MISDO MISDEALT=MISDEAL SHRIVEN=SHRIVE SPAKE=SPEAK REDREW=REDRAW REDRAWN=REDRAW PRESHRANK=PRESHRINK PRESHRUNK=PRESHRINK PALAZZI=PALAZZO MAFIOSI=MAFIOSO MINUTIAE=MINUTIA TITMICE=TITMOUSE THESAURI=THESAURUS TERMINI=TERMINUS PAPYRI=PAPYRUS PROGNOSES=PROGNOSIS SYNTHESES=SYNTHESIS NEMESES=NEMESIS
+= BASEMEN=BASEMAN BINMEN=BINMAN FUNNYMEN=FUNNYMAN STUNTMEN=STUNTMAN LAYPEOPLE=LAYPERSON LAYWOMEN=LAYWOMAN GENII=GENIUS BRONCHI=BRONCHUS STYLI=STYLUS LARVAE=LARVA PUPAE=PUPA NOVAE=NOVA NIMBI=NIMBUS PHYLA=PHYLUM SEPTA=SEPTUM TRACHEAE=TRACHEA PATELLAE=PATELLA ULNAE=ULNA PLECTRA=PLECTRUM BUCKTEETH=BUCKTOOTH INTERWOVE=INTERWEAVE WINDBLOWN=WIND EXES=EX KNICKER=KNICKERS
+
+More everyday words, many of them British, Australian or recent.
+
+ALKALI: a substance that cancels out acid
+AMONG: in the middle of or one of
+AMONGST: in the middle of or one of
+AMIDST: in the middle of
+ABSURDIST: to do with a silly, meaningless world
+ALACK: a cry of sorrow, in old writing
+ANENT: about, in Scotland
+ANTIVENOM: medicine that treats a snake bite
+ARVO: afternoon, in Australia
+ARCHFIEND: a chief devil
+AVAUNT: go away, in old writing
+AWARDEE: a person who is given an award
+BADMAN: an outlaw
+BAGGIE: a small plastic bag
+BALDFACED: openly, without shame
+BALLADRY: ballads as a group
+BANKCARD: a card from a bank used to pay
+BARBACOA: Mexican slow-cooked meat
+BARHOP: go from one bar to the next
+BARRE: a rail used for ballet practice
+BATTLEAXE: a heavy axe used in war
+BETAKE: go, as in “betake yourself”
+BETHINK: remember or consider, in old writing
+BEWIGGED: wearing a wig
+BICKIE: a cookie, in Australia
+BIKKIE: a cookie, in Britain
+BIENNIUM: a period of two years
+BILLYCAN: a tin can for boiling water over a campfire
+BIOSENSOR: a device that detects living things or their chemicals
+BLOOP: a short low sound|a weak hit in baseball
+BLOWIE: a large fly, in Australia
+BLUDGER: a lazy person, in Australia
+BLUET: a small blue flower
+BOGAN: a rough, unfashionable person, in Australia
+BOGEYMAN: a monster that scares children
+BOGYMAN: a monster that scares children
+BOOGIEMAN: a monster that scares children
+BOMBSITE: a place wrecked by a bomb
+BONEYARD: a cemetery
+BONZA: excellent, in Australia
+BONZE: a Buddhist monk
+BOOMBOX: a large portable music player
+BOUZOUKI: a long-necked Greek stringed instrument
+BOWWOW: the sound of a dog’s bark
+BOXROOM: a small room for storage
+BREEZEWAY: a roofed passage with open sides
+BREKKIE: breakfast, in Australia
+BREKKY: breakfast, in Australia
+BRUMBY: a wild horse of Australia
+BRUSHOFF: a rude refusal
+BUILTIN: made as part of something larger
+BULLSEYE: the centre of a target
+BUNYIP: a monster of Australian swamps
+BUSGIRL: a girl who clears tables in a restaurant
+BUSHFIRE: a fire in wild country
+CABALLERO: a Spanish gentleman
+CABLECAST: a broadcast by cable television
+CACHEPOT: an ornamental pot for a plant
+CADUCEUS: a staff with two snakes round it
+CALABOOSE: a jail
+CANDLELIT: lit by candles
+CARAVEL: a small fast sailing ship of long ago
+CARNY: a person who works at a carnival
+CARRYOVER: something left from before
+CASHBOOK: a record of money in and out
+CEP: a tasty brown mushroom
+CHANSON: a French song
+CHANTEUSE: a woman who sings in nightclubs
+CHAPBOOK: a small book of poems or stories
+CHAPPIE: a man or boy
+CHARLADY: a woman who cleans houses, in Britain
+CHARLIE: a silly person|the letter C, over the radio
+CHATLINE: a phone line for talking to strangers
+CHECKBOX: a small square to tick
+CHESTFUL: as much as a chest can hold
+CHIEFDOM: a land ruled by a chief
+CHILI: a hot pepper
+CHOOK: a chicken, in Australia
+CIG: a cigarette
+CLUBLAND: an area full of nightclubs
+COACHWORK: the painted body of a car
+COHEIR: a person who shares in what is left to them
+COLEY: a sea fish like cod
+COLONELCY: the rank of colonel
+COLORANT: something that gives color
+COLOURANT: something that gives color
+COLORWAY: one of the colors a design comes in
+COLOURWAY: one of the colors a design comes in
+COLOURIST: an artist who uses color well
+COMPLICIT: helping in something wrong
+CONMAN: a man who tricks people out of money
+COOEE: a long call used to find people, in Australia
+COOLABAH: an Australian gum tree
+COOLIBAH: an Australian gum tree
+COOPERAGE: the work of making barrels
+COPAY: the part of a medical bill a patient pays
+COR: a cry of surprise, in Britain
+CORPSMAN: a soldier trained to give first aid
+COSSIE: a swimsuit, in Australia
+COUNCILOR: a member of a council
+COZZIE: a swimsuit, in Australia
+CRACKHEAD: a person addicted to crack
+CREME: cream, or a thick liqueur
+CREWEL: embroidery with wool
+CROPLAND: land where crops grow
+CRU: a French vineyard
+CZARISM: rule by a czar
+DAEMONIC: like a spirit or demon
+DAN: a level of black belt
+DAP: fish by dipping bait lightly
+DECENNIAL: happening every ten years
+DEL: a symbol like an upside-down triangle
+DEWCLAW: a small extra toe on a dog
+DEX: a drug that keeps people awake, for short
+DEY: a ruler of old Algiers
+DIDDUMS: said to a sulky child, in Britain
+DIGICAM: a digital camera
+DINGUS: a thing whose name is forgotten
+DINKUM: genuine, in Australia
+DITSY: silly and forgetful
+DITZ: a silly, forgetful person
+DIV: a stupid person, in Britain
+DJELLABA: a long hooded robe worn in Morocco
+DOBRO: a guitar with a metal disk
+DOGEARED: with folded page corners
+DOGNAPPER: a person who steals dogs
+DOM: a title for some monks
+DOOFUS: a silly person
+DOONA: a quilt, in Australia
+DOP: a small drink, in South Africa
+DOR: a buzzing beetle
+DORK: an awkward, uncool person
+DRIFTNET: a huge fishing net that drifts
+DRONGO: a glossy black bird|a fool, in Australia
+DRUGGIE: a person who takes drugs
+DUNNY: a toilet, in Australia
+DUI: driving after drinking, for short
+DUP: open, in very old writing
+DURST: dared, in old writing
+DUX: the top student in a school
+EARBASH: talk at someone for too long, in Australia
+EAU: water, in French
+ECOCIDE: the destruction of nature
+EGAD: a mild cry of surprise, in old writing
+ELT: a young pig, in some dialects
+EME: an uncle, in Scotland
+ENCYST: enclose in a sac
+ENDMOST: nearest the end
+ERELONG: soon, in old writing
+ERF: a plot of land, in South Africa
+ERK: a low-ranking airman, in old slang
+ERRATUM: a mistake in print
+ERODIBLE: able to be worn away
+ESKY: a box that keeps drinks cold, in Australia
+EUTHANIZE: end a sick animal’s life gently
+EXIGENCE: an urgent need
+EXURB: an area beyond the suburbs
+EYEOPENER: a surprising thing that teaches you something
+FACEPALM: cover the face with a hand in dismay
+FASTBACK: a car with a long sloping back
+FELLOWMAN: another human being
+FEU: a kind of land right in Scotland
+FID: a pin for opening the strands of a rope
+FIFER: a person who plays a fife
+FIGHTBACK: an effort to win after losing ground
+FIL: a coin of some Arab countries
+FIRETRUCK: a truck that carries firefighters
+FIZ: a hissing or bubbling sound
+FLAGMAN: a person who signals with a flag
+FLAGRANCE: open and shocking badness
+FLAREUP: a sudden outburst
+FLATLAND: land with no hills
+FLESHPOT: a place of luxury and pleasure
+FLYLEAF: a blank page at the front of a book
+FLYSHEET: the outer cover of a tent
+FOLIC: a kind of acid that is a vitamin
+FOLKLORIC: to do with folklore
+FOLKWAY: a custom of a group of people
+FON: a warm dry mountain wind
+FOPPERY: foolish care about clothes
+FOREKNOW: know beforehand
+FOSSICK: rummage about, in Australia
+FOU: drunk, in Scotland
+FOXFIRE: a glow given off by rotting wood
+FOY: a farewell feast, in Scotland
+FREEBASE: a pure form of cocaine
+FRITZ: broken, as in “on the fritz”
+FROUFROU: frills and fancy decoration
+FUB: cheat or put off
+FUHRER: a leader with total power
+FUEHRER: a leader with total power
+FUM: a phoenix in Chinese tales
+FURPHY: a rumor, in Australia
+GAE: go, in Scotland
+GALAH: a pink and grey Australian cockatoo
+GAM: a leg|a group of whales
+GAMESTER: a person who plays games or gambles
+GAN: went, in old writing
+GAWD: God, spelled as it sounds
+GED: a pike, in Scotland
+GEDDIT: do you get it, said quickly
+GEMOLOGY: the study of gems
+GEMMOLOGY: the study of gems
+GER: a round felt tent of Mongolia
+GEY: very, in Scotland
+GHI: clear butter used in Indian cooking
+GIGAWATT: a billion watts
+GIP: cheat
+GIRT: surrounded
+GIVEBACK: something returned
+GLISSANDO: a slide up or down the notes
+GLOBALIST: a person who favors worldwide trade
+GLOBALISM: a worldwide way of planning
+GON: a unit for measuring angles
+GOODO: good, in Australia
+GOOSESTEP: march without bending the knees
+GORP: a snack of nuts and dried fruit
+GOX: oxygen as a gas
+GRANDAM: a grandmother or old woman
+GREENIE: a person who cares for nature, in Australia
+GRUNION: a small fish that spawns on beaches
+GUE: a kind of violin from Shetland
+GUESTBOOK: a book that visitors sign
+GUNSHIP: a helicopter with heavy guns
+GUP: gossip, in India
+GUSSY: dress up, as in “gussied up”
+GYVE: a chain for the leg
+HADST: had, in old writing
+HAJJ: the journey to Mecca
+HALFPENNY: an old British coin worth half a penny
+HANGUP: a worry that is hard to shake off
+HATCHECK: a place to leave hats and coats
+HEARTY: warm and cheerful
+HELLBENT: determined to do something reckless
+HEREON: on this
+HEREUNTO: to this, in legal writing
+HERNIATE: push through in a hernia
+HIPBATH: a small bath to sit in
+HIRAGANA: the rounded Japanese letters
+HOCKSHOP: a pawnshop
+HOGTIE: tie all four feet of
+HOKE: make corny, as in “hoked up”
+HOKY: corny or fake
+HOKIER: more corny
+HOKIEST: most corny
+HOM: a sacred plant of old Persia
+HOON: a person who drives recklessly, in Australia
+HORA: a circle dance of Israel and Romania
+HOWBEIT: nevertheless, in old writing
+HOWZAT: a shout to a cricket umpire
+HUI: a gathering, in New Zealand
+IDEM: the same, in lists of books
+IMITABLE: able to be copied
+IMPATIENS: a garden plant with bright flowers
+IMPLOSIVE: bursting inwards
+INDWELL: live inside
+INFIGHTER: a person who fights at close range
+INSTATE: put into an office
+IRIDES: more than one iris
+JACKAROO: a trainee on an Australian sheep farm
+JILLAROO: a woman trainee on an Australian sheep farm
+JATO: a takeoff helped by rockets
+JEE: a mild cry of surprise
+JETPORT: an airport for jets
+JIFF: a moment
+JOBSHARE: split one job between two people
+JOBSWORTH: a person who sticks to petty rules
+JOL: a party, in South Africa
+JOW: ring a bell, in Scotland
+JUMBUCK: a sheep, in Australia
+JUN: a small coin of North Korea
+JUS: a thin gravy
+KADDISH: a Jewish prayer for the dead
+KANA: the Japanese letters that stand for sounds
+KANGA: a kangaroo
+KANJI: Japanese characters that came from Chinese
+KARMIC: to do with karma
+KATAKANA: the angular Japanese letters
+KERBSIDE: the edge of a pavement
+KET: carrion or filth, in some dialects
+KEYPUNCH: a machine that made holes in cards
+KICKBALL: a game like baseball with a kicked ball
+KIF: a dreamy state
+KINEMATIC: to do with movement
+KISSOFF: a rude dismissal
+KIWIFRUIT: a green fruit with a fuzzy brown skin
+KNURL: a small ridge that gives grip
+KUCHEN: a German coffee cake
+KUE: the letter Q
+LAMBSWOOL: soft wool from a lamb
+LAMINGTON: a chocolate and coconut sponge square
+LARRIKIN: a cheeky, wild youth, in Australia
+LAZY: not willing to work
+LEFTWARD: towards the left
+LEFTWARDS: towards the left
+LEGWARMER: a knitted cover for the lower leg
+LEI: a garland of flowers
+LEP: leapt, in some dialects
+LEUKEMIC: to do with leukemia
+LIED: a German song
+LIEDER: German songs
+LIEF: gladly
+LIFEBUOY: a ring that keeps a person afloat
+LINEFEED: the signal that starts a new line
+LOD: a measure of how likely two genes are linked
+LOLCAT: a funny picture of a cat with words
+LOR: a mild cry of surprise, in old Britain
+LORIS: a small slow animal with big eyes
+LORN: lonely and left behind
+LOVECHILD: a child whose parents are not married
+LOYALISM: support for a ruler or government
+LUGHOLE: an ear, in Britain
+MAA: make the sound of a goat
+MADDING: acting madly, as in “the madding crowd”
+MADRASSA: a Muslim school
+MAGICKING: using magic on
+MAHARISHI: a Hindu wise man
+MAL: an illness, in French
+MANICALLY: in a wild, excited way
+MANTES: more than one mantis
+MAPMAKER: a person who makes maps
+MARKETEER: a person who sells in a market
+MATZOTH: flat breads eaten at Passover
+MAYST: may, in old writing
+MEATHEAD: a stupid person
+MEETUP: an arranged informal meeting
+MENTALIST: a performer who seems to read minds
+MESSIEURS: gentlemen, in French
+METATARSI: the long bones of the foot
+METHOUGHT: it seemed to me, in old writing
+MICROLOAN: a very small loan
+MILLAGE: a rate of tax
+MOE: more, in old writing
+MOG: a cat, in Britain
+MOGGIE: a cat, in Britain
+MONEYBOX: a box for saving coins
+MONIST: a person who thinks everything is one thing
+MONOCULAR: for one eye
+MONSOONAL: to do with the monsoon
+MOR: a layer of acid soil
+MOSSIE: a mosquito, in Australia
+MOUTHFEEL: how food feels in the mouth
+MOZZIE: a mosquito, in Australia
+MUDROOM: a room for taking off muddy boots
+MUNCHIE: a snack
+MUSKEG: a mossy northern bog
+MUSKIE: a large North American pike
+MUX: send several signals along one wire
+MYC: a gene linked to cancer
+NANA: a grandmother|a banana
+NAT: a nationalist, for short
+NEARSHORE: close to the shore
+NEEDS: of necessity, as in “must needs”
+NEP: catnip, in some dialects
+NEPENTHE: a drink that makes people forget sorrow
+NOH: a classical Japanese play with masks
+NONCOMBAT: not involving fighting
+NONFOOD: not food
+NONISSUE: a thing that does not matter
+NONPAYING: not paying
+NONVOTER: a person who does not vote
+NOSECONE: the pointed front of a rocket
+NOVENE: a set of nine
+NUMBSKULL: a stupid person
+NUTPICK: a pointed tool for picking out nuts
+OBO: a boat that carries ore, bulk goods and oil
+OCKER: a rough Australian man
+OFFSITE: away from a place of work
+OFFTRACK: away from a racetrack
+ONSCREEN: shown on a screen
+ONSITE: at a place of work
+OPCODE: a computer instruction
+OUTSPEND: spend more than
+OUTDRAW: draw a bigger crowd or a faster gun than
+OUTFIGHT: fight better than
+OWT: anything, in northern England
+OXBLOOD: a dark red-brown color
+OXYMORON: two words that seem to disagree, like “bitter sweet”
+PADDY: a wet field where rice grows
+PANATELLA: a long thin cigar
+PAPPY: a father
+PARATROOP: to do with soldiers who parachute
+PATROON: a landowner in old Dutch New York
+PEEPBO: a game of hiding the face, for babies
+PETER: fade away, as in “peter out”
+PHASEOUT: a gradual end
+PHAT: excellent, in slang
+PICTOGRAM: a picture that stands for a word
+PIECRUST: the pastry part of a pie
+PINSETTER: a machine that sets up bowling pins
+PINYIN: Chinese written in our alphabet
+PITAPAT: a quick tapping sound
+PLACEKICK: a kick at a ball set on the ground
+PLANELOAD: as many as a plane can carry
+PLAYGROUP: a group where small children play together
+PLENARY: attended by all members|full
+PLU: plural, for short
+PLUVIAL: to do with rain
+POKIE: a slot machine, in Australia
+POLLIE: a politician, in Australia
+POLY: a kind of plastic or cloth, for short
+POMANDER: an orange stuck with cloves for its scent
+POOLSIDE: the area beside a swimming pool
+POPPADOM: a thin crisp Indian bread
+POPUP: a window or shop that appears suddenly
+PORKY: fat, or like pork|a lie, in Britain
+POSTWOMAN: a woman who delivers mail
+POUF: a large firm cushion used as a seat
+PRACTICUM: a course of practical training
+PREGAME: before a game
+PREHUMAN: from before humans existed
+PREMED: a student getting ready for medical school
+PRESORT: sort beforehand
+PRESSIE: a gift, in Britain
+PRETTY: nice to look at
+PREZZIE: a gift, in Britain
+PROFORMA: a standard form
+PUNCHBAG: a heavy bag that boxers hit
+PUNCHEON: a large cask
+PUNDITRY: the opinions of experts
+PUSHBIKE: a bicycle
+PZAZZ: energy and style
+QUAYSIDE: the area beside a quay
+QUICKFIRE: following very fast
+QUINOA: a grain-like seed from South America
+QUIPSTER: a person who makes witty remarks
+QUORATE: with enough people present to vote
+QWERTY: the usual layout of a keyboard
+RACEGOER: a person who goes to horse races
+RADIOMAN: a person who works a radio
+RAGGA: a style of dance music from Jamaica
+RAILCARD: a card for cheaper train tickets
+RATBAG: a nasty person, in Britain
+RAX: stretch, in Scotland
+RECOLOUR: color again
+REFREEZE: freeze again
+REGEX: a code for matching text, for short
+REGO: the registration of a car, in Australia
+REGROWTH: growth that comes back
+REPAVE: pave again
+RESALABLE: able to be sold again
+RESEW: sew again
+RESIDUUM: what is left over
+RESIT: take an exam again
+RESOW: sow again
+RESTRING: put new strings on
+RETYE: tie again
+RET: soak flax to loosen the fibres
+REVERB: an echo effect in music
+REWEAVE: weave again
+REZ: land set aside for Native Americans, for short
+REZONE: change what an area may be used for
+RIDERSHIP: the number of passengers
+RIGHTO: all right, in Britain
+RIGHTWARD: towards the right
+RIPOFF: something that costs far too much
+RIVEN: split apart
+RIZ: rose, in some dialects
+ROBOTIZE: give work to robots
+ROC: a giant bird of legend
+ROCKFALL: a fall of loose rocks
+ROGER: message received, over the radio
+ROLLMOP: a rolled pickled herring
+ROOTKIT: software that hides inside a computer
+RORT: a trick or a wild party, in Australia
+ROSEWATER: water scented with roses
+RUC: a giant bird of legend
+RUCHED: gathered into pleats
+RUNLET: a small stream
+SAI: a Japanese dagger with three points
+SANDHOG: a person who digs tunnels
+SANDSHOE: a light canvas shoe, in Australia
+SANSERIF: a plain style of printed letter
+SAR: a kind of sea bream
+SARKY: sarcastic, in Britain
+SCHOOLKID: a child who goes to school
+SCORELINE: the score in a match
+SCRAPYARD: a place for old cars and metal
+SCRIBAL: to do with scribes
+SCRUMP: steal apples from a tree, in Britain
+SEAFLOOR: the bottom of the sea
+SEATMATE: a person in the next seat
+SECLUSIVE: liking to be alone
+SENDOFF: a farewell party
+SERVERY: a place where meals are served
+SETSQUARE: a triangular tool for drawing lines
+SHAMANIC: to do with a shaman
+SHARECROP: farm land and pay with part of the crop
+SHEILA: a woman, in Australia
+SHEW: show, in old spelling
+SHINGUARD: a pad that protects the shin
+SHONKY: of poor quality, in Australia
+SHORTIE: a short person
+SHORTY: a short person
+SHUTOFF: a valve or switch that stops something
+SICKIE: a day off for a pretended illness
+SICKOUT: a protest where all workers call in sick
+SIDEMAN: a musician who backs up a star
+SIRREE: sir, said for emphasis
+SITARIST: a person who plays the sitar
+SITEMAP: a plan of the pages on a website
+SKERRICK: a tiny amount, in Australia
+SKETCHPAD: a pad of paper for drawing
+SKEWBALD: with patches of white and another color
+SKITE: boast, in Australia
+SKOAL: a drinking toast
+SLEAZEBAG: a nasty, dishonest person
+SLIMLINE: slender in design
+SLIPCASE: a box for a book
+SMASHUP: a bad car crash
+SMOKO: a work break, in Australia
+SNAKESKIN: the skin of a snake
+SNOWLINE: the height above which snow never melts
+SNOWSHED: a roof that keeps snow off a railway
+SOC: a lord’s right to hold a court, long ago
+SOEVER: in any way at all
+SONGFEST: a gathering for singing
+SOOK: a crybaby, in Australia
+SOUNDBAR: a long thin loudspeaker for a TV
+SOUNDBITE: a short quote from a speech
+SOV: a gold coin, for short
+SPACEPORT: a place where spacecraft take off
+SPARKIE: an electrician
+SPEARGUN: a gun that shoots spears under water
+SPIDERWEB: a net a spider spins to catch insects
+SPINNERET: the part of a spider that makes silk
+SPOTLIT: lit by a spotlight
+SQUIDGY: soft and wet
+STARBURST: a pattern of lines spreading out
+STARFRUIT: a yellow fruit with a star-shaped slice
+STEAMPUNK: science fiction set in an age of steam
+STEMWARE: glasses with stems
+STENO: a person who writes in shorthand
+STINKBUG: an insect that gives off a bad smell
+STONKERED: tired out, in Australia
+STONKING: very large or good, in Britain
+STREWTH: a cry of surprise, in Australia
+SUBAREA: a part of an area
+SUBAQUA: to do with diving
+SUBDOMAIN: part of a website’s address
+SUBTENANT: a person who rents from a tenant
+SUBTOPIC: a part of a topic
+SUBZERO: colder than zero
+SUCCUBUS: a female demon that visits sleepers
+SUNBAKE: lie in the sun, in Australia
+SUNBATH: a time spent lying in the sun
+SUNBED: a bed with lamps that tan the skin
+SUNDECK: a deck for lying in the sun
+SUPERGLUE: a very strong glue
+SURROGACY: having a baby for someone else
+SUSS: work out, as in “suss out”
+SWANSONG: a last performance
+SWEETCORN: the sweet yellow kernels of maize
+SWIZZ: a disappointing trick, in Britain
+SYNTH: an electronic keyboard, for short
+TABLA: a pair of small Indian drums
+TACHYON: an imagined particle faster than light
+TAGLINE: a short catchy phrase
+TAIGA: the great northern forest
+TAILBONE: the small bone at the end of the spine
+TANDOORI: cooked in a clay oven, in Indian food
+TARMAC: a hard surface for roads
+TARSUS: the bones of the ankle
+TASKBAR: a row of buttons along a computer screen
+TATAMI: a Japanese straw mat
+TATTIE: a potato, in Scotland
+TAXA: groups used to sort living things
+TEF: an Ethiopian grain
+TELEGENIC: looking good on television
+TELEPLAY: a play written for television
+TELESALES: selling by phone
+TELETEXT: news shown as text on a TV
+TERRAZZO: a floor of polished stone chips
+THEATRICS: showy, exaggerated behavior
+THEREAT: at that
+THEREUNTO: to that, in old writing
+THEW: muscle or strength
+THICKO: a stupid person, in Britain
+TID: a favorable moment, in Scotland
+TIEBREAK: extra play to decide a draw
+TIG: a children’s chasing game
+TIMESHARE: a holiday home owned by several people
+TINNIE: a can of beer, in Australia
+TINTYPE: an old photograph on metal
+TITCH: a very small person
+TIZZ: a state of worry
+TOADYISM: flattery to win favor
+TOASTIE: a toasted sandwich
+TOERAG: a nasty person, in Britain
+TOLLWAY: a road you pay to use
+TONEARM: the arm of a record player
+TOOTSIE: a toe or foot
+TOWELETTE: a small damp paper towel
+TOYBOY: a much younger boyfriend, in Britain
+TRACKSUIT: loose warm clothes for sport
+TREELINE: the height above which no trees grow
+TRIPWIRE: a wire that sets off a trap
+TROPPO: too much, in music
+TROW: believe, in old writing
+TRUCKIE: a truck driver, in Australia
+TRUG: a shallow wooden garden basket
+TUI: a New Zealand bird that mimics sounds
+TUMOROUS: like a tumor
+TUNEUP: small repairs that make an engine run well
+TUPLE: an ordered set of values
+TUPPENNY: costing two pence
+TUQUE: a knitted winter hat
+TUTTI: all together, in music
+TWINSET: a matching sweater and cardigan
+UFOLOGY: the study of flying saucers
+UFOLOGIST: a person who studies flying saucers
+ULE: a rubber tree of Mexico
+UMU: a Polynesian earth oven
+UNBID: not asked for
+UNCAP: take the cap off
+UNCAUGHT: not caught
+UNFIX: loosen
+UNFREEZE: thaw
+UNLEARN: forget on purpose
+UNLIMBER: get ready for use
+UNMEANT: not meant
+UNMET: not satisfied
+UNSHACKLE: free from chains
+UPDRAUGHT: a rising current of air
+UPREAR: lift up
+UPTEMPO: played fast
+UPTREND: a gradual rise
+URE: use or custom, in old writing
+URP: be sick, in slang
+VAW: a letter of the Hebrew alphabet
+VEEJAY: a person who presents music videos
+VEGANISM: living without using animal products
+VEGE: a vegetable
+VEGGE: a vegetable
+VERSA: turned about, as in “vice versa”
+VIN: wine, in French
+VITA: a short account of someone’s life
+VLY: a swamp or marsh
+VOL: a pair of wings, on a coat of arms
+VOYAGEUR: a boatman of the old Canadian fur trade
+WADGE: a thick bundle
+WAITSTAFF: the waiters in a restaurant
+WARPAINT: paint put on the face before battle
+WAST: were, in old writing
+WATERHOLE: a pool where animals drink
+WATERLILY: a plant with flowers that float
+WATERMILL: a mill worked by a stream
+WEAKISH: rather weak
+WEBLOG: an online diary
+WEEN: think or suppose, in old writing
+WELLIE: a rubber boot, in Britain
+WHATSIT: a thing whose name is forgotten
+WHEELIE: a ride on the back wheel only
+WHERETO: to which
+WHEREWITH: with which
+WHILOM: once, in old writing
+WHINGE: complain in a whining way
+WHIZKID: a young person with great talent
+WHOLEFOOD: food with little done to it
+WHOSO: whoever, in old writing
+WHUP: beat or thrash
+WIENIE: a small sausage
+WIGLET: a small wig
+WILDCARD: a card or player that can be anything
+WINDCHILL: how cold the wind makes it feel
+WINDPROOF: keeping out the wind
+WINDROW: a row of cut hay or fallen leaves
+WINGDING: a wild party
+WISEGUY: a person who acts too clever
+WITTER: chatter on and on, in Britain
+WODGE: a thick lump
+WOF: a check that a car is safe, in New Zealand
+WOODBLOCK: a block of wood carved for printing
+WOODLOUSE: a small grey creature that lives under logs
+WOODLICE: small grey creatures that live under logs
+WOODLOT: a small area of trees
+WOODY: like wood
+WOOMERA: a stick for throwing a spear, in Australia
+WORDAGE: the number of words
+WORKSHY: not fond of working
+WORKSITE: a place where work is done
+WORKTOP: a flat kitchen surface
+WORLDVIEW: a way of seeing the world
+WOTCHA: a casual greeting, in Britain
+WOWSER: a person who spoils other people’s fun, in Australia
+WURST: a German sausage
+XENOPHOBE: a person who fears foreigners
+YABBER: talk a lot, in Australia
+YABBY: a small Australian crayfish
+YAGI: a kind of radio aerial
+YAK: a shaggy ox of Tibet|chatter
+YAKKA: hard work, in Australia
+YEGG: a burglar who breaks into safes
+YIPE: a cry of fear
+YOGOURT: thick sour milk
+YONKS: a very long time, in Britain
+YOUSE: you, when speaking to several people
+YUPPIFY: make suit rich young people
+ZEX: a tool for cutting slates
+ZINC: a bluish-white metal
+ZINGY: sharp and lively
+ZIZ: a short sleep
+ZOOKEEPER: a person who looks after zoo animals
+ZOUNDS: a cry of surprise, in old writing
+
+= BETOOK=BETAKE BETAKEN=BETAKE BETHOUGHT=BETHINK ZINCKED=ZINC ZINCKING=ZINC TARMACKED=TARMAC RESAT=RESIT CADUCEI=CADUCEUS FLYLEAVES=FLYLEAF HALFPENCE=HALFPENNY GLISSANDI=GLISSANDO MATZOTH=MATZO SUCCUBI=SUCCUBUS OXYMORA=OXYMORON HAJJES=HAJJ INDWELT=INDWELL FOREKNEW=FOREKNOW FOREKNOWN=FOREKNOW
+= CIRRI=CIRRUS STRATI=STRATUS THROMBI=THROMBUS VERRUCAE=VERRUCA AMPHORAE=AMPHORA MOMENTA=MOMENTUM MENISCI=MENISCUS IAMBI=IAMB BURSAE=BURSA ILIA=ILIUM ILEA=ILEUM SACRA=SACRUM TARSI=TARSUS MEDUSAE=MEDUSA RESIDUA=RESIDUUM ESOPHAGI=ESOPHAGUS OESOPHAGI=OESOPHAGUS UTERI=UTERUS SHEWN=SHEW UNFROZE=UNFREEZE UNLEARNT=UNLEARN BOGYMEN=BOGYMAN CONMEN=CONMAN SCAPULAE=SCAPULA PAPILLAE=PAPILLA EFFLUVIA=EFFLUVIUM MUSKOXEN=MUSKOX RIZ=RISE MISSPOKEN=MISSPEAK DICTA=DICTUM
+
+ADMIN: the paperwork of running something
+AMMO: bullets and shells
+ATTABOY: a shout of praise
+BACKSWING: the backward part of a swing
+BADASS: a tough, impressive person
+BARSTOOL: a tall stool at a bar
+BEDSHEET: a cloth that covers a mattress
+BIOMETRIC: using fingerprints or faces to tell who someone is
+BLUESMAN: a man who sings or plays the blues
+BONJOUR: hello, in French
+BRAVA: a shout of praise for a woman
+BUCKO: a bossy or lively young man
+BUGHOUSE: a kind of chess for four players
+BUNDT: a ring-shaped cake with a hole in the middle
+BUZZY: full of buzzing or excitement
+CABBIE: a taxi driver
+CANTINA: a bar, in Mexico
+CATHOUSE: a place of prostitution
+CHOLO: a young Mexican American man
+CLUCKY: like a broody hen
+COURTSIDE: beside a basketball or tennis court
+CURVEBALL: a ball thrown so that it bends|a surprise
+CUSH: soft and easy
+CYANOTIC: blue from lack of oxygen
+DAMN: a mild curse, or condemn
+DOJO: a hall where martial arts are taught
+DREIDEL: a spinning top used at Hanukkah
+ENTREE: the main dish of a meal
+FACEDOWN: with the face to the ground
+FEMME: a woman, in French
+FIDO: a common name for a dog
+FLYBOY: a pilot
+FRAG: a hand grenade
+FROGGY: like a frog, or hoarse
+GEFILTE: a kind of Jewish fish dish
+GIDDAP: a command to make a horse go
+GOSS: gossip, in Britain
+GRIFT: cheat people out of money
+GRINCH: a person who spoils others’ joy
+GUNG: eager, as in “gung ho”
+HALLO: a greeting
+HAUTE: high-class, as in “haute cuisine”
+HISSY: a fit of temper
+HOCUS: trick, as in “hocus pocus”
+HONEYBUN: a sweet sticky roll|a sweetheart
+HOPPY: tasting of hops
+HORSY: like a horse, or fond of horses
+HURLY: noisy confusion, as in “hurly-burly”
+INBOUNDS: inside the playing area
+JARHEAD: a US marine, in slang
+JIBBER: talk fast and make no sense
+KAHUNA: a wise man or important person in Hawaii
+KARST: rocky land full of caves and holes
+KEWPIE: a small plump doll with a curl on its head
+KISSY: fond of kissing
+LAWYERING: the work of a lawyer
+LOTHARIO: a man who charms many women
+MANO: a hand, as in “mano a mano”
+MERENGUE: a lively dance from the Caribbean
+MILLE: a thousand
+MINO: a straw cape
+MONDO: very large or very much
+MODUS: a way, as in “modus operandi”
+MOLY: a magic herb in old tales
+MUMSY: homely and old-fashioned
+NAMASTE: a greeting with the palms together
+NARCO: a drug dealer
+NEVERMIND: do not worry about it
+NIGHTY: a nightdress
+NITE: night, spelled short
+NOIR: dark crime fiction or film
+NORI: seaweed used to wrap sushi
+NOUVEAU: new, in French
+NUDIE: a naked picture or show
+OKEYDOKE: all right, said cheerfully
+OKEYDOKEY: all right, said cheerfully
+PISTE: a ski run
+PLINK: make a short high ringing sound
+POOKA: a mischievous Irish goblin
+POXY: worthless, in Britain
+PRISS: a prim person
+PROB: a problem, for short
+RAKU: a kind of Japanese pottery
+RANCHO: a ranch or hut
+REPLICANT: a robot that looks human
+RIALTO: a theater district or market
+SEMPER: always, in Latin
+SHANTI: peace, in yoga
+SHAZAM: a word said when doing magic
+SHISH: a skewer, as in “shish kebab”
+SKIPPY: happy and full of skips
+SMARTASS: a person who shows off how clever they are
+SMARTIE: a person who thinks they are clever
+SNOWMELT: water from melted snow
+SNUFFY: full of sniffs
+SQUEEZY: easy to squeeze
+STINKO: smelly, or very bad
+SUBLEVEL: a level below the main one
+SWEETY: a sweetheart
+SYNCH: make things happen together
+TARNATION: a mild cry of anger, in old America
+TARTARE: served raw and chopped
+TERRA: earth, in Latin
+THANKYOU: a word or note that shows you are grateful
+TICKY: full of ticks or ticking
+TIKI: a carved Polynesian figure
+TOCK: the second sound of a clock
+TOUCHE: said when someone makes a good point
+TRATTORIA: a small Italian restaurant
+WAHINE: a woman, in Hawaii
+WENDIGO: a hungry monster of northern forests
+WIGGY: crazy, in slang
+WILCO: I will do it, over the radio
+WITCHY: like a witch
+WOOHOO: a cry of joy
+YECH: a sound of disgust
+ZOWIE: a cry of surprise
+PRONTO: right away
+BICEPS: the large muscle at the front of the upper arm

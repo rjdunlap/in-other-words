@@ -371,3 +371,15 @@ test('every word earns at least one ink a minute, and they add up to the total',
   for (const n of each) { assert.ok(n >= 1); close(n, Math.round(n)); }
   close(g.ev.rate * 60, each.reduce((a, b) => a + b));
 });
+
+test('the game can explain every word it accepts', async () => {
+  for (const w of ['THE', 'WITH', 'BLOG', 'BAKERS', 'BACKSLASH']) assert.ok(isWord(w), w);
+  for (const w of ['WISHA', 'PERJINK', 'ZZXQ']) assert.ok(!isWord(w), w);
+  for (const w of dictionary.split(' ')) if (!(await define(w))?.meanings[0]) assert.fail(w);
+});
+test('a word the dictionary has dropped stays on a board in play', () => {
+  const g = game({ words: { WISHA: 1 }, cells: across('WISHA'), rack: [...'TREEXXXX'] });
+  assert.ok(g.ev.info.get('WISHA').onBoard);
+  const p = g.spots('TREES').find((q) => q.crosses.includes('WISHA'));
+  assert.ok(p, 'others can still cross it');
+});

@@ -9,6 +9,7 @@ XENOLITH	a piece of rock of different origin from the igneous rock in which it i
 XENOLITHS	=XENOLITH
 XENON	a colorless odorless inert gaseous element occurring in the earth’s atmosphere in trace amounts
 XENONS	=XENON
+XENOPHOBE	a person who fears foreigners
 XENOPUS	an African clawed frog
 XENOPUSES	=XENOPUS
 XENOTIME	a brown-to-yellow mineral that is a phosphate of yttrium in crystalline form
@@ -24,8 +25,11 @@ XEROX	a copy made by a xerographic copier
 XEROXED	=XEROX
 XEROXES	=XEROX
 XEROXING	=XEROX
+XI	a letter of the Greek alphabet
+XIS	=XI
 XRAY	a picture of the bones inside you
 XRAYS	=XRAY
+XU	a coin of Vietnam
 XYLEM	the woody part of plants: the supporting and water-conducting tissue, consisting primarily of tracheids and vessels
 XYLEMS	=XYLEM
 XYLENE	a colorless flammable volatile liquid hydrocarbon used as a solvent

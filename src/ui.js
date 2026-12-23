@@ -183,8 +183,6 @@ function clueList() {
   const clues = game.clues();
   const kids = [el('h3', { textContent: HEADING })];
   kids.push(...clues.filter((c) => !c.solved).map(clueRow));
-  const done = clues.filter((c) => c.solved);
-  if (done.length) kids.push(el('p', { className: 'solved' }, 'Solved: ', el('b', { textContent: done.map((c) => c.word).join(', ') })));
   kids.push(el('p', { className: 'rule', textContent: ruleNow() }));
   return kids;
 }

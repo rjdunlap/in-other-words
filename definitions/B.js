@@ -6,7 +6,7 @@ BAAING	=BAA
 BAAL	any of numerous local fertility and nature deities worshipped by ancient Semitic peoples
 BAALS	=BAAL
 BAAS	=BAA
-BAASES	=BAAS
+BAASES	=BAA
 BABA	a small cake leavened with yeast
 BABAS	=BABA
 BABASSU	tall feather palm of northern Brazil with hard-shelled nuts yielding valuable oil and a kind of vegetable ivory
@@ -20,13 +20,15 @@ BABBLER	an obnoxious and foolish and loquacious talker
 BABBLERS	=BABBLER
 BABBLES	=BABBLE
 BABBLING	=BABBLE
-BABBLINGS	=BABBLING
+BABBLINGS	=BABBLE
 BABE	a very young child (birth to 1 year) who has not yet begun to walk or talk
 BABEL	a confusion of voices and other sounds
 BABELS	=BABEL
 BABES	=BABE
 BABIED	=BABY
+BABIER	=BABY
 BABIES	=BABY
+BABIEST	=BABE
 BABIRUSA	Indonesian wild pig with enormous curved canine teeth
 BABIRUSAS	=BABIRUSA
 BABIRUSSA	Indonesian wild pig with enormous curved canine teeth
@@ -46,6 +48,7 @@ BABYHOOD	the early stage of growth or development
 BABYHOODS	=BABYHOOD
 BABYING	=BABY
 BABYISH	characteristic of a baby
+BABYSAT	=BABYSIT
 BABYSIT	take watchful responsibility for
 BABYSITS	=BABYSIT
 BACCA	an indehiscent fruit derived from a single ovary having one or many seeds within a fleshy wall or pericarp: e.g. grape
@@ -69,6 +72,7 @@ BACHING	=BACH
 BACHS	=BACH
 BACILLAR	relating to or produced by or containing bacilli
 BACILLARY	relating to or produced by or containing bacilli
+BACILLI	=BACILLUS
 BACILLUS	aerobic rod-shaped spore-producing bacterium
 BACK	in or to or toward a former location|the posterior part of a human (or animal) body from the neck to the end of the spine
 BACKACHE	an ache localized in the back
@@ -89,6 +93,8 @@ BACKBONES	=BACKBONE
 BACKCHAT	light teasing repartee
 BACKCHATS	=BACKCHAT
 BACKCLOTH	scenery hung at back of stage
+BACKCOMB	comb hair towards the scalp to fluff it up
+BACKCOMBS	=BACKCOMB
 BACKCROSS	mate a hybrid of the first generation with one of its parents
 BACKDATE	make effective from an earlier date
 BACKDATED	=BACKDATE
@@ -101,6 +107,7 @@ BACKDROPS	=BACKDROP
 BACKED	=BACK
 BACKER	invests in a theatrical production
 BACKERS	=BACKER
+BACKFIELD	the offensive football players who line up behind the linemen
 BACKFIRE	the backward escape of gases and unburned gunpowder after a gun is fired
 BACKFIRED	=BACKFIRE
 BACKFIRES	=BACKFIRE
@@ -134,6 +141,8 @@ BACKSIDE	the side of an object that is opposite its front
 BACKSIDES	=BACKSIDE
 BACKSLAP	display excessive cordiality (towards)
 BACKSLAPS	=BACKSLAP
+BACKSLASH	the character \\
+BACKSLID	=BACKSLIDE
 BACKSLIDE	drop to a lower level, as in one’s morals or standards
 BACKSPACE	the typewriter key used for back spacing
 BACKSPIN	spin (usually of a moving ball) that retards or reverses the forward motion
@@ -144,8 +153,11 @@ BACKSTAY	a stay that supports the back of something
 BACKSTAYS	=BACKSTAY
 BACKSTOP	the person who plays the position of catcher
 BACKSTOPS	=BACKSTOP
+BACKSTORY	what happened to a character before the story
 BACKSWEPT	used of hair
+BACKSWING	the backward part of a swing
 BACKSWORD	a stick used instead of a sword for fencing
+BACKTALK	an impudent or insolent rejoinder
 BACKTRACK	retrace one’s course
 BACKUP	an accumulation caused by clogging or a stoppage
 BACKUPS	=BACKUP
@@ -166,13 +178,17 @@ BACTERIUM	single-celled or noncellular spherical or spiral or rod-shaped organis
 BACTERIZE	subject to the action of bacteria
 BACTEROID	a rodlike bacterium
 BAD	having undesirable or negative qualities
+BADASS	a tough, impressive person
+BADASSED	=BADASS
+BADASSES	=BADASS
 BADDER	=BAD
 BADDEST	=BAD
 BADDIE	the principal bad character in a film or work of fiction
 BADDIES	=BADDIE
-BADE	a Chadic language spoken in northern Nigeria
+BADE	=BID
 BADGE	an emblem that signifies your status
 BADGED	=BADGE
+BADGELESS	without badge
 BADGER	annoy persistently
 BADGERED	=BADGER
 BADGERING	=BADGER
@@ -183,6 +199,8 @@ BADINAGE	frivolous banter
 BADINAGES	=BADINAGE
 BADLANDS	deeply eroded barren land
 BADLY	to a severe or serious degree|in a poor or improper or unsatisfactory manner
+BADMAN	an outlaw
+BADMEN	=BADMAN
 BADMINTON	a game played on a court with light long-handled rackets used to volley a shuttlecock over a net
 BADMOUTH	speak unfavorably about
 BADMOUTHS	=BADMOUTH
@@ -191,6 +209,8 @@ BADNESSES	=BADNESS
 BADS	=BAD
 BAFFLE	be a mystery or bewildering to
 BAFFLED	people who are frustrated and perplexed
+BAFFLER	=BAFFLE
+BAFFLERS	=BAFFLE
 BAFFLES	=BAFFLE
 BAFFLING	making great mental demands
 BAG	a flexible container with a single opening
@@ -206,11 +226,17 @@ BAGGAGES	=BAGGAGE
 BAGGED	=BAG
 BAGGER	a workman employed to pack things into containers
 BAGGERS	=BAGGER
+BAGGIE	a small plastic bag
 BAGGIER	=BAGGY
+BAGGIES	=BAGGIE
 BAGGIEST	=BAGGY
+BAGGILY	=BAGGY
+BAGGINESS	=BAGGY
 BAGGING	=BAG
-BAGGINGS	=BAGGING
+BAGGINGS	=BAG
 BAGGY	not fitting closely
+BAGLESS	without bag
+BAGLIKE	like bag
 BAGMAN	a salesman who travels to call on customers
 BAGMEN	=BAGMAN
 BAGPIPE	a tubular wind instrument
@@ -222,6 +248,7 @@ BAGUET	narrow French stick loaf
 BAGUETS	=BAGUET
 BAGUETTE	narrow French stick loaf
 BAGUETTES	=BAGUETTE
+BAH	a sound of scorn
 BAHT	the basic unit of money in Thailand
 BAHTS	=BAHT
 BAIL	money that must be forfeited by the bondsman if an accused person fails to appear in court for trial
@@ -246,8 +273,10 @@ BAIRN	a child: son or daughter
 BAIRNS	=BAIRN
 BAIT	anything that serves as an enticement
 BAITED	=BAIT
+BAITER	=BAIT
+BAITERS	=BAIT
 BAITING	=BAIT
-BAITINGS	=BAITING
+BAITINGS	=BAIT
 BAITS	=BAIT
 BAIZA	1,000 baiza equal 1 riyal-omani in Oman
 BAIZAS	=BAIZA
@@ -267,7 +296,7 @@ BAKES	=BAKE
 BAKESHOP	a workplace where baked goods (breads and cakes and pastries) are produced or sold
 BAKESHOPS	=BAKESHOP
 BAKING	=BAKE
-BAKINGS	=BAKING
+BAKINGS	=BAKE
 BAKLAVA	rich Middle Eastern cake made of thin layers of flaky pastry filled with nuts and honey
 BAKLAVAS	=BAKLAVA
 BAKSHEESH	a relatively small amount of money given for services rendered (as by a waiter)
@@ -294,6 +323,7 @@ BALDACHIN	ornamented canopy supported by columns or suspended from a roof or pro
 BALDED	=BALD
 BALDER	=BALD
 BALDEST	=BALD
+BALDFACED	openly, without shame
 BALDHEAD	a person whose head is bald or shaved
 BALDHEADS	=BALDHEAD
 BALDIES	=BALDY
@@ -316,6 +346,8 @@ BALEFIRE	a large outdoor fire that is lighted as a signal or in celebration
 BALEFIRES	=BALEFIRE
 BALEFUL	deadly or sinister
 BALEFULLY	in a baleful manner
+BALER	=BALE
+BALERS	=BALE
 BALES	=BALE
 BALING	=BALE
 BALK	refuse to comply
@@ -328,6 +360,8 @@ BALKIER	=BALKY
 BALKIEST	=BALKY
 BALKINESS	likely to stop abruptly and unexpectedly
 BALKING	stopping short and refusing to go on
+BALKINGLY	=BALKING
+BALKINGS	=BALK
 BALKLINE	line across a billiard table behind which the cue balls are placed at the start of a game
 BALKLINES	=BALKLINE
 BALKS	=BALK
@@ -337,6 +371,7 @@ BALLAD	a narrative song with a recurrent refrain
 BALLADE	a poem consisting of 3 stanzas and an envoy
 BALLADEER	a singer of popular ballads
 BALLADES	=BALLADE
+BALLADRY	ballads as a group
 BALLADS	=BALLAD
 BALLAST	any heavy material used to stabilize a ship or airship
 BALLASTED	=BALLAST
@@ -344,13 +379,20 @@ BALLASTS	=BALLAST
 BALLCOCK	floating ball that controls level in a water tank
 BALLCOCKS	=BALLCOCK
 BALLED	=BALL
+BALLER	=BALL
 BALLERINA	a female ballet dancer
+BALLERS	=BALL
 BALLET	a theatrical representation of a story that is performed to music by trained dancers
 BALLETIC	characteristic of or resembling or suitable for ballet
 BALLETS	=BALLET
 BALLGAME	a particular situation that is radically different from the preceding situation
 BALLGAMES	=BALLGAME
+BALLGIRL	a girl who fetches balls at tennis
+BALLGIRLS	=BALLGIRL
+BALLGOWN	a long formal dress for dances
+BALLGOWNS	=BALLGOWN
 BALLING	=BALL
+BALLINGS	=BALL
 BALLISTA	an engine that provided medieval artillery used during sieges
 BALLISTAS	=BALLISTA
 BALLISTIC	relating to or characteristic of the motion of objects moving under their own momentum and the force of gravity
@@ -369,8 +411,12 @@ BALLPOINT	a pen that has a small metal ball as the point of transfer of ink to p
 BALLROOM	large room used mainly for dancing
 BALLROOMS	=BALLROOM
 BALLS	=BALL
+BALLSIER	=BALLSY
+BALLSIEST	=BALLSY
+BALLSY	brave and bold
 BALLUP	something badly botched or muddled
 BALLUPS	=BALLUP
+BALLY	informal intensifiers
 BALLYHOO	blatant or sensational promotion
 BALLYHOOS	=BALLYHOO
 BALLYRAG	be bossy towards
@@ -409,6 +455,7 @@ BANAL	repeated too often
 BANALER	=BANAL
 BANALEST	=BANAL
 BANALITY	a trite or obvious remark
+BANALLY	=BANAL
 BANANA	any of several tropical and subtropical treelike herbs of the genus Musa having a terminal crown of large entire leaves and usually bearing hanging clusters of elongated fruits
 BANANAS	=BANANA
 BANAUSIC	ordinary and not refined
@@ -428,13 +475,15 @@ BANDEAUS	=BANDEAU
 BANDED	=BAND
 BANDELET	molding in the form of a ring
 BANDELETS	=BANDELET
+BANDER	=BAND
+BANDERS	=BAND
 BANDICOOT	any of various agile ratlike terrestrial marsupials of Australia and adjacent islands
 BANDIED	=BANDY
 BANDIER	=BANDY
 BANDIES	=BANDY
 BANDIEST	=BANDY
 BANDING	=BAND
-BANDINGS	=BANDING
+BANDINGS	=BAND
 BANDIT	an armed thief who is (usually) a member of a band
 BANDITRY	the practice of plundering in gangs
 BANDITS	=BANDIT
@@ -451,6 +500,7 @@ BANDWAGON	a popular trend that attracts growing support
 BANDWIDTH	a data transmission rate
 BANDY	toss or strike a ball back and forth
 BANDYING	=BANDY
+BANDYINGS	=BANDY
 BANE	something causing misery or death
 BANEBERRY	a poisonous berry of a plant of the genus Actaea
 BANED	=BAN
@@ -475,22 +525,28 @@ BANIANS	=BANIAN
 BANING	=BAN
 BANISH	expel from a community or group
 BANISHED	=BANISH
+BANISHER	=BANISH
+BANISHERS	=BANISH
 BANISHES	=BANISH
 BANISHING	=BANISH
 BANISTER	a railing at the side of a staircase or balcony to prevent people from falling
 BANISTERS	=BANISTER
 BANJO	a stringed instrument of the guitar family that has long neck and circular body
 BANJOES	=BANJO
+BANJOIST	a person who plays the banjo
+BANJOISTS	=BANJOIST
 BANJOS	=BANJO
 BANK	a business that keeps and lends money|the land beside a river
 BANKABLE	guaranteed to bring a profit
 BANKBOOK	a record of deposits and withdrawals and interest held by depositors at certain banks
 BANKBOOKS	=BANKBOOK
+BANKCARD	a card from a bank used to pay
+BANKCARDS	=BANKCARD
 BANKED	=BANK
 BANKER	a financier who owns or is an executive in a bank
 BANKERS	=BANKER
 BANKING	=BANK
-BANKINGS	=BANKING
+BANKINGS	=BANK
 BANKNOTE	a piece of paper money (especially one issued by a central bank)
 BANKNOTES	=BANKNOTE
 BANKROLL	a roll of currency notes (often taken as the resources of a person or business etc.)
@@ -500,6 +556,7 @@ BANKRUPTS	=BANKRUPT
 BANKS	=BANK
 BANKSIA	any shrub or tree of the genus Banksia having alternate leathery leaves apetalous yellow flowers often in showy heads and conelike fruit with winged seeds
 BANKSIAS	=BANKSIA
+BANNABLE	=BAN
 BANNED	=BAN
 BANNER	long strip of cloth or paper used for decoration or advertising
 BANNERET	a knight honored for valor
@@ -512,6 +569,7 @@ BANNOCKS	=BANNOCK
 BANNS	a public announcement of a proposed marriage
 BANQUET	a ceremonial dinner party for many people
 BANQUETED	=BANQUET
+BANQUETER	=BANQUET
 BANQUETS	=BANQUET
 BANQUETTE	an upholstered bench
 BANQUO	Macbeth’s friend, who comes back as a ghost
@@ -526,6 +584,8 @@ BANTENG	wild ox of the Malay Archipelago
 BANTENGS	=BANTENG
 BANTER	light teasing repartee
 BANTERED	=BANTER
+BANTERER	=BANTER
+BANTERERS	=BANTER
 BANTERING	=BANTER
 BANTERS	=BANTER
 BANTING	wild ox of the Malay Archipelago
@@ -542,6 +602,8 @@ BAP	a small loaf or roll of soft bread
 BAPS	=BAP
 BAPTISE	administer baptism to
 BAPTISED	=BAPTISE
+BAPTISER	=BAPTISE
+BAPTISERS	=BAPTISE
 BAPTISES	=BAPTISE
 BAPTISIA	genus of North American plants with showy flowers and an inflated pod
 BAPTISIAS	=BAPTISIA
@@ -554,10 +616,13 @@ BAPTISTRY	bowl for baptismal water
 BAPTISTS	=BAPTIST
 BAPTIZE	administer baptism to
 BAPTIZED	=BAPTIZE
+BAPTIZER	=BAPTIZE
+BAPTIZERS	=BAPTIZE
 BAPTIZES	=BAPTIZE
 BAPTIZING	=BAPTIZE
 BAR	a room or establishment where alcoholic drinks are served over a counter|prevent from entering
 BARB	an aggressive remark directed at a person like a missile and intended to have a telling effect
+BARBACOA	Mexican slow-cooked meat
 BARBARIAN	a member of an uncivilized people
 BARBARIC	without civilizing influences
 BARBARISE	become crude or savage or barbaric in behavior or language
@@ -570,6 +635,7 @@ BARBASCOS	=BARBASCO
 BARBATE	having hair on the cheeks and chin
 BARBECUE	cook outdoors on a barbecue grill
 BARBECUED	=BARBECUE
+BARBECUER	=BARBECUE
 BARBECUES	=BARBECUE
 BARBED	capable of wounding
 BARBEL	slender tactile process on the jaws of a fish
@@ -594,6 +660,7 @@ BARBING	=BARB
 BARBITAL	a barbiturate used as a hypnotic
 BARBITALS	=BARBITAL
 BARBITONE	a barbiturate used as a hypnotic
+BARBLESS	without barb
 BARBS	=BARB
 BARBWIRE	strong wire with barbs at regular intervals used to prevent passage
 BARBWIRES	=BARBWIRE
@@ -622,6 +689,8 @@ BAREST	=BARE
 BARF	the matter ejected in vomiting
 BARFED	=BARF
 BARFING	=BARF
+BARFLIES	=BARFLY
+BARFLY	a person who is always in bars
 BARFS	=BARF
 BARGAIN	an agreement between parties fixing obligations of each
 BARGAINED	=BARGAIN
@@ -637,11 +706,16 @@ BARGEMAN	someone who operates a barge
 BARGEMEN	=BARGEMAN
 BARGES	=BARGE
 BARGING	=BARGE
+BARHOP	go from one bar to the next
+BARHOPPED	=BARHOP
+BARHOPS	=BARHOP
 BARIC	of or relating to or containing barium
 BARILLA	bushy plant of Old World salt marshes and sea beaches having prickly leaves
 BARILLAS	=BARILLA
 BARING	=BAR
 BARISH	Kamarupan languages spoken in the state of Assam in northeastern India
+BARISTA	a person who makes coffee in a café
+BARISTAS	=BARISTA
 BARITE	a white or colorless mineral (BaSO4)
 BARITES	=BARITE
 BARITONE	a male singer
@@ -658,8 +732,10 @@ BARKERS	=BARKER
 BARKIER	=BARKY
 BARKIEST	=BARKY
 BARKING	=BARK
+BARKLESS	without bark
 BARKS	=BARK
 BARKY	resembling the rough bark of a tree
+BARLESS	without bar
 BARLEY	a grain of barley
 BARLEYS	=BARLEY
 BARM	a commercial leavening agent containing yeast cells
@@ -674,7 +750,13 @@ BARMS	=BARM
 BARMY	marked by spirited enjoyment
 BARN	an outlying farm building for storing grain or animal feed and housing farm animals
 BARNACLE	marine crustaceans with feathery food-catching appendages
+BARNACLED	=BARNACLE
 BARNACLES	=BARNACLE
+BARNEY	a noisy argument
+BARNEYED	=BARNEY
+BARNEYING	=BARNEY
+BARNEYS	=BARNEY
+BARNLIKE	like barn
 BARNS	=BARN
 BARNSTORM	appear at county fairs and carnivals as a stunt flier and parachute jumper
 BARNYARD	a yard adjoining a barn
@@ -695,6 +777,7 @@ BARONIES	=BARONY
 BARONS	=BARON
 BARONY	the estate of a baron
 BAROQUE	having elaborate symmetrical ornamentation
+BAROQUELY	=BAROQUE
 BAROQUES	=BAROQUE
 BAROSAUR	a dinosaur that could grow to be as tall as a building five stories tall
 BAROSAURS	=BAROSAUR
@@ -702,6 +785,7 @@ BAROUCHE	a horse-drawn carriage having four wheels
 BAROUCHES	=BAROUCHE
 BARQUE	a sailing ship with 3 (or more) masts
 BARQUES	=BARQUE
+BARRABLE	=BAR
 BARRACK	a building or group of buildings used to house military personnel
 BARRACKED	=BARRACK
 BARRACKS	=BARRACK
@@ -715,7 +799,10 @@ BARRATERS	=BARRATER
 BARRATOR	someone guilty of barratry
 BARRATORS	=BARRATOR
 BARRATRY	traffic in ecclesiastical offices or preferments
+BARRE	a rail used for ballet practice
 BARRED	=BAR
+BARREED	=BARRE
+BARREING	=BARRE
 BARREL	a tube through which a bullet travels when a gun is fired|a cylindrical container that holds liquids
 BARRELED	=BARREL
 BARRELFUL	the quantity that a barrel (of any size) will hold
@@ -726,6 +813,7 @@ BARREN	an uninhabited wilderness that is worthless for cultivation
 BARRENER	=BARREN
 BARRENEST	=BARREN
 BARRENS	=BARREN
+BARRES	=BARRE
 BARRETTE	a pin for holding women’s hair in place
 BARRETTER	a resistor inserted into a circuit to compensate for changes
 BARRETTES	=BARRETTE
@@ -736,7 +824,7 @@ BARRIER	a structure or object that impedes free movement|any condition that make
 BARRIERS	=BARRIER
 BARRIES	=BARRIE
 BARRING	=BAR
-BARRINGS	=BARRING
+BARRINGS	=BAR
 BARRIO	a Spanish-speaking quarter in a town or city (especially in the United States)
 BARRIOS	=BARRIO
 BARRISTER	a British or Canadian lawyer who speaks in the higher courts of law on behalf of either the defense or prosecution
@@ -746,6 +834,8 @@ BARROW	the quantity that a barrow will hold
 BARROWFUL	the quantity that a barrow will hold
 BARROWS	=BARROW
 BARS	=BAR
+BARSTOOL	a tall stool at a bar
+BARSTOOLS	=BARSTOOL
 BARTENDER	an employee who mixes and serves alcoholic drinks at a bar
 BARTER	an equal exchange
 BARTERED	=BARTER
@@ -765,6 +855,7 @@ BARYTONE	a male singer
 BARYTONES	=BARYTONE
 BAS	=BA
 BASAL	especially of leaves
+BASALLY	=BASAL
 BASALT	the commonest type of solidified lava
 BASALTIC	of or relating to or containing basalt
 BASALTS	=BASALT
@@ -780,6 +871,8 @@ BASELESS	without a basis in reason or fact
 BASELINE	an imaginary line or standard by which things are measured or compared
 BASELINES	=BASELINE
 BASELY	in a despicable, ignoble manner
+BASEMAN	a baseball player who guards a base
+BASEMEN	=BASEMAN
 BASEMENT	the lowermost portion of a structure partly or wholly below ground level
 BASEMENTS	=BASEMENT
 BASENESS	unworthiness by virtue of lacking higher values
@@ -794,6 +887,7 @@ BASHES	=BASH
 BASHFUL	self-consciously timid
 BASHFULLY	in a shy or timid or bashful manner
 BASHING	=BASH
+BASHLESS	without bash
 BASIC	pertaining to or constituting a base or basis|reduced to the simplest and most significant form possible without loss of generality
 BASICALLY	in essence
 BASICS	=BASIC
@@ -821,6 +915,7 @@ BASINETS	=BASINET
 BASINFUL	the quantity that a basin will hold
 BASINFULS	=BASINFUL
 BASING	=BASE
+BASINLIKE	like basin
 BASINS	=BASIN
 BASIPETAL	of leaves or flowers
 BASIS	a relation that provides the foundation for something|the fundamental assumptions from which something is begun or developed or calculated or explained
@@ -866,7 +961,7 @@ BASTES	=BASTE
 BASTILLE	a jail or prison (especially one that is run in a tyrannical manner)
 BASTILLES	=BASTILLE
 BASTING	=BASTE
-BASTINGS	=BASTING
+BASTINGS	=BASTE
 BASTION	a group that defends a principle
 BASTIONED	secured with bastions or fortifications
 BASTIONS	=BASTION
@@ -874,6 +969,7 @@ BASTS	=BAST
 BASUCO	low-grade cocaine mixed with coca paste and cannabis
 BASUCOS	=BASUCO
 BAT	strike with, or as if with a baseball bat
+BATABLE	=BAT
 BATCH	all the loaves of bread baked at the same time
 BATCHED	=BATCH
 BATCHES	=BATCH
@@ -895,6 +991,9 @@ BATHES	=BATHE
 BATHETIC	effusively or insincerely emotional
 BATHHOUSE	a building containing dressing rooms for bathers
 BATHING	immersing the body in water or sunshine
+BATHLESS	without bath
+BATHMAT	a mat to stand on after a bath
+BATHMATS	=BATHMAT
 BATHOLITE	large mass of intrusive igneous rock believed to have solidified deep within the earth
 BATHOLITH	large mass of intrusive igneous rock believed to have solidified deep within the earth
 BATHOS	triteness or triviality of style
@@ -906,6 +1005,7 @@ BATHROOMS	=BATHROOM
 BATHS	=BATH
 BATHTUB	a relatively large open container that you fill with water and use to wash the body
 BATHTUBS	=BATHTUB
+BATHWATER	the water in a bath
 BATHYAL	relating to ocean depths between 200 and 2000 meters
 BATIK	a dyed fabric
 BATIKED	=BATIK
@@ -914,6 +1014,7 @@ BATIKS	=BATIK
 BATING	=BAT
 BATISTE	a thin plain-weave cotton or linen fabric
 BATISTES	=BATISTE
+BATLIKE	like bat
 BATMAN	an orderly assigned to serve a British military officer
 BATMEN	=BATMAN
 BATON	a thin tapered rod used by a conductor to lead an orchestra or choir
@@ -930,6 +1031,8 @@ BATTENING	=BATTEN
 BATTENS	=BATTEN
 BATTER	strike against forcefully
 BATTERED	damaged by blows or hard usage
+BATTERER	=BATTER
+BATTERERS	=BATTER
 BATTERIES	=BATTERY
 BATTERING	=BATTER
 BATTERS	=BATTER
@@ -939,6 +1042,7 @@ BATTIEST	=BATTY
 BATTING	the batter’s attempt to get on base
 BATTINGS	=BATTING
 BATTLE	a hostile meeting of opposing military forces in the course of a war
+BATTLEAXE	a heavy axe used in war
 BATTLED	=BATTLE
 BATTLER	someone who fights (or is fighting)
 BATTLERS	=BATTLER
@@ -965,13 +1069,20 @@ BAUXITES	=BAUXITE
 BAUXITIC	resembling or containing bauxite
 BAWBEE	an old Scottish coin of little value
 BAWBEES	=BAWBEE
+BAWD	a woman who engages in sexual intercourse for money
+BAWDIER	=BAWDY
+BAWDIES	=BAWDY
+BAWDIEST	=BAWDY
 BAWDILY	in a bawdy manner
+BAWDINESS	the trait of behaving in an obscene manner
+BAWDS	=BAWD
+BAWDY	humorously vulgar
 BAWL	shout loudly and without restraint
 BAWLED	=BAWL
 BAWLER	someone who communicates vocally in a very loud voice
 BAWLERS	=BAWLER
 BAWLING	=BAWL
-BAWLINGS	=BAWLING
+BAWLINGS	=BAWL
 BAWLS	=BAWL
 BAY	an indentation of a shoreline larger than a cove but smaller than a gulf
 BAYARD	French soldier said to be fearless and chivalrous (1473-1524)
@@ -995,6 +1106,7 @@ BAZOOKA	a portable rocket launcher used by infantrymen as an antitank weapon
 BAZOOKAS	=BAZOOKA
 BDELLIUM	aromatic gum resin
 BDELLIUMS	=BDELLIUM
+BE	exist|have a quality or a place
 BEACH	an area of sand sloping down to the water of a sea or lake
 BEACHBALL	large and light ball
 BEACHED	=BEACH
@@ -1010,8 +1122,10 @@ BEAD	a small ball with a hole through the middle
 BEADED	covered with beads of liquid
 BEADIER	=BEADY
 BEADIEST	=BEADY
+BEADILY	=BEADY
+BEADINESS	=BEADY
 BEADING	=BEAD
-BEADINGS	=BEADING
+BEADINGS	=BEAD
 BEADLE	a minor parish official who serves a ceremonial function
 BEADLES	=BEADLE
 BEADLIKE	small and round and shiny like a shiny bead or button
@@ -1034,10 +1148,16 @@ BEAKLIKE	resembling the beak of a bird
 BEAKS	=BEAK
 BEAM	a signal transmitted along a narrow path|long thick piece of wood or metal or concrete, etc., used in construction
 BEAMED	=BEAM
+BEAMER	=BEAM
+BEAMERS	=BEAM
 BEAMIER	=BEAMY
 BEAMIEST	=BEAMY
 BEAMING	cheerful and bright
+BEAMINGLY	=BEAMING
+BEAMINGS	=BEAM
 BEAMISH	smiling with happiness or optimism
+BEAMLESS	without beam
+BEAMLIKE	like beam
 BEAMS	=BEAM
 BEAMY	broad in the beam
 BEAN	any of various edible seeds of plants of the family Leguminosae used for food
@@ -1050,13 +1170,17 @@ BEANFEAST	an annual dinner party given by an employer for the employees
 BEANIE	a small skullcap
 BEANIES	=BEANY
 BEANING	=BEAN
+BEANLIKE	like bean
 BEANO	a game in which numbered balls are drawn at random and players cover the corresponding numbers on their cards
 BEANOS	=BEANO
+BEANPOLE	a tall, thin person
+BEANPOLES	=BEANPOLE
 BEANS	=BEAN
 BEANSTALK	stem of a bean plant
 BEANY	a small skullcap
 BEAR	have|cause to be born
 BEARABLE	capable of being borne though unpleasant
+BEARABLY	=BEARABLE
 BEARBERRY	shrubby tree of the Pacific coast of the United States
 BEARCAT	arboreal civet of Asia having a long prehensile tail and shaggy black hair
 BEARCATS	=BEARCAT
@@ -1071,6 +1195,8 @@ BEARERS	=BEARER
 BEARING	relevant relation or interconnection
 BEARINGS	=BEARING
 BEARISH	expecting prices to fall
+BEARISHLY	=BEARISH
+BEARLIKE	like bear
 BEARNAISE	a sauce like hollandaise but made with white wine and tarragon and shallots instead of lemon juice
 BEARS	=BEAR
 BEARSKIN	the pelt of a bear (sometimes used as a rug)
@@ -1079,13 +1205,14 @@ BEARWOOD	shrubby tree of the Pacific coast of the United States
 BEARWOODS	=BEARWOOD
 BEAST	a living organism characterized by voluntary movement
 BEASTLIER	=BEASTLY
+BEASTLIKE	like beast
 BEASTLY	very unpleasant
 BEASTS	=BEAST
 BEAT	come out better in a competition, race, or conflict|give a beating to
 BEATABLE	susceptible to being defeated
 BEATEN	=BEAT
 BEATER	=BEAT
-BEATERS	=BEATER
+BEATERS	=BEAT
 BEATIFIC	experiencing or bestowing celestial joy
 BEATIFIED	=BEATIFY
 BEATIFIES	=BEATIFY
@@ -1107,6 +1234,7 @@ BEAUTIFUL	delighting the senses or exciting intellectual or emotional admiration
 BEAUTIFY	make more beautiful
 BEAUTS	=BEAUT
 BEAUTY	the qualities that give pleasure to the senses
+BEAUX	=BEAU
 BEAVER	a large rodent that fells trees and builds dams
 BEAVERED	=BEAVER
 BEAVERING	=BEAVER
@@ -1120,6 +1248,7 @@ BECALMED	=BECALM
 BECALMING	=BECALM
 BECALMS	=BECALM
 BECAME	=BECOME
+BECAUSE	for the reason that
 BECHAMEL	milk thickened with a butter and flour roux
 BECHAMELS	=BECHAMEL
 BECHANCE	become of
@@ -1133,6 +1262,8 @@ BECKET	a short line with an eye at one end and a knot at the other
 BECKETS	=BECKET
 BECKON	signal with the hands or nod
 BECKONED	=BECKON
+BECKONER	=BECKON
+BECKONERS	=BECKON
 BECKONING	=BECKON
 BECKONS	=BECKON
 BECKS	=BECK
@@ -1142,6 +1273,7 @@ BECLOUDS	=BECLOUD
 BECOME	enter or assume a certain state or condition|undergo a change or development
 BECOMES	=BECOME
 BECOMING	=BECOME
+BECOMINGS	=BECOME
 BECQUEREL	French physicist who discovered that rays emitted by uranium salts affect photographic plates
 BED	a piece of furniture that provides a place to sleep
 BEDAMN	wish harm upon
@@ -1187,6 +1319,8 @@ BEDFAST	confined to bed (by illness)
 BEDFELLOW	a temporary associate
 BEDFRAME	the framework of a bed
 BEDFRAMES	=BEDFRAME
+BEDHEAD	messy hair after sleep
+BEDHEADS	=BEDHEAD
 BEDIGHT	decorate
 BEDIGHTED	=BEDIGHT
 BEDIGHTS	=BEDIGHT
@@ -1201,8 +1335,11 @@ BEDLAM	a state of extreme confusion and disorder
 BEDLAMITE	an archaic term for a lunatic
 BEDLAMS	=BEDLAM
 BEDLESS	without a bed
+BEDLIKE	like bed
 BEDOUIN	a member of a nomadic tribe of Arabs
 BEDOUINS	=BEDOUIN
+BEDPAN	a shallow vessel used by a bedridden patient for defecation and urination
+BEDPANS	=BEDPAN
 BEDPOST	any of 4 vertical supports at the corners of a bedstead
 BEDPOSTS	=BEDPOST
 BEDRAGGLE	make wet and dirty, as from rain
@@ -1215,6 +1352,8 @@ BEDROLLS	=BEDROLL
 BEDROOM	a room used primarily for sleeping
 BEDROOMS	=BEDROOM
 BEDS	=BED
+BEDSHEET	a cloth that covers a mattress
+BEDSHEETS	=BEDSHEET
 BEDSIDE	space by the side of a bed (especially the bed of a sick or dying person)
 BEDSIDES	=BEDSIDE
 BEDSIT	a furnished sitting room with sleeping accommodations (and some plumbing)
@@ -1251,7 +1390,10 @@ BEEFEATER	officer in the (ceremonial) bodyguard of the British monarch
 BEEFED	=BEEF
 BEEFIER	=BEEFY
 BEEFIEST	=BEEFY
+BEEFILY	=BEEFY
+BEEFINESS	=BEEFY
 BEEFING	=BEEF
+BEEFLESS	without beef
 BEEFS	=BEEF
 BEEFSTEAK	a beef steak usually cooked by broiling
 BEEFWOOD	a tropical hardwood tree yielding balata gum and heavy red timber
@@ -1260,8 +1402,10 @@ BEEFY	muscular and heavily built
 BEEHIVE	any workplace where people are very busy
 BEEHIVES	=BEEHIVE
 BEEKEEPER	a farmer who keeps bees for their honey
+BEELIKE	like bee
 BEELINE	the most direct route
 BEELINES	=BEELINE
+BEEN	=BE
 BEEP	a short high tone produced as a signal or warning
 BEEPED	=BEEP
 BEEPER	an electronic device that generates a series of beeps when the person carrying it is being paged
@@ -1286,9 +1430,12 @@ BEETLING	=BEETLE
 BEETROOT	beet having a massively swollen red root
 BEETROOTS	=BEETROOT
 BEETS	=BEET
+BEEVES	=BEEF
 BEFALL	become of
+BEFALLEN	=BEFALL
 BEFALLING	=BEFALL
 BEFALLS	=BEFALL
+BEFELL	=BEFALL
 BEFIT	accord or comport with
 BEFITS	=BEFIT
 BEFITTED	=BEFIT
@@ -1313,6 +1460,7 @@ BEFUDDLED	stupefied by alcoholic drink
 BEFUDDLES	=BEFUDDLE
 BEG	call upon in supplication|make a solicitation or entreaty for something
 BEGAN	=BEGIN
+BEGAT	=BEGET
 BEGET	make (offspring) by reproduction
 BEGETS	=BEGET
 BEGETTER	a male parent (also used as a term of address to your father)
@@ -1327,7 +1475,7 @@ BEGGARS	=BEGGAR
 BEGGARY	a solicitation for money or food
 BEGGED	=BEG
 BEGGING	=BEG
-BEGGINGS	=BEGGING
+BEGGINGS	=BEG
 BEGILD	decorate with, or as if with, gold leaf or liquid gold
 BEGILDED	=BEGILD
 BEGILDING	=BEGILD
@@ -1337,8 +1485,10 @@ BEGINNER	someone new to a field or activity
 BEGINNERS	=BEGINNER
 BEGINNING	the event consisting of the start of something|the time at which something is supposed to begin
 BEGINS	=BEGIN
+BEGONE	go away
 BEGONIA	any of numerous plants of the genus Begonia grown for their attractive glossy asymmetrical leaves and colorful flowers in usually terminal cymes or racemes
 BEGONIAS	=BEGONIA
+BEGOT	=BEGET
 BEGOTTEN	(of offspring) generated by procreation
 BEGRIME	make soiled, filthy, or dirty
 BEGRIMED	=BEGRIME
@@ -1360,8 +1510,11 @@ BEGUM	a Muslim woman of high rank in India or Pakistan
 BEGUMS	=BEGUM
 BEGUN	=BEGIN
 BEHALF	as the agent of or on someone’s part
+BEHALVES	=BEHALF
 BEHAVE	behave in a certain manner
 BEHAVED	=BEHAVE
+BEHAVER	=BEHAVE
+BEHAVERS	=BEHAVE
 BEHAVES	=BEHAVE
 BEHAVING	=BEHAVE
 BEHAVIOR	manner of acting or controlling yourself|the action or reaction of something under specified circumstances
@@ -1369,8 +1522,11 @@ BEHAVIORS	=BEHAVIOR
 BEHAVIOUR	the action or reaction of something under specified circumstances
 BEHEAD	cut the head of
 BEHEADED	=BEHEAD
+BEHEADER	=BEHEAD
+BEHEADERS	=BEHEAD
 BEHEADING	=BEHEAD
 BEHEADS	=BEHEAD
+BEHELD	=BEHOLD
 BEHEMOTH	someone or something that is abnormally large and powerful
 BEHEMOTHS	=BEHEMOTH
 BEHEST	an authoritative command or request
@@ -1398,6 +1554,7 @@ BEIGES	=BEIGE
 BEIGNET	a deep-fried, yeast-raised doughnut dusted with confectioners’ sugar
 BEIGNETS	=BEIGNET
 BEING	the state or fact of existing|a living thing that has (or can develop) the ability to act or function independently
+BEINGLESS	without being
 BEINGNESS	the state or fact of existing
 BEINGS	=BEING
 BEJEWEL	adorn or decorate with precious stones
@@ -1417,6 +1574,8 @@ BELAYING	=BELAY
 BELAYS	=BELAY
 BELCH	a reflex that expels gas noisily from the stomach through the mouth
 BELCHED	=BELCH
+BELCHER	=BELCH
+BELCHERS	=BELCH
 BELCHES	=BELCH
 BELCHING	the forceful expulsion of something from inside
 BELDAM	an ugly evil-looking old woman
@@ -1431,6 +1590,8 @@ BELIE	be in contradiction with
 BELIED	=BELIE
 BELIEF	any cognitive content held as true|a vague idea in which some confidence is placed
 BELIEFS	=BELIEF
+BELIER	=BELIE
+BELIERS	=BELIE
 BELIES	=BELIE
 BELIEVE	accept as true|judge or regard
 BELIEVED	=BELIEVE
@@ -1456,7 +1617,7 @@ BELLICOSE	having or showing a ready disposition to fight
 BELLIED	=BELLY
 BELLIES	=BELLY
 BELLING	=BELL
-BELLINGS	=BELLING
+BELLINGS	=BELL
 BELLMAN	someone employed as an errand boy and luggage carrier around hotels
 BELLMEN	=BELLMAN
 BELLOW	shout loudly and without restraint
@@ -1476,8 +1637,11 @@ BELLYBAND	a cloth band that is worn around the waist (as on infants until the na
 BELLYFUL	an undesirable overabundance
 BELLYFULS	=BELLYFUL
 BELLYING	=BELLY
+BELLYLIKE	like belly
 BELONG	be owned by|be suitable or acceptable
 BELONGED	=BELONG
+BELONGER	=BELONG
+BELONGERS	=BELONG
 BELONGING	=BELONG
 BELONGS	=BELONG
 BELOVED	dearly loved
@@ -1486,8 +1650,10 @@ BELOW	in or to a place that is lower|at a later place
 BELS	=BEL
 BELT	endless loop of flexible material between two rotating shafts or pulleys|a band to tie or buckle around the body (usually at the waist)
 BELTED	=BELT
+BELTER	=BELT
+BELTERS	=BELT
 BELTING	=BELT
-BELTINGS	=BELTING
+BELTINGS	=BELT
 BELTLESS	lacking a belt
 BELTS	=BELT
 BELTWAY	a highway that encircles an urban area so that traffic does not have to pass through the center
@@ -1495,6 +1661,7 @@ BELTWAYS	=BELTWAY
 BELUGA	valuable source of caviar and isinglass
 BELUGAS	=BELUGA
 BELVEDERE	densely branched Eurasian plant
+BELYING	=BELIE
 BEMA	area around the altar of a church for the clergy and choir
 BEMAS	=BEMA
 BEMIRE	make soiled, filthy, or dirty
@@ -1503,6 +1670,8 @@ BEMIRES	=BEMIRE
 BEMIRING	=BEMIRE
 BEMOAN	regret strongly
 BEMOANED	=BEMOAN
+BEMOANER	=BEMOAN
+BEMOANERS	=BEMOAN
 BEMOANING	=BEMOAN
 BEMOANS	=BEMOAN
 BEMOCK	treat with contempt
@@ -1511,6 +1680,7 @@ BEMOCKING	=BEMOCK
 BEMOCKS	=BEMOCK
 BEMUSE	cause to be confused emotionally
 BEMUSED	=BEMUSE
+BEMUSEDLY	=BEMUSE
 BEMUSES	=BEMUSE
 BEMUSING	=BEMUSE
 BEN	a mountain or tall hill
@@ -1518,8 +1688,11 @@ BENADRYL	antihistamine used to treat allergic reactions involving the nasal pass
 BENADRYLS	=BENADRYL
 BENCH	a long seat for more than one person|take out of a game
 BENCHED	=BENCH
+BENCHER	=BENCH
+BENCHERS	=BENCH
 BENCHES	=BENCH
 BENCHING	=BENCH
+BENCHLESS	without bench
 BENCHMARK	a standard by which something can be measured or judged
 BEND	form a curve|change direction
 BENDABLE	capable of being bent or flexed or twisted without breaking
@@ -1530,9 +1703,12 @@ BENDAYS	=BENDAY
 BENDED	used of the back and knees
 BENDER	a tool for bending
 BENDERS	=BENDER
+BENDIER	=BEND
+BENDIEST	=BEND
 BENDING	=BEND
-BENDINGS	=BENDING
+BENDINGS	=BEND
 BENDS	=BEND
+BENDY	=BEND
 BENEATH	in or to a place that is lower
 BENEDICK	a newly married man (especially one who has long been a bachelor)
 BENEDICKS	=BENEDICK
@@ -1546,6 +1722,7 @@ BENEFICED	=BENEFICE
 BENEFICES	=BENEFICE
 BENEFIT	financial assistance in time of need|derive a benefit from
 BENEFITED	=BENEFIT
+BENEFITER	=BENEFIT
 BENEFITS	=BENEFIT
 BENET	United States poet
 BENETS	=BENET
@@ -1644,6 +1821,7 @@ BERRIED	=BERRY
 BERRIES	=BERRY
 BERRY	any of numerous small and pulpy edible fruits
 BERRYING	=BERRY
+BERRYLESS	without berry
 BERRYLIKE	resembling a berry
 BERSERK	one of the ancient Norse warriors legendary for working themselves into a frenzy before a battle and fighting with reckless savagery and insane fury
 BERSERKER	=BERSERK
@@ -1655,8 +1833,10 @@ BERTHS	=BERTH
 BERYL	the chief source of beryllium
 BERYLLIUM	a light strong brittle grey toxic bivalent metallic element
 BERYLS	=BERYL
+BES	=BE
 BESEECH	ask for or request earnestly
 BESEECHED	=BESEECH
+BESEECHER	=BESEECH
 BESEECHES	=BESEECH
 BESEEM	accord or comport with
 BESEEMED	=BESEEM
@@ -1664,10 +1844,13 @@ BESEEMING	=BESEEM
 BESEEMS	=BESEEM
 BESET	annoy continually or chronically
 BESETS	=BESET
+BESETTER	=BESET
+BESETTERS	=BESET
 BESETTING	=BESET
 BESHREW	wish harm upon
 BESHREWED	=BESHREW
 BESHREWS	=BESHREW
+BESIDE	next to
 BESIDES	making an additional point
 BESIEGE	surround so as to force to give up
 BESIEGED	=BESIEGE
@@ -1685,6 +1868,7 @@ BESOT	make dull or stupid or muddle with drunkenness or infatuation
 BESOTS	=BESOT
 BESOTTED	=BESOT
 BESOTTING	=BESOT
+BESOUGHT	=BESEECH
 BESPANGLE	decorate with spangles
 BESPATTER	spot, splash, or soil
 BESPEAK	be a signal for or a symptom of
@@ -1718,22 +1902,29 @@ BESTREWED	=BESTREW
 BESTREWS	=BESTREW
 BESTRIDE	get up on the back of
 BESTRIDES	=BESTRIDE
+BESTRODE	=BESTRIDE
 BESTS	=BEST
 BET	maintain with or as if with a bet
 BETA	the 2nd letter of the Greek alphabet
 BETAINE	a sweet tasting alkaloid that occurs in sugar beets
 BETAINES	=BETAINE
+BETAKE	go, as in “betake yourself”
+BETAKEN	=BETAKE
+BETAKES	=BETAKE
+BETAKING	=BETAKE
 BETAS	=BETA
 BETATRON	accelerates a continuous beam of electrons to high speeds by means of the electric field produced by changing magnetic flux
 BETATRONS	=BETATRON
+BETCHA	bet you, said quickly
 BETED	=BET
 BETEL	a leaf of a vine from the betel pepper
 BETELS	=BETEL
 BETH	the 2nd letter of the Hebrew alphabet
 BETHEL	a house of worship (especially one for sailors)
 BETHELS	=BETHEL
-BETHINK	cause oneself to consider something
+BETHINK	remember or consider, in old writing
 BETHINKS	=BETHINK
+BETHOUGHT	=BETHINK
 BETHS	=BETH
 BETIDE	become of
 BETIDED	=BETIDE
@@ -1746,6 +1937,7 @@ BETISES	=BETISE
 BETOKEN	be a signal for or a symptom of
 BETOKENED	=BETOKEN
 BETOKENS	=BETOKEN
+BETOOK	=BETAKE
 BETRAY	reveal unintentionally|deliver to an enemy by treachery
 BETRAYAL	an act of deliberate betrayal
 BETRAYALS	=BETRAYAL
@@ -1765,6 +1957,7 @@ BETTERED	=BETTER
 BETTERING	=BETTER
 BETTERS	=BETTER
 BETTING	=BET
+BETTINGS	=BET
 BETTONG	short-nosed rat kangaroo
 BETTONGS	=BETTONG
 BETTOR	someone who bets
@@ -1775,26 +1968,38 @@ BEVATRON	a cyclotron that accelerates protons up to several billion electron vol
 BEVATRONS	=BEVATRON
 BEVEL	cut a bevel on
 BEVELED	=BEVEL
+BEVELER	=BEVEL
+BEVELERS	=BEVEL
 BEVELING	=BEVEL
 BEVELLED	=BEVEL
+BEVELLER	=BEVEL
+BEVELLERS	=BEVEL
 BEVELLING	=BEVEL
 BEVELS	=BEVEL
 BEVERAGE	any liquid suitable for drinking
 BEVERAGES	=BEVERAGE
 BEVIES	=BEVY
+BEVVIED	=BEVVY
+BEVVIES	=BEVVY
+BEVVY	an alcoholic drink, in Britain
+BEVVYING	=BEVVY
 BEVY	a large gathering of people of a particular type
 BEWAIL	regret strongly
 BEWAILED	=BEWAIL
+BEWAILER	=BEWAIL
+BEWAILERS	=BEWAIL
 BEWAILING	=BEWAIL
 BEWAILS	=BEWAIL
 BEWARE	be on one’s guard
 BEWARED	=BEWARE
 BEWARES	=BEWARE
 BEWARING	=BEWARE
+BEWIGGED	wearing a wig
 BEWILDER	be a mystery or bewildering to
 BEWILDERS	=BEWILDER
 BEWITCH	attract
 BEWITCHED	captured, as if under a spell
+BEWITCHER	=BEWITCH
 BEWITCHES	=BEWITCH
 BEWRAY	reveal unintentionally
 BEWRAYED	=BEWRAY
@@ -1811,9 +2016,11 @@ BEZIQUE	a card game played with a pack of forty-eight cards (two of each suit fo
 BEZIQUES	=BEZIQUE
 BEZZANT	a gold coin of the Byzantine Empire
 BEZZANTS	=BEZZANT
+BHAJI	an Indian vegetable fritter
+BHAJIS	=BHAJI
 BHANG	a preparation of the leaves and flowers of the hemp plant
 BHANGS	=BHANG
-BI	a heavy brittle diamagnetic trivalent metallic element
+BI	having two of something, for short
 BIALIES	=BIALY
 BIALY	flat crusty-bottomed onion roll
 BIALYS	=BIALY
@@ -1824,6 +2031,8 @@ BIASES	=BIAS
 BIASING	=BIAS
 BIASSED	=BIAS
 BIASSING	=BIAS
+BIATHLON	a race on skis with rifle shooting
+BIATHLONS	=BIATHLON
 BIAXAL	having two axes
 BIAXIAL	having two axes
 BIB	top part of an apron
@@ -1837,15 +2046,22 @@ BIBLIOTIC	of or relating to bibliotics
 BIBS	=BIB
 BIBULOUS	given to or marked by the consumption of alcohol
 BICAMERAL	composed of two legislative bodies
+BICARB	baking soda, for short
+BICARBS	=BICARB
 BICENTRIC	having two centers
-BICEPS	any skeletal muscle having two origins (but especially the muscle that flexes the forearm)
+BICEP	the large muscle at the front of the upper arm
+BICEPS	the large muscle at the front of the upper arm
 BICEPSES	=BICEPS
 BICHROME	having two colors
 BICIPITAL	having two heads or points of origin as a biceps
 BICKER	argue over petty things
 BICKERED	=BICKER
+BICKERER	=BICKER
+BICKERERS	=BICKER
 BICKERING	a quarrel about petty points
 BICKERS	=BICKER
+BICKIE	a cookie, in Australia
+BICKIES	=BICKIE
 BICOLOR	having two colors
 BICOLORED	having two colors
 BICOLOUR	having two colors
@@ -1868,6 +2084,7 @@ BICYCLING	=BICYCLE
 BICYCLIST	a person who rides a bicycle
 BID	propose a payment|invoke upon
 BIDDABLE	willing to carry out the orders or wishes of another without protest
+BIDDEN	=BID
 BIDDER	someone who makes an offer
 BIDDERS	=BIDDER
 BIDDIES	=BIDDY
@@ -1877,13 +2094,20 @@ BIDDY	adult female chicken
 BIDE	dwell
 BIDED	=BID
 BIDENTATE	having toothlike projections that are themselves toothed
+BIDER	=BID
+BIDERS	=BID
 BIDES	=BIDE
+BIDET	a basin for washing genitals and anal area
+BIDETS	=BIDET
 BIDING	=BID
+BIDINGS	=BID
 BIDS	=BID
 BIENNIAL	a plant having a life cycle that normally takes two seasons from germination to death to complete
 BIENNIALS	=BIENNIAL
-BIER	a coffin along with its stand
-BIERS	=BIER
+BIENNIUM	a period of two years
+BIENNIUMS	=BIENNIUM
+BIER	=BY
+BIERS	=BY
 BIFACE	having two faces or fronts
 BIFACIAL	having two faces or fronts
 BIFF	a blow with the fist
@@ -1913,6 +2137,8 @@ BIGFOOT	large hairy humanoid creature said to live in wilderness areas of the Un
 BIGFOOTS	=BIGFOOT
 BIGGER	large or big relative to something else
 BIGGEST	=BIG
+BIGGIE	something big or important
+BIGGIES	=BIGGIE
 BIGGIN	a child’s tight-fitting cap
 BIGGINS	=BIGGIN
 BIGGISH	somewhat large
@@ -1925,6 +2151,9 @@ BIGHT	a loop in a rope
 BIGHTED	=BIGHT
 BIGHTING	=BIGHT
 BIGHTS	=BIGHT
+BIGLY	=BIG
+BIGMOUTH	a person who boasts or gives away secrets
+BIGMOUTHS	=BIGMOUTH
 BIGNESS	the property of having a relatively great size
 BIGNESSES	=BIGNESS
 BIGNONIA	one species: cross vine
@@ -1948,6 +2177,8 @@ BIKES	=BIKE
 BIKING	=BIKE
 BIKINI	a woman’s very brief bathing suit
 BIKINIS	=BIKINI
+BIKKIE	a cookie, in Britain
+BIKKIES	=BIKKIE
 BILABIAL	a consonant that is articulated using both lips
 BILABIALS	=BILABIAL
 BILABIATE	having two lips
@@ -1975,12 +2206,17 @@ BILIOUS	relating to or containing bile
 BILIRUBIN	an orange-yellow pigment in the bile that forms as a product of hemoglobin
 BILK	cheat somebody out of what is due, especially money
 BILKED	=BILK
+BILKER	=BILK
+BILKERS	=BILK
 BILKING	=BILK
 BILKS	=BILK
 BILL	a statute in draft before it becomes law|an itemized statement of money owed for goods shipped or services rendered
+BILLABLE	=BILL
 BILLABONG	a stagnant pool of water in the bed of a stream that flows intermittently
 BILLBOARD	large outdoor signboard
 BILLED	=BILL
+BILLER	=BILL
+BILLERS	=BILL
 BILLET	a short personal letter
 BILLETED	=BILLET
 BILLETING	=BILLET
@@ -1994,7 +2230,7 @@ BILLIARD	of or relating to billiards
 BILLIARDS	any of several games played on rectangular cloth-covered table in which long tapering cue sticks are used to propel ivory balls
 BILLIES	=BILLY
 BILLING	=BILL
-BILLINGS	=BILLING
+BILLINGS	=BILL
 BILLION	denoting a quantity consisting of one thousand million items or units in the United States
 BILLIONS	=BILLION
 BILLIONTH	position 1,000,000,000 in a countable series of things
@@ -2006,6 +2242,8 @@ BILLOWS	=BILLOW
 BILLOWY	characterized by great swelling waves or surges
 BILLS	=BILL
 BILLY	a short stout club used primarily by policemen
+BILLYCAN	a tin can for boiling water over a campfire
+BILLYCANS	=BILLYCAN
 BILLYO	an unimaginably large amount
 BILLYOH	an unimaginably large amount
 BILLYOHS	=BILLYOH
@@ -2039,12 +2277,14 @@ BINDERIES	=BINDERY
 BINDERS	=BINDER
 BINDERY	a workshop where books are bound
 BINDING	the capacity to attract and hold something
+BINDINGLY	=BINDING
 BINDINGS	=BINDING
 BINDS	=BIND
 BINDWEED	any of several vines of the genera Convolvulus and Calystegia having a twining habit
 BINDWEEDS	=BINDWEED
 BINE	European twining plant whose flowers are used chiefly to flavor malt liquors
 BINES	=BINE
+BING	=BE
 BINGE	any act of immoderate indulgence
 BINGED	=BINGE
 BINGEING	=BINGE
@@ -2053,10 +2293,14 @@ BINGERS	=BINGER
 BINGES	=BINGE
 BINGING	=BINGE
 BINGLE	a base hit on which the batter stops safely at first base
+BINGLED	=BINGLE
 BINGLES	=BINGLE
+BINGLING	=BINGLE
 BINGO	a game in which numbered balls are drawn at random and players cover the corresponding numbers on their cards
 BINGOES	=BINGO
 BINGOS	=BINGO
+BINMAN	a person who collects trash, in Britain
+BINMEN	=BINMAN
 BINNACLE	a nonmagnetic housing for a ship’s compass (usually in front of the helm)
 BINNACLES	=BINNACLE
 BINNED	=BIN
@@ -2068,6 +2312,7 @@ BINOMINAL	having or characterized by two names, especially those of genus and sp
 BINS	=BIN
 BINTURONG	arboreal civet of Asia having a long prehensile tail and shaggy black hair
 BINUCLEAR	having two nuclei
+BIO	a short account of someone’s life
 BIOASSAY	appraisal of the biological activity of a substance by testing its effect on an organism and comparing the result with some agreed standard
 BIOASSAYS	=BIOASSAY
 BIOCHIP	a microchip that uses tiny strands of DNA to latch onto and quickly recognize thousands of genes at a time
@@ -2088,6 +2333,7 @@ BIOMASS	plant materials and animal waste used as fuel
 BIOMASSES	=BIOMASS
 BIOME	a major biotic community characterized by the dominant forms of plant life and the prevailing climate
 BIOMES	=BIOME
+BIOMETRIC	using fingerprints or faces to tell who someone is
 BIOMETRY	a branch of biology that studies biological phenomena and observations by means of statistical analysis
 BIONIC	of or relating to bionics
 BIONICS	application of biological principles to the study and design of engineering systems
@@ -2095,12 +2341,19 @@ BIONOMIC	of or relating to the science of ecology
 BIONOMICS	the branch of biology concerned with the relations between organisms and their environment
 BIONT	a discrete unit of living matter
 BIONTS	=BIONT
+BIOPIC	a film about a real person’s life
+BIOPICS	=BIOPIC
 BIOPIRACY	biological theft
+BIOPSIED	=BIOPSY
 BIOPSIES	=BIOPSY
 BIOPSY	examination of tissues or liquids from the living body to determine the existence or cause of a disease
+BIOPSYING	=BIOPSY
+BIORHYTHM	a natural cycle in the body
+BIOS	=BIO
 BIOSAFETY	safety from exposure to infectious agents
 BIOSCOPE	a South African movie theater
 BIOSCOPES	=BIOSCOPE
+BIOSENSOR	a device that detects living things or their chemicals
 BIOSPHERE	the regions of the surface and atmosphere of the Earth where living organisms exist
 BIOTA	all the plant and animal life of a particular region
 BIOTAS	=BIOTA
@@ -2154,6 +2407,7 @@ BIRDIED	=BIRDIE
 BIRDIEING	=BIRDIE
 BIRDIES	=BIRDIE
 BIRDING	=BIRD
+BIRDLIKE	like bird
 BIRDLIME	a sticky adhesive that is smeared on small branches to capture small birds
 BIRDLIMED	=BIRDLIME
 BIRDLIMES	=BIRDLIME
@@ -2173,7 +2427,7 @@ BIRLE	cause a floating log to rotate by treading
 BIRLED	=BIRL
 BIRLES	=BIRLE
 BIRLING	=BIRL
-BIRLINGS	=BIRLING
+BIRLINGS	=BIRL
 BIRLS	=BIRL
 BIRO	a pen that has a small metal ball as the point of transfer of ink to paper
 BIROS	=BIRO
@@ -2187,8 +2441,10 @@ BIRTH	the time when something begins (especially life)
 BIRTHDAY	an anniversary of the day on which a person was born (or the celebration of it)
 BIRTHDAYS	=BIRTHDAY
 BIRTHED	=BIRTH
+BIRTHER	one who doubted a president’s place of birth
+BIRTHERS	=BIRTHER
 BIRTHING	=BIRTH
-BIRTHINGS	=BIRTHING
+BIRTHINGS	=BIRTH
 BIRTHMARK	a blemish on the skin that is formed before birth
 BIRTHRATE	the ratio of live births in an area to the population of that area
 BIRTHROOT	trillium of eastern North America having malodorous pink to purple flowers and an astringent root used in folk medicine especially to ease childbirth
@@ -2204,9 +2460,13 @@ BISECT	cut in half or cut in two
 BISECTED	=BISECT
 BISECTING	=BISECT
 BISECTION	dividing into two equal parts
+BISECTOR	a line that cuts something in half
+BISECTORS	=BISECTOR
 BISECTS	=BISECT
 BISERRATE	having saw-like notches with the notches themselves similarly notched
 BISES	=BISE
+BISEXUAL	a person who is sexually attracted to both sexes
+BISEXUALS	=BISEXUAL
 BISHOP	a senior member of the Christian clergy having spiritual and administrative authority
 BISHOPRIC	the territorial jurisdiction of a bishop
 BISHOPS	=BISHOP
@@ -2230,11 +2490,16 @@ BISTROIC	of or relating to or resembling a bistro
 BISTROS	=BISTRO
 BISULCATE	(used of hooves) split, divided
 BIT	a small piece or quantity of something|a small fragment of something broken off from the whole
+BITABLE	=BITE
 BITCHERY	aggressive remarks and behavior like that of a spiteful malicious woman
 BITCHIER	=BITCHY
 BITCHIEST	=BITCHY
+BITCHILY	=BITCHY
 BITCHY	marked by or arising from malice
+BITCOIN	a kind of digital money
+BITCOINS	=BITCOIN
 BITE	to grip, cut off, or tear with or as if with the teeth or jaws
+BITEABLE	=BITE
 BITEPLATE	a removable dental appliance that is worn in the palate for diagnostic or therapeutic purposes
 BITER	someone who bites
 BITERS	=BITER
@@ -2243,6 +2508,8 @@ BITEWING	a dental X-ray film that can be held in place by the teeth during radio
 BITEWINGS	=BITEWING
 BITING	capable of wounding
 BITINGLY	extremely and sharply
+BITINGS	=BITE
+BITLESS	without bit
 BITMAP	an image represented as a two dimensional array of brightness values for pixels
 BITMAPS	=BITMAP
 BITS	=BIT
@@ -2281,6 +2548,7 @@ BIWEEKLY	a periodical that is published twice a week or every two weeks
 BIYEARLY	occurring every second year
 BIZ	your occupation or line of work
 BIZARRE	conspicuously or grossly unconventional or unusual
+BIZARRELY	=BIZARRE
 BIZE	a dry cold north wind in southeastern France
 BIZES	=BIZE
 BIZONAL	relating to or concerned with the combined affairs of two administrative zones
@@ -2290,6 +2558,7 @@ BLABBER	one who reveals confidential information in return for money
 BLABBERED	=BLABBER
 BLABBERS	=BLABBER
 BLABBING	=BLAB
+BLABBINGS	=BLAB
 BLABBY	unwisely talking too much
 BLABS	=BLAB
 BLACK	being of the achromatic color of maximum darkness
@@ -2304,20 +2573,23 @@ BLACKDAMP	the atmosphere in a mine following an explosion
 BLACKED	=BLACK
 BLACKEN	make or become black
 BLACKENED	darkened by smoke
+BLACKENER	=BLACKEN
 BLACKENS	=BLACKEN
 BLACKER	=BLACK
 BLACKEST	=BLACK
+BLACKFACE	the makeup (usually burnt cork) used by a performer in order to imitate a Negro
 BLACKFISH	large dark-colored food fish of the Atlantic coast of North America
 BLACKFLY	blackish aphid that infests e.g. beans and sugar beets
 BLACKHEAD	a black-tipped plug clogging a pore of the skin
 BLACKING	=BLACK
-BLACKINGS	=BLACKING
+BLACKINGS	=BLACK
 BLACKISH	of something that is somewhat black
 BLACKJACK	a common scrubby deciduous tree of central and southeastern United States having dark bark and broad three-lobed leaves
 BLACKLEAD	cover with graphite
 BLACKLEG	someone who works (or provides workers) during a strike
 BLACKLEGS	=BLACKLEG
 BLACKLIST	a list of people who are out of favor
+BLACKLY	=BLACK
 BLACKMAIL	extortion of money by threats to divulge discrediting information
 BLACKNESS	the quality or state of the achromatic color of least lightness
 BLACKOUT	a suspension of radio or tv broadcasting
@@ -2334,26 +2606,38 @@ BLADDERS	=BLADDER
 BLADDERY	resembling a bladder
 BLADE	especially a leaf of grass or the broad portion of a leaf as distinct from the petiole
 BLADED	bearing or characterized by a blade or sword
+BLADELESS	without blade
 BLADELIKE	shaped like a sword blade
 BLADES	=BLADE
 BLAE	of bluish-black or grey-blue
 BLAEBERRY	erect European blueberry having solitary flowers and blue-black berries
 BLAER	=BLAE
 BLAEST	=BLAE
+BLAG	get something by clever talk, in Britain
+BLAGGED	=BLAG
+BLAGGER	=BLAG
+BLAGGING	=BLAG
+BLAGS	=BLAG
 BLAH	pompous or pretentious talk or writing
 BLAHS	=BLAH
 BLAIN	an inflammatory swelling or sore
 BLAINS	=BLAIN
+BLAM	the sound of a shot or a slam
 BLAMABLE	deserving blame or censure as being wrong or evil or injurious
 BLAME	put or pin the blame on|harass with constant criticism
 BLAMEABLE	deserving blame or censure as being wrong or evil or injurious
 BLAMED	=BLAME
 BLAMEFUL	deserving blame or censure as being wrong or evil or injurious
 BLAMELESS	free of guilt
+BLAMER	=BLAME
+BLAMERS	=BLAME
 BLAMES	=BLAME
 BLAMING	=BLAME
+BLAMS	=BLAM
 BLANCH	turn pale, as if in fear
 BLANCHED	anemic looking from illness or emotion
+BLANCHER	=BLANCH
+BLANCHERS	=BLANCH
 BLANCHES	=BLANCH
 BLANCHING	=BLANCH
 BLAND	lacking taste or flavor or tang
@@ -2381,6 +2665,7 @@ BLARNEY	flattery designed to gain favor
 BLARNEYED	=BLARNEY
 BLARNEYS	=BLARNEY
 BLASE	very sophisticated especially because of surfeit
+BLASPHEME	speak of in an irreverent or impious manner
 BLASPHEMY	blasphemous language (expressing disrespect for God or for something sacred)
 BLAST	make a strident sound
 BLASTED	=BLAST
@@ -2391,6 +2676,7 @@ BLASTEMIC	of or relating to blastemata
 BLASTER	a workman employed to blast with explosives
 BLASTERS	=BLASTER
 BLASTING	causing injury or blight
+BLASTINGS	=BLAST
 BLASTOFF	the launching of a missile or spacecraft to a specified destination
 BLASTOFFS	=BLASTOFF
 BLASTOMA	a tumor composed of immature undifferentiated cells
@@ -2400,6 +2686,8 @@ BLASTULA	early stage of an embryo produced by cleavage of an ovum
 BLASTULAR	of or relating to a blastula
 BLASTULAS	=BLASTULA
 BLAT	cry plaintively
+BLATANCY	the property of being both obvious and offensive
+BLATANT	without any attempt at concealment
 BLATANTLY	in a blatant manner
 BLATE	cry plaintively
 BLATER	=BLATE
@@ -2416,6 +2704,7 @@ BLAZER	lightweight single-breasted jacket
 BLAZERS	=BLAZER
 BLAZES	=BLAZE
 BLAZING	shining intensely
+BLAZINGLY	=BLAZING
 BLAZON	the official symbols of a family, state, etc.
 BLAZONED	=BLAZON
 BLAZONING	=BLAZON
@@ -2438,12 +2727,16 @@ BLEARER	=BLEAR
 BLEAREST	=BLEAR
 BLEARIER	=BLEARY
 BLEARIEST	=BLEARY
+BLEARILY	=BLEARY
 BLEARING	=BLEAR
 BLEARS	=BLEAR
 BLEARY	tired to the point of exhaustion
 BLEAT	the sound of sheep or goats (or any sound resembling this)
 BLEATED	=BLEAT
+BLEATER	=BLEAT
+BLEATERS	=BLEAT
 BLEATING	=BLEAT
+BLEATINGS	=BLEAT
 BLEATS	=BLEAT
 BLEB	an elevation of the skin filled with serous fluid
 BLEBBIER	=BLEBBY
@@ -2455,10 +2748,12 @@ BLEED	lose blood from one’s body
 BLEEDER	someone who has hemophilia and is subject to uncontrollable bleeding
 BLEEDERS	=BLEEDER
 BLEEDING	=BLEED
-BLEEDINGS	=BLEEDING
+BLEEDINGS	=BLEED
 BLEEDS	=BLEED
 BLEEP	a short high tone produced as a signal or warning
 BLEEPED	=BLEEP
+BLEEPER	a pager
+BLEEPERS	=BLEEPER
 BLEEPING	=BLEEP
 BLEEPS	=BLEEP
 BLEMISH	a mark or flaw that spoils the appearance of something (especially on a person’s body)
@@ -2484,6 +2779,8 @@ BLESS	give a benediction to
 BLESSED	highly favored or fortunate (as e.g. by divine grace)
 BLESSEDER	=BLESSED
 BLESSEDLY	in a blessed manner
+BLESSER	=BLESS
+BLESSERS	=BLESS
 BLESSES	=BLESS
 BLESSING	the formal act of approving
 BLESSINGS	=BLESSING
@@ -2502,23 +2799,29 @@ BLIGHTIES	=BLIGHTY
 BLIGHTING	=BLIGHT
 BLIGHTS	=BLIGHT
 BLIGHTY	a slang term for Great Britain used by British troops serving abroad
+BLIMEY	a cry of surprise, in Britain
 BLIMP	a small nonrigid airship used for observation or as a barrage balloon
 BLIMPISH	pompously ultraconservative and nationalistic
 BLIMPS	=BLIMP
 BLIND	unable to see|people who have severe visual impairments, considered as a group
 BLINDED	deprived of sight
 BLINDER	=BLIND
-BLINDERS	=BLINDER
+BLINDERS	=BLIND
 BLINDEST	=BLIND
 BLINDFOLD	a cloth used to cover the eyes
 BLINDING	=BLIND
+BLINDINGS	=BLIND
+BLINDLESS	without blind
 BLINDLY	without seeing or looking
 BLINDNESS	the state of being blind or lacking sight
 BLINDS	=BLIND
 BLINDSIDE	catch unawares, especially with harmful consequences
 BLINDWORM	small burrowing legless European lizard with tiny eyes
 BLING	flashy, ostentatious jewelry
+BLINGIER	=BLINGY
+BLINGIEST	=BLINGY
 BLINGS	=BLING
+BLINGY	flashy and full of jewelry
 BLINI	Russian pancake of buckwheat flour and yeast
 BLINIS	=BLINI
 BLINK	briefly shut the eyes
@@ -2544,8 +2847,8 @@ BLISTERY	hot enough to raise (or as if to raise) blisters
 BLITHE	lacking or showing a lack of due concern
 BLITHELY	in a joyous manner
 BLITHER	=BLITHE
-BLITHERED	=BLITHER
-BLITHERS	=BLITHER
+BLITHERED	=BLITHE
+BLITHERS	=BLITHE
 BLITHEST	=BLITHE
 BLITZ	attack suddenly and without warning
 BLITZED	=BLITZ
@@ -2558,6 +2861,7 @@ BLOATED	=BLOAT
 BLOATER	large fatty herring lightly salted and briefly smoked
 BLOATERS	=BLOATER
 BLOATING	=BLOAT
+BLOATINGS	=BLOAT
 BLOATS	=BLOAT
 BLOB	an indistinct shapeless form
 BLOBBED	=BLOB
@@ -2565,34 +2869,40 @@ BLOBBING	=BLOB
 BLOBS	=BLOB
 BLOC	a group of countries in special alliance
 BLOCK	a solid piece of something (usually having flat rectangular sides)|render unsuitable for passage
+BLOCKABLE	=BLOCK
 BLOCKADE	a war measure that isolates some area of importance to the enemy
 BLOCKADED	=BLOCKADE
+BLOCKADER	=BLOCKADE
 BLOCKADES	=BLOCKADE
 BLOCKAGE	the physical condition of blocking or filling a passage with an obstruction
 BLOCKAGES	=BLOCKAGE
 BLOCKED	=BLOCK
+BLOCKER	a class of drugs that inhibit (block) some biological process
+BLOCKERS	=BLOCKER
 BLOCKHEAD	a stupid person
 BLOCKIER	=BLOCKY
 BLOCKIEST	=BLOCKY
 BLOCKING	=BLOCK
-BLOCKINGS	=BLOCKING
+BLOCKINGS	=BLOCK
 BLOCKISH	resembling a block in shape
 BLOCKS	=BLOCK
 BLOCKY	resembling a block in shape
 BLOCS	=BLOC
-BLOG	a shared on-line journal where people can post diary entries about their personal experiences and hobbies
+BLOG	an online diary
 BLOGGED	=BLOG
-BLOGGER	a person who keeps and updates a blog
-BLOGGERS	=BLOGGER
+BLOGGER	=BLOG
+BLOGGERS	=BLOG
 BLOGGING	=BLOG
 BLOGS	=BLOG
 BLOKE	a boy or man
 BLOKES	=BLOKE
+BLOKISH	=BLOKE
 BLOND	being or having light colored skin and hair and usually blue or grey eyes
 BLONDE	a person with fair skin and hair
 BLONDER	=BLOND
 BLONDES	=BLONDE
 BLONDEST	=BLOND
+BLONDISH	=BLOND
 BLONDNESS	the property of having a naturally light complexion
 BLONDS	=BLOND
 BLOOD	the fluid that is pumped through the body by the heart and contains plasma, blood cells, and platelets
@@ -2605,6 +2915,7 @@ BLOODIEST	=BLOODY
 BLOODILY	involving a great bloodshed
 BLOODING	=BLOOD
 BLOODLESS	destitute of blood or apparently so
+BLOODLIKE	like blood
 BLOODLINE	the descendants of one individual
 BLOODLUST	a desire for bloodshed
 BLOODROOT	perennial woodland native of North America having a red root and red sap and bearing a solitary lobed leaf and white flower in early spring and having acrid emetic properties
@@ -2620,12 +2931,18 @@ BLOOMED	=BLOOM
 BLOOMER	a flower that blooms in a particular way
 BLOOMERS	=BLOOMER
 BLOOMING	the organic process of bearing flowers
+BLOOMLESS	without bloom
 BLOOMS	=BLOOM
-BLOOPER	an embarrassing mistake
-BLOOPERS	=BLOOPER
+BLOOP	a short low sound|a weak hit in baseball
+BLOOPED	=BLOOP
+BLOOPER	=BLOOP
+BLOOPERS	=BLOOP
+BLOOPING	=BLOOP
+BLOOPS	=BLOOP
 BLOSSOM	reproductive organ of angiosperm plants especially one having showy or colorful parts|produce or yield flowers
 BLOSSOMED	=BLOSSOM
 BLOSSOMS	=BLOSSOM
+BLOSSOMY	=BLOSSOM
 BLOT	a blemish made by dirt
 BLOTCH	an irregularly shaped spot
 BLOTCHED	=BLOTCH
@@ -2633,6 +2950,7 @@ BLOTCHES	=BLOTCH
 BLOTCHIER	=BLOTCHY
 BLOTCHING	=BLOTCH
 BLOTCHY	marked with irregularly shaped spots or blots
+BLOTLESS	without blot
 BLOTS	=BLOT
 BLOTTED	=BLOT
 BLOTTER	absorbent paper used to dry ink
@@ -2640,7 +2958,9 @@ BLOTTERS	=BLOTTER
 BLOTTING	=BLOT
 BLOTTO	very drunk
 BLOUSE	a top worn by women
+BLOUSED	=BLOUSE
 BLOUSES	=BLOUSE
+BLOUSING	=BLOUSE
 BLOVIATE	orate verbosely and windily
 BLOVIATED	=BLOVIATE
 BLOVIATES	=BLOVIATE
@@ -2661,7 +2981,9 @@ BLOWHARD	a very boastful and talkative person
 BLOWHARDS	=BLOWHARD
 BLOWHOLE	the spiracle of a cetacean located far back on the skull
 BLOWHOLES	=BLOWHOLE
+BLOWIE	a large fly, in Australia
 BLOWIER	=BLOWY
+BLOWIES	=BLOWIE
 BLOWIEST	=BLOWY
 BLOWING	processing that involves blowing a gas
 BLOWINGS	=BLOWING
@@ -2698,6 +3020,8 @@ BLUCHER	a high shoe with laces over the tongue
 BLUCHERS	=BLUCHER
 BLUDGEON	a club used as a weapon
 BLUDGEONS	=BLUDGEON
+BLUDGER	a lazy person, in Australia
+BLUDGERS	=BLUDGER
 BLUE	of the color intermediate between green and violet|used to signify the Union forces in the American Civil War (who wore blue uniforms)
 BLUEBEARD	a monstrous villain who marries seven women
 BLUEBELL	sometimes placed in genus Scilla
@@ -2719,11 +3043,12 @@ BLUEGRASS	any of various grasses of the genus Poa
 BLUEHEAD	small Atlantic wrasse the male of which has a brilliant blue head
 BLUEHEADS	=BLUEHEAD
 BLUEING	=BLUE
-BLUEINGS	=BLUEING
+BLUEINGS	=BLUE
 BLUEISH	of the color intermediate between green and violet
 BLUEJAY	a noisy blue and white bird of North America
 BLUEJAYS	=BLUEJAY
 BLUEJEANS	blue denim trousers
+BLUELY	=BLUE
 BLUENESS	blue color or pigment
 BLUENOSE	a native or inhabitant of Nova Scotia
 BLUENOSES	=BLUENOSE
@@ -2731,27 +3056,35 @@ BLUEPOINT	oysters originally from Long Island Sound but now from anywhere along 
 BLUEPRINT	something intended as a guide for making something else
 BLUER	=BLUE
 BLUES	a type of folksong that originated among Black Americans at the beginning of the 20th century
+BLUESIER	=BLUES
+BLUESIEST	=BLUES
+BLUESMAN	a man who sings or plays the blues
+BLUESMEN	=BLUESMAN
 BLUEST	=BLUE
 BLUESTEM	tall grass with smooth bluish leaf sheaths grown for hay in the United States
 BLUESTEMS	=BLUESTEM
 BLUESTONE	bluish-grey sandstone used for paving and building
+BLUESY	=BLUES
+BLUET	a small blue flower
 BLUETICK	a very fast American hound
 BLUETICKS	=BLUETICK
+BLUETS	=BLUET
 BLUEWEED	a coarse prickly European weed with spikes of blue flowers
 BLUEWEEDS	=BLUEWEED
 BLUEWING	American teal
 BLUEWINGS	=BLUEWING
+BLUEY	=BLUE
 BLUFF	a high steep bank (usually formed by river erosion)
 BLUFFED	=BLUFF
 BLUFFER	=BLUFF
-BLUFFERS	=BLUFFER
+BLUFFERS	=BLUFF
 BLUFFEST	=BLUFF
 BLUFFING	=BLUFF
 BLUFFLY	in a blunt direct manner
 BLUFFNESS	good-natured frankness
 BLUFFS	=BLUFF
 BLUING	=BLUE
-BLUINGS	=BLUING
+BLUINGS	=BLUE
 BLUISH	of the color intermediate between green and violet
 BLUNDER	an embarrassing mistake
 BLUNDERED	=BLUNDER
@@ -2769,6 +3102,7 @@ BLUR	a hazy or indistinct representation
 BLURB	a promotional statement (as found on the dust jackets of books)
 BLURBS	=BLURB
 BLURRED	indistinct or hazy in outline
+BLURREDLY	=BLURRED
 BLURRIER	=BLURRY
 BLURRIEST	=BLURRY
 BLURRING	=BLUR
@@ -2776,7 +3110,10 @@ BLURRY	indistinct or hazy in outline
 BLURS	=BLUR
 BLURT	utter impulsively
 BLURTED	=BLURT
+BLURTER	=BLURT
+BLURTERS	=BLURT
 BLURTING	=BLURT
+BLURTINGS	=BLURT
 BLURTS	=BLURT
 BLUSH	turn red, as if in embarrassment or shame
 BLUSHED	=BLUSH
@@ -2785,19 +3122,23 @@ BLUSHERS	=BLUSHER
 BLUSHES	=BLUSH
 BLUSHFUL	having a red face from embarrassment or shame or agitation or emotional upset
 BLUSHING	having a red face from embarrassment or shame or agitation or emotional upset
+BLUSHINGS	=BLUSH
 BLUSTER	noisy confusion and turbulence
 BLUSTERED	=BLUSTER
 BLUSTERER	a person who causes trouble by speaking indiscreetly
 BLUSTERS	=BLUSTER
 BLUSTERY	blowing in violent and abrupt bursts
+BO	a fighting staff|a pal, as a form of address
 BOA	a long thin fluffy scarf of feathers or fur
 BOAR	Old World wild swine having a narrow body and prominent tusks from which most domestic swine come
 BOARD	a committee having supervisory powers|a stout length of sawn timber
+BOARDABLE	=BOARD
 BOARDED	=BOARD
 BOARDER	a tenant in someone’s house
 BOARDERS	=BOARDER
 BOARDING	the act of passengers and crew getting aboard a ship or aircraft
 BOARDINGS	=BOARDING
+BOARDLIKE	like board
 BOARDROOM	a room where a committee meets (such as the board of directors of a company)
 BOARDS	=BOARD
 BOARDWALK	a walkway made of wooden boards
@@ -2811,7 +3152,8 @@ BOASTER	a very boastful and talkative person
 BOASTERS	=BOASTER
 BOASTFUL	exhibiting self-importance
 BOASTING	=BOAST
-BOASTINGS	=BOASTING
+BOASTINGS	=BOAST
+BOASTLESS	without boast
 BOASTS	=BOAST
 BOAT	a small vessel for travel on water
 BOATBILL	tropical American heron related to night herons
@@ -2822,6 +3164,7 @@ BOATERS	=BOATER
 BOATHOUSE	a shed at the edge of a river or lake
 BOATING	water travel for pleasure
 BOATINGS	=BOATING
+BOATLIKE	like boat
 BOATLOAD	the amount of cargo that can be held by a boat or ship or a freight car
 BOATLOADS	=BOATLOAD
 BOATMAN	someone who drives or rides in a boat
@@ -2885,13 +3228,15 @@ BODIES	=BODY
 BODILESS	not having a material body
 BODILY	in bodily form
 BODING	=BODE
-BODINGS	=BODING
+BODINGS	=BODE
 BODKIN	a dagger with a slender blade
 BODKINS	=BODKIN
 BODS	=BOD
 BODY	the entire physical structure of an organism (an animal, plant, or human being)|a group of persons associated by some common tie or occupation and regarded as an entity
 BODYGUARD	someone who escorts and protects a prominent person
 BODYING	=BODY
+BODYSUIT	a tight one-piece garment
+BODYSUITS	=BODYSUIT
 BODYWORK	the exterior body of a motor vehicle
 BODYWORKS	=BODYWORK
 BOEUF	meat from an adult domestic bovine
@@ -2899,6 +3244,8 @@ BOFFIN	a scientist or technician engaged in military research
 BOFFINS	=BOFFIN
 BOFFO	resoundingly successful and popular
 BOG	wet spongy ground of decomposing vegetation
+BOGAN	a rough, unfashionable person, in Australia
+BOGANS	=BOGAN
 BOGART	United States film actor (1899-1957)
 BOGARTS	=BOGART
 BOGBEAN	perennial plant of Europe and America having racemes of white or purplish flowers and intensely bitter trifoliate leaves
@@ -2906,15 +3253,19 @@ BOGBEANS	=BOGBEAN
 BOGEY	to shoot in one stroke over par
 BOGEYED	=BOGEY
 BOGEYING	=BOGEY
-BOGEYMAN	an imaginary monster used to frighten children
+BOGEYMAN	a monster that scares children
 BOGEYMEN	=BOGEYMAN
 BOGEYS	=BOGEY
 BOGGED	=BOG
+BOGGER	=BOG
+BOGGERS	=BOG
 BOGGIER	=BOGGY
 BOGGIEST	=BOGGY
 BOGGING	=BOG
 BOGGLE	startle with amazement or fear
 BOGGLED	=BOGGLE
+BOGGLER	=BOGGLE
+BOGGLERS	=BOGGLE
 BOGGLES	=BOGGLE
 BOGGLING	=BOGGLE
 BOGGY	(of soil) soft and watery
@@ -2922,20 +3273,31 @@ BOGIE	an evil spirit
 BOGIES	=BOGY
 BOGS	=BOG
 BOGUS	fraudulent
+BOGUSLY	=BOGUS
+BOGUSNESS	=BOGUS
 BOGY	an unidentified (and possibly enemy) aircraft
+BOGYMAN	a monster that scares children
+BOGYMEN	=BOGYMAN
+BOH	a cry to startle someone
 BOHEMIA	a group of artists and writers with real or pretended artistic or intellectual aspirations and usually an unconventional life style
 BOHEMIAN	unconventional in especially appearance and behavior
 BOHEMIANS	=BOHEMIAN
 BOHEMIAS	=BOHEMIA
 BOHRIUM	a transuranic element
 BOHRIUMS	=BOHRIUM
+BOHS	=BOH
 BOIL	come to the boiling point and change from a liquid to vapor|immerse or be immersed in a boiling liquid, often for cooking purposes
+BOILABLE	=BOIL
 BOILED	=BOIL
 BOILER	sealed vessel where water is converted to steam
 BOILERS	=BOILER
 BOILING	the application of heat to change something from a liquid to a gas
 BOILINGS	=BOILING
 BOILS	=BOIL
+BOING	the sound of a spring
+BOINGED	=BOING
+BOINGING	=BOING
+BOINGS	=BOING
 BOLA	a cord fastened around the neck with an ornamental clasp and worn as a necktie
 BOLAS	=BOLA
 BOLD	fearless and daring|clear and distinct
@@ -2989,16 +3351,25 @@ BOLSHIEST	=BOLSHY
 BOLSHY	emotionally charged terms used to refer to extreme radicals or revolutionaries
 BOLSTER	support and strengthen
 BOLSTERED	=BOLSTER
+BOLSTERER	=BOLSTER
 BOLSTERS	=BOLSTER
 BOLT	a discharge of lightning accompanied by thunder
 BOLTED	=BOLT
+BOLTER	=BOLT
+BOLTERS	=BOLT
+BOLTHOLE	a place to escape to
+BOLTHOLES	=BOLTHOLE
 BOLTING	=BOLT
+BOLTINGS	=BOLT
+BOLTLESS	without bolt
+BOLTLIKE	like bolt
 BOLTONIA	genus of tall leafy perennial herbs of eastern America and eastern Asia having flowers that resemble asters
 BOLTONIAS	=BOLTONIA
 BOLTS	=BOLT
 BOLUS	a small round soft mass (as of chewed food)
 BOLUSES	=BOLUS
 BOMB	an explosive device fused to explode under specific conditions|throw bombs at or attack with bombs
+BOMBABLE	=BOMB
 BOMBARD	a large shawm
 BOMBARDED	=BOMBARD
 BOMBARDON	a tuba that coils over the shoulder of the musician
@@ -3022,6 +3393,8 @@ BOMBPROOF	a chamber reinforced against bombing and provided with food and living
 BOMBS	=BOMB
 BOMBSHELL	an entertainer who has a sensational effect
 BOMBSIGHT	a sighting device in an aircraft for aiming bombs
+BOMBSITE	a place wrecked by a bomb
+BOMBSITES	=BOMBSITE
 BOMBYCID	moderate-sized Asiatic moth whose larvae feed on mulberry leaves and produce silk
 BOMBYCIDS	=BOMBYCID
 BOMBYX	type genus of the Bombycidae: Chinese silkworm moth
@@ -3035,8 +3408,11 @@ BONCES	=BONCE
 BOND	an electrical force linking atoms|a certificate of debt that is issued by a government or corporation in order to raise money
 BONDABLE	capable of being fastened or secured with a rope or bond
 BONDED	=BOND
+BONDER	=BOND
+BONDERS	=BOND
 BONDING	=BOND
-BONDINGS	=BONDING
+BONDINGS	=BOND
+BONDLESS	without bond
 BONDMAID	a female bound to serve without wages
 BONDMAIDS	=BONDMAID
 BONDMAN	a male bound to serve without wages
@@ -3060,6 +3436,8 @@ BONES	=BONE
 BONESET	European herb having small white, pink or purple flowers
 BONESETS	=BONESET
 BONEY	having bones especially many or prominent bones
+BONEYARD	a cemetery
+BONEYARDS	=BONEYARD
 BONEYER	=BONEY
 BONEYEST	=BONEY
 BONFIRE	a large outdoor fire that is lighted as a signal or in celebration
@@ -3082,7 +3460,12 @@ BONING	=BONE
 BONITO	flesh of mostly Pacific food fishes of the genus Sarda of the family Scombridae
 BONITOES	=BONITO
 BONITOS	=BONITO
+BONJOUR	hello, in French
+BONK	hit hard
+BONKED	=BONK
 BONKERS	informal or slang terms for mentally irregular
+BONKING	=BONK
+BONKS	=BONK
 BONNET	a hat tied under the chin
 BONNETED	=BONNET
 BONNETING	=BONNET
@@ -3100,14 +3483,19 @@ BONUSES	=BONUS
 BONXIE	gull-like jaeger of northern seas
 BONXIES	=BONXIE
 BONY	being very thin
-BONZER	remarkable or wonderful
+BONZA	excellent, in Australia
+BONZE	a Buddhist monk
+BONZER	=BONZE
+BONZES	=BONZE
 BOO	show displeasure, as after a performance or speech
 BOOBIES	=BOOBY
 BOOBOISIE	class consisting of all those who are considered boobs
 BOOBY	an ignorant or foolish person
 BOODLE	informal terms for money
 BOODLES	=BOODLE
-BOOED	=BOO
+BOOED	=BO
+BOOGALOO	a dance with swinging hips
+BOOGALOOS	=BOOGALOO
 BOOGER	an imaginary monster used to frighten children
 BOOGERS	=BOOGER
 BOOGEYMAN	an imaginary monster used to frighten children
@@ -3115,8 +3503,14 @@ BOOGEYMEN	=BOOGEYMAN
 BOOGIE	an instrumental version of the blues (especially for piano)
 BOOGIED	=BOOGIE
 BOOGIEING	=BOOGIE
+BOOGIEMAN	a monster that scares children
+BOOGIEMEN	=BOOGIEMAN
 BOOGIES	=BOOGIE
-BOOING	=BOO
+BOOHOO	cry noisily
+BOOHOOED	=BOOHOO
+BOOHOOING	=BOOHOO
+BOOHOOS	=BOOHOO
+BOOING	=BO
 BOOK	a written work or composition that has been published (printed on pages bound together)|physical objects consisting of a number of pages bound together
 BOOKABLE	subject to being reserved or booked
 BOOKCASE	a piece of furniture with shelves for storing books
@@ -3131,6 +3525,7 @@ BOOKIES	=BOOKIE
 BOOKING	employment for performers or performing groups that lasts for a limited period of time
 BOOKINGS	=BOOKING
 BOOKISH	characterized by diligent study and fondness for reading
+BOOKLESS	without book
 BOOKLET	a small book usually having a paper cover
 BOOKLETS	=BOOKLET
 BOOKLOUSE	minute wingless psocopterous insects injurious to books and papers
@@ -3149,17 +3544,23 @@ BOOKSTORE	a shop where books are sold
 BOOKWORM	a person who pays more attention to formal rules and book learning than they merit
 BOOKWORMS	=BOOKWORM
 BOOM	make a resonant sound, like artillery
+BOOMBOX	a large portable music player
+BOOMBOXES	=BOOMBOX
 BOOMED	=BOOM
 BOOMER	a member of the baby boom generation in the 1950s
 BOOMERANG	return to the initial position from where it came
 BOOMERS	=BOOMER
 BOOMING	=BOOM
+BOOMINGS	=BOOM
 BOOMS	=BOOM
 BOON	a desirable state
 BOONDOCKS	a remote and undeveloped area
 BOONER	=BOON
+BOONIES	a place far from any town
+BOONLESS	without boon
 BOONS	=BOON
 BOOR	a crude uncouth ill-bred person lacking culture or refinement
+BOORISH	ill-mannered and coarse and contemptible in behavior or appearance
 BOORISHLY	like a boor
 BOORS	=BOOR
 BOOS	=BOO
@@ -3201,7 +3602,7 @@ BOOZES	=BOOZE
 BOOZIER	=BOOZY
 BOOZIEST	=BOOZY
 BOOZING	=BOOZE
-BOOZINGS	=BOOZING
+BOOZINGS	=BOOZE
 BOOZY	given to or marked by the consumption of alcohol
 BOP	dance the bebop
 BOPEEP	a game played with young children
@@ -3218,6 +3619,8 @@ BORATES	=BORATE
 BORAX	an ore of boron consisting of hydrated sodium borate
 BORAXES	=BORAX
 BORDEAUX	a port city in southwestern France
+BORDELLO	a building where prostitutes are available
+BORDELLOS	=BORDELLO
 BORDER	a line that indicates a boundary|extend on all sides of simultaneously
 BORDERED	=BORDER
 BORDERER	an inhabitant of a border area (especially the border between Scotland and England)
@@ -3233,6 +3636,8 @@ BORECOLES	=BORECOLE
 BORED	tired of the world
 BOREDOM	the feeling of being bored by something tedious
 BOREDOMS	=BOREDOM
+BOREHOLE	a deep narrow hole drilled in the ground
+BOREHOLES	=BOREHOLE
 BORER	a drill for penetrating rock
 BORERS	=BORER
 BORES	=BORE
@@ -3241,6 +3646,7 @@ BORING	so lacking in interest as to cause mental weariness
 BORINGLY	in a tedious manner
 BORINGS	=BORING
 BORN	brought into existence
+BORNE	=BEAR
 BORNITE	a mineral consisting of sulfides of copper and iron that is found in copper deposits
 BORNITES	=BORNITE
 BORON	a trivalent metalloid element
@@ -3270,7 +3676,7 @@ BORTSCH	a Russian or Polish soup usually containing beet juice as a foundation
 BORTSCHES	=BORTSCH
 BORZOI	tall fast-moving dog breed
 BORZOIS	=BORZOI
-BOS	wild and domestic cattle
+BOS	=BO
 BOSCH	Dutch painter (1450-1516)
 BOSCHES	=BOSCH
 BOSH	pretentious or silly talk or writing
@@ -3296,9 +3702,15 @@ BOSSED	=BOSS
 BOSSER	=BOSS
 BOSSES	=BOSS
 BOSSEST	=BOSS
+BOSSIER	=BOSSY
+BOSSIES	=BOSSY
+BOSSIEST	=BOSSY
+BOSSILY	=BOSSY
+BOSSINESS	=BOSSY
 BOSSING	=BOSS
 BOSSISM	domination of a political organization by a party boss
 BOSSISMS	=BOSSISM
+BOSSY	fond of giving orders
 BOSTON	state capital and largest city of Massachusetts
 BOSTONS	=BOSTON
 BOSUN	a petty officer on a merchant ship who controls the work of other seamen
@@ -3334,6 +3746,8 @@ BOTHER	take the trouble to do something|cause annoyance in
 BOTHERED	=BOTHER
 BOTHERING	=BOTHER
 BOTHERS	=BOTHER
+BOTNET	a group of hijacked computers
+BOTNETS	=BOTNET
 BOTONEE	(of a heraldic cross) having a cluster of three buttons or knobs at the end of each arm
 BOTONNEE	(of a heraldic cross) having a cluster of three buttons or knobs at the end of each arm
 BOTRYOID	resembling a cluster of grapes in form
@@ -3391,16 +3805,19 @@ BOUNCERS	=BOUNCER
 BOUNCES	=BOUNCE
 BOUNCIER	=BOUNCY
 BOUNCIEST	=BOUNCY
+BOUNCILY	=BOUNCY
 BOUNCING	rebounding from an impact (or series of impacts)
 BOUNCY	elastic
 BOUND	move forward by leaps and bounds|confined by bonds
+BOUNDABLE	=BOUND
 BOUNDARY	the line or plane indicating the limit or extent of something
 BOUNDED	having the limits or boundaries established
 BOUNDEN	morally obligatory
 BOUNDER	=BOUND
-BOUNDERS	=BOUNDER
+BOUNDERS	=BOUND
 BOUNDING	=BOUND
 BOUNDLESS	seemingly boundless in amount, number, degree, or especially extent
+BOUNDNESS	=BOUND
 BOUNDS	the line or plane indicating the limit or extent of something
 BOUNTEOUS	given or giving freely
 BOUNTIED	rewarded or able to be rewarded by a bounty
@@ -3428,16 +3845,22 @@ BOUSE	haul with a tackle
 BOUSED	=BOUSE
 BOUSES	=BOUSE
 BOUSING	=BOUSE
+BOUT	a period of illness
 BOUTIQUE	a shop that sells women’s clothes and jewelry
 BOUTIQUES	=BOUTIQUE
+BOUTS	=BOUT
+BOUZOUKI	a long-necked Greek stringed instrument
+BOUZOUKIS	=BOUZOUKI
 BOVID	hollow-horned ruminants
 BOVIDS	=BOVID
 BOVINE	of or relating to or belonging to the genus Bos (cattle)
+BOVINELY	=BOVINE
 BOVINES	=BOVINE
 BOW	bend one’s knee or body, or lower one’s head|a knot with two loops and loose ends
 BOWED	=BOW
+BOWEL	the part of the alimentary canal between the stomach and the anus
 BOWELLESS	ruthless in competition
-BOWELS	the center of the Earth
+BOWELS	=BOWEL
 BOWER	a framework that supports climbing plants
 BOWERBIRD	any of various birds of the Australian region whose males build ornamented structures resembling bowers in order to attract females
 BOWERED	=BOWER
@@ -3452,7 +3875,7 @@ BOWHEAD	large-mouthed Arctic whale
 BOWHEADS	=BOWHEAD
 BOWIE	United States pioneer and hero of the Texas revolt against Mexico
 BOWING	=BOW
-BOWINGS	=BOWING
+BOWINGS	=BOW
 BOWKNOT	a knot with two loops and loose ends
 BOWKNOTS	=BOWKNOT
 BOWL	a round vessel that is open at the top
@@ -3464,12 +3887,15 @@ BOWLEGGED	have legs that curve outward at the knees
 BOWLEGS	=BOWLEG
 BOWLER	a cricketer who delivers the ball to the batsman in cricket
 BOWLERS	=BOWLER
+BOWLESS	without bow
 BOWLFUL	the quantity contained in a bowl
 BOWLFULS	=BOWLFUL
+BOWLIKE	like bow
 BOWLINE	a loop knot that neither slips nor jams
 BOWLINES	=BOWLINE
 BOWLING	=BOWL
-BOWLINGS	=BOWLING
+BOWLINGS	=BOWL
+BOWLLIKE	like bowl
 BOWLS	=BOWL
 BOWMAN	a person who is expert in the use of a bow and arrow
 BOWMEN	=BOWMAN
@@ -3481,6 +3907,10 @@ BOWSING	=BOWSE
 BOWSPRIT	a spar projecting from the bow of a vessel
 BOWSPRITS	=BOWSPRIT
 BOWSTRING	the string of an archer’s bow
+BOWWOW	the sound of a dog’s bark
+BOWWOWED	=BOWWOW
+BOWWOWING	=BOWWOW
+BOWWOWS	=BOWWOW
 BOX	a (usually rectangular) container|private area in a theater or grandstand where a small group can watch the performance
 BOXBERRY	creeping woody plant of eastern North America with shiny evergreen leaves and scarlet berries
 BOXCAR	a freight car with roof and sliding doors in the sides
@@ -3496,8 +3926,10 @@ BOXFULS	=BOXFUL
 BOXIER	=BOXY
 BOXIEST	=BOXY
 BOXING	=BOX
-BOXINGS	=BOXING
+BOXINGS	=BOX
 BOXLIKE	resembling a box in rectangularity
+BOXROOM	a small room for storage
+BOXROOMS	=BOXROOM
 BOXTHORN	any of various shrubs or vines of the genus Lycium with showy flowers and bright berries
 BOXTHORNS	=BOXTHORN
 BOXWOOD	very hard tough close-grained light yellow wood of the box (particularly the common box)
@@ -3506,6 +3938,7 @@ BOXY	resembling a box in rectangularity
 BOY	a youthful male person|a friendly informal reference to a grown man
 BOYCOTT	refuse to sponsor
 BOYCOTTED	=BOYCOTT
+BOYCOTTER	=BOYCOTT
 BOYCOTTS	=BOYCOTT
 BOYFRIEND	a man who is the lover of a man or woman
 BOYHOOD	the childhood of a boy
@@ -3561,12 +3994,12 @@ BRAGGART	a very boastful and talkative person
 BRAGGARTS	=BRAGGART
 BRAGGED	=BRAG
 BRAGGER	=BRAG
-BRAGGERS	=BRAGGER
+BRAGGERS	=BRAG
 BRAGGEST	=BRAG
 BRAGGIER	=BRAGGY
 BRAGGIEST	=BRAGGY
 BRAGGING	=BRAG
-BRAGGINGS	=BRAGGING
+BRAGGINGS	=BRAG
 BRAGGY	exhibiting self-importance
 BRAGS	=BRAG
 BRAHMA	the Creator
@@ -3577,8 +4010,10 @@ BRAHMIN	a member of a social and cultural elite
 BRAHMINS	=BRAHMIN
 BRAID	a hairdo formed by braiding or twisting the hair
 BRAIDED	=BRAID
+BRAIDER	=BRAID
+BRAIDERS	=BRAID
 BRAIDING	=BRAID
-BRAIDINGS	=BRAIDING
+BRAIDINGS	=BRAID
 BRAIDS	=BRAID
 BRAIL	a small net used to draw fish into a boat
 BRAILED	=BRAIL
@@ -3595,6 +4030,7 @@ BRAINIAC	someone who has exceptional intellectual ability and originality
 BRAINIACS	=BRAINIAC
 BRAINIER	=BRAINY
 BRAINIEST	=BRAINY
+BRAINILY	=BRAINY
 BRAINING	=BRAIN
 BRAINISH	characterized by undue haste and lack of thought or deliberation
 BRAINLESS	not using intelligence
@@ -3612,6 +4048,7 @@ BRAISES	=BRAISE
 BRAISING	=BRAISE
 BRAKE	a restraint used to slow or stop a vehicle
 BRAKED	=BRAKE
+BRAKELESS	without brake
 BRAKEMAN	a railroad employee responsible for a train’s brakes
 BRAKEMEN	=BRAKEMAN
 BRAKES	a braking device consisting of a combination of interacting parts that work to slow a motor vehicle
@@ -3637,16 +4074,24 @@ BRANCHLET	a small branch or division of a branch (especially a terminal division
 BRANCHY	having many branches
 BRAND	a name given to a product or service|a recognizable kind
 BRANDED	marked or labeled by a distinctive word or symbol indicating exclusive rights
+BRANDER	=BRAND
+BRANDERS	=BRAND
+BRANDIED	=BRANDY
 BRANDIES	=BRANDY
 BRANDING	=BRAND
-BRANDINGS	=BRANDING
+BRANDINGS	=BRAND
 BRANDISH	move or swing back and forth
+BRANDLESS	without brand
 BRANDS	=BRAND
 BRANDY	distilled from wine or fermented fruit juice
+BRANDYING	=BRANDY
 BRANS	=BRAN
 BRANT	small dark geese that breed in the north and migrate southward
 BRANTS	=BRANT
 BRAS	=BRA
+BRASH	offensively bold
+BRASHER	=BRASH
+BRASHEST	=BRASH
 BRASHLY	in a brash cheeky manner
 BRASHNESS	tasteless showiness
 BRASIER	large metal container in which coal or charcoal is burned
@@ -3665,6 +4110,7 @@ BRASSIER	=BRASSY
 BRASSIERE	an undergarment worn by women to support their breasts
 BRASSIES	=BRASSIE
 BRASSIEST	=BRASSY
+BRASSILY	=BRASSY
 BRASSY	resembling the sound of a brass instrument
 BRAT	a very troublesome child
 BRATS	=BRAT
@@ -3680,15 +4126,18 @@ BRATTLES	=BRATTLE
 BRATTLING	=BRATTLE
 BRATTY	(used of an ill-mannered child) impolitely unruly
 BRATWURST	a small pork sausage
+BRAVA	a shout of praise for a woman
 BRAVADO	a swaggering show of courage
 BRAVADOES	=BRAVADO
 BRAVADOS	=BRAVADO
+BRAVAS	=BRAVA
 BRAVE	possessing or displaying courage
 BRAVED	=BRAVE
 BRAVELY	in a courageous manner
 BRAVENESS	a quality of spirit that enables you to face danger or pain without showing fear
 BRAVER	=BRAVE
 BRAVERIES	=BRAVERY
+BRAVERS	=BRAVE
 BRAVERY	a quality of spirit that enables you to face danger or pain without showing fear
 BRAVES	=BRAVE
 BRAVEST	=BRAVE
@@ -3725,6 +4174,8 @@ BRAZENED	=BRAZEN
 BRAZENING	=BRAZEN
 BRAZENLY	in a brazen manner
 BRAZENS	=BRAZEN
+BRAZER	=BRAZE
+BRAZERS	=BRAZE
 BRAZES	=BRAZE
 BRAZIER	large metal container in which coal or charcoal is burned
 BRAZIERS	=BRAZIER
@@ -3733,12 +4184,15 @@ BRAZILS	=BRAZIL
 BRAZING	=BRAZE
 BREACH	a failure to perform some promised act or obligation
 BREACHED	=BREACH
+BREACHER	=BREACH
+BREACHERS	=BREACH
 BREACHES	=BREACH
 BREACHING	=BREACH
 BREAD	food made from dough of flour or meal and usually raised with yeast or baking powder and then baked
 BREADBOX	a container used to keep bread or cake in
 BREADED	=BREAD
 BREADING	=BREAD
+BREADLESS	without bread
 BREADLINE	a queue of people waiting for free food
 BREADROOT	densely hairy perennial of central North America having edible tuberous roots
 BREADS	=BREAD
@@ -3767,6 +4221,7 @@ BREAMING	=BREAM
 BREAMS	=BREAM
 BREAST	the front of the trunk from the neck to the abdomen
 BREASTED	=BREAST
+BREASTFED	fed with a mother’s milk
 BREASTING	=BREAST
 BREASTPIN	a decorative pin worn by women
 BREASTS	=BREAST
@@ -3776,8 +4231,10 @@ BREATHED	=BREATHE
 BREATHER	a short respite
 BREATHERS	=BREATHER
 BREATHES	=BREATHE
+BREATHIER	=BREATH
 BREATHING	the bodily process of inhalation and exhalation
 BREATHS	=BREATH
+BREATHY	=BREATH
 BRECCIA	a rudaceous rock consisting of sharp fragments embedded in clay or sand
 BRECCIAS	=BRECCIA
 BRECCIATE	form into breccia
@@ -3794,6 +4251,7 @@ BREEDS	=BREED
 BREEZE	a slight wind (usually refreshing)
 BREEZED	=BREEZE
 BREEZES	=BREEZE
+BREEZEWAY	a roofed passage with open sides
 BREEZIER	=BREEZY
 BREEZIEST	=BREEZY
 BREEZILY	in a breezy manner
@@ -3801,11 +4259,14 @@ BREEZING	=BREEZE
 BREEZY	fresh and animated
 BREGMA	the craniometric point at the junction of the sagittal and coronal sutures at the top of the cranium
 BREGMATIC	of or relating to the bregma of the skull
+BREKKIE	breakfast, in Australia
+BREKKIES	=BREKKY
+BREKKY	breakfast, in Australia
 BREN	a submachine gun operated by gas pressure
 BRENS	=BREN
 BRENT	small dark geese that breed in the north and migrate southward
 BRENTS	=BRENT
-BRETHREN	the lay members of a male religious order
+BRETHREN	=BROTHER
 BRETON	a native or inhabitant of Brittany (especially one who speaks the Breton language)
 BRETONS	=BRETON
 BREVE	a diacritical mark (U-shaped) placed over a vowel to indicate a short sound
@@ -3827,7 +4288,7 @@ BREWERIES	=BREWERY
 BREWERS	=BREWER
 BREWERY	a plant where beer is brewed by fermentation
 BREWING	=BREW
-BREWINGS	=BREWING
+BREWINGS	=BREW
 BREWPUB	a combination brewery and restaurant
 BREWPUBS	=BREWPUB
 BREWS	=BREW
@@ -3840,6 +4301,7 @@ BRIARWOOD	wood from the hard woody root of the briar Erica arborea
 BRIARY	having or covered with protective barbs or quills or spines or thorns or setae etc.
 BRIBABLE	capable of being corrupted
 BRIBE	payment made to a person in a position of trust to corrupt his judgment
+BRIBEABLE	=BRIBE
 BRIBED	=BRIBE
 BRIBER	someone who pays (or otherwise incites) you to commit a wrongful act
 BRIBERIES	=BRIBERY
@@ -3850,8 +4312,15 @@ BRIBING	=BRIBE
 BRICK	rectangular block of clay baked by the sun or in a kiln
 BRICKBAT	a fragment of brick used as a weapon
 BRICKBATS	=BRICKBAT
+BRICKED	=BRICK
+BRICKIE	a bricklayer, in Britain
+BRICKIER	=BRICKIE
+BRICKIES	=BRICKIE
+BRICKIEST	=BRICKIE
+BRICKING	=BRICK
 BRICKKILN	a kiln for making bricks
 BRICKLE	having little elasticity
+BRICKLIKE	like brick
 BRICKS	=BRICK
 BRICKWORK	masonry done with bricks and mortar
 BRICKYARD	a place where bricks are made and sold
@@ -3863,13 +4332,16 @@ BRIDALS	=BRIDAL
 BRIDE	a woman who has recently been married
 BRIDECAKE	a rich cake with two or more tiers and covered with frosting and decorations
 BRIDES	=BRIDE
+BRIDGABLE	=BRIDGE
 BRIDGE	a structure that allows people or vehicles to cross an obstacle such as a river or canal or railway etc.|connect or reduce the distance between
 BRIDGED	=BRIDGE
 BRIDGES	=BRIDGE
 BRIDGING	=BRIDGE
+BRIDGINGS	=BRIDGE
 BRIDLE	headgear for a horse
 BRIDLED	=BRIDLE
 BRIDLES	=BRIDLE
+BRIDLEWAY	a path for horse riders
 BRIDLING	=BRIDLE
 BRIDOON	a bit resembling a snaffle bit
 BRIDOONS	=BRIDOON
@@ -3878,6 +4350,7 @@ BRIEF	of short duration or distance|concise and succinct
 BRIEFCASE	a case with a handle
 BRIEFED	=BRIEF
 BRIEFER	=BRIEF
+BRIEFERS	=BRIEF
 BRIEFEST	=BRIEF
 BRIEFING	detailed instructions, as for a military operation
 BRIEFINGS	=BRIEFING
@@ -3906,6 +4379,7 @@ BRIGHTENS	=BRIGHTEN
 BRIGHTER	=BRIGHT
 BRIGHTEST	=BRIGHT
 BRIGHTLY	with brightness
+BRIGHTS	=BRIGHT
 BRIGS	=BRIG
 BRILL	European food fish
 BRILLIANT	of surpassing excellence|having or marked by unusual and impressive intelligence
@@ -3928,6 +4402,8 @@ BRINE	water containing salts
 BRINED	=BRINE
 BRINES	=BRINE
 BRING	take something or somebody with oneself somewhere|cause to come into a particular state or condition
+BRINGER	=BRING
+BRINGERS	=BRING
 BRINGING	the act of delivering or distributing something (as goods or mail)
 BRINGINGS	=BRINGING
 BRINGS	=BRING
@@ -3971,7 +4447,7 @@ BRISKS	=BRISK
 BRISLING	small fatty European fish
 BRISLINGS	=BRISLING
 BRISS	=BRIS
-BRISSES	=BRISS
+BRISSES	=BRIS
 BRISTLE	a stiff fiber (coarse hair or filament)|be in a state of movement or action
 BRISTLED	=BRISTLE
 BRISTLES	=BRISTLE
@@ -3987,10 +4463,13 @@ BRITHS	=BRITH
 BRITS	=BRIT
 BRITT	the young of a herring or sprat or similar fish
 BRITTLE	having little elasticity
+BRITTLELY	=BRITTLE
 BRITTLER	=BRITTLE
 BRITTLES	=BRITTLE
 BRITTLEST	=BRITTLE
+BRITTLY	=BRITTLE
 BRITTS	=BRITT
+BRO	a brother, or a friend like one
 BROACH	a decorative pin worn by women
 BROACHED	=BROACH
 BROACHES	=BROACH
@@ -4004,6 +4483,7 @@ BROADBILL	tropical American heron related to night herons
 BROADCAST	message that is transmitted by radio or television
 BROADEN	make broader
 BROADENED	=BROADEN
+BROADENER	=BROADEN
 BROADENS	=BROADEN
 BROADER	=BROAD
 BROADEST	=BROAD
@@ -4043,6 +4523,7 @@ BROILING	=BROIL
 BROILS	=BROIL
 BROKE	lacking funds
 BROKEN	physically and forcibly separated into pieces or cracked or split
+BROKENLY	=BROKEN
 BROKER	a businessman who buys or sells for another in exchange for a commission
 BROKERAGE	a stock broker’s business
 BROKERED	=BROKER
@@ -4068,6 +4549,7 @@ BROMINE	a nonmetallic heavy volatile corrosive dark brown liquid element belongi
 BROMINES	=BROMINE
 BROMOFORM	colorless liquid haloform CHBr3
 BRONC	an unbroken or imperfectly broken mustang
+BRONCHI	=BRONCHUS
 BRONCHIAL	relating to or associated with the bronchi
 BRONCHO	an unbroken or imperfectly broken mustang
 BRONCHOS	=BRONCHO
@@ -4093,16 +4575,20 @@ BROODER	apparatus consisting of a box designed to maintain a constant temperatur
 BROODERS	=BROODER
 BROODIER	=BROODY
 BROODIEST	=BROODY
+BROODILY	=BROODY
 BROODING	deeply or seriously thoughtful
 BROODINGS	=BROODING
+BROODLESS	without brood
 BROODMARE	a female horse used for breeding
 BROODS	=BROOD
 BROODY	a domestic hen ready to brood
 BROOK	a natural stream of water smaller than a river (and often a tributary of a river)
+BROOKABLE	=BROOK
 BROOKED	=BROOK
 BROOKING	=BROOK
 BROOKLET	a small brook
 BROOKLETS	=BROOKLET
+BROOKLIKE	like brook
 BROOKLIME	European plant having low-lying stems with blue flowers
 BROOKS	=BROOK
 BROOKWEED	American water pimpernel
@@ -4111,7 +4597,10 @@ BROOMCORN	tall grasses grown for the elongated stiff-branched panicle used for b
 BROOMED	=BROOM
 BROOMING	=BROOM
 BROOMS	=BROOM
+BROS	=BRO
 BROTH	liquid in which meat and vegetables are simmered
+BROTHEL	a building where prostitutes are available
+BROTHELS	=BROTHEL
 BROTHER	a male with the same parents as someone else|a male person who is a fellow member (of a fraternity or religion or other group)
 BROTHERLY	like or characteristic of or befitting a brother
 BROTHERS	=BROTHER
@@ -4125,6 +4614,7 @@ BROW	the part of the face above the eyes|the arch of hair above each eye
 BROWALLIA	any of several herbs of the genus Browallia cultivated for their blue or violet or white flowers
 BROWBEAT	be bossy towards
 BROWBEATS	=BROWBEAT
+BROWLESS	without brow
 BROWN	of a color similar to that of wood or earth
 BROWNED	=BROWN
 BROWNER	=BROWN
@@ -4132,7 +4622,7 @@ BROWNEST	=BROWN
 BROWNIE	fairies that are somewhat mischievous
 BROWNIES	=BROWNIE
 BROWNING	=BROWN
-BROWNINGS	=BROWNING
+BROWNINGS	=BROWN
 BROWNISH	of a color similar to that of wood or earth
 BROWNNESS	an orange of low brightness and saturation
 BROWNOUT	darkness resulting from the extinction of lights
@@ -4146,7 +4636,10 @@ BROWSER	a viewer who looks around casually without seeking anything in particula
 BROWSERS	=BROWSER
 BROWSES	=BROWSE
 BROWSING	=BROWSE
-BROWSINGS	=BROWSING
+BROWSINGS	=BROWSE
+BRR	a sound made when cold
+BRRR	a sound made when cold
+BRU	a friend, in South Africa
 BRUCELLA	an aerobic Gram-negative coccobacillus that causes brucellosis
 BRUCELLAS	=BRUCELLA
 BRUCINE	a bitter alkaloid poison resembling strychnine and extracted from nux vomica
@@ -4159,13 +4652,18 @@ BRUISER	a large and strong and heavyset man
 BRUISERS	=BRUISER
 BRUISES	=BRUISE
 BRUISING	=BRUISE
+BRUISINGS	=BRUISE
 BRUIT	tell or spread rumors
 BRUITED	=BRUIT
+BRUITER	=BRUIT
+BRUITERS	=BRUIT
 BRUITING	=BRUIT
 BRUITS	=BRUIT
 BRULE	a member of a group of Siouan people who constituted a division of the Teton Sioux
 BRULES	=BRULE
 BRUMAL	characteristic of or relating to winter
+BRUMBIES	=BRUMBY
+BRUMBY	a wild horse of Australia
 BRUMMAGEM	a city in central England
 BRUMOUS	filled or abounding with fog or mist
 BRUNCH	combination breakfast and lunch
@@ -4178,14 +4676,20 @@ BRUNETTE	a person with dark (brown) hair
 BRUNETTES	=BRUNETTE
 BRUNT	main force of a blow etc
 BRUNTS	=BRUNT
+BRUS	=BRU
 BRUSH	a dense growth of bushes|rub with a brush, or as if with a brush
 BRUSHED	touched lightly in passing
+BRUSHER	=BRUSH
+BRUSHERS	=BRUSH
 BRUSHES	=BRUSH
 BRUSHIER	=BRUSHY
 BRUSHIEST	=BRUSHY
 BRUSHING	the act of brushing your teeth
 BRUSHINGS	=BRUSHING
+BRUSHLESS	without brush
 BRUSHLIKE	resembling a brush
+BRUSHOFF	a rude refusal
+BRUSHOFFS	=BRUSHOFF
 BRUSHUP	practice intended to polish performance or refresh the memory
 BRUSHUPS	=BRUSHUP
 BRUSHWOOD	the wood from bushes or small branches
@@ -4206,6 +4710,9 @@ BRUTALITY	the trait of extreme cruelty
 BRUTALIZE	treat brutally
 BRUTALLY	in a vicious manner
 BRUTE	a cruelly rapacious person
+BRUTELIKE	like brute
+BRUTELY	=BRUTE
+BRUTENESS	=BRUTE
 BRUTER	=BRUTE
 BRUTES	=BRUTE
 BRUTISH	resembling a beast
@@ -4218,6 +4725,7 @@ BRYONY	a vine of the genus Bryonia having large leaves and small flowers and yie
 BRYOPHYTE	any of numerous plants of the division Bryophyta
 BRYOZOAN	sessile aquatic animal forming mossy colonies of small polyps each having a curved or circular ridge bearing tentacles
 BRYOZOANS	=BRYOZOAN
+BUB	a casual name for a man or boy
 BUBALINE	relating to or resembling a buffalo
 BUBBLE	a hollow globule of gas (e.g., air or carbon dioxide)|form, produce, or emit bubbles
 BUBBLED	=BUBBLE
@@ -4233,6 +4741,7 @@ BUBBLY	a white sparkling wine either produced in Champagne or resembling that pr
 BUBO	a lymph node that is inflamed and swollen because of plague or gonorrhea or tuberculosis
 BUBOES	=BUBO
 BUBONIC	of or evidencing buboes
+BUBS	=BUB
 BUCCAL	of or relating to or toward the cheek
 BUCCANEER	someone who robs at sea or plunders the land from the sea without having a commission from any sovereign nation
 BUCK	to strive with determination
@@ -4242,8 +4751,10 @@ BUCKBEAN	perennial plant of Europe and America having racemes of white or purpli
 BUCKBEANS	=BUCKBEAN
 BUCKBOARD	an open horse-drawn carriage with four wheels
 BUCKED	=BUCK
+BUCKER	=BUCK
 BUCKEROO	local names for a cowboy
 BUCKEROOS	=BUCKEROO
+BUCKERS	=BUCK
 BUCKET	a roughly cylindrical vessel that is open at the top
 BUCKETED	=BUCKET
 BUCKETFUL	the quantity contained in a bucket
@@ -4252,12 +4763,17 @@ BUCKETS	=BUCKET
 BUCKEYE	the inedible nutlike seed of the horse chestnut
 BUCKEYES	=BUCKEYE
 BUCKING	=BUCK
+BUCKINGS	=BUCK
 BUCKLE	fastener that fastens together two ends of a belt or strap
 BUCKLED	=BUCKLE
 BUCKLER	armor carried on the arm to intercept blows
 BUCKLERS	=BUCKLER
 BUCKLES	=BUCKLE
 BUCKLING	=BUCKLE
+BUCKLINGS	=BUCKLE
+BUCKO	a bossy or lively young man
+BUCKOES	=BUCKO
+BUCKOS	=BUCKO
 BUCKRAM	a coarse cotton fabric stiffened with glue
 BUCKRAMED	=BUCKRAM
 BUCKRAMS	=BUCKRAM
@@ -4269,6 +4785,7 @@ BUCKSHOT	small lead shot for shotgun shells
 BUCKSHOTS	=BUCKSHOT
 BUCKSKIN	horse of a light yellowish dun color with dark mane and tail
 BUCKSKINS	=BUCKSKIN
+BUCKTEETH	=BUCKTOOTH
 BUCKTHORN	a shrub or shrubby tree of the genus Rhamnus
 BUCKTOOTH	a large projecting front tooth
 BUCKWHEAT	a member of the genus Fagopyrum
@@ -4277,27 +4794,36 @@ BUCOLIC	(used with regard to idealized country life) idyllically rustic
 BUCOLICS	=BUCOLIC
 BUD	a partially opened flower
 BUDDED	=BUD
+BUDDER	=BUD
+BUDDERS	=BUD
 BUDDHA	founder of Buddhism (c 563-483 BC)
 BUDDHAS	=BUDDHA
 BUDDIES	=BUDDY
 BUDDING	=BUD
-BUDDINGS	=BUDDING
+BUDDINGS	=BUD
 BUDDLEIA	tropical shrub having clusters of white or violet or yellow flowers
 BUDDLEIAS	=BUDDLEIA
 BUDDY	a close friend who accompanies his buddies in their activities
 BUDGE	move very slightly
 BUDGED	=BUDGE
+BUDGER	=BUDGE
+BUDGERS	=BUDGE
 BUDGES	=BUDGE
 BUDGET	a sum of money allocated for a particular purpose|a summary of intended expenditures along with proposals for how to meet them
 BUDGETARY	of or relating to a budget
 BUDGETED	=BUDGET
+BUDGETER	=BUDGET
+BUDGETERS	=BUDGET
 BUDGETING	=BUDGET
 BUDGETS	=BUDGET
 BUDGIE	small Australian parakeet usually light green with black and yellow markings in the wild but bred in many colors
 BUDGIES	=BUDGIE
 BUDGING	=BUDGE
+BUDLESS	without bud
+BUDLIKE	like bud
 BUDS	=BUD
 BUFF	an ardent follower and admirer
+BUFFABLE	=BUFF
 BUFFALO	large shaggy-haired brown bison of North American plains
 BUFFALOED	=BUFFALO
 BUFFALOES	=BUFFALO
@@ -4310,9 +4836,14 @@ BUFFERS	=BUFFER
 BUFFEST	=BUFF
 BUFFET	strike against forcefully
 BUFFETED	=BUFFET
+BUFFETER	=BUFFET
+BUFFETERS	=BUFFET
 BUFFETING	=BUFFET
 BUFFETS	=BUFFET
 BUFFING	=BUFF
+BUFFINGS	=BUFF
+BUFFOON	a person who amuses others by ridiculous behavior
+BUFFOONS	=BUFFOON
 BUFFS	=BUFF
 BUFO	any toad of the genus Bufo
 BUFOS	=BUFO
@@ -4324,12 +4855,21 @@ BUGBANES	=BUGBANE
 BUGBEAR	an imaginary monster used to frighten children
 BUGBEARS	=BUGBEAR
 BUGGED	=BUG
+BUGGER	someone who engages in anal copulation
+BUGGERED	=BUGGER
+BUGGERIES	=BUGGERY
+BUGGERING	=BUGGER
+BUGGERS	=BUGGER
+BUGGERY	intercourse via the anus, committed by a man with a man or woman
 BUGGIER	=BUGGY
 BUGGIES	=BUGGY
 BUGGIEST	=BUGGY
 BUGGINESS	the state of having bugs
 BUGGING	=BUG
+BUGGINGS	=BUG
 BUGGY	a small lightweight carriage
+BUGHOUSE	a kind of chess for four players
+BUGHOUSES	=BUGHOUSE
 BUGLE	a brass instrument without valves
 BUGLED	=BUGLE
 BUGLER	someone who plays a bugle
@@ -4343,6 +4883,7 @@ BUGS	=BUG
 BUHL	an inlaid furniture decoration
 BUHLS	=BUHL
 BUILD	make by combining materials and parts
+BUILDABLE	=BUILD
 BUILDED	=BUILD
 BUILDER	a substance added to soaps or detergents to increase their cleansing action
 BUILDERS	=BUILDER
@@ -4352,6 +4893,7 @@ BUILDS	=BUILD
 BUILDUP	the act of building up an accumulation
 BUILDUPS	=BUILDUP
 BUILT	having a substance added to increase effectiveness
+BUILTIN	made as part of something larger
 BUIRDLIER	=BUIRDLY
 BUIRDLY	muscular and heavily built
 BULB	a modified bud consisting of a thickened globular underground stem serving as a reproductive structure
@@ -4367,6 +4909,8 @@ BULBUL	nightingale spoken of in Persian poetry
 BULBULS	=BULBUL
 BULGE	something that bulges out or is protuberant or projects from its surroundings|swell or protrude outwards
 BULGED	=BULGE
+BULGER	=BULGE
+BULGERS	=BULGE
 BULGES	=BULGE
 BULGHUR	parched crushed wheat
 BULGHURS	=BULGHUR
@@ -4374,6 +4918,7 @@ BULGIER	=BULGY
 BULGIEST	=BULGY
 BULGINESS	the property possessed by a rounded convexity
 BULGING	curving or bulging outward
+BULGINGLY	=BULGING
 BULGUR	parched crushed wheat
 BULGURS	=BULGUR
 BULGY	curving outward
@@ -4383,12 +4928,16 @@ BULIMIC	a person suffering from bulimia
 BULIMICS	=BULIMIC
 BULK	the property resulting from being or relating to the greater in number of two parts
 BULKED	=BULK
+BULKER	=BULK
+BULKERS	=BULK
 BULKHEAD	a partition that divides a ship or plane into compartments
 BULKHEADS	=BULKHEAD
 BULKIER	=BULKY
 BULKIEST	=BULKY
+BULKILY	=BULKY
 BULKINESS	an unwieldy largeness
 BULKING	=BULK
+BULKINGS	=BULK
 BULKS	=BULK
 BULKY	of large size for its weight
 BULL	uncastrated adult male of domestic cattle
@@ -4406,7 +4955,10 @@ BULLDOZED	=BULLDOZE
 BULLDOZER	large powerful tractor
 BULLDOZES	=BULLDOZE
 BULLED	=BULL
+BULLER	=BULL
+BULLERS	=BULL
 BULLET	a projectile that is fired from a gun
+BULLETED	=BULLET
 BULLETIN	a brief report
 BULLETINS	=BULLETIN
 BULLETS	=BULLET
@@ -4423,9 +4975,11 @@ BULLIER	=BULLY
 BULLIES	=BULLY
 BULLIEST	=BULLY
 BULLING	=BULL
+BULLINGS	=BULL
 BULLION	a mass of precious metal
 BULLIONS	=BULLION
 BULLISH	expecting a rise in prices
+BULLISHLY	=BULLISH
 BULLNOSE	a small carpenter’s plane with the cutting edge near the front
 BULLNOSES	=BULLNOSE
 BULLOCK	young bull
@@ -4437,8 +4991,11 @@ BULLRING	a stadium where bullfights take place
 BULLRINGS	=BULLRING
 BULLRUSH	tall marsh plant with cylindrical seed heads that explode when mature shedding large quantities of down
 BULLS	=BULL
+BULLSEYE	the centre of a target
 BULLSHOT	a cocktail made with vodka and beef bouillon or consomme
 BULLSHOTS	=BULLSHOT
+BULLWHIP	a long heavy whip
+BULLWHIPS	=BULLWHIP
 BULLY	a cruel and brutal fellow
 BULLYBOY	a swaggering tough
 BULLYBOYS	=BULLYBOY
@@ -4450,6 +5007,9 @@ BULRUSHES	=BULRUSH
 BULWARK	an embankment built around a space for defensive purposes
 BULWARKED	=BULWARK
 BULWARKS	=BULWARK
+BUM	ask for and get free
+BUMBAG	a small bag worn round the waist
+BUMBAGS	=BUMBAG
 BUMBLE	make a mess of, destroy or ruin
 BUMBLEBEE	robust hairy social bee of temperate regions
 BUMBLED	=BUMBLE
@@ -4463,8 +5023,11 @@ BUMELIA	deciduous or evergreen American shrubs small trees having very hard wood
 BUMELIAS	=BUMELIA
 BUMF	reading materials that you must read and deal with but that you think are extremely boring
 BUMFS	=BUMF
-BUMMER	an experience that is irritating or frustrating or disappointing
-BUMMERS	=BUMMER
+BUMMED	=BUM
+BUMMER	=BUM
+BUMMERS	=BUM
+BUMMEST	=BUM
+BUMMING	=BUM
 BUMP	knock against with force or violence
 BUMPED	=BUMP
 BUMPER	the bar at each end of a car that takes the knocks
@@ -4477,11 +5040,14 @@ BUMPIER	=BUMPY
 BUMPIEST	=BUMPY
 BUMPINESS	the texture of a surface that has many bumps
 BUMPING	=BUMP
+BUMPINGS	=BUMP
 BUMPKIN	a person who is not very intelligent or interested in culture
 BUMPKINLY	awkwardly simple and provincial
 BUMPKINS	=BUMPKIN
 BUMPS	=BUMP
+BUMPTIOUS	offensively self-assertive
 BUMPY	causing or characterized by jolts and irregular movements
+BUMS	=BUM
 BUN	small rounded bread either plain or sweet
 BUNA	made by polymerizing butadiene
 BUNAS	=BUNA
@@ -4494,6 +5060,7 @@ BUNCHES	=BUNCHE
 BUNCHIER	=BUNCHY
 BUNCHIEST	=BUNCHY
 BUNCHING	=BUNCH
+BUNCHINGS	=BUNCH
 BUNCHY	occurring close together in bunches or clusters
 BUNCO	a swindle in which you cheat at gambling or persuade a person to buy worthless property
 BUNCOED	=BUNCO
@@ -4503,9 +5070,13 @@ BUNCOMBES	=BUNCOMBE
 BUNCOS	=BUNCO
 BUNDLE	a collection of things wrapped or boxed together|a package of several things tied together for carrying or storing
 BUNDLED	=BUNDLE
+BUNDLER	=BUNDLE
+BUNDLERS	=BUNDLE
 BUNDLES	=BUNDLE
 BUNDLING	=BUNDLE
-BUNDLINGS	=BUNDLING
+BUNDLINGS	=BUNDLE
+BUNDT	a ring-shaped cake with a hole in the middle
+BUNDTS	=BUNDT
 BUNFIGHT	a grand formal party on an important occasion
 BUNFIGHTS	=BUNFIGHT
 BUNG	a plug used to close a hole in a barrel or flask
@@ -4531,6 +5102,7 @@ BUNKER	a hazard on a golf course
 BUNKERED	=BUNKER
 BUNKERING	=BUNKER
 BUNKERS	=BUNKER
+BUNKHOUSE	a building where workers sleep
 BUNKING	=BUNK
 BUNKMATE	someone who occupies the same sleeping quarters as yourself
 BUNKMATES	=BUNKMATE
@@ -4551,8 +5123,10 @@ BUNTED	=BUNT
 BUNTER	a batter who bunts
 BUNTERS	=BUNTER
 BUNTING	=BUNT
-BUNTINGS	=BUNTING
+BUNTINGS	=BUNT
 BUNTS	=BUNT
+BUNYIP	a monster of Australian swamps
+BUNYIPS	=BUNYIP
 BUOY	a float anchored to mark a spot in the water
 BUOYANCY	cheerfulness that bubbles to the surface
 BUOYANT	tending to float on a liquid or rise in air or gas
@@ -4572,6 +5146,7 @@ BURBLING	=BURBLE
 BURBLY	uttered with unrestrained enthusiasm
 BURBOT	elongate freshwater cod of northern Europe and Asia and North America having barbels around its mouth
 BURBOTS	=BURBOT
+BURBS	the suburbs
 BURDEN	an onerous or difficult concern
 BURDENED	bearing a heavy burden of work or difficulties or responsibilities
 BURDENING	=BURDEN
@@ -4580,6 +5155,7 @@ BURDOCK	any of several erect biennial herbs of temperate Eurasia having stout ta
 BURDOCKS	=BURDOCK
 BUREAU	an administrative unit of government
 BUREAUS	=BUREAU
+BUREAUX	=BUREAU
 BURET	measuring instrument consisting of a graduated glass tube with a tap at the bottom
 BURETS	=BURET
 BURETTE	measuring instrument consisting of a graduated glass tube with a tap at the bottom
@@ -4612,6 +5188,8 @@ BURGUNDY	a dark purplish-red to blackish-red color
 BURIAL	the ritual placing of a corpse in a grave
 BURIALS	=BURIAL
 BURIED	=BURY
+BURIER	=BURY
+BURIERS	=BURY
 BURIES	=BURY
 BURIN	a chisel of tempered steel with a sharp point
 BURINS	=BURIN
@@ -4630,12 +5208,15 @@ BURLED	=BURL
 BURLESQUE	a theatrical entertainment of broad and earthy humor
 BURLIER	=BURLY
 BURLIEST	=BURLY
+BURLILY	=BURLY
+BURLINESS	=BURLY
 BURLING	=BURL
 BURLS	=BURL
 BURLY	muscular and heavily built
 BURMESE	a native or inhabitant of Myanmar
 BURN	destroy by fire|shine intensely, as if with heat
 BURNABLE	capable of burning
+BURNABLES	=BURNABLE
 BURNED	=BURN
 BURNER	an apparatus for burning fuel (or refuse)
 BURNERS	=BURNER
@@ -4643,12 +5224,15 @@ BURNING	the act of burning something
 BURNINGS	=BURNING
 BURNISH	the property of being smooth and shiny
 BURNISHED	=BURNISH
+BURNISHER	=BURNISH
 BURNISHES	=BURNISH
 BURNOOSE	a long hooded cloak woven of wool in one piece
 BURNOOSES	=BURNOOSE
 BURNOUS	a long hooded cloak woven of wool in one piece
 BURNOUSE	a long hooded cloak woven of wool in one piece
 BURNOUSES	=BURNOUSE
+BURNOUT	exhaustion from too much work
+BURNOUTS	=BURNOUT
 BURNS	=BURN
 BURNSIDE	facial hair that has grown down the side of a man’s face in front of the ears
 BURNSIDES	=BURNSIDE
@@ -4670,12 +5254,15 @@ BURRO	small donkey used as a pack animal
 BURROS	=BURRO
 BURROW	a hole made by an animal, usually for shelter|move through by or as by digging
 BURROWED	=BURROW
+BURROWER	=BURROW
+BURROWERS	=BURROW
 BURROWING	=BURROW
 BURROWS	=BURROW
 BURRS	=BURR
 BURRY	having or covered with protective barbs or quills or spines or thorns or setae etc.
 BURS	=BUR
 BURSA	a small fluid-filled sac located between movable parts of the body especially at joints
+BURSAE	=BURSA
 BURSAL	relating to or affecting a bursa
 BURSAR	the treasurer at a college or university
 BURSARIES	=BURSARY
@@ -4707,6 +5294,8 @@ BUSBOYS	=BUSBOY
 BUSBY	tall hat
 BUSED	=BUS
 BUSES	=BUS
+BUSGIRL	a girl who clears tables in a restaurant
+BUSGIRLS	=BUSGIRL
 BUSH	a low woody perennial plant usually having several major stems
 BUSHBABY	agile long-tailed nocturnal African lemur with dense woolly fur and large eyes and ears
 BUSHBUCK	antelope with white markings like a harness and twisted horns
@@ -4719,12 +5308,18 @@ BUSHELLED	=BUSHEL
 BUSHELS	=BUSHEL
 BUSHER	=BUSH
 BUSHES	=BUSH
+BUSHFIRE	a fire in wild country
+BUSHFIRES	=BUSHFIRE
 BUSHIDO	traditional code of the Japanese samurai which stressed courage and loyalty and self-discipline and simple living
 BUSHIDOS	=BUSHIDO
 BUSHIER	=BUSHY
 BUSHIEST	=BUSHY
+BUSHILY	=BUSHY
+BUSHINESS	=BUSHY
 BUSHING	=BUSH
-BUSHINGS	=BUSHING
+BUSHINGS	=BUSH
+BUSHLESS	without bush
+BUSHLIKE	like bush
 BUSHMAN	a dweller in the Australian bush country
 BUSHMEN	=BUSHMAN
 BUSHTIT	active grey titmice of western North America
@@ -4752,20 +5347,23 @@ BUSMAN	someone who drives a bus
 BUSMEN	=BUSMAN
 BUSS	=BUS
 BUSSED	=BUS
-BUSSES	=BUSS
+BUSSES	=BUS
 BUSSING	=BUS
 BUST	ruin completely
 BUSTARD	large heavy-bodied chiefly terrestrial game bird capable of powerful swift flight
 BUSTARDS	=BUSTARD
 BUSTED	=BUST
 BUSTER	=BUST
-BUSTERS	=BUSTER
+BUSTERS	=BUST
 BUSTIER	=BUSTY
-BUSTIERS	=BUSTIER
+BUSTIERS	=BUSTY
 BUSTIEST	=BUSTY
 BUSTING	=BUST
+BUSTINGS	=BUST
 BUSTLE	move or cause to move energetically or busily
 BUSTLED	=BUSTLE
+BUSTLER	=BUSTLE
+BUSTLERS	=BUSTLE
 BUSTLES	=BUSTLE
 BUSTLING	full of energetic and noisy activity
 BUSTS	=BUST
@@ -4776,6 +5374,7 @@ BUSYING	=BUSY
 BUSYNESS	the state of being or appearing to be actively engaged in an activity
 BUSYWORK	active work of little value
 BUSYWORKS	=BUSYWORK
+BUT	except|on the other hand
 BUTADIENE	a gaseous hydrocarbon C4H6
 BUTANE	occurs in natural gas
 BUTANES	=BUTANE
@@ -4783,11 +5382,16 @@ BUTANOL	a flammable alcohol derived from butanes and used for solvents
 BUTANOLS	=BUTANOL
 BUTANONE	colorless soluble flammable liquid ketone used as a solvent for resins and as a paint remover and in lacquers and cements and adhesives and cleaning fluids and celluloid
 BUTANONES	=BUTANONE
+BUTCH	tough and manly
 BUTCHER	kill (animals) usually for food consumption
 BUTCHERED	=BUTCHER
+BUTCHERER	=BUTCHER
 BUTCHERLY	poorly done
 BUTCHERS	=BUTCHER
 BUTCHERY	a building where animals are butchered
+BUTCHES	=BUTCH
+BUTCHEST	=BUTCH
+BUTCHING	=BUTCH
 BUTENE	any of three isomeric hydrocarbons C4H8
 BUTENES	=BUTENE
 BUTEO	broad-winged soaring hawks
@@ -4795,6 +5399,7 @@ BUTEONINE	any hawk of the genus Buteo
 BUTEOS	=BUTEO
 BUTLER	a manservant who has charge of wines and the table
 BUTLERS	=BUTLER
+BUTS	=BUT
 BUTTE	a hill that rises abruptly from the surrounding region
 BUTTER	an edible emulsion of fat globules made by churning milk or cream
 BUTTERBUR	small Eurasian herb having broad leaves and lilac-pink rayless flowers
@@ -4837,6 +5442,7 @@ BUXOMEST	=BUXOM
 BUXOMLY	in a curvaceous way
 BUXOMNESS	the bodily property of being attractively plump and vigorous and (of women) full-bosomed
 BUY	obtain by purchase
+BUYABLE	=BUY
 BUYBACK	the act of purchasing back something previously sold
 BUYBACKS	=BUYBACK
 BUYER	a person who buys
@@ -4853,9 +5459,17 @@ BUZZED	=BUZZ
 BUZZER	a push button at an outer door that gives a ringing or buzzing signal when pushed
 BUZZERS	=BUZZER
 BUZZES	=BUZZ
+BUZZIER	=BUZZY
+BUZZIEST	=BUZZY
 BUZZING	noisy like the sound of a bee
+BUZZINGLY	=BUZZING
+BUZZINGS	=BUZZ
+BUZZKILL	a person or thing that spoils the fun
+BUZZKILLS	=BUZZKILL
 BUZZWORD	stock phrases that have become nonsense through endless repetition
 BUZZWORDS	=BUZZWORD
+BUZZY	full of buzzing or excitement
+BY	next to|through the work of
 BYCATCH	unwanted marine creatures that are caught in the nets while fishing for another species
 BYCATCHES	=BYCATCH
 BYE	an automatic advance to the next round in a tournament without playing an opponent
@@ -4887,6 +5501,7 @@ BYRNIE	a long (usually sleeveless) tunic of chain mail formerly worn as defensiv
 BYRNIES	=BYRNIE
 BYROAD	a side road little traveled (as in the countryside)
 BYROADS	=BYROAD
+BYS	=BY
 BYSSUS	tuft of strong filaments by which e.g. a mussel makes itself fast to a fixed surface
 BYSSUSES	=BYSSUS
 BYSTANDER	a nonparticipant spectator

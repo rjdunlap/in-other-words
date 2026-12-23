@@ -176,5 +176,6 @@ export function lift(cells, w, isWord) {
     const k = key(run.x + (run.d ? 0 : i), run.y + (run.d ? i : 0));
     if (!at[k][1 - run.d]) delete next[k];
   }
-  return readBoard(next).words.every((r) => isWord(r.w)) ? next : null;
+  const before = new Set(words.map((r) => r.w)); // these may stay, even if the dictionary has since dropped them
+  return readBoard(next).words.every((r) => before.has(r.w) || isWord(r.w)) ? next : null;
 }

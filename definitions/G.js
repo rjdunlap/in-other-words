@@ -4,11 +4,15 @@ GABARDINE	a firm durable fabric with a twill weave
 GABBED	=GAB
 GABBIER	=GABBY
 GABBIEST	=GABBY
+GABBINESS	=GABBY
 GABBING	=GAB
 GABBLE	speak (about unimportant matters) rapidly and incessantly
 GABBLED	=GABBLE
+GABBLER	=GABBLE
+GABBLERS	=GABBLE
 GABBLES	=GABBLE
 GABBLING	=GABBLE
+GABBLINGS	=GABBLE
 GABBRO	one of a family of granular intrusive rocks
 GABBROS	=GABBRO
 GABBY	full of trivial conversation
@@ -17,12 +21,15 @@ GABFEST	light informal conversation for social occasions
 GABFESTS	=GABFEST
 GABLE	the vertical triangular wall between the sloping ends of gable roof
 GABLED	constructed with a single slope on each side of the ridge supported at the end by a gable or vertical triangular portion of an end wall
+GABLELIKE	like gable
 GABLES	=GABLE
 GABS	=GAB
 GAD	wander aimlessly in search of pleasure
 GADABOUT	a restless seeker after amusement or social companionship
 GADABOUTS	=GADABOUT
 GADDED	=GAD
+GADDER	=GAD
+GADDERS	=GAD
 GADDI	a cushion on a throne for a prince in India
 GADDING	=GAD
 GADDIS	=GADDI
@@ -35,11 +42,17 @@ GADGETS	=GADGET
 GADOID	a soft-finned fish of the family Gadidae
 GADOIDS	=GADOID
 GADS	=GAD
-GAFF	a sharp metal spike or spur that is fastened to the leg of a gamecock
+GAE	go, in Scotland
+GAED	=GAE
+GAEING	=GAE
+GAES	=GAE
+GAFF	a pole with a hook for landing fish
 GAFFE	a socially awkward or tactless act
-GAFFER	an elderly man
-GAFFERS	=GAFFER
+GAFFED	=GAFF
+GAFFER	=GAFF
+GAFFERS	=GAFF
 GAFFES	=GAFFE
+GAFFING	=GAFF
 GAFFS	=GAFF
 GAFFSAIL	a quadrilateral fore-and-aft sail suspended from a gaff
 GAFFSAILS	=GAFFSAIL
@@ -47,8 +60,12 @@ GAG	a humorous anecdote or remark intended to provoke laughter
 GAGA	mentally or physically infirm with age
 GAGE	street names for marijuana
 GAGED	=GAG
+GAGER	=GAG
+GAGERS	=GAG
 GAGES	=GAGE
 GAGGED	=GAG
+GAGGER	=GAG
+GAGGERS	=GAG
 GAGGING	=GAG
 GAGGLE	a flock of geese
 GAGGLED	=GAGGLE
@@ -64,17 +81,22 @@ GAIETIES	=GAIETY
 GAIETY	a gay feeling
 GAILY	in a gay manner
 GAIN	obtain|win something through one’s efforts
+GAINABLE	=GAIN
 GAINED	=GAIN
 GAINER	a person who gains weight
 GAINERS	=GAINER
 GAINFUL	yielding a fair profit
 GAINFULLY	in a gainful way
 GAINING	=GAIN
+GAININGS	=GAIN
+GAINLESS	without gain
 GAINLIER	=GAINLY
 GAINLIEST	=GAINLY
 GAINLY	graceful and pleasing
 GAINS	=GAIN
+GAINSAID	=GAINSAY
 GAINSAY	take exception to
+GAINSAYER	=GAINSAY
 GAINSAYS	=GAINSAY
 GAIT	the rate of moving (especially walking or running)
 GAITER	a cloth covering (a legging) that covers the instep and ankles
@@ -86,6 +108,8 @@ GALACTIC	of or relating to a galaxy (especially our galaxy the Milky Way)
 GALACTOSE	a simple sugar found in lactose
 GALAGO	agile long-tailed nocturnal African lemur with dense woolly fur and large eyes and ears
 GALAGOS	=GALAGO
+GALAH	a pink and grey Australian cockatoo
+GALAHS	=GALAH
 GALANGAL	southeastern Asian perennial with aromatic roots
 GALANGALS	=GALANGAL
 GALANTINE	boned poultry stuffed then cooked and covered with aspic
@@ -134,6 +158,7 @@ GALLIC	of or pertaining to Gaul or the Gauls
 GALLICAN	relating to or characteristic of Gallicanism
 GALLICISM	a word or phrase borrowed from French
 GALLING	causing irritation or annoyance
+GALLINGLY	=GALLING
 GALLINULE	any of various small aquatic birds of the genus Gallinula distinguished from rails by a frontal shield and a resemblance to domestic hens
 GALLIUM	a rare silvery (usually trivalent) metallic element
 GALLIUMS	=GALLIUM
@@ -142,6 +167,8 @@ GALLON	United States liquid unit equal to 4 quarts or 3.785 liters
 GALLONS	=GALLON
 GALLOP	ride at a galloping pace|go at galloping speed
 GALLOPED	=GALLOP
+GALLOPER	=GALLOP
+GALLOPERS	=GALLOP
 GALLOPING	=GALLOP
 GALLOPS	=GALLOP
 GALLOUS	alternative terms for gallows
@@ -164,7 +191,7 @@ GALVANIC	pertaining to or producing electric current by chemical action
 GALVANISE	to stimulate to action
 GALVANISM	electricity produced by chemical action
 GALVANIZE	to stimulate to action
-GAM	a herd of whales
+GAM	a leg|a group of whales
 GAMBA	viol that is the bass member of the viol family with approximately the range of the cello
 GAMBAS	=GAMBA
 GAMBIA	a narrow republic surrounded by Senegal in West Africa
@@ -199,20 +226,32 @@ GAMECOCKS	=GAMECOCK
 GAMED	=GAME
 GAMELAN	a traditional Indonesian ensemble typically including many tuned percussion instruments including bamboo xylophones and wooden or bronze chimes and gongs
 GAMELANS	=GAMELAN
+GAMELIKE	like game
 GAMELY	in a plucky manner
 GAMENESS	disability of walking due to crippling of the legs or feet
 GAMER	=GAME
 GAMES	=GAME
 GAMEST	=GAME
+GAMESTER	a person who plays games or gambles
+GAMESTERS	=GAMESTER
+GAMETE	a mature sexual reproductive cell having a single set of unpaired chromosomes
+GAMETES	=GAMETE
+GAMIER	=GAMY
+GAMIEST	=GAMY
+GAMIN	a homeless boy who has been abandoned and roams the streets
 GAMINE	a homeless girl who roams the streets
 GAMINES	=GAMINE
 GAMINESS	behavior or language bordering on indelicacy
 GAMING	=GAME
-GAMINGS	=GAMING
+GAMINGS	=GAME
+GAMINS	=GAMIN
 GAMMA	the 3rd letter of the Greek alphabet
 GAMMAS	=GAMMA
+GAMMED	=GAM
+GAMMER	=GAM
 GAMMIER	=GAMMY
 GAMMIEST	=GAMMY
+GAMMING	=GAM
 GAMMON	meat cut from the thigh of a hog (usually smoked)
 GAMMONS	=GAMMON
 GAMMY	sore or lame
@@ -221,6 +260,8 @@ GAMPS	=GAMP
 GAMS	=GAM
 GAMUT	a complete extent or range
 GAMUTS	=GAMUT
+GAMY	(used of the smell of meat) smelling spoiled or tainted
+GAN	went, in old writing
 GANDER	mature male goose
 GANDERS	=GANDER
 GANEF	a thief or dishonest person or scoundrel (often used as a general term of abuse)
@@ -233,6 +274,7 @@ GANGERS	=GANGER
 GANGING	=GANG
 GANGLAND	underworld organizations
 GANGLANDS	=GANGLAND
+GANGLIA	=GANGLION
 GANGLIER	=GANGLY
 GANGLIEST	=GANGLY
 GANGLING	tall and thin and having long slender limbs
@@ -252,8 +294,10 @@ GANGWAY	a temporary passageway of planks (as over mud on a building site)
 GANGWAYS	=GANGWAY
 GANJA	a strong-smelling plant whose dried leaves can be smoked for a pleasant effect or pain reduction
 GANJAS	=GANJA
+GANNED	=GAN
 GANNET	large heavily built seabird with a long stout bill noted for its plunging dives for fish
 GANNETS	=GANNET
+GANNING	=GAN
 GANOF	a thief or dishonest person or scoundrel (often used as a general term of abuse)
 GANOFS	=GANOF
 GANOID	primitive fishes having thick bony scales with a shiny covering
@@ -262,6 +306,7 @@ GANOIN	shiny substance that resemble enamel and is secreted by the corium of cer
 GANOINE	shiny substance that resemble enamel and is secreted by the corium of certain fishes and composes the outer layer of their scales
 GANOINES	=GANOINE
 GANOINS	=GANOIN
+GANS	=GAN
 GANTLET	to offer or accept a challenge
 GANTLETS	=GANTLET
 GANTRIES	=GANTRY
@@ -280,8 +325,13 @@ GAOLS	=GAOL
 GAP	a conspicuous disparity or difference as between two figures
 GAPE	look with amazement
 GAPED	=GAPE
+GAPER	=GAPE
+GAPERS	=GAPE
 GAPES	=GAPE
 GAPING	with the mouth wide open as in wonder or awe
+GAPINGLY	=GAPING
+GAPINGS	=GAPE
+GAPLESS	without gap
 GAPPED	=GAP
 GAPPING	=GAP
 GAPS	=GAP
@@ -290,6 +340,7 @@ GARAGE	an outbuilding (or part of a building) for housing automobiles
 GARAGED	=GARAGE
 GARAGES	=GARAGE
 GARAGING	=GARAGE
+GARAGINGS	=GARAGE
 GARB	clothing of a distinctive style or for a particular occasion
 GARBAGE	food that is discarded (as from a kitchen)
 GARBAGES	=GARBAGE
@@ -300,6 +351,7 @@ GARBING	=GARB
 GARBLE	make false by mutilation or addition
 GARBLED	lacking orderly continuity
 GARBLES	=GARBLE
+GARBLESS	without garb
 GARBLING	=GARBLE
 GARBO	United States film actress (born in Sweden) known for her reclusiveness (1905-1990)
 GARBOARD	the first wale laid next to the keel of a wooden ship
@@ -396,6 +448,7 @@ GASFIELD	a region where there is natural gas underground
 GASFIELDS	=GASFIELD
 GASH	cut open
 GASHED	=GASH
+GASHER	=GASH
 GASHES	=GASH
 GASHING	=GASH
 GASIFIED	=GASIFY
@@ -406,6 +459,7 @@ GASKET	seal consisting of a ring for packing pistons or sealing a pipe joint
 GASKETS	=GASKET
 GASKIN	lower part of a horse’s thigh between the hock and the stifle
 GASKINS	=GASKIN
+GASLESS	without gas
 GASLIGHT	light yielded by the combustion of illuminating gas
 GASLIGHTS	=GASLIGHT
 GASMAN	someone employed by a gas company
@@ -419,9 +473,14 @@ GASOLINES	=GASOLINE
 GASOMETER	a meter for measuring the amount of gas flowing through a particular pipe
 GASP	breathe noisily, as when one is exhausted|a short labored intake of breath with the mouth open
 GASPED	=GASP
+GASPER	=GASP
+GASPERS	=GASP
 GASPING	=GASP
+GASPINGS	=GASP
 GASPS	=GASP
 GASSED	=GAS
+GASSER	=GAS
+GASSERS	=GAS
 GASSIER	=GASSY
 GASSIEST	=GASSY
 GASSING	the process of interacting with gas
@@ -439,10 +498,14 @@ GAT	a gangster’s pistol
 GATE	a movable barrier in a fence or wall
 GATEAU	any of various rich and elaborate cakes
 GATEAUS	=GATEAU
+GATEAUX	=GATEAU
+GATECRASH	go to a party without being invited
 GATED	=GATE
 GATEFOLD	an oversize page that is folded in to a book or magazine
 GATEFOLDS	=GATEFOLD
 GATEHOUSE	a house built at a gateway
+GATELESS	without gate
+GATELIKE	like gate
 GATEPOST	either of two posts that bound a gate
 GATEPOSTS	=GATEPOST
 GATES	=GATE
@@ -460,6 +523,7 @@ GATOR	either of two amphibious reptiles related to crocodiles but with shorter b
 GATORS	=GATOR
 GATS	=GAT
 GAUCHE	lacking social polish
+GAUCHELY	=GAUCHE
 GAUCHER	=GAUCHE
 GAUCHERIE	the quality of being rustic or gauche
 GAUCHEST	=GAUCHE
@@ -479,9 +543,13 @@ GAUFFER	an iron used to press pleats and ridges
 GAUFFERED	=GAUFFER
 GAUFFERS	=GAUFFER
 GAUGE	judge tentatively or form an estimate of (quantities or time)
+GAUGEABLE	=GAUGE
 GAUGED	=GAUGE
+GAUGER	=GAUGE
+GAUGERS	=GAUGE
 GAUGES	=GAUGE
 GAUGING	=GAUGE
+GAUGINGS	=GAUGE
 GAUL	a person of French descent
 GAUMLESS	lacking intelligence and vitality
 GAUNT	very thin especially from disease or hunger or cold
@@ -489,6 +557,7 @@ GAUNTER	=GAUNT
 GAUNTEST	=GAUNT
 GAUNTLET	to offer or accept a challenge
 GAUNTLETS	=GAUNTLET
+GAUNTLY	=GAUNT
 GAUNTNESS	extreme leanness (usually caused by starvation or disease)
 GAUNTRIES	=GAUNTRY
 GAUNTRY	a framework of steel bars raised on side supports to bridge over or around something
@@ -501,6 +570,7 @@ GAUZE	bleached cotton cloth of plain weave used for bandages and dressings
 GAUZES	=GAUZE
 GAUZIER	=GAUZY
 GAUZIEST	=GAUZY
+GAUZINESS	=GAUZY
 GAUZY	so thin as to transmit light
 GAVAGE	feeding that consists of the delivery of a nutrient solution to someone who cannot or will not eat
 GAVAGES	=GAVAGE
@@ -511,12 +581,15 @@ GAVIAL	large fish-eating Indian crocodilian with a long slender snout
 GAVIALS	=GAVIAL
 GAVOTTE	an old formal French dance in quadruple time
 GAVOTTES	=GAVOTTE
+GAWD	God, spelled as it sounds
+GAWDS	=GAWD
 GAWK	look with amazement
 GAWKED	=GAWK
 GAWKER	a spectator who stares stupidly without intelligent awareness
 GAWKERS	=GAWKER
 GAWKIER	=GAWKY
 GAWKIEST	=GAWKY
+GAWKILY	=GAWKY
 GAWKINESS	the carriage of someone whose movements and posture are extremely ungainly and inelegant
 GAWKING	=GAWK
 GAWKS	=GAWK
@@ -531,6 +604,9 @@ GAYALS	=GAYAL
 GAYER	=GAY
 GAYEST	=GAY
 GAYLY	in a joyous manner
+GAYNESS	a sexual attraction to (or sexual relations with) persons of the same sex
+GAYNESSES	=GAYNESS
+GAYS	=GAY
 GAYWINGS	common trailing perennial milkwort of eastern North America having leaves like wintergreen and usually rosy-purple flowers with winged sepals
 GAZANIA	any plant of the genus Gazania valued for their showy daisy flowers
 GAZANIAS	=GAZANIA
@@ -541,6 +617,8 @@ GAZEBOS	=GAZEBO
 GAZED	=GAZE
 GAZELLE	a small, fast antelope
 GAZELLES	=GAZELLE
+GAZER	=GAZE
+GAZERS	=GAZE
 GAZES	=GAZE
 GAZETTE	a newspaper or official journal
 GAZETTED	=GAZETTE
@@ -549,6 +627,7 @@ GAZETTES	=GAZETTE
 GAZETTING	=GAZETTE
 GAZILLION	a very large indefinite number (usually hyperbole)
 GAZING	=GAZE
+GAZINGS	=GAZE
 GAZPACHO	a soup made with chopped tomatoes and onions and cucumbers and peppers and herbs
 GAZPACHOS	=GAZPACHO
 GAZUMP	rip off
@@ -562,23 +641,33 @@ GEARBOX	the shell (metal casing) in which a train of gears is sealed
 GEARBOXES	=GEARBOX
 GEARED	=GEAR
 GEARING	=GEAR
-GEARINGS	=GEARING
+GEARINGS	=GEAR
+GEARLESS	without gear
 GEARS	=GEAR
 GEARSHIFT	a mechanical device for engaging and disengaging gears
+GEARWHEEL	a wheel with teeth
 GECKO	any of various small chiefly tropical and usually nocturnal insectivorous terrestrial lizards typically with immovable eyelids
 GECKOES	=GECKO
 GECKOS	=GECKO
+GED	a pike, in Scotland
+GEDDIT	do you get it, said quickly
+GEDS	=GED
 GEE	a unit of force equal to the force exerted by gravity
 GEEBUNG	any of numerous shrubs and small trees having hard narrow leaves and long-lasting yellow or white flowers followed by small edible but insipid fruits
 GEEBUNGS	=GEEBUNG
 GEED	=GEE
 GEEING	=GEE
 GEEK	a carnival performer who does disgusting acts
+GEEKIER	=GEEKY
+GEEKIEST	=GEEKY
 GEEKS	=GEEK
+GEEKY	very keen on technology, or awkward
 GEES	=GEE
 GEESE	=GOOSE
-GEEZER	a man who is (usually) old and/or eccentric
-GEEZERS	=GEEZER
+GEEZ	a mild cry of surprise or annoyance
+GEEZER	=GEEZ
+GEEZERS	=GEEZ
+GEFILTE	a kind of Jewish fish dish
 GEISHA	a Japanese woman trained to entertain men with conversation and singing and dancing
 GEISHAS	=GEISHA
 GEL	a colloid in a more solid form than a sol
@@ -588,8 +677,11 @@ GELATINES	=GELATINE
 GELATINS	=GELATIN
 GELATO	Italian ice cream
 GELATOS	=GELATO
+GELD	cut off the testicles (of male animals such as horses)
+GELDED	=GELD
 GELDING	castrated male horse
 GELDINGS	=GELDING
+GELDS	=GELD
 GELID	extremely cold
 GELIDER	=GELID
 GELIDEST	=GELID
@@ -608,11 +700,14 @@ GEMINATE	a doubled or long consonant
 GEMINATED	=GEMINATE
 GEMINATES	=GEMINATE
 GEMINI	a person who is born while the sun is in Gemini
+GEMLIKE	like gem
 GEMMA	small asexual reproductive structure in e.g. liverworts and mosses that detaches from the parent and develops into a new individual
 GEMMATION	asexual reproduction in which a local growth on the surface or in the body of the parent becomes a separate individual
 GEMMED	covered with beads or jewels or sequins
+GEMMOLOGY	the study of gems
 GEMMULE	the physically discrete element that Darwin proposed as responsible for heredity
 GEMMULES	=GEMMULE
+GEMOLOGY	the study of gems
 GEMS	=GEM
 GEMSBOK	large South African oryx with a broad black band along its flanks
 GEMSBOKS	=GEMSBOK
@@ -623,8 +718,12 @@ GEMSTONES	=GEMSTONE
 GEN	informal term for information
 GENDARME	a French policeman
 GENDARMES	=GENDARME
+GENDER	a grammatical category in inflected languages governing the agreement between nouns and pronouns and adjectives
+GENDERED	=GENDER
+GENDERS	=GENDER
 GENE	a segment of DNA that is involved in producing a polypeptide chain
 GENEALOGY	successive generations of kin
+GENERA	=GENUS
 GENERAL	applying to all or most members of a category or group|a general officer of the highest rank
 GENERALCY	the office and authority of a general
 GENERALLY	usually|without distinction of one from others
@@ -637,6 +736,7 @@ GENERIC	wine that does not meet the minimum qualifications and standards for use
 GENERICS	=GENERIC
 GENEROUS	willing to give and share unstintingly
 GENES	=GENE
+GENESES	=GENESIS
 GENESIS	a coming into being
 GENET	agile Old World viverrine having a spotted coat and long ringed tail
 GENETIC	occurring among members of a family usually by heredity
@@ -651,18 +751,24 @@ GENIALLY	in an affable manner
 GENIC	of or relating to or produced by or being a gene
 GENIE	an invisible spirit mentioned in the Koran and believed by Muslims to inhabit the earth and influence mankind by appearing in the form of humans or animals
 GENIES	=GENIE
+GENII	=GENIUS
 GENIP	tropical American tree bearing a small edible fruit with green leathery skin and sweet juicy translucent pulp
 GENIPAP	a succulent orange-sized tropical fruit with a thick rind
 GENIPAPS	=GENIPAP
 GENIPS	=GENIP
 GENISTA	chiefly deciduous shrubs or small trees of Mediterranean area and western Asia: broom
 GENISTAS	=GENISTA
+GENITAL	of or relating to the external sex organs
+GENITALIA	external sex organ
+GENITALLY	=GENITAL
 GENITIVE	the case expressing ownership
 GENITIVES	=GENITIVE
 GENITOR	a natural father or mother
 GENITORS	=GENITOR
 GENIUS	someone who has exceptional intellectual ability and originality
 GENIUSES	=GENIUS
+GENNED	=GEN
+GENNING	=GEN
 GENOA	a seaport in northwestern Italy
 GENOAS	=GENOA
 GENOCIDE	systematic killing of a racial or cultural group
@@ -706,6 +812,9 @@ GENUINE	not fake or counterfeit|not pretended
 GENUINELY	in accordance with truth or fact or reality
 GENUS	a general kind of something
 GENUSES	=GENUS
+GEOCACHE	a hidden box that people find by satellite
+GEOCACHED	=GEOCACHE
+GEOCACHES	=GEOCACHE
 GEODE	a hollow rock or nodule with the cavity usually lined with crystals
 GEODES	=GEODE
 GEODESIC	the shortest line between two points on a mathematically defined surface
@@ -734,6 +843,7 @@ GEOPHYTES	=GEOPHYTE
 GEOPHYTIC	of or relating to geophytes
 GEORGETTE	a thin silk dress material
 GEOSPHERE	the solid part of the earth consisting of the crust and outer mantle
+GER	a round felt tent of Mongolia
 GERANIUM	any of numerous plants of the family Geraniaceae
 GERANIUMS	=GERANIUM
 GERARDIA	any plant of the genus Gerardia
@@ -763,9 +873,11 @@ GERMIER	=GERMY
 GERMIEST	=GERMY
 GERMINAL	containing seeds of later development
 GERMINATE	produce buds, branches, or germinate
+GERMLIKE	like germ
 GERMS	=GERM
 GERMY	full of germs or pathological microorganisms
 GERONIMO	Apache chieftain who raided the white settlers in the Southwest as resistance to being confined to a reservation
+GERS	=GER
 GERUND	a noun formed from a verb (such as the ‘-ing’ form of an English verb when used as a noun)
 GERUNDIAL	relating to or like a gerund
 GERUNDS	=GERUND
@@ -776,6 +888,8 @@ GESSO	gypsum or plaster of Paris spread on a surface to make it suitable for pai
 GESSOES	=GESSO
 GESTALT	a configuration or pattern of elements so unified as a whole that it cannot be described merely as a sum of its parts
 GESTALTS	=GESTALT
+GESTAPO	the secret state police in Nazi Germany
+GESTAPOS	=GESTAPO
 GESTATE	have the idea for
 GESTATED	=GESTATE
 GESTATES	=GESTATE
@@ -784,6 +898,8 @@ GESTATION	the period during which an embryo develops (about 266 days in humans)
 GESTURAL	used of the language of the deaf
 GESTURE	motion of hands or body to emphasize or help to express a thought or feeling|the use of movements to communicate familiar or prearranged signals
 GESTURED	=GESTURE
+GESTURER	=GESTURE
+GESTURERS	=GESTURE
 GESTURES	=GESTURE
 GESTURING	=GESTURE
 GET	come into the possession of something concrete or abstract|enter or assume a certain state or condition
@@ -795,14 +911,19 @@ GETAWAY	the attribute of being capable of rapid acceleration
 GETAWAYS	=GETAWAY
 GETS	=GET
 GETTABLE	capable of being obtained
+GETTER	=GET
+GETTERS	=GET
 GETTING	=GET
-GETTINGS	=GETTING
+GETTINGS	=GET
 GETUP	a set of clothing (with accessories)
 GETUPS	=GETUP
 GEUM	avens
 GEUMS	=GEUM
 GEWGAW	cheap showy jewelry or ornament on clothing
 GEWGAWS	=GEWGAW
+GEY	very, in Scotland
+GEYER	=GEY
+GEYEST	=GEY
 GEYSER	to overflow like a geyser
 GEYSERS	=GEYSER
 GHARRIES	=GHARRY
@@ -820,11 +941,14 @@ GHETTOES	=GHETTO
 GHETTOISE	put in a ghetto
 GHETTOIZE	put in a ghetto
 GHETTOS	=GHETTO
+GHI	clear butter used in Indian cooking
 GHILLIE	a shoe without a tongue and with decorative lacing up the instep
 GHILLIES	=GHILLIE
+GHIS	=GHI
 GHOST	a mental representation of some haunting experience
 GHOSTED	=GHOST
 GHOSTING	=GHOST
+GHOSTINGS	=GHOST
 GHOSTLIER	=GHOSTLY
 GHOSTLIKE	resembling or characteristic of a phantom
 GHOSTLY	resembling or characteristic of a phantom
@@ -834,11 +958,13 @@ GHOULISH	suggesting the horror of death and decay
 GHOULS	=GHOUL
 GHRELIN	a gastrointestinal hormone produced by epithelial cells lining the fundus of the stomach
 GHRELINS	=GHRELIN
-GI	a unit of magnetomotive force equal to 0.7958 ampere-turns
+GI	a suit worn for judo or karate
 GIANT	of great mass|any creature of exceptional size
 GIANTESS	a female giant
 GIANTISM	excessive size
 GIANTISMS	=GIANTISM
+GIANTLIKE	like giant
+GIANTLY	=GIANT
 GIANTS	=GIANT
 GIARDIA	a suspected cause of diarrhea in humans
 GIARDIAS	=GIARDIA
@@ -870,6 +996,8 @@ GIBLETS	=GIBLET
 GIBS	=GIB
 GIBSON	United States illustrator remembered for his creation of the ‘Gibson girl’ (1867-1944)
 GIBSONS	=GIBSON
+GID	a disease of sheep
+GIDDAP	a command to make a horse go
 GIDDIER	=GIDDY
 GIDDIEST	=GIDDY
 GIDDILY	in a giddy light-headed manner
@@ -877,11 +1005,17 @@ GIDDINESS	an impulsive scatterbrained manner
 GIDDY	having or causing a whirling sensation
 GIDGEE	scrubby Australian acacia having extremely foul-smelling blossoms
 GIDGEES	=GIDGEE
+GIDS	=GID
+GIE	give, in Scotland
 GIED	=GI
+GIEING	=GIE
 GIES	=GY
+GIF	a short moving picture on a screen
 GIFT	something acquired without compensation|natural abilities or qualities
+GIFTABLE	=GIFT
 GIFTED	=GIFT
 GIFTING	=GIFT
+GIFTLESS	without gift
 GIFTS	=GIFT
 GIG	long and light rowing boat
 GIGABIT	a unit of information equal to 1000 megabits or 10^9 (1,000,000,000) bits
@@ -892,12 +1026,22 @@ GIGACYCLE	1,000,000,000 periods per second
 GIGAHERTZ	1,000,000,000 periods per second
 GIGANTIC	so exceedingly large or extensive as to suggest a giant or mammoth
 GIGANTISM	excessive size
+GIGAWATT	a billion watts
+GIGAWATTS	=GIGAWATT
+GIGGED	=GIG
+GIGGING	=GIG
 GIGGLE	laugh nervously
 GIGGLED	=GIGGLE
 GIGGLER	a person who laughs nervously
 GIGGLERS	=GIGGLER
 GIGGLES	=GIGGLE
+GIGGLIER	=GIGGLE
+GIGGLIEST	=GIGGLE
 GIGGLING	=GIGGLE
+GIGGLINGS	=GIGGLE
+GIGGLY	=GIGGLE
+GIGOLO	a man who has sex with and is supported by a woman
+GIGOLOS	=GIGOLO
 GIGOT	lamb leg suitable for roasting
 GIGOTS	=GIGOT
 GIGS	=GIG
@@ -914,7 +1058,7 @@ GILDERS	=GILDER
 GILDHALL	the meeting place of a medieval guild
 GILDHALLS	=GILDHALL
 GILDING	=GILD
-GILDINGS	=GILDING
+GILDINGS	=GILD
 GILDS	=GILD
 GILL	a British imperial capacity unit equal to 5 fluid ounces or 142.066 cubic centimeters
 GILLED	provided with gills
@@ -931,10 +1075,16 @@ GIMCRACKS	=GIMCRACK
 GIMEL	the 3rd letter of the Hebrew alphabet
 GIMELS	=GIMEL
 GIMLET	a cocktail made of gin or vodka and lime juice
+GIMLETED	=GIMLET
+GIMLETING	=GIMLET
 GIMLETS	=GIMLET
+GIMME	give me, said quickly
+GIMMER	=GIMME
+GIMMES	=GIMME
 GIMMICK	a drawback or difficulty that is not readily evident
 GIMMICKRY	a collection of gimmicks
 GIMMICKS	=GIMMICK
+GIMMICKY	using tricks to get attention
 GIMP	disability of walking due to crippling of the legs or feet
 GIMPED	=GIMP
 GIMPIER	=GIMPY
@@ -962,9 +1112,15 @@ GINKGOES	=GINKGO
 GINKGOS	=GINKGO
 GINNED	=GIN
 GINNING	=GIN
+GINORMOUS	extremely big
 GINS	=GIN
 GINSENG	aromatic root of ginseng plants
 GINSENGS	=GINSENG
+GIP	cheat
+GIPPED	=GIP
+GIPPER	=GIP
+GIPPING	=GIP
+GIPS	=GIP
 GIPSIES	=GIPSY
 GIPSY	a laborer who moves from place to place as demanded by employment
 GIPSYWORT	hairy Eurasian herb with two-lipped white flowers
@@ -979,6 +1135,7 @@ GIRDED	=GIRD
 GIRDER	a beam made usually of steel
 GIRDERS	=GIRDER
 GIRDING	=GIRD
+GIRDINGS	=GIRD
 GIRDLE	an encircling or ringlike structure
 GIRDLED	=GIRDLE
 GIRDLES	=GIRDLE
@@ -987,29 +1144,46 @@ GIRDS	=GIRD
 GIRL	a young female|a youthful female person
 GIRLHOOD	the childhood of a girl
 GIRLHOODS	=GIRLHOOD
+GIRLIE	a girl, or for a girl
+GIRLIER	=GIRLY
+GIRLIES	=GIRLY
+GIRLIEST	=GIRLY
 GIRLISH	befitting or characteristic of a young girl
 GIRLISHLY	like a girl
 GIRLS	=GIRL
+GIRLY	like or for a girl
 GIRO	a check given by the British government to someone who is unemployed
 GIROS	=GIRO
+GIRT	surrounded
+GIRTED	=GIRT
 GIRTH	the distance around a person’s body
 GIRTHED	=GIRTH
 GIRTHING	=GIRTH
 GIRTHS	=GIRTH
+GIRTING	=GIRT
+GIRTS	=GIRT
 GIS	=GI
 GISMO	something unspecified whose name is either forgotten or not known
 GISMOS	=GISMO
 GIST	the central meaning or theme of a speech or literary work
 GISTS	=GIST
+GIT	a person who is deemed to be despicable or contemptible
 GITANA	a Spanish female Gypsy
 GITANAS	=GITANA
 GITANO	a Spanish male Gypsy
 GITANOS	=GITANO
+GITE	a holiday house in France
+GITES	=GITE
+GITS	=GIT
 GITTERN	a 16th century musical instrument resembling a guitar with a pear-shaped soundbox and wire strings
 GITTERNS	=GITTERN
+GIVABLE	=GIVE
 GIVE	cause to have, in the abstract sense or physical sense|be the cause or source of
+GIVEABLE	=GIVE
 GIVEAWAY	a gift of public land or resources for the private gain of a limited group
 GIVEAWAYS	=GIVEAWAY
+GIVEBACK	something returned
+GIVEBACKS	=GIVEBACK
 GIVED	=GIVE
 GIVEN	acknowledged as a supposition
 GIVENNESS	the quality of being granted as a supposition
@@ -1048,6 +1222,7 @@ GLADES	=GLADE
 GLADIATOR	a professional combatant or a captive who entertained the public by engaging in mortal combat
 GLADIOLA	any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa having sword-shaped leaves and one-sided spikes of brightly colored funnel-shaped flowers
 GLADIOLAS	=GLADIOLA
+GLADIOLI	=GLADIOLUS
 GLADIOLUS	any of numerous plants of the genus Gladiolus native chiefly to tropical and South Africa having sword-shaped leaves and one-sided spikes of brightly colored funnel-shaped flowers
 GLADLY	in a willing manner
 GLADNESS	experiencing joy and pleasure
@@ -1055,22 +1230,33 @@ GLADS	=GLAD
 GLADSOME	experiencing or expressing gladness or joy
 GLADSOMER	=GLADSOME
 GLADSTONE	liberal British statesman who served as prime minister four times (1809-1898)
+GLAM	glamorous
+GLAMMED	=GLAM
+GLAMMING	=GLAM
 GLAMORISE	make glamorous and attractive
 GLAMORIZE	interpret romantically
 GLAMOROUS	having an air of allure, romance and excitement
 GLAMOUR	exciting charm and beauty
 GLAMOURED	=GLAMOUR
 GLAMOURS	=GLAMOUR
+GLAMS	=GLAM
 GLANCE	throw a glance at|a quick look
 GLANCED	=GLANCE
+GLANCER	=GLANCE
+GLANCERS	=GLANCE
 GLANCES	=GLANCE
 GLANCING	=GLANCE
+GLANCINGS	=GLANCE
 GLAND	any of various organs that synthesize substances needed by the body and release it through ducts or directly into the bloodstream
 GLANDERS	a destructive and contagious bacterial disease of horses that can be transmitted to humans
+GLANDLESS	without gland
+GLANDLIKE	like gland
 GLANDS	=GLAND
 GLANDULAR	relating to or affecting or functioning as a gland
+GLANS	a small rounded structure
 GLARE	look at with a fixed gaze|a light within the field of vision that is brighter than the brightness to which the eyes are adapted
 GLARED	=GLARE
+GLARELESS	without glare
 GLARES	=GLARE
 GLARIER	=GLARY
 GLARIEST	=GLARY
@@ -1086,8 +1272,10 @@ GLASSFUL	the quantity a glass will hold
 GLASSFULS	=GLASSFUL
 GLASSIER	=GLASSY
 GLASSIEST	=GLASSY
+GLASSILY	=GLASSY
 GLASSING	=GLASS
 GLASSLESS	not furnished with glass
+GLASSLIKE	like glass
 GLASSWARE	an article of tableware made of glass
 GLASSWORK	an article of tableware made of glass
 GLASSWORT	bushy plant of Old World salt marshes and sea beaches having prickly leaves
@@ -1103,16 +1291,21 @@ GLAZES	=GLAZE
 GLAZIER	someone who cuts flat glass to size
 GLAZIERS	=GLAZIER
 GLAZING	=GLAZE
+GLAZINGS	=GLAZE
 GLEAM	an appearance of reflected light|be shiny, as if wet
 GLEAMED	=GLEAM
+GLEAMER	=GLEAM
+GLEAMERS	=GLEAM
 GLEAMING	bright with a steady but subdued shining
 GLEAMINGS	=GLEAMING
 GLEAMS	=GLEAM
 GLEAN	gather, as of natural products
+GLEANABLE	=GLEAN
 GLEANED	=GLEAN
 GLEANER	someone who picks up grain left in the field by the harvesters
 GLEANERS	=GLEANER
 GLEANING	=GLEAN
+GLEANINGS	=GLEAN
 GLEANS	=GLEAN
 GLEBA	fleshy spore-bearing inner mass of e.g. a puffball or stinkhorn
 GLEBE	plot of land belonging to an English parish church or an ecclesiastical office
@@ -1140,13 +1333,15 @@ GLIDER	aircraft supported only by the dynamic action of air against its surfaces
 GLIDERS	=GLIDER
 GLIDES	=GLIDE
 GLIDING	=GLIDE
-GLIDINGS	=GLIDING
+GLIDINGS	=GLIDE
 GLIMMER	a flash of light (especially reflected light)
 GLIMMERED	=GLIMMER
 GLIMMERS	=GLIMMER
 GLIMMERY	shining softly and intermittently
 GLIMPSE	a quick look|catch a glimpse of or see briefly
 GLIMPSED	=GLIMPSE
+GLIMPSER	=GLIMPSE
+GLIMPSERS	=GLIMPSE
 GLIMPSES	=GLIMPSE
 GLIMPSING	=GLIMPSE
 GLINT	be shiny, as if wet
@@ -1158,11 +1353,13 @@ GLIOMAS	=GLIOMA
 GLISSADE	a gliding or sliding step in ballet
 GLISSADED	=GLISSADE
 GLISSADES	=GLISSADE
-GLISSANDO	a rapid series of ascending or descending notes on the musical scale
+GLISSANDI	=GLISSANDO
+GLISSANDO	a slide up or down the notes
 GLISTEN	be shiny, as if wet
 GLISTENED	=GLISTEN
 GLISTENS	=GLISTEN
 GLISTER	the quality of shining with a bright reflected light
+GLISTERED	=GLISTER
 GLISTERS	=GLISTER
 GLITCH	a fault or defect in a computer program, system, or machine
 GLITCHES	=GLITCH
@@ -1172,21 +1369,29 @@ GLITTERS	=GLITTER
 GLITTERY	having brief brilliant points or flashes of light
 GLITZ	tasteless showiness
 GLITZES	=GLITZ
+GLITZIER	=GLITZY
+GLITZIEST	=GLITZY
+GLITZY	showy and glamorous
 GLOAM	the time of day immediately following sunset
 GLOAMING	the time of day immediately following sunset
 GLOAMINGS	=GLOAMING
 GLOAMS	=GLOAM
 GLOAT	dwell on with satisfaction
 GLOATED	=GLOAT
+GLOATER	=GLOAT
+GLOATERS	=GLOAT
 GLOATING	=GLOAT
 GLOATS	=GLOAT
 GLOB	a compact mass
 GLOBAL	involving the entire earth
 GLOBALISE	make world-wide in scope or application
+GLOBALISM	a worldwide way of planning
+GLOBALIST	a person who favors worldwide trade
 GLOBALIZE	make world-wide in scope or application
 GLOBALLY	with respect to the whole earth
 GLOBE	the 3rd planet from the sun
 GLOBEFISH	any of numerous marine fishes whose elongated spiny body can inflate itself with water or air to form a globe
+GLOBELIKE	like globe
 GLOBES	=GLOBE
 GLOBIN	a colorless protein obtained by removing heme from hemoglobin
 GLOBINS	=GLOBIN
@@ -1213,13 +1418,16 @@ GLOOMIER	=GLOOMY
 GLOOMIEST	=GLOOMY
 GLOOMILY	with gloom
 GLOOMING	depressingly dark
+GLOOMLESS	without gloom
 GLOOMS	=GLOOM
 GLOOMY	depressingly dark
 GLOP	any gummy shapeless matter
+GLOPPY	=GLOP
 GLOPS	=GLOP
 GLORIED	=GLORY
 GLORIES	=GLORY
 GLORIFIED	accorded sacrosanct or authoritative standing
+GLORIFIER	=GLORIFY
 GLORIFIES	=GLORIFY
 GLORIFY	praise, glorify, or honor
 GLORIOLE	an indication of radiant light drawn around the head of a saint
@@ -1251,6 +1459,7 @@ GLOVE	the handwear used by fielders in playing baseball
 GLOVED	having the hands covered with gloves
 GLOVELESS	devoid of gloves
 GLOVES	=GLOVE
+GLOVING	=GLOVE
 GLOW	emit a steady even light without flames|have a complexion with a strong bright color, such as red or pink
 GLOWED	=GLOW
 GLOWER	look at with a fixed gaze
@@ -1274,6 +1483,9 @@ GLUCOSIDE	a glycoside derived from glucose
 GLUE	join or attach with or as if with glue
 GLUED	affixed or as if affixed with glue or paste
 GLUEING	=GLUE
+GLUELIKE	like glue
+GLUER	=GLUE
+GLUERS	=GLUE
 GLUES	=GLUE
 GLUEY	having the sticky properties of an adhesive
 GLUEYNESS	the property of being cohesive and sticky
@@ -1281,6 +1493,8 @@ GLUG	make a gurgling sound as of liquid issuing from a bottle
 GLUGGED	=GLUG
 GLUGGING	=GLUG
 GLUGS	=GLUG
+GLUIER	=GLUE
+GLUIEST	=GLUE
 GLUINESS	the property of being cohesive and sticky
 GLUING	=GLUE
 GLUM	moody and melancholic
@@ -1339,22 +1553,28 @@ GNARLS	=GNARL
 GNARLY	used of old persons or old trees
 GNASH	grind together, of teeth
 GNASHED	=GNASH
+GNASHER	=GNASH
+GNASHERS	=GNASH
 GNASHES	=GNASH
 GNASHING	=GNASH
+GNASHINGS	=GNASH
 GNAT	any of various small biting flies: midges
 GNATHION	the most inferior point of the mandible in the midline
 GNATHIONS	=GNATHION
 GNATS	=GNAT
 GNAW	bite or chew on with the teeth
+GNAWABLE	=GNAW
 GNAWED	=GNAW
 GNAWER	relatively small placental mammals having a single pair of constantly growing incisor teeth specialized for gnawing
 GNAWERS	=GNAWER
 GNAWING	=GNAW
+GNAWINGS	=GNAW
 GNAWS	=GNAW
 GNEISS	a laminated metamorphic rock similar to granite
 GNEISSES	=GNEISS
 GNOCCHI	a small dumpling made of potato or flour or semolina that is boiled or baked and is usually served with a sauce or with grated cheese
 GNOME	a legendary creature resembling a tiny old man
+GNOMELIKE	like gnome
 GNOMES	=GNOME
 GNOMIC	relating to or containing gnomes
 GNOMISH	used of small deformed creatures
@@ -1365,11 +1585,12 @@ GNOSTIC	possessing intellectual or esoteric knowledge of spiritual things
 GNOSTICS	=GNOSTIC
 GNU	large African antelope having a head with horns like an ox and a long tufted tail
 GNUS	=GNU
-GO	change location|follow a procedure or take a course
+GO	move from one place to another|a turn in a game
 GOA	a state of southwestern India
 GOAD	a pointed instrument that is used to prod into a state of motion
 GOADED	=GOAD
 GOADING	=GOAD
+GOADLIKE	like goad
 GOADS	=GOAD
 GOAL	the state of affairs that a plan is intended to achieve and that terminates behavior intended to achieve it
 GOALIE	the soccer or hockey player assigned to protect the goal
@@ -1381,18 +1602,21 @@ GOALPOSTS	=GOALPOST
 GOALS	=GOAL
 GOAS	=GOA
 GOAT	any of numerous agile ruminants related to sheep but having a beard and straight horns
-GOATEE	a small chin beard trimmed to a point
-GOATEED	having a small pointed chin beard
+GOATEE	a small pointed beard
+GOATEED	=GOATEE
 GOATEES	=GOATEE
 GOATFISH	brightly colored tropical fishes with chin barbels
 GOATHERD	a person who tends a flock of goats
 GOATHERDS	=GOATHERD
+GOATLIKE	like goat
 GOATS	=GOAT
 GOATSKIN	the hide of a goat
 GOATSKINS	=GOATSKIN
 GOB	a man who serves as a sailor
+GOBBED	=GOB
 GOBBET	a lump or chunk of raw meat
 GOBBETS	=GOBBET
+GOBBING	=GOB
 GOBBLE	eat hastily without proper chewing
 GOBBLED	=GOBBLE
 GOBBLER	a hasty eater who swallows large mouthfuls
@@ -1409,14 +1633,19 @@ GOBLINS	=GOBLIN
 GOBS	=GOB
 GOBY	small spiny-finned fish of coastal or brackish waters having a large head and elongated tapering body having the ventral fins modified as a sucker
 GOD	any supernatural being worshipped as controlling some part of the world or some aspect of life or who is the personification of a force
+GODAWFUL	extremely bad
 GODCHILD	an infant who is sponsored by an adult (the godparent) at baptism
 GODDAMN	used as expletives
+GODDAMNED	extremely
 GODDESS	a female deity
 GODDESSES	=GODDESS
 GODFATHER	any man who serves as a sponsor for a child at baptism
 GODHEAD	terms referring to the Judeo-Christian God
 GODHEADS	=GODHEAD
+GODHOOD	the state of being a god
+GODHOODS	=GODHOOD
 GODLESS	not revering god
+GODLESSLY	=GODLESS
 GODLIER	=GODLY
 GODLIEST	=GODLY
 GODLIKE	appropriate to or befitting a god
@@ -1436,7 +1665,7 @@ GODSPEEDS	=GODSPEED
 GODWIT	large wading bird that resembles a curlew
 GODWITS	=GODWIT
 GOER	=GO
-GOERS	=GOER
+GOERS	=GO
 GOES	=GO
 GOEST	=GO
 GOETHITE	a red or yellow or brown mineral
@@ -1467,12 +1696,16 @@ GOLDEN	having the deep slightly brownish color of gold
 GOLDENER	=GOLDEN
 GOLDENEST	=GOLDEN
 GOLDENEYE	a variety of green lacewing
+GOLDENLY	=GOLDEN
 GOLDENROD	any of numerous chiefly summer-blooming and fall-blooming North American plants especially of the genus Solidago
 GOLDER	=GOLD
 GOLDEST	=GOLD
 GOLDFIELD	a district where gold is mined
 GOLDFINCH	American finch whose male has yellow body plumage in summer
 GOLDFISH	small golden or orange-red freshwater fishes of Eurasia used as pond or aquarium fishes
+GOLDLESS	without gold
+GOLDMINE	a good source of something that is desired
+GOLDMINES	=GOLDMINE
 GOLDS	=GOLD
 GOLDSMITH	an artisan who makes jewelry and other objects out of gold
 GOLDSTONE	aventurine spangled densely with fine gold-colored particles
@@ -1491,18 +1724,26 @@ GOLIARD	a wandering scholar in medieval Europe
 GOLIARDS	=GOLIARD
 GOLIATH	someone or something that is abnormally large and powerful
 GOLIATHS	=GOLIATH
+GOLLIED	=GOLLY
+GOLLIES	=GOLLY
 GOLLIWOG	a grotesque black doll
 GOLLIWOGG	a grotesque black doll
 GOLLIWOGS	=GOLLIWOG
+GOLLY	a mild cry of surprise
+GOLLYING	=GOLLY
 GOLOSH	a waterproof overshoe that protects shoes from water or snow
 GOLOSHES	=GOLOSH
 GOMUTI	Malaysian feather palm with base densely clothed with fibers
 GOMUTIS	=GOMUTI
+GON	a unit for measuring angles
+GONAD	a gland in which gametes (sex cells) are produced
 GONADAL	of or relating to the gonads
+GONADS	=GONAD
 GONDOLA	a long, narrow boat used on the canals of Venice
 GONDOLAS	=GONDOLA
 GONDOLIER	a (Venetian) boatman who propels a gondola
 GONE	destroyed or killed|dead
+GONENESS	=GONE
 GONER	a person in desperate straits
 GONERS	=GONER
 GONG	a percussion instrument consisting of a metal plate that is struck with a softheaded drumstick
@@ -1514,6 +1755,9 @@ GONIFF	a thief or dishonest person or scoundrel (often used as a general term of
 GONIFFS	=GONIFF
 GONIFS	=GONIF
 GONION	the craniometric point on either side at the apex of the lower jaw
+GONNA	going to, said quickly
+GONORRHEA	a common venereal disease caused by the bacterium Neisseria gonorrhoeae
+GONS	=GON
 GONZO	conspicuously or grossly unconventional or unusual
 GOO	any thick, viscous matter
 GOOBER	pod of the peanut vine containing usually 2 nuts or seeds
@@ -1523,7 +1767,10 @@ GOODBY	a farewell remark
 GOODBYE	a farewell remark
 GOODBYES	=GOODBYE
 GOODBYS	=GOODBY
+GOODIE	something nice
+GOODIER	=GOODIE
 GOODIES	=GOODY
+GOODIEST	=GOODIE
 GOODISH	moderately good of its kind
 GOODLIER	=GOODLY
 GOODLIEST	=GOODLY
@@ -1531,6 +1778,8 @@ GOODLY	large in amount or extent or degree
 GOODMAN	United States clarinetist who in 1934 formed a big band and introduced a kind of jazz known as swing
 GOODMEN	=GOODMAN
 GOODNESS	that which is pleasing or valuable or useful
+GOODNIGHT	said when parting at night
+GOODO	good, in Australia
 GOODS	=GOOD
 GOODWILL	an intangible asset valued according to the advantage or reputation a business has acquired
 GOODWILLS	=GOODWILL
@@ -1544,6 +1793,7 @@ GOOFBALLS	=GOOFBALL
 GOOFED	=GOOF
 GOOFIER	=GOOFY
 GOOFIEST	=GOOFY
+GOOFINESS	=GOOFY
 GOOFING	=GOOF
 GOOFS	=GOOF
 GOOFY	ludicrous, foolish
@@ -1555,6 +1805,8 @@ GOOGLING	=GOOGLE
 GOOGLY	a cricket ball bowled as if to break one way that actually breaks in the opposite way
 GOOGOL	a cardinal number represented as 1 followed by 100 zeros
 GOOGOLS	=GOOGOL
+GOOIER	=GO
+GOOIEST	=GO
 GOOK	any thick, viscous matter
 GOOKS	=GOOK
 GOON	an awkward stupid person
@@ -1574,6 +1826,7 @@ GOOSEFISH	fishes having large mouths with a wormlike filament attached for lurin
 GOOSEFOOT	any of various weeds of the genus Chenopodium having small greenish flowers
 GOOSENECK	something in a thin curved form (like the neck of a goose)
 GOOSES	=GOOSE
+GOOSESTEP	march without bending the knees
 GOOSEY	having or revealing stupidity
 GOOSIER	=GOOSY
 GOOSIEST	=GOOSY
@@ -1581,12 +1834,14 @@ GOOSING	=GOOSE
 GOOSY	having or revealing stupidity
 GOPHER	a zealously energetic person (especially a salesman)
 GOPHERS	=GOPHER
+GOR	a mild oath
 GORAL	small goat antelope with small conical horns
 GORALS	=GORAL
 GORE	wound by piercing with a sharp or penetrating object or instrument
 GORED	=GORE
 GORES	=GORE
 GORGE	overeat or eat immodestly
+GORGEABLE	=GORGE
 GORGED	=GORGE
 GORGEOUS	dazzlingly beautiful
 GORGER	someone who eats food rapidly and greedily
@@ -1604,12 +1859,20 @@ GORIER	=GORY
 GORIEST	=GORY
 GORILLA	largest anthropoid ape
 GORILLAS	=GORILLA
+GORILY	=GORY
+GORINESS	=GORY
 GORING	=GORE
+GORINGS	=GORE
 GORMLESS	lacking intelligence and vitality
+GORP	a snack of nuts and dried fruit
+GORPED	=GORP
+GORPING	=GORP
+GORPS	=GORP
 GORSE	very spiny and dense evergreen shrub with fragrant golden-yellow flowers
 GORSES	=GORSE
 GORY	covered with blood
 GOS	=GO
+GOSH	a mild cry of surprise
 GOSHAWK	large hawk of Eurasia and North America used in falconry
 GOSHAWKS	=GOSHAWK
 GOSLING	young goose
@@ -1619,8 +1882,12 @@ GOSPELER	a preacher of the Christian gospel
 GOSPELERS	=GOSPELER
 GOSPELLER	a preacher of the Christian gospel
 GOSPELS	=GOSPEL
+GOSS	gossip, in Britain
 GOSSAMER	characterized by unusual lightness and delicacy
 GOSSAMERS	=GOSSAMER
+GOSSED	=GOSS
+GOSSES	=GOSS
+GOSSING	=GOSS
 GOSSIP	light informal conversation for social occasions
 GOSSIPED	=GOSSIP
 GOSSIPER	a person given to gossiping and divulging personal information about others
@@ -1630,12 +1897,15 @@ GOSSIPPED	=GOSSIP
 GOSSIPS	=GOSSIP
 GOSSIPY	prone to friendly informal communication
 GOT	=GET
-GOTH	a crude uncouth ill-bred person lacking culture or refinement
+GOTCHA	got you, said quickly
+GOTCHAS	=GOTCHA
+GOTH	a fan of dark clothes and gloomy music
 GOTHIC	as if belonging to the Middle Ages
 GOTHICS	=GOTHIC
 GOTHITE	a red or yellow or brown mineral
 GOTHITES	=GOTHITE
 GOTHS	=GOTH
+GOTTA	got to, said quickly
 GOTTEN	=GET
 GOUACHE	an opaque watercolor prepared with gum
 GOUACHES	=GOUACHE
@@ -1652,6 +1922,7 @@ GOULASHES	=GOULASH
 GOURD	bottle made from the dried shell of a bottle gourd
 GOURDE	the basic unit of money in Haiti
 GOURDES	=GOURDE
+GOURDLIKE	like gourd
 GOURDS	=GOURD
 GOURMAND	a person who is devoted to eating and drinking to excess
 GOURMANDS	=GOURMAND
@@ -1662,6 +1933,7 @@ GOUTIER	=GOUTY
 GOUTIEST	=GOUTY
 GOUTS	=GOUT
 GOUTY	suffering from gout
+GOV	a governor or boss
 GOVERN	bring into conformity with rules or principles or usage|direct or strongly influence the behavior of
 GOVERNED	the body of people who are citizens of a particular government
 GOVERNESS	a woman entrusted with the care and supervision of a child (especially in a private home)
@@ -1669,11 +1941,15 @@ GOVERNING	responsible for making and enforcing rules and laws
 GOVERNOR	the head of a state government
 GOVERNORS	=GOVERNOR
 GOVERNS	=GOVERN
+GOVS	=GOV
 GOWN	a woman’s dress, usually with a close-fitting bodice and a long flared skirt, often worn on formal occasions
 GOWNED	wearing a gown
 GOWNING	=GOWN
 GOWNS	=GOWN
+GOX	oxygen as a gas
+GOXES	=GOX
 GRAB	take hold of so as to seize or restrain or stop the motion of|get hold of or seize quickly and easily
+GRABBABLE	=GRAB
 GRABBED	=GRAB
 GRABBER	an unpleasant person who grabs inconsiderately
 GRABBERS	=GRABBER
@@ -1703,6 +1979,7 @@ GRADATION	relative position in a graded series
 GRADATORY	taking place by degrees
 GRADE	a body of students who are taught together|a relative position or degree of value in a graded group
 GRADED	arranged in a sequence of grades or ranks
+GRADELESS	without grade
 GRADER	a judge who assigns grades to something
 GRADERS	=GRADER
 GRADES	=GRADE
@@ -1717,13 +1994,16 @@ GRADUALS	=GRADUAL
 GRADUATE	receive an academic degree upon completion of one’s studies|a person who has received a degree from a school (high school or college or university)
 GRADUATED	=GRADUATE
 GRADUATES	=GRADUATE
-GRAFFITI	a rude decoration inscribed on rocks or walls
-GRAFFITIS	=GRAFFITI
+GRADUATOR	=GRADUATE
+GRAFFITI	=GRAFFITO
+GRAFFITIS	=GRAFFITO
 GRAFFITO	a rude decoration inscribed on rocks or walls
 GRAFT	tissue or organ transplanted from a donor to a recipient
 GRAFTED	=GRAFT
+GRAFTER	=GRAFT
+GRAFTERS	=GRAFT
 GRAFTING	=GRAFT
-GRAFTINGS	=GRAFTING
+GRAFTINGS	=GRAFT
 GRAFTS	=GRAFT
 GRAHAM	flour made by grinding the entire wheat berry including the bran
 GRAHAMS	=GRAHAM
@@ -1735,6 +2015,7 @@ GRAINIER	=GRAINY
 GRAINIEST	=GRAINY
 GRAINING	a texture like that of wood
 GRAININGS	=GRAINING
+GRAINLESS	without grain
 GRAINS	=GRAIN
 GRAINY	composed of or covered with particles resembling meal in texture or consistency
 GRAM	a metric unit of weight equal to one thousandth of a kilogram
@@ -1757,9 +2038,12 @@ GRANARY	a storehouse for threshed grain or animal feed
 GRAND	of behavior that is impressive and ambitious in scale or scope
 GRANDAD	the father of your father or mother
 GRANDADS	=GRANDAD
+GRANDAM	a grandmother or old woman
+GRANDAMS	=GRANDAM
 GRANDAUNT	an aunt of your father or mother
 GRANDDAD	the father of your father or mother
 GRANDDADS	=GRANDDAD
+GRANDE	large, said of a coffee
 GRANDEE	a nobleman of highest rank in Spain or Portugal
 GRANDEES	=GRANDEE
 GRANDER	=GRAND
@@ -1790,6 +2074,7 @@ GRANOLA	cereal made of especially rolled oats with dried fruits and nuts and hon
 GRANOLAS	=GRANOLA
 GRANS	=GRAN
 GRANT	let have|give as judged due or on the basis of merit
+GRANTABLE	=GRANT
 GRANTED	acknowledged as a supposition
 GRANTEE	a recipient of a grant
 GRANTEES	=GRANTEE
@@ -1806,6 +2091,7 @@ GRANULES	=GRANULE
 GRANULOMA	a tumor composed of granulation tissue resulting from injury or inflammation or infection
 GRANULOSE	composed of or covered with particles resembling meal in texture or consistency
 GRAPE	any of various juicy fruit of the genus Vitis with green or purple skins
+GRAPELESS	without grape
 GRAPELIKE	resembling the fruit of a grape vine
 GRAPES	=GRAPE
 GRAPESHOT	a cluster of small projectiles fired together from a cannon to produce a hail of shot
@@ -1817,6 +2103,7 @@ GRAPHEME	a written symbol that is used to represent speech
 GRAPHEMES	=GRAPHEME
 GRAPHIC	written or drawn or engraved
 GRAPHICAL	relating to or presented by a graph
+GRAPHICLY	=GRAPHIC
 GRAPHICS	=GRAPHIC
 GRAPHING	=GRAPH
 GRAPHITE	used as a lubricant and as a moderator in nuclear reactors
@@ -1838,14 +2125,19 @@ GRAPY	having a taste like that of grapes
 GRASP	hold firmly|get the meaning of something
 GRASPABLE	capable of being apprehended or understood
 GRASPED	=GRASP
+GRASPER	=GRASP
+GRASPERS	=GRASP
 GRASPING	understanding with difficulty
 GRASPS	=GRASP
 GRASS	narrow-leaved green herbage: grown as lawns
 GRASSED	=GRASS
+GRASSER	=GRASS
+GRASSERS	=GRASS
 GRASSES	=GRASS
 GRASSIER	=GRASSY
 GRASSIEST	=GRASSY
 GRASSING	=GRASS
+GRASSINGS	=GRASS
 GRASSLAND	land where grass or grasslike vegetation grows and is the dominant form of plant life
 GRASSLESS	lacking grass
 GRASSLIKE	resembling grass
@@ -1853,16 +2145,20 @@ GRASSY	abounding in grass
 GRATE	a frame of iron bars to hold a fire
 GRATED	=GRATE
 GRATEFUL	feeling or showing gratitude
+GRATELESS	without grate
 GRATER	utensil with sharp perforations for shredding foods (as vegetables or cheese)
 GRATERS	=GRATER
 GRATES	=GRATE
 GRATICULE	a network of fine lines, dots, cross hairs, or wires in the focal plane of the eyepiece of an optical instrument
 GRATIFIED	having received what was desired
+GRATIFIER	=GRATIFY
 GRATIFIES	=GRATIFY
 GRATIFY	make happy or satisfied
+GRATIN	a dish with a browned cheesy crust
 GRATING	a barrier that has parallel or crossed bars blocking a passage but admitting air
 GRATINGLY	in a harsh and grating manner
 GRATINGS	=GRATING
+GRATINS	=GRATIN
 GRATIS	costing nothing
 GRATITUDE	a feeling of thankfulness and appreciation
 GRATUITY	a relatively small amount of money given for services rendered (as by a waiter)
@@ -1870,6 +2166,8 @@ GRAVE	death of a person|a place for the burial of a corpse
 GRAVED	=GRAVE
 GRAVEL	rock fragments and pebbles
 GRAVELED	=GRAVEL
+GRAVELESS	without grave
+GRAVELIKE	like grave
 GRAVELING	=GRAVEL
 GRAVELLED	=GRAVEL
 GRAVELLY	abounding in small stones
@@ -1878,14 +2176,16 @@ GRAVELY	in a grave and sober manner
 GRAVEN	cut into a desired shape
 GRAVENESS	a manner that is serious and solemn
 GRAVER	=GRAVE
-GRAVERS	=GRAVER
+GRAVERS	=GRAVE
 GRAVES	=GRAVE
+GRAVESIDE	the area beside a grave
 GRAVEST	=GRAVE
 GRAVEYARD	a tract of land used for burials
 GRAVID	in an advanced stage of pregnancy
 GRAVIDA	the number of the pregnancy that a woman is in
 GRAVIDAS	=GRAVIDA
 GRAVIDITY	technical terms for pregnancy
+GRAVIDLY	=GRAVID
 GRAVIES	=GRAVY
 GRAVING	=GRAVE
 GRAVITAS	formality in bearing and appearance
@@ -1911,15 +2211,21 @@ GRAYLAGS	=GRAYLAG
 GRAYLY	having a grey appearance
 GRAYNESS	a neutral achromatic color midway between white and black
 GRAYS	=GRAY
+GRAZABLE	=GRAZE
 GRAZE	feed as in a meadow or pasture
+GRAZEABLE	=GRAZE
 GRAZED	=GRAZE
+GRAZER	=GRAZE
+GRAZERS	=GRAZE
 GRAZES	=GRAZE
 GRAZIER	a rancher who grazes cattle or sheep for market
 GRAZIERS	=GRAZIER
 GRAZING	=GRAZE
-GRAZINGS	=GRAZING
+GRAZINGS	=GRAZE
 GREASE	a thick fatty oil (especially one used to lubricate machinery)
 GREASED	=GREASE
+GREASER	=GREASE
+GREASERS	=GREASE
 GREASES	=GREASE
 GREASIER	=GREASY
 GREASIEST	=GREASY
@@ -1945,6 +2251,7 @@ GREED	excessive desire to acquire or possess more than one needs or deserves
 GREEDIER	=GREEDY
 GREEDIEST	=GREEDY
 GREEDILY	in a greedy manner
+GREEDLESS	without greed
 GREEDS	=GREED
 GREEDY	immoderately desirous of acquiring e.g. wealth
 GREEGREE	an African amulet
@@ -1960,8 +2267,12 @@ GREENEST	=GREEN
 GREENFLY	greenish aphid
 GREENGAGE	sweet green or greenish-yellow variety of plum
 GREENHORN	an awkward and inexperienced youth
+GREENIE	a person who cares for nature, in Australia
+GREENIER	=GREENIE
+GREENIES	=GREENIE
+GREENIEST	=GREENIE
 GREENING	=GREEN
-GREENINGS	=GREENING
+GREENINGS	=GREEN
 GREENISH	of the color between blue and yellow in the color spectrum
 GREENLING	food fish of the northern Pacific
 GREENLY	with green color
@@ -2022,6 +2333,7 @@ GRIDLOCK	a traffic jam so bad that no movement is possible
 GRIDLOCKS	=GRIDLOCK
 GRIDS	=GRID
 GRIEF	intense sorrow caused by loss of a loved one (especially by death)
+GRIEFLESS	without grief
 GRIEFS	=GRIEF
 GRIEVANCE	a resentment strong enough to justify retaliation
 GRIEVE	feel grief
@@ -2030,27 +2342,36 @@ GRIEVER	a person who is feeling grief (as grieving over someone who has died)
 GRIEVERS	=GRIEVER
 GRIEVES	=GRIEVE
 GRIEVING	=GRIEVE
+GRIEVINGS	=GRIEVE
 GRIEVOUS	causing fear or anxiety by threatening great harm
 GRIFFIN	winged monster with the head of an eagle and the body of a lion
 GRIFFINS	=GRIFFIN
 GRIFFON	winged monster with the head of an eagle and the body of a lion
 GRIFFONS	=GRIFFON
-GRIFTER	a person who swindles you by means of deception or fraud
-GRIFTERS	=GRIFTER
+GRIFT	cheat people out of money
+GRIFTED	=GRIFT
+GRIFTER	=GRIFT
+GRIFTERS	=GRIFT
+GRIFTING	=GRIFT
+GRIFTS	=GRIFT
 GRIGRI	an African amulet
 GRIGRIS	=GRIGRI
 GRILL	a restaurant where food is cooked on a grill
 GRILLE	small opening (like a window in a door) through which business can be transacted
 GRILLED	=GRILL
+GRILLER	=GRILL
+GRILLERS	=GRILL
 GRILLES	=GRILLE
 GRILLING	=GRILL
-GRILLINGS	=GRILLING
+GRILLINGS	=GRILL
 GRILLROOM	a restaurant where food is cooked on a grill
 GRILLS	=GRILL
 GRILLWORK	mesh netting made of wires
 GRIM	not to be placated or appeased or moved by entreaty|shockingly repellent
 GRIMACE	contort the face to indicate a certain mental or emotional state
 GRIMACED	=GRIMACE
+GRIMACER	=GRIMACE
+GRIMACERS	=GRIMACE
 GRIMACES	=GRIMACE
 GRIMACING	=GRIMACE
 GRIME	the state of being covered with unclean things
@@ -2058,6 +2379,7 @@ GRIMED	=GRIME
 GRIMES	=GRIME
 GRIMIER	=GRIMY
 GRIMIEST	=GRIMY
+GRIMILY	=GRIMY
 GRIMINESS	the state of being grimy
 GRIMING	=GRIME
 GRIMLY	in a grim implacable manner
@@ -2068,6 +2390,8 @@ GRIMOIRE	a manual of black magic (for invoking spirits and demons)
 GRIMOIRES	=GRIMOIRE
 GRIMY	thickly covered with ingrained dirt or soot
 GRIN	to draw back the lips and reveal the teeth, in a smile, grimace, or snarl|a facial expression characterized by turning up the corners of the mouth
+GRINCH	a person who spoils others’ joy
+GRINCHES	=GRINCH
 GRIND	press or grind with a crushing noise|make a grating or grinding sound by rubbing together
 GRINDED	=GRIND
 GRINDELIA	large genus of coarse gummy herbs of western North and Central America
@@ -2087,10 +2411,14 @@ GRIOTS	=GRIOT
 GRIP	hold fast or firmly|the act of grasping
 GRIPE	informal terms for objecting
 GRIPED	=GRIP
+GRIPER	=GRIP
+GRIPERS	=GRIP
 GRIPES	=GRIPE
 GRIPING	=GRIP
 GRIPPE	an acute febrile highly contagious viral disease
 GRIPPED	=GRIP
+GRIPPER	=GRIP
+GRIPPERS	=GRIP
 GRIPPES	=GRIPPE
 GRIPPING	=GRIP
 GRIPS	=GRIP
@@ -2116,8 +2444,11 @@ GRIT	a hard coarse-grained siliceous sandstone
 GRITS	=GRIT
 GRITSTONE	a hard coarse-grained siliceous sandstone
 GRITTED	=GRIT
+GRITTER	a truck that spreads salt on icy roads
+GRITTERS	=GRITTER
 GRITTIER	=GRITTY
 GRITTIEST	=GRITTY
+GRITTILY	=GRITTY
 GRITTING	=GRIT
 GRITTY	composed of or covered with particles resembling meal in texture or consistency
 GRIVET	white and olive green East African monkey with long white tufts of hair beside the face
@@ -2134,6 +2465,7 @@ GROANED	=GROAN
 GROANER	a person who groans
 GROANERS	=GROANER
 GROANING	=GROAN
+GROANINGS	=GROAN
 GROANS	=GROAN
 GROAT	a former English silver coin worth four pennies
 GROATS	=GROAT
@@ -2144,10 +2476,15 @@ GROCERY	a marketplace where groceries are sold
 GROG	rum cut with water
 GROGGIER	=GROGGY
 GROGGIEST	=GROGGY
+GROGGILY	=GROGGY
 GROGGY	stunned or confused and slow to react (as from blows or drunkenness or exhaustion)
 GROGRAM	a coarse fabric of silk mixed with wool or mohair and often stiffened with gum
 GROGRAMS	=GROGRAM
 GROGS	=GROG
+GROIN	build with groins
+GROINED	=GROIN
+GROINING	=GROIN
+GROINS	=GROIN
 GROK	get the meaning of something
 GROKED	=GROK
 GROKING	=GROK
@@ -2160,8 +2497,10 @@ GROMWELL	European perennial branching plant
 GROMWELLS	=GROMWELL
 GROOM	a man participant in his own marriage ceremony
 GROOMED	neat and smart in appearance
+GROOMER	=GROOM
+GROOMERS	=GROOM
 GROOMING	=GROOM
-GROOMINGS	=GROOMING
+GROOMINGS	=GROOM
 GROOMS	=GROOM
 GROOMSMAN	a male attendant of the bridegroom at a wedding
 GROOMSMEN	=GROOMSMAN
@@ -2173,9 +2512,11 @@ GROOVES	=GROOVE
 GROOVIER	=GROOVY
 GROOVIEST	=GROOVY
 GROOVING	=GROOVE
-GROOVY	very good
+GROOVY	fashionable and exciting
 GROPE	feel about uncertainly or blindly
 GROPED	=GROPE
+GROPER	=GROPE
+GROPERS	=GROPE
 GROPING	=GROPE
 GROPINGLY	in an uncertain groping manner
 GROSBEAK	any of various finches of Europe or America having a massive and powerful bill
@@ -2195,9 +2536,12 @@ GROSZ	100 groszy equal 1 zloty in Poland
 GROT	a small cave (usually with attractive features)
 GROTESQUE	distorted and unnatural in shape or size|ludicrously odd
 GROTS	=GROT
+GROTTIER	=GROTTY
+GROTTIEST	=GROTTY
 GROTTO	a small cave (usually with attractive features)
 GROTTOES	=GROTTO
 GROTTOS	=GROTTO
+GROTTY	very unpleasant or offensive
 GROUCH	a bad-tempered person
 GROUCHED	=GROUCH
 GROUCHES	=GROUCH
@@ -2215,6 +2559,7 @@ GROUNDNUT	a North American vine with fragrant blossoms and edible tubers
 GROUNDS	your basis for belief or disbelief|the enclosed land around a house or other building
 GROUNDSEL	Eurasian weed with heads of small yellow flowers
 GROUP	any number of entities (members) considered as a unit
+GROUPABLE	=GROUP
 GROUPED	=GROUP
 GROUPER	flesh of a saltwater fish similar to sea bass
 GROUPERS	=GROUPER
@@ -2226,6 +2571,8 @@ GROUPS	=GROUP
 GROUPWARE	software that can be used by a group of people who are working on the same information but may be distributed in space
 GROUSE	flesh of any of various grouse of the family Tetraonidae
 GROUSED	=GROUSE
+GROUSER	=GROUSE
+GROUSERS	=GROUSE
 GROUSES	=GROUSE
 GROUSING	=GROUSE
 GROUT	a thin mortar that can be poured and used to fill cracks in masonry or brickwork
@@ -2237,12 +2584,14 @@ GROVEL	show submission or fear
 GROVELED	=GROVEL
 GROVELER	someone who humbles himself as a sign of respect
 GROVELERS	=GROVELER
+GROVELESS	without grove
 GROVELING	=GROVEL
 GROVELLED	=GROVEL
 GROVELLER	someone who humbles himself as a sign of respect
 GROVELS	=GROVEL
 GROVES	=GROVE
 GROW	pass into a condition gradually, take on a specific property or attribute|become larger, greater, or bigger
+GROWABLE	=GROW
 GROWER	someone concerned with the science or art or business of cultivating the soil
 GROWERS	=GROWER
 GROWING	the process of an individual organism growing organically
@@ -2264,6 +2613,8 @@ GROYNE	a protective structure of stone or concrete
 GROYNES	=GROYNE
 GRUB	informal terms for a meal
 GRUBBED	=GRUB
+GRUBBER	=GRUB
+GRUBBERS	=GRUB
 GRUBBIER	=GRUBBY
 GRUBBIEST	=GRUBBY
 GRUBBILY	in a dingy manner
@@ -2277,6 +2628,7 @@ GRUDGES	=GRUDGE
 GRUDGING	=GRUDGE
 GRUEL	a thin porridge (usually oatmeal or cornmeal)
 GRUELING	characterized by effort to the point of exhaustion
+GRUELINGS	=GRUELING
 GRUELLING	characterized by effort to the point of exhaustion
 GRUELS	=GRUEL
 GRUESOME	shockingly repellent
@@ -2306,16 +2658,20 @@ GRUMPIEST	=GRUMPY
 GRUMPILY	in an ill-natured manner
 GRUMPS	=GRUMP
 GRUMPY	annoyed and irritable
-GRUNGE	the state of being covered with unclean things
+GRUNGE	dirt|a style of rough rock music
+GRUNGER	=GRUNGE
 GRUNGES	=GRUNGE
 GRUNGIER	=GRUNGY
 GRUNGIEST	=GRUNGY
 GRUNGY	thickly covered with ingrained dirt or soot
+GRUNION	a small fish that spawns on beaches
+GRUNIONS	=GRUNION
 GRUNT	issue a grunting, low, animal-like noise
 GRUNTED	=GRUNT
 GRUNTER	a person who grunts
 GRUNTERS	=GRUNTER
 GRUNTING	=GRUNT
+GRUNTINGS	=GRUNT
 GRUNTLE	cause to be more favorably inclined
 GRUNTLED	=GRUNTLE
 GRUNTLES	=GRUNTLE
@@ -2325,7 +2681,7 @@ GRUYERE	Swiss cheese with small holes
 GRUYERES	=GRUYERE
 GRYPHON	winged monster with the head of an eagle and the body of a lion
 GRYPHONS	=GRYPHON
-GU	the largest and southernmost island in the Marianas which is administered as a territory of the United States
+GU	a kind of violin from Shetland
 GUACAMOLE	a dip made of mashed avocado mixed with chopped onions and other seasonings
 GUACHARO	nocturnal fruit-eating bird of South America that has fatty young yielding an oil that is used instead of butter
 GUACHAROS	=GUACHARO
@@ -2339,6 +2695,8 @@ GUANACO	wild llama
 GUANACOS	=GUANACO
 GUANINE	a purine base found in DNA and RNA
 GUANINES	=GUANINE
+GUANO	the excrement of sea birds
+GUANOS	=GUANO
 GUANOSINE	a nucleoside component of DNA
 GUANS	=GUAN
 GUAR	drought-tolerant herb grown for forage and for its seed which yield a gum used as a thickening agent or sizing material
@@ -2348,12 +2706,17 @@ GUARANTEE	give surety or assume responsibility
 GUARANTOR	one who provides a warrant or guarantee to another
 GUARANTY	a collateral agreement to answer for the debt of another in case that person defaults
 GUARD	a person who keeps watch over something or someone|to keep watch over
+GUARDABLE	=GUARD
 GUARDANT	looking forward
 GUARDED	=GUARD
 GUARDEDLY	in a conservative manner
+GUARDER	=GUARD
+GUARDERS	=GUARD
 GUARDIAN	a person who cares for persons or property
 GUARDIANS	=GUARDIAN
 GUARDING	=GUARD
+GUARDLESS	without guard
+GUARDLIKE	like guard
 GUARDRAIL	a railing placed alongside a stairway or road for safety
 GUARDROOM	a cell in which soldiers who are prisoners are confined
 GUARDS	=GUARD
@@ -2370,6 +2733,7 @@ GUCK	any thick, viscous matter
 GUCKS	=GUCK
 GUDGEON	small spiny-finned fish of coastal or brackish waters having a large head and elongated tapering body having the ventral fins modified as a sucker
 GUDGEONS	=GUDGEON
+GUE	a kind of violin from Shetland
 GUENON	small slender African monkey having long hind limbs and tail and long hair around the face
 GUENONS	=GUENON
 GUERDON	a reward or payment
@@ -2383,7 +2747,9 @@ GUERILLAS	=GUERILLA
 GUERNSEY	a Channel Island to the northwest of Jersey
 GUERNSEYS	=GUERNSEY
 GUERRILLA	a member of an irregular armed force that fights a stronger force by sabotage and harassment
+GUES	=GUE
 GUESS	expect, believe, or suppose|put forward, of a guess, in spite of possible refutation
+GUESSABLE	=GUESS
 GUESSED	=GUESS
 GUESSER	a person who guesses
 GUESSERS	=GUESSER
@@ -2392,6 +2758,10 @@ GUESSING	an estimate based on little or no information
 GUESSINGS	=GUESSING
 GUESSWORK	an estimate based on little or no information
 GUEST	a visitor to whom hospitality is extended
+GUESTBOOK	a book that visitors sign
+GUESTED	=GUEST
+GUESTING	=GUEST
+GUESTROOM	a bedroom that is kept for the use of guests
 GUESTS	=GUEST
 GUFF	unacceptable behavior (especially ludicrously false statements)
 GUFFAW	a burst of deep loud hearty laughter
@@ -2403,16 +2773,21 @@ GUGGLE	flow in an irregular current with a bubbling noise
 GUGGLED	=GUGGLE
 GUGGLES	=GUGGLE
 GUGGLING	=GUGGLE
+GUIDABLE	=GUIDE
 GUIDANCE	something that provides direction or advice as to a decision or course of action|the act of guiding or showing the way
 GUIDANCES	=GUIDANCE
 GUIDE	direct the course|take somebody somewhere
 GUIDEBOOK	something that offers basic information or instruction
 GUIDED	=GUIDE
+GUIDELESS	without guide
 GUIDELINE	a light line that is used in lettering to help align the letters
 GUIDEPOST	a rule or principle that provides guidance to appropriate behavior
+GUIDER	=GUIDE
+GUIDERS	=GUIDE
 GUIDES	=GUIDE
 GUIDEWORD	a word printed at the top of the page of a dictionary or other reference book to indicate the first or last item on that page
 GUIDING	=GUIDE
+GUIDINGS	=GUIDE
 GUILD	a formal association of people with similar interests
 GUILDER	the basic unit of money in Suriname
 GUILDERS	=GUILDER
@@ -2433,11 +2808,14 @@ GUILTS	=GUILT
 GUILTY	responsible for or chargeable with a reprehensible act
 GUIMPE	a piece of starched cloth covering the shoulders of a nun’s habit
 GUIMPES	=GUIMPE
+GUINEA	an old British gold coin
+GUINEAS	=GUINEA
 GUISE	an artful or simulated semblance
 GUISES	=GUISE
 GUITAR	a stringed instrument usually having six strings
 GUITARIST	a musician who plays the guitar
 GUITARS	=GUITAR
+GUL	a design in some rugs
 GULA	eating to excess (personified as one of the deadly sins)
 GULAG	a Russian prison camp for political prisoners
 GULAGS	=GULAG
@@ -2447,17 +2825,21 @@ GULCHES	=GULCH
 GULDEN	the basic unit of money in Suriname
 GULDENS	=GULDEN
 GULF	an arm of a sea or ocean partly enclosed by land
+GULFLIKE	like gulf
 GULFS	=GULF
 GULFWEED	brown algae with rounded bladders forming dense floating masses in tropical Atlantic waters as in the Sargasso Sea
 GULFWEEDS	=GULFWEED
 GULL	a white and gray seabird with a loud cry
-GULLED	=GULL
-GULLER	=GULL
+GULLABLE	=GULL
+GULLED	=GUL
+GULLER	=GUL
+GULLERS	=GULL
 GULLET	the passage between the pharynx and the stomach
 GULLETS	=GULLET
 GULLIBLE	naive and easily deceived or tricked
+GULLIBLY	=GULLIBLE
 GULLIES	=GULLY
-GULLING	=GULL
+GULLING	=GUL
 GULLS	=GULL
 GULLY	deep ditch cut by running water (especially after a prolonged downpour)
 GULP	to swallow hurriedly or greedily or in one draught
@@ -2466,21 +2848,29 @@ GULPER	a drinker who swallows large amounts greedily
 GULPERS	=GULPER
 GULPING	a spasmodic reflex of the throat made as if in swallowing
 GULPS	=GULP
+GULS	=GUL
 GUM	a preparation (usually made of sweetened chicle) for chewing
+GUMBALL	a ball of chewing gum
+GUMBALLS	=GUMBALL
 GUMBO	any of various fine-grained silty soils that become waxy and very sticky mud when saturated with water
 GUMBOIL	a boil or abscess on the gums
 GUMBOILS	=GUMBOIL
+GUMBOOT	a rubber boot
+GUMBOOTS	=GUMBOOT
 GUMBOS	=GUMBO
 GUMDROP	a jellied candy coated with sugar crystals
 GUMDROPS	=GUMDROP
+GUMLESS	without gum
+GUMLIKE	like gum
 GUMMA	a small rubbery granuloma that is characteristic of an advanced stage of syphilis
 GUMMAS	=GUMMA
 GUMMED	=GUM
 GUMMIER	=GUMMY
 GUMMIEST	=GUMMY
+GUMMILY	=GUMMY
 GUMMINESS	the property of being cohesive and sticky
 GUMMING	=GUM
-GUMMINGS	=GUMMING
+GUMMINGS	=GUM
 GUMMITE	a gummy orange mixture of uranium oxides and silicates occurring naturally in the hydration and oxidation of pitchblende
 GUMMITES	=GUMMITE
 GUMMOSIS	pathological production of gummy exudates in citrus and various stone-fruit trees
@@ -2491,6 +2881,7 @@ GUMPTIOUS	working hard to promote an enterprise
 GUMS	=GUM
 GUMSHIELD	equipment that protects an athlete’s mouth
 GUMSHOE	someone who is a detective
+GUMSHOED	=GUMSHOE
 GUMSHOES	=GUMSHOE
 GUMWEED	any of various western American plants of the genus Grindelia having resinous leaves and stems formerly used medicinally
 GUMWEEDS	=GUMWEED
@@ -2506,10 +2897,18 @@ GUNFIRE	the act of shooting a gun
 GUNFIRES	=GUNFIRE
 GUNFLINT	the piece of flint that provides the igniting spark in a flintlock weapon
 GUNFLINTS	=GUNFLINT
+GUNG	eager, as in “gung ho”
+GUNGE	soft sticky dirt, in Britain
+GUNGED	=GUNGE
+GUNGES	=GUNGE
+GUNGING	=GUNGE
+GUNGY	=GUNG
 GUNITE	a mixture of cement and sand and water that is sprayed on a surface under pneumatic pressure
 GUNITES	=GUNITE
 GUNK	any thick, viscous matter
 GUNKS	=GUNK
+GUNKY	=GUNK
+GUNLESS	without gun
 GUNLOCK	the action that ignites the charge in a firearm
 GUNLOCKS	=GUNLOCK
 GUNMAN	a professional killer who uses a gun
@@ -2534,6 +2933,8 @@ GUNPOINTS	=GUNPOINT
 GUNPOWDER	a mixture of potassium nitrate, charcoal, and sulfur in a 75:15:10 ratio which is used in gunnery, time fuses, and fireworks
 GUNRUNNER	a smuggler of guns
 GUNS	=GUN
+GUNSHIP	a helicopter with heavy guns
+GUNSHIPS	=GUNSHIP
 GUNSHOT	the act of shooting a gun
 GUNSHOTS	=GUNSHOT
 GUNSIGHT	a sight used for aiming a gun
@@ -2544,8 +2945,10 @@ GUNSTOCK	the handle of a handgun or the butt end of a rifle or shotgun or part o
 GUNSTOCKS	=GUNSTOCK
 GUNWALE	wale at the top of the side of boat
 GUNWALES	=GUNWALE
+GUP	gossip, in India
 GUPPIES	=GUPPY
 GUPPY	small freshwater fish of South America and the West Indies
+GUPS	=GUP
 GUR	a group of Niger-Congo languages spoken primarily in southeastern Mali and northern Ghana
 GURGLE	the bubbling sound of water flowing from a bottle with a narrow neck
 GURGLED	=GURGLE
@@ -2569,37 +2972,57 @@ GUSHIEST	=GUSHY
 GUSHING	=GUSH
 GUSHINGLY	in a gushing manner
 GUSHY	extravagantly demonstrative
-GUSSET	a piece of chain mail covering a place unprotected by armor plate
-GUSSETED	provided or reinforced with gussets
+GUSSET	a piece sewn in to make clothes stronger
+GUSSETED	=GUSSET
+GUSSETING	=GUSSET
 GUSSETS	=GUSSET
+GUSSIED	=GUSSY
+GUSSIES	=GUSSY
+GUSSY	dress up, as in “gussied up”
+GUSSYING	=GUSSY
 GUST	a strong current of air
 GUSTATION	the faculty of distinguishing sweet, sour, bitter, and salty properties in the mouth
 GUSTATIVE	of or relating to gustation
 GUSTATORY	of or relating to gustation
+GUSTED	=GUST
 GUSTIER	=GUSTY
 GUSTIEST	=GUSTY
+GUSTILY	=GUSTY
+GUSTING	=GUST
+GUSTLESS	without gust
 GUSTO	vigorous and enthusiastic enjoyment
 GUSTOES	=GUSTO
 GUSTOS	=GUSTO
 GUSTS	=GUST
 GUSTY	blowing in puffs or short intermittent blasts
+GUT	empty completely
 GUTLESS	lacking courage or vitality
+GUTLIKE	like gut
 GUTS	fortitude and determination
 GUTSES	=GUTS
 GUTSIER	=GUTSY
 GUTSIEST	=GUTSY
 GUTSINESS	the trait of showing courage and determination in spite of possible loss or injury
 GUTSY	marked by courage and determination in the face of difficulties or danger
+GUTTED	=GUT
 GUTTER	a channel along the eaves or on the roof
 GUTTERED	=GUTTER
 GUTTERING	=GUTTER
 GUTTERS	=GUTTER
+GUTTIER	=GUT
+GUTTIEST	=GUT
+GUTTING	=GUT
 GUTTLE	eat greedily
 GUTTLED	=GUTTLE
 GUTTLES	=GUTTLE
 GUTTLING	=GUTTLE
 GUTTURAL	like the sounds of frogs and crows
 GUTTURALS	=GUTTURAL
+GUTTY	=GUT
+GUV	a boss, in Britain
+GUVNOR	boss
+GUVNORS	=GUVNOR
+GUVS	=GUV
 GUY	an informal term for a youth or man
 GUYED	=GUY
 GUYING	=GUY
@@ -2620,6 +3043,7 @@ GYBING	=GYBE
 GYM	athletic facility equipped for sports or physical training
 GYMKHANA	a meet at which riders and horses display a range of skills and aptitudes
 GYMKHANAS	=GYMKHANA
+GYMNASIA	=GYMNASIUM
 GYMNASIUM	athletic facility equipped for sports or physical training
 GYMNAST	an athlete who is skilled in gymnastics
 GYMNASTIC	vigorously active
@@ -2630,7 +3054,12 @@ GYMSLIPS	=GYMSLIP
 GYNARCHY	a political system governed by a woman
 GYNOECIUM	a female gametoecium
 GYNOPHORE	the stalk of a pistil that raises it above the receptacle
-GYPS	a genus of Accipitridae
+GYP	an act of swindling or cheating
+GYPPED	=GYP
+GYPPER	=GYP
+GYPPERS	=GYP
+GYPPING	=GYP
+GYPS	=GYP
 GYPSIES	=GYPSY
 GYPSUM	a common white or colorless mineral used to make cements and plasters
 GYPSUMS	=GYPSUM
@@ -2643,6 +3072,8 @@ GYRATES	=GYRATE
 GYRATING	=GYRATE
 GYRATION	a single complete turn (axial or orbital)
 GYRATIONS	=GYRATION
+GYRATOR	=GYRATE
+GYRATORS	=GYRATE
 GYRE	a round shape formed by a series of concentric circles
 GYRES	=GYRE
 GYRFALCON	large and rare Arctic falcon having white and dark color phases
@@ -2651,4 +3082,8 @@ GYROPLANE	an aircraft that is supported in flight by unpowered rotating horizont
 GYROS	=GYRO
 GYROSCOPE	rotating mechanism in the form of a universally mounted spinning wheel that offers resistance to turns in any direction
 GYRUS	a convex fold or elevation in the surface of the brain
-GYRUSES	=GYRUS`;
+GYRUSES	=GYRUS
+GYVE	a chain for the leg
+GYVED	=GYVE
+GYVES	=GYVE
+GYVING	=GYVE`;

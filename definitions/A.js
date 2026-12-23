@@ -1,6 +1,6 @@
 // From WordNet: see LICENSE.txt.
-export default `AA	a dry form of lava resembling clinkers
-AAH	express admiration and pleasure by uttering ‘ooh’ or ‘aah’
+export default `AA	rough, jagged lava
+AAH	make a sound of delight
 AAHED	=AAH
 AAHING	=AAH
 AAHS	=AAH
@@ -9,6 +9,7 @@ AALIIS	=AALII
 AARDVARK	nocturnal burrowing mammal of the grasslands of Africa that feeds on termites
 AARDVARKS	=AARDVARK
 AARDWOLF	striped hyena of southeast Africa that feeds chiefly on insects
+AARGH	a cry of frustration
 AAS	=AA
 AB	the muscles of the abdomen
 ABA	a loose sleeveless outer garment made from aba cloth
@@ -27,6 +28,7 @@ ABAMPERES	=ABAMPERE
 ABAMPS	=ABAMP
 ABANDON	forsake, leave behind|give up with the intent of never claiming again
 ABANDONED	forsaken by owner or inhabitants
+ABANDONER	=ABANDON
 ABANDONS	=ABANDON
 ABAS	=ABA
 ABASE	cause to feel shame
@@ -35,6 +37,7 @@ ABASEMENT	a low or downcast state
 ABASES	=ABASE
 ABASH	cause to be embarrassed
 ABASHED	feeling or caused to feel ill at ease or self-conscious or ashamed
+ABASHEDLY	=ABASHED
 ABASHES	=ABASH
 ABASHING	=ABASH
 ABASHMENT	feeling embarrassed due to modesty
@@ -88,6 +91,8 @@ ABDUCES	=ABDUCE
 ABDUCING	=ABDUCE
 ABDUCT	take away to an undisclosed location against their will and usually in order to extract a ransom
 ABDUCTED	=ABDUCT
+ABDUCTEE	a person who has been carried off
+ABDUCTEES	=ABDUCTEE
 ABDUCTING	=ABDUCT
 ABDUCTION	the criminal act of capturing and carrying away by force a family member
 ABDUCTOR	someone who unlawfully seizes and detains a victim (usually for ransom)
@@ -130,6 +135,7 @@ ABHENRY	a unit of inductance equal to one billionth of a henry
 ABHENRYS	=ABHENRY
 ABHOR	find repugnant
 ABHORRED	=ABHOR
+ABHORRENT	offensive to the mind
 ABHORRER	a signer of a 1679 address to Charles II in which those who petitioned for the reconvening of parliament were condemned and abhorred
 ABHORRERS	=ABHORRER
 ABHORRING	=ABHOR
@@ -138,11 +144,16 @@ ABIDANCE	acting according to certain accepted standards
 ABIDANCES	=ABIDANCE
 ABIDE	dwell
 ABIDED	=ABIDE
+ABIDER	=ABIDE
+ABIDERS	=ABIDE
 ABIDES	=ABIDE
 ABIDING	lasting a long time
+ABIDINGLY	=ABIDING
+ABIDINGS	=ABIDE
 ABIES	=ABY
 ABILITIES	=ABILITY
 ABILITY	the quality of being able to perform|possession of the qualities required to do something or get something done
+ABJECT	most unfortunate or miserable
 ABJECTION	a low or downcast state
 ABJECTLY	in a hopeless resigned manner
 ABJURE	formally reject or disavow a formerly held belief, usually under pressure
@@ -161,6 +172,7 @@ ABLATIVE	the case indicating the agent in passive sentences or the instrument or
 ABLATIVES	=ABLATIVE
 ABLAUT	a vowel whose quality or length is changed to indicate linguistic distinctions
 ABLAUTS	=ABLAUT
+ABLAZE	lighted up by or as by fire or flame
 ABLE	having the necessary means or skill or know-how or authority to do something
 ABLEISM	discrimination in favor of the able-bodied
 ABLEISMS	=ABLEISM
@@ -182,6 +194,7 @@ ABOHM	a unit of resistance equal to a billionth of an ohm
 ABOHMS	=ABOHM
 ABOLISH	do away with
 ABOLISHED	=ABOLISH
+ABOLISHER	=ABOLISH
 ABOLISHES	=ABOLISH
 ABOLITION	the act of abolishing a system or practice or institution (especially abolishing slavery)
 ABOMASAL	relating to the abomasum (the fourth compartment of the stomach of ruminants)
@@ -268,6 +281,7 @@ ABSENTED	=ABSENT
 ABSENTEE	one that is absent or not in residence
 ABSENTEES	=ABSENTEE
 ABSENTER	=ABSENT
+ABSENTERS	=ABSENT
 ABSENTING	=ABSENT
 ABSENTLY	in an absentminded or preoccupied manner
 ABSENTS	=ABSENT
@@ -304,6 +318,7 @@ ABSTRUSER	=ABSTRUSE
 ABSURD	inconsistent with reason or logic or common sense
 ABSURDER	=ABSURD
 ABSURDEST	=ABSURD
+ABSURDIST	to do with a silly, meaningless world
 ABSURDITY	a message whose content is at variance with reason
 ABSURDLY	in an absurd manner or to an absurd degree
 ABSURDS	=ABSURD
@@ -312,12 +327,14 @@ ABULIAS	=ABULIA
 ABULIC	suffering from abulia
 ABUNDANCE	the property of a more than adequate quantity or supply
 ABUNDANT	present in great quantity
+ABUSABLE	=ABUSE
 ABUSE	treat badly
 ABUSED	used improperly or excessively especially drugs
 ABUSER	someone who abuses
 ABUSERS	=ABUSER
 ABUSES	=ABUSE
 ABUSING	=ABUSE
+ABUSIVE	characterized by physical or psychological maltreatment
 ABUSIVELY	in an abusive manner
 ABUT	lie adjacent to another or share a boundary
 ABUTILON	herbs or shrubs or small trees: flowering maple
@@ -377,6 +394,8 @@ ACAUDAL	lacking a tail or taillike appendage
 ACAUDATE	lacking a tail or taillike appendage
 ACCEDE	yield to another’s wish or opinion
 ACCEDED	=ACCEDE
+ACCEDER	=ACCEDE
+ACCEDERS	=ACCEDE
 ACCEDES	=ACCEDE
 ACCEDING	=ACCEDE
 ACCENT	special importance or significance
@@ -389,6 +408,8 @@ ACCENTUAL	of or pertaining to accent or stress
 ACCEPT	consider or hold as true|receive willingly something given or offered
 ACCEPTANT	accepting willingly
 ACCEPTED	generally approved or compelling recognition
+ACCEPTER	=ACCEPT
+ACCEPTERS	=ACCEPT
 ACCEPTING	tolerating without protest
 ACCEPTIVE	inclined to accept rather than reject
 ACCEPTOR	in the formation of a coordinate bond it is the compound to which electrons are donated
@@ -407,6 +428,7 @@ ACCIDENTS	=ACCIDENT
 ACCIPITER	type genus of the family Accipitridae
 ACCLAIM	praise vociferously
 ACCLAIMED	=ACCLAIM
+ACCLAIMER	=ACCLAIM
 ACCLAIMS	=ACCLAIM
 ACCLIMATE	get used to a certain climate
 ACCLIVITY	an upward slope or grade (as in a road)
@@ -416,6 +438,8 @@ ACCOMPANY	be present or associated with an event or entity|go or travel along wi
 ACCORD	go together|allow to have
 ACCORDANT	being in agreement or harmony
 ACCORDED	=ACCORD
+ACCORDER	=ACCORD
+ACCORDERS	=ACCORD
 ACCORDING	=ACCORD
 ACCORDION	a portable box-shaped free-reed instrument
 ACCORDS	=ACCORD
@@ -440,6 +464,7 @@ ACCRETING	=ACCRETE
 ACCRETION	an increase by natural growth or addition
 ACCRETIVE	growing by accretion
 ACCROIDES	an alcohol-soluble resin from Australian trees
+ACCRUABLE	=ACCRUE
 ACCRUAL	the act of accumulating
 ACCRUALS	=ACCRUAL
 ACCRUE	grow by addition
@@ -454,6 +479,7 @@ ACCURSED	=ACCURSE
 ACCURSES	=ACCURSE
 ACCURSING	=ACCURSE
 ACCURST	under a curse
+ACCUSABLE	=ACCUSE
 ACCUSAL	a formal charge of wrongdoing brought against a person
 ACCUSALS	=ACCUSAL
 ACCUSE	bring an accusation against
@@ -483,7 +509,7 @@ ACERBITY	a sharp bitterness
 ACEROLA	tropical American shrub bearing edible acid red fruit resembling cherries
 ACEROLAS	=ACEROLA
 ACEROSE	narrow and long and pointed
-ACERS	=ACER
+ACERS	=ACE
 ACERVATE	pertaining to a growth of fungi that forms a heaped-up mass
 ACERVULUS	small asexual fruiting body resembling a cushion or blister consisting of a mat of hyphae that is produced on a host by some fungi
 ACES	=ACE
@@ -528,9 +554,11 @@ ACHILLEAS	=ACHILLEA
 ACHILLES	a mythical Greek hero of the Iliad
 ACHIMENES	any plant of the genus Achimenes having showy bell-shaped flowers that resemble gloxinias
 ACHING	causing a dull and steady pain
+ACHINGLY	=ACHING
 ACHINGS	=ACHING
 ACHOLIA	a condition in which little or no bile is secreted or the flow of bile into the digestive tract is obstructed
 ACHOLIAS	=ACHOLIA
+ACHOO	the sound of a sneeze
 ACHROMIC	having no color
 ACHROMOUS	having no color
 ACHY	causing a dull and steady pain
@@ -549,6 +577,8 @@ ACIDIFIES	=ACIDIFY
 ACIDIFY	make sour or more sour
 ACIDITIES	=ACIDITY
 ACIDITY	the property of being acidic
+ACIDLY	=ACID
+ACIDNESS	=ACID
 ACIDOPHIL	an organism that thrives in a relatively acid environment
 ACIDOSIS	abnormally high acidity of the blood and other body tissues
 ACIDOTIC	having or being characterized by acidosis
@@ -594,6 +624,7 @@ ACQUITING	=ACQUIT
 ACQUITS	=ACQUIT
 ACQUITTAL	a judgment of not guilty
 ACQUITTED	=ACQUIT
+ACQUITTER	=ACQUIT
 ACRE	a unit of area (4840 square yards) used in English-speaking countries
 ACREAGE	an area of ground used for some particular purpose (such as building or farming)
 ACREAGES	=ACREAGE
@@ -602,6 +633,7 @@ ACRID	strong and sharp
 ACRIDER	=ACRID
 ACRIDEST	=ACRID
 ACRIDITY	having an acrid smell
+ACRIDLY	=ACRID
 ACRIDNESS	extreme bitterness
 ACRIMONY	a rough and bitter manner
 ACRITICAL	without a crisis (as of some diseases)
@@ -708,6 +740,7 @@ ACUTER	=ACUTE
 ACUTES	=ACUTE
 ACUTEST	=ACUTE
 ACYCLIC	not cyclic
+ACYCLOVIR	an oral antiviral drug (trade name Zovirax) used to treat genital herpes
 ACYL	any group or radical of the form RCO- where R is an organic group
 ACYLATION	the process of introducing an acyl group into a compound
 ACYLS	=ACYL
@@ -740,6 +773,7 @@ ADDAX	large antelope with lightly spiraled horns of desert regions of northern A
 ADDAXES	=ADDAX
 ADDED	=ADD
 ADDEND	a number that is added to another number (the augend)
+ADDENDA	=ADDENDUM
 ADDENDS	=ADDEND
 ADDENDUM	textual matter that is added onto a publication
 ADDENDUMS	=ADDENDUM
@@ -753,6 +787,7 @@ ADDICTION	being abnormally tolerant to and dependent on something that is psycho
 ADDICTIVE	causing or characterized by addiction
 ADDICTS	=ADDICT
 ADDING	=ADD
+ADDINGS	=ADD
 ADDITION	a component that is added to something to improve it|the act of adding one thing to another
 ADDITIONS	=ADDITION
 ADDITIVE	something added to enhance food or gasoline or paint or medicine
@@ -764,7 +799,9 @@ ADDLING	=ADDLE
 ADDRESS	the code that identifies where a piece of information is stored|speak to
 ADDRESSED	(of mail) marked with a destination
 ADDRESSEE	one to whom something is addressed
+ADDRESSER	=ADDRESS
 ADDRESSES	=ADDRESS
+ADDRESSOR	=ADDRESS
 ADDS	=ADD
 ADDUCE	advance evidence for
 ADDUCED	=ADDUCE
@@ -794,17 +831,21 @@ ADENOSIS	a disorder of the glands of the body
 ADEPT	having or showing knowledge and skill and aptitude
 ADEPTER	=ADEPT
 ADEPTEST	=ADEPT
+ADEPTLY	=ADEPT
 ADEPTNESS	skillful performance or ability without difficulty
 ADEPTS	=ADEPT
 ADEQUACY	the quality of being able to meet a need satisfactorily
 ADEQUATE	having the requisite qualities or resources to meet a task|sufficient for the purpose
 ADERMIN	a B vitamin that is essential for metabolism of amino acids and starch
 ADERMINS	=ADERMIN
+ADHERABLE	=ADHERE
 ADHERE	be compatible or in accordance with|follow through or carry out a plan without deviation
 ADHERED	=ADHERE
 ADHERENCE	faithful support for a cause or political party or religion
 ADHERENT	someone who believes and helps to spread the doctrine of another
 ADHERENTS	=ADHERENT
+ADHERER	=ADHERE
+ADHERERS	=ADHERE
 ADHERES	=ADHERE
 ADHERING	=ADHERE
 ADHESION	abnormal union of bodily tissues
@@ -859,6 +900,8 @@ ADMASS	the segment of the public that is easily influenced by mass media (chiefl
 ADMASSES	=ADMASS
 ADMEASURE	determine the quantity of someone’s share
 ADMEN	=ADMAN
+ADMIN	the paperwork of running something
+ADMINS	=ADMIN
 ADMIRABLE	deserving of the highest esteem or admiration
 ADMIRABLY	in an admirable manner
 ADMIRAL	the supreme commander of a fleet
@@ -875,6 +918,8 @@ ADMISSIVE	characterized by or allowing admission
 ADMIT	declare to be true or admit the existence or reality or truth of|allow to enter
 ADMITS	=ADMIT
 ADMITTED	=ADMIT
+ADMITTER	=ADMIT
+ADMITTERS	=ADMIT
 ADMITTING	=ADMIT
 ADMIX	mix or blend
 ADMIXED	=ADMIX
@@ -918,6 +963,8 @@ ADORING	=ADORE
 ADORINGLY	with adoration
 ADORN	make more attractive by adding ornament, colour, etc.
 ADORNED	=ADORN
+ADORNER	=ADORN
+ADORNERS	=ADORN
 ADORNING	=ADORN
 ADORNMENT	a decoration of color or interest that is added to relieve plainness
 ADORNS	=ADORN
@@ -925,6 +972,7 @@ ADOS	=ADO
 ADPRESSED	pressed close to or lying flat against something
 ADRENAL	of or pertaining to the adrenal glands or their secretions
 ADRENALIN	a catecholamine secreted by the adrenal medulla in response to stress
+ADRENALLY	=ADRENAL
 ADRENALS	=ADRENAL
 ADRIFT	aimlessly drifting
 ADROIT	quick or skillful or adept in action or thought
@@ -937,6 +985,8 @@ ADSORB	accumulate (liquids or gases) on the surface
 ADSORBATE	a material that has been or is capable of being adsorbed
 ADSORBED	=ADSORB
 ADSORBENT	a material having capacity or tendency to adsorb another substance
+ADSORBER	=ADSORB
+ADSORBERS	=ADSORB
 ADSORBING	=ADSORB
 ADSORBS	=ADSORB
 ADULATE	flatter in an obsequious manner
@@ -949,14 +999,18 @@ ADULATORS	=ADULATOR
 ADULATORY	obsequiously complimentary
 ADULT	a fully developed person from maturity onward|any mature animal
 ADULTERER	someone who commits adultery or fornication
+ADULTERY	extramarital sex that willfully and maliciously interferes with marriage relations
 ADULTHOOD	the period of time in your life after your physical growth has stopped and you are fully developed
+ADULTLIKE	like adult
+ADULTLY	=ADULT
+ADULTNESS	=ADULT
 ADULTS	=ADULT
 ADUMBRATE	describe roughly or briefly or give the main points or summary of
 ADUST	dried out by heat or excessive exposure to sunlight
 ADVANCE	a movement forward|move forward, also in the metaphorical sense
 ADVANCED	farther along in physical or mental development|comparatively late in a course of development
 ADVANCER	=ADVANCE
-ADVANCERS	=ADVANCER
+ADVANCERS	=ADVANCE
 ADVANCES	=ADVANCE
 ADVANCING	=ADVANCE
 ADVANTAGE	the quality of having a superior or more favorable position
@@ -989,6 +1043,7 @@ ADVERTS	=ADVERT
 ADVICE	a proposal for an appropriate course of action
 ADVICES	=ADVICE
 ADVISABLE	worthy of being recommended or suggested
+ADVISABLY	=ADVISABLE
 ADVISE	give advice to|inform (somebody) of something
 ADVISED	=ADVISE
 ADVISEDLY	with intention
@@ -998,6 +1053,7 @@ ADVISER	an expert who gives advice
 ADVISERS	=ADVISER
 ADVISES	=ADVISE
 ADVISING	=ADVISE
+ADVISINGS	=ADVISE
 ADVISOR	an expert who gives advice
 ADVISORS	=ADVISOR
 ADVISORY	an announcement that usually advises or warns the public of some threat
@@ -1008,12 +1064,15 @@ ADVOCATES	=ADVOCATE
 ADVOCATOR	a person who pleads for a cause or propounds an idea
 ADVOWSON	the right in English law of presenting a nominee to a vacant ecclesiastical benefice
 ADVOWSONS	=ADVOWSON
+ADWARE	software that shows unwanted ads
+ADWARES	=ADWARE
 ADYNAMIA	lack of strength or vigor (especially from illness)
 ADYNAMIAS	=ADYNAMIA
 ADYNAMIC	characterized by an absence of force or forcefulness
 ADZ	an edge tool used to cut and shape wood
 ADZE	an edge tool used to cut and shape wood
 ADZES	=ADZE
+AE	one, in Scotland
 AECIAL	of or belonging to an aecium
 AECIUM	fruiting body of some rust fungi bearing chains of aeciospores
 AEDES	yellow-fever mosquitos
@@ -1045,6 +1104,7 @@ AERIFIES	=AERIFY
 AERIFORM	resembling air or having the form of air
 AERIFY	turn into gas
 AERIFYING	=AERIFY
+AEROBATIC	to do with daring flying tricks
 AEROBE	an organism (especially a bacterium) that requires air or free oxygen for life
 AEROBES	=AEROBE
 AEROBIC	depending on free oxygen or air
@@ -1087,6 +1147,8 @@ AFFAIR	a vaguely specified concern|a vaguely specified social event
 AFFAIRS	matters of personal concern
 AFFECT	have an effect upon|act physically on
 AFFECTED	acted upon
+AFFECTER	=AFFECT
+AFFECTERS	=AFFECT
 AFFECTING	=AFFECT
 AFFECTION	a positive feeling of liking
 AFFECTIVE	characterized by emotion
@@ -1112,8 +1174,11 @@ AFFIRMERS	=AFFIRMER
 AFFIRMING	=AFFIRM
 AFFIRMS	=AFFIRM
 AFFIX	attach to
+AFFIXABLE	=AFFIX
 AFFIXAL	of or pertaining to a linguistic affix
 AFFIXED	firmly attached
+AFFIXER	=AFFIX
+AFFIXERS	=AFFIX
 AFFIXES	=AFFIX
 AFFIXIAL	of or pertaining to a linguistic affix
 AFFIXING	=AFFIX
@@ -1135,6 +1200,9 @@ AFFRAYS	=AFFRAY
 AFFRICATE	a composite speech sound consisting of a stop and a fricative articulated at the same point
 AFFRIGHT	an overwhelming feeling of fear and anxiety
 AFFRIGHTS	=AFFRIGHT
+AFFRONT	treat, mention, or speak to rudely
+AFFRONTED	=AFFRONT
+AFFRONTS	=AFFRONT
 AFFUSION	the act of baptizing someone by pouring water on their head
 AFFUSIONS	=AFFUSION
 AFGHAN	a blanket knitted or crocheted in strips or squares
@@ -1143,10 +1211,12 @@ AFGHANIS	=AFGHANI
 AFGHANS	=AFGHAN
 AFIELD	far away from home or one’s usual surroundings
 AFIRE	lighted up by or as by fire or flame
+AFLAME	lighted up by or as by fire or flame
 AFLATOXIN	a potent carcinogen from the fungus Aspergillus
 AFLOAT	aimlessly drifting
 AFLUTTER	excited in anticipation
 AFOOT	on foot
+AFORE	before, in old speech
 AFORESAID	being the one previously mentioned or spoken of
 AFOUL	especially of a ship’s lines etc
 AFRAID	filled with fear or apprehension
@@ -1166,9 +1236,11 @@ AFTERMOST	located closest to the stern or tail
 AFTERNOON	the part of the day between noon and evening
 AFTERS	a dish served as the last course of a meal
 AFTERWARD	happening at a time subsequent to a reference time
+AFTERWORD	a short piece at the end of a book
 AG	a soft white precious univalent metallic element having the highest electrical and thermal conductivity of any metal
 AGA	title for a civil or military leader (especially in Turkey)
 AGAIN	anew
+AGAINST	opposed to|touching and leaning on
 AGALACTIA	a condition in which milk is not secreted in the mother’s breasts after her child has been delivered
 AGAMA	small terrestrial lizard of warm regions of the Old World
 AGAMAS	=AGAMA
@@ -1193,13 +1265,17 @@ AGAVES	=AGAVE
 AGAZE	(used of eyes) open and fixed as if in fear or wonder
 AGE	how long something has existed|an era of history having some distinctive feature
 AGED	advanced in years
+AGEDLY	=AGED
 AGEDNESS	the property characteristic of old age
 AGEE	United States novelist (1909-1955)
 AGEING	=AGE
-AGEINGS	=AGEING
+AGEINGS	=AGE
 AGEISM	discrimination on the basis of a person’s age
 AGEISMS	=AGEISM
+AGEIST	unfair to people because of their age
+AGEISTS	=AGEIST
 AGELESS	continuing forever or indefinitely
+AGELESSLY	=AGELESS
 AGELONG	lasting through all time
 AGENCIES	=AGENCY
 AGENCY	an administrative unit of government|a business or organization that provides a particular service, especially the mediation of transactions between two parties
@@ -1223,8 +1299,10 @@ AGENIZING	=AGENIZE
 AGENT	an active and efficient cause|a representative who acts on behalf of other persons or organizations
 AGENTIAL	of or relating to an agent or agency
 AGENTS	=AGENT
+AGER	=AGE
 AGERATUM	rhizomatous plant of central and southeastern United States and West Indies having large showy heads of clear blue flowers
 AGERATUMS	=AGERATUM
+AGERS	=AGE
 AGES	=AGE
 AGGRADE	build up to a level by depositing sediment
 AGGRADED	=AGGRADE
@@ -1243,12 +1321,15 @@ AGHAS	=AGHA
 AGHAST	struck with fear, dread, or consternation
 AGILE	moving quickly and lightly
 AGILELY	in a nimble or agile manner
+AGILENESS	=AGILE
 AGILER	=AGILE
 AGILEST	=AGILE
 AGILITIES	=AGILITY
 AGILITY	the gracefulness of a person or animal that is quick and nimble
+AGIN	against, in some dialects
 AGING	=AGE
-AGINGS	=AGING
+AGINGS	=AGE
+AGINNER	=AGIN
 AGIO	a fee charged for exchanging currencies
 AGIOS	=AGIO
 AGIOTAGE	a fee charged for exchanging currencies
@@ -1320,7 +1401,8 @@ AGRAPHA	sayings of Jesus not recorded in the canonical Gospels
 AGRAPHIA	a loss of the ability to write or to express thoughts in writing because of a brain lesion
 AGRAPHIAS	=AGRAPHIA
 AGRAPHIC	relating to or having agraphia
-AGRARIAN	relating to farming or agriculture
+AGRARIAN	to do with farming land
+AGRARIANS	=AGRARIAN
 AGREE	be in accord|consent or assent to a condition, or agree to do something
 AGREEABLE	conforming to your own liking or feelings or nature
 AGREEABLY	in an enjoyable manner
@@ -1341,22 +1423,32 @@ AGS	=AG
 AGUACATE	a pear-shaped tropical fruit with green or blackish skin and rich yellowish pulp enclosing a single large seed
 AGUACATES	=AGUACATE
 AGUE	a fit of shivering or shaking
+AGUELIKE	like ague
 AGUES	=AGUE
 AGUEWEED	gentian of eastern North America having clusters of bristly blue flowers
 AGUEWEEDS	=AGUEWEED
 AGUISH	affected by ague
+AH	a sigh of pleasure or understanding
+AHA	a cry when something is found or understood
+AHCHOO	the sound of a sneeze
 AHEAD	at or in the front|toward the future
-AHEM	the utterance of a sound similar to clearing the throat
+AHED	=AH
+AHEM	a small cough to get attention
 AHIMSA	a Buddhist and Hindu and especially Jainist doctrine holding that all forms of life are sacred and urging the avoidance of violence
 AHIMSAS	=AHIMSA
+AHING	=AH
 AHORSE	traveling on horseback
 AHOY	a sailor’s shout to a ship or across a deck
-AI	a sloth that has three long claws on each forefoot and each hindfoot
+AHS	=AH
+AI	a three-toed sloth
 AID	give help or assistance|a person or thing that is a resource that helps make something easier or possible to do
 AIDE	an officer who acts as military assistant to a more senior officer
 AIDED	=AID
+AIDER	=AID
+AIDERS	=AID
 AIDES	=AIDE
 AIDING	=AID
+AIDLESS	without aid
 AIDS	=AID
 AIGLET	metal or plastic sheath over the end of a shoelace or ribbon
 AIGLETS	=AIGLET
@@ -1377,6 +1469,8 @@ AILMENTS	=AILMENT
 AILS	=AIL
 AIM	an anticipated outcome that is intended or that guides your planned actions|point or cause to go (blows, weapons, or objects such as photographic equipment) towards
 AIMED	=AIM
+AIMER	=AIM
+AIMERS	=AIM
 AIMING	=AIM
 AIMLESS	aimlessly drifting
 AIMLESSLY	without aim
@@ -1385,6 +1479,12 @@ AIN	belonging to or on behalf of a specified person (especially yourself)
 AIOLI	garlic mayonnaise
 AIOLIS	=AIOLI
 AIR	a mixture of gases (especially oxygen) required for breathing|the region above the ground
+AIRBAG	a bag that inflates to protect people in a car crash
+AIRBAGS	=AIRBAG
+AIRBASE	a military airport
+AIRBASES	=AIRBASE
+AIRBED	an inflatable mattress
+AIRBEDS	=AIRBED
 AIRBORNE	moved or conveyed by or through air
 AIRBRUSH	an atomizer to spray paint by means of compressed air
 AIRBURST	an explosion in the atmosphere
@@ -1399,6 +1499,8 @@ AIRDROMES	=AIRDROME
 AIRDROP	delivery of supplies or equipment or personnel by dropping them by parachute from an aircraft
 AIRDROPS	=AIRDROP
 AIRED	=AIR
+AIRER	=AIR
+AIRERS	=AIR
 AIRFARE	the fare charged for traveling by airplane
 AIRFARES	=AIRFARE
 AIRFIELD	a place where planes take off and land
@@ -1419,7 +1521,7 @@ AIRIEST	=AIRY
 AIRILY	in a flippant manner
 AIRINESS	the property of something spacious and abounding in fresh air
 AIRING	=AIR
-AIRINGS	=AIRING
+AIRINGS	=AIR
 AIRLESS	lacking fresh air
 AIRLIFT	transportation of people or goods by air
 AIRLIFTED	=AIRLIFT
@@ -1438,6 +1540,8 @@ AIRMAN	someone who operates an aircraft
 AIRMEN	=AIRMAN
 AIRPLANE	an aircraft that has a fixed wing and is powered by propellers or jets
 AIRPLANES	=AIRPLANE
+AIRPLAY	the times a song is played on the radio
+AIRPLAYS	=AIRPLAY
 AIRPORT	an airfield equipped with control tower and hangars as well as accommodations for passengers and cargo
 AIRPORTS	=AIRPORT
 AIRPOST	a system of conveying mail by aircraft
@@ -1447,17 +1551,22 @@ AIRSCREW	a propeller that rotates to push against air
 AIRSCREWS	=AIRSCREW
 AIRSHIP	a steerable self-propelled aircraft
 AIRSHIPS	=AIRSHIP
+AIRSHOW	a public display of flying
+AIRSHOWS	=AIRSHOW
 AIRSICK	experiencing motion sickness
 AIRSPACE	the space in the atmosphere immediately above the earth
 AIRSPACES	=AIRSPACE
 AIRSPEED	the speed of an aircraft relative to the air in which it is flying
 AIRSPEEDS	=AIRSPEED
 AIRSTREAM	a relatively well-defined prevailing wind
+AIRSTRIKE	an attack by aircraft
 AIRSTRIP	an airfield without normal airport facilities
 AIRSTRIPS	=AIRSTRIP
 AIRT	channel into a new direction
 AIRTED	=AIRT
 AIRTIGHT	having no weak points
+AIRTIME	time during a broadcast
+AIRTIMES	=AIRTIME
 AIRTING	=AIRT
 AIRTS	=AIRT
 AIRWAVE	medium for radio and television broadcasting
@@ -1470,13 +1579,20 @@ AIRWORTHY	(of aircraft) fit to fly
 AIRY	open to or abounding in fresh air
 AIS	=AI
 AISLE	a long narrow passage (as in a cave or woods)
+AISLELESS	without aisle
 AISLES	=AISLE
+AIT	a small island in a river
+AITCH	the letter H
 AITCHBONE	a cut of beef including the H-shaped rump bone
+AITCHES	=AITCH
+AITS	=AIT
 AJAR	slightly open
 AJUGA	bugle
 AJUGAS	=AJUGA
+AKA	a climbing vine of New Zealand
 AKARYOTE	a cell without a nucleus (as an erythrocyte)
 AKARYOTES	=AKARYOTE
+AKAS	=AKA
 AKEE	widely cultivated in tropical and subtropical regions for its fragrant flowers and colorful fruits
 AKEES	=AKEE
 AKIMBO	(used of arms and legs) bent outward with the joint away from the body
@@ -1488,8 +1604,10 @@ AKKA	a town and port in northwestern Israel in the eastern Mediterranean
 AKKAS	=AKKA
 AKVAVIT	Scandinavian liquor usually flavored with caraway seeds
 AKVAVITS	=AKVAVIT
-ALA	a flat wing-shaped process or winglike part of an organism
+AL	an Indian tree used for dye
+ALA	a wing, or a part shaped like one
 ALABASTER	a compact fine-textured, usually white gypsum used for carving
+ALACK	a cry of sorrow, in old writing
 ALACRITY	liveliness and eagerness
 ALALIA	paralysis of the vocal cords resulting in an inability to speak
 ALALIAS	=ALALIA
@@ -1499,7 +1617,9 @@ ALANINE	a crystalline amino acid that occurs in many proteins
 ALANINES	=ALANINE
 ALAR	of or relating to the axil
 ALARM	fear resulting from the awareness of danger|a device that signals the occurrence of some undesirable event
+ALARMABLE	=ALARM
 ALARMED	experiencing a sudden sense of danger
+ALARMEDLY	=ALARMED
 ALARMING	=ALARM
 ALARMISM	needless warnings
 ALARMISMS	=ALARMISM
@@ -1524,6 +1644,7 @@ ALBEDO	the ratio of reflected to incident light
 ALBEDOES	=ALBEDO
 ALBEDOS	=ALBEDO
 ALBEE	United States dramatist (1928-)
+ALBEIT	even though
 ALBERT	prince consort of Queen Victoria of England (1819-1861)
 ALBERTS	=ALBERT
 ALBESCENT	becoming or shading into white
@@ -1635,8 +1756,10 @@ ALGOMETRY	measuring sensitivity to pain or pressure
 ALGORISM	the Arabic (or decimal) system of numeration
 ALGORISMS	=ALGORISM
 ALGORITHM	a precise rule (or set of rules) specifying how to solve some problem
-ALIAS	a name that has been assumed temporarily
+ALIAS	another name someone goes by
+ALIASED	=ALIAS
 ALIASES	=ALIAS
+ALIASING	=ALIAS
 ALIBI	a defense by an accused person purporting to show that he or she could not have committed the crime in question
 ALIBIED	=ALIBI
 ALIBIING	=ALIBI
@@ -1662,6 +1785,8 @@ ALIENISM	an obsolete term for the study and treatment of mental illness
 ALIENISMS	=ALIENISM
 ALIENIST	a psychiatrist and specialist in the legal aspects of mental illness
 ALIENISTS	=ALIENIST
+ALIENLY	=ALIEN
+ALIENNESS	=ALIEN
 ALIENOR	someone from whom the title of property is transferred
 ALIENORS	=ALIENOR
 ALIENS	=ALIEN
@@ -1672,6 +1797,8 @@ ALIGHTING	=ALIGHT
 ALIGHTS	=ALIGHT
 ALIGN	place in a line or arrange so as to be parallel or straight
 ALIGNED	=ALIGN
+ALIGNER	=ALIGN
+ALIGNERS	=ALIGN
 ALIGNING	=ALIGN
 ALIGNMENT	an organization of people (or countries) involved in a pact or treaty
 ALIGNS	=ALIGN
@@ -1704,7 +1831,7 @@ ALIZARINE	an orange-red crystalline compound used in making red pigments and in 
 ALIZARINS	=ALIZARIN
 ALKAHEST	hypothetical universal solvent once sought by alchemists
 ALKAHESTS	=ALKAHEST
-ALKALI	any of various water-soluble compounds capable of turning litmus blue and reacting with an acid to form a salt and water
+ALKALI	a substance that cancels out acid
 ALKALIC	relating to or containing an alkali
 ALKALIFY	turn basic and less acidic
 ALKALINE	relating to or containing an alkali
@@ -1749,6 +1876,8 @@ ALLAYS	=ALLAY
 ALLEGE	report or maintain
 ALLEGED	declared but not proved
 ALLEGEDLY	according to what has been alleged
+ALLEGER	=ALLEGE
+ALLEGERS	=ALLEGE
 ALLEGES	=ALLEGE
 ALLEGIANT	steadfast in devotion (especially to your lawful monarch or government)
 ALLEGING	=ALLEGE
@@ -1759,6 +1888,8 @@ ALLEGROS	=ALLEGRO
 ALLELE	either of a pair of alternative forms of a gene that can occupy the same locus on a particular chromosome and that control the same character
 ALLELES	=ALLELE
 ALLELIC	of or relating to alleles
+ALLELUIA	a cry of praise
+ALLELUIAS	=ALLELUIA
 ALLEMANDE	egg-thickened veloute
 ALLERGEN	any substance that can cause an allergy
 ALLERGENS	=ALLERGEN
@@ -1776,13 +1907,14 @@ ALLIANCE	the state of being allied or confederated
 ALLIANCES	=ALLIANCE
 ALLICE	European shad
 ALLICES	=ALLICE
-ALLIED	=ALLY
+ALLIED	related by common characteristics or ancestry
 ALLIES	=ALLY
 ALLIGATOR	leather made from alligator’s hide
 ALLIS	European shad
 ALLISES	=ALLIS
 ALLIUM	large genus of perennial and biennial pungent bulbous plants: garlic
 ALLIUMS	=ALLIUM
+ALLNESS	=ALL
 ALLOCABLE	capable of being distributed
 ALLOCATE	distribute according to a plan or set apart for a special purpose
 ALLOCATED	=ALLOCATE
@@ -1804,6 +1936,8 @@ ALLOTROPE	a structurally different form of an element
 ALLOTROPY	the phenomenon of an element existing in two or more physical forms
 ALLOTS	=ALLOT
 ALLOTTED	=ALLOT
+ALLOTTER	=ALLOT
+ALLOTTERS	=ALLOT
 ALLOTTING	=ALLOT
 ALLOVER	covering the entire surface
 ALLOW	make it possible through a specific action or lack of action for something to happen|consent to, give permission
@@ -1852,21 +1986,25 @@ ALMONERS	=ALMONER
 ALMOST	(of actions or states) slightly short of or not quite accomplished
 ALMS	money or goods contributed to the poor
 ALMSGIVER	a person who gives alms
+ALMSHOUSE	a house built by charity for the poor
 ALNICO	trade name for an alloy used to make high-energy permanent magnets
 ALNICOES	=ALNICO
 ALNICOS	=ALNICO
 ALOCASIA	any plant of the genus Alocasia having large showy basal leaves and boat-shaped spathe and reddish berries
 ALOCASIAS	=ALOCASIA
-ALOE	succulent plants having rosettes of leaves usually with fiber like hemp and spikes of showy flowers
+ALOE	a plant whose juice soothes the skin
+ALOED	=ALOE
 ALOES	a purgative made from the leaves of aloe
 ALOFT	at or on or to the masthead or upper rigging of a ship
 ALOHA	an acknowledgment that can be used to say hello or goodbye
 ALOHAS	=ALOHA
 ALONE	without any others being included or involved|without anybody else or anything else
+ALONELY	=ALONE
 ALONENESS	a disposition toward being alone
 ALONG	with a forward motion|in accompaniment or as a companion
 ALONGSIDE	side by side
 ALOOF	remote in manner
+ALOOFLY	=ALOOF
 ALOOFNESS	indifference by personal withdrawal
 ALOPECIA	loss of hair (especially on the head) or loss of wool or feathers
 ALOPECIAS	=ALOPECIA
@@ -1880,6 +2018,7 @@ ALPHABET	a character set that includes letters and is used to write a language
 ALPHABETS	=ALPHABET
 ALPHAS	=ALPHA
 ALPINE	relating to or characteristic of alps
+ALPINES	=ALPINE
 ALPINISM	mountain climbing (not restricted to the Alps)
 ALPINISMS	=ALPINISM
 ALPINIST	a mountain climber who specializes in difficult climbs
@@ -1887,7 +2026,7 @@ ALPINISTS	=ALPINIST
 ALPS	=ALP
 ALREADY	prior to a specified or implied time
 ALRIGHT	nonstandard usage
-ALS	thickening of tissue in the motor tracts of the lateral columns and anterior horns of the spinal cord
+ALS	=AL
 ALSO	in addition
 ALT	angular distance above the horizon (especially of a celestial object)
 ALTAR	the table in Christian churches where communion is given
@@ -1896,6 +2035,8 @@ ALTER	cause to change
 ALTERABLE	capable of being changed or altered in some characteristic
 ALTERCATE	have a disagreement over something
 ALTERED	changed in form or character without becoming something else
+ALTERER	=ALTER
+ALTERERS	=ALTER
 ALTERING	=ALTER
 ALTERNATE	go back and forth|every second one of a series
 ALTERS	=ALTER
@@ -1903,6 +2044,7 @@ ALTHAEA	any of various plants of the genus Althaea
 ALTHAEAS	=ALTHAEA
 ALTHEA	any of various plants of the genus Althaea
 ALTHEAS	=ALTHEA
+ALTHOUGH	in spite of the fact that
 ALTIMETER	an instrument that measures the height above ground
 ALTISSIMO	very high
 ALTITUDE	elevation especially above sea level or above the earth’s surface
@@ -1917,6 +2059,7 @@ ALTRUISMS	=ALTRUISM
 ALTRUIST	someone who makes charitable donations intended to increase human well-being
 ALTRUISTS	=ALTRUIST
 ALTS	=ALT
+ALU	potato, in Indian cooking
 ALULA	scalelike structure between the base of the wing and the halter of a two-winged fly
 ALULAR	pertaining to alulae
 ALULAS	=ALULA
@@ -1931,11 +2074,13 @@ ALUMINOUS	pertaining to or containing aluminum or alum
 ALUMINUM	a silvery ductile metallic element found primarily in bauxite
 ALUMINUMS	=ALUMINUM
 ALUMNA	a person who has received a degree from a school (high school or college or university)
+ALUMNAE	=ALUMNA
 ALUMNI	former students of a school
 ALUMNUS	a person who has received a degree from a school (high school or college or university)
 ALUMROOT	any of several herbs of the genus Heuchera
 ALUMROOTS	=ALUMROOT
 ALUMS	=ALUM
+ALUS	=ALU
 ALVEOLAR	pertaining to the tiny air sacs of the lungs
 ALVEOLARS	=ALVEOLAR
 ALVEOLATE	pitted with cell-like cavities (as a honeycomb)
@@ -1944,6 +2089,7 @@ ALVINE	of or relating to the intestines
 ALWAYS	at all times
 ALYSSUM	any garden plant of the genus Alyssum having clusters of small yellow or white flowers
 ALYSSUMS	=ALYSSUM
+AM	exist or have a quality, as in “I am”
 AMADAVAT	red Asian weaverbirds often kept as cage birds
 AMADAVATS	=AMADAVAT
 AMAH	a woman hired to suckle a child of someone else
@@ -1961,21 +2107,27 @@ AMARETTO	an Italian almond liqueur
 AMARETTOS	=AMARETTO
 AMARYLLIS	bulbous plant having showy white to reddish flowers
 AMASS	collect or gather
+AMASSABLE	=AMASS
 AMASSED	=AMASS
+AMASSER	=AMASS
+AMASSERS	=AMASS
 AMASSES	=AMASS
 AMASSING	=AMASS
 AMATEUR	someone who pursues a study or sport as a pastime|engaged in as a pastime
 AMATEURS	=AMATEUR
 AMATIVE	inclined toward or displaying love
+AMATORY	expressive of or exciting sexual love or romance
 AMAUROSIS	partial or total loss of sight without pathology of the eye
 AMAUROTIC	pertaining to blindness caused by amaurosis
 AMAZE	affect with wonder
 AMAZED	filled with the emotional impact of overwhelming surprise or shock
+AMAZEDLY	=AMAZED
 AMAZEMENT	the feeling that accompanies something extremely surprising
 AMAZES	=AMAZE
 AMAZING	surprising greatly|inspiring awe or admiration or wonder
 AMAZINGLY	in an amazing manner
 AMAZON	a large strong and aggressive woman
+AMAZONIAN	to do with the Amazon river or forest
 AMAZONS	=AMAZON
 AMBAGE	a style that involves indirect ways of expressing things
 AMBAGES	=AMBAGE
@@ -2002,6 +2154,7 @@ AMBLER	someone who walks at a leisurely pace
 AMBLERS	=AMBLER
 AMBLES	=AMBLE
 AMBLING	=AMBLE
+AMBLINGS	=AMBLE
 AMBLYOPIA	visual impairment without apparent organic pathology
 AMBLYOPIC	pertaining to a kind of visual impairment without apparent organic pathology
 AMBO	a platform raised above the surrounding level to give prominence to the person on it
@@ -2036,9 +2189,12 @@ AMELIA	congenital absence of an arm or leg
 AMELIAS	=AMELIA
 AMEN	a primeval Egyptian personification of air and breath
 AMENABLE	disposed or willing to conform
+AMENABLY	=AMENABLE
 AMEND	make amendments to
 AMENDABLE	capable of being corrected by additions
 AMENDED	of legislation
+AMENDER	=AMEND
+AMENDERS	=AMEND
 AMENDING	=AMEND
 AMENDMENT	the act of amending or correcting
 AMENDS	=AMEND
@@ -2058,16 +2214,20 @@ AMETHYST	a transparent purple variety of quartz
 AMETHYSTS	=AMETHYST
 AMETROPIA	faulty refraction of light rays in the eye as in astigmatism or myopia
 AMETROPIC	of or relating to an abnormal condition of the eye in which visual images are not in focus on the retina
+AMI	a friend, in French
 AMIA	type genus of the Amiidae
 AMIABLE	disposed to please
 AMIABLY	in an affable manner
 AMIAS	=AMIA
 AMICABLE	characterized by friendship and good will
 AMICABLY	in an amicable manner
+AMID	in the middle of
 AMIDE	any organic compound containing the group -CONH2
 AMIDES	=AMIDE
+AMIDS	=AMID
 AMIDSHIP	located in the middle part of a ship or aircraft
 AMIDSHIPS	at or near or toward the center of a ship
+AMIDST	in the middle of
 AMIGO	a friend or comrade
 AMIGOS	=AMIGO
 AMINE	a compound derived from ammonia by replacing hydrogen atoms by univalent hydrocarbon radicals
@@ -2076,6 +2236,7 @@ AMINIC	pertaining to or containing any of a group of organic compounds of nitrog
 AMINO	the radical -NH2
 AMIR	an independent ruler or chieftain (especially in Africa or Arabia)
 AMIRS	=AMIR
+AMIS	=AMI
 AMISS	not functioning properly
 AMITIES	=AMITY
 AMITOSIS	the direct method of cell division characterized by simple division of the nucleus without formation of chromosomes
@@ -2088,7 +2249,7 @@ AMMETERS	=AMMETER
 AMMINE	a complex inorganic compound that contains ammonia molecules
 AMMINES	=AMMINE
 AMMINO	pertaining to or characteristic of an ammine
-AMMO	projectiles to be fired from a gun
+AMMO	bullets and shells
 AMMONIA	a water solution of ammonia
 AMMONIAC	the aromatic gum of the ammoniac plant
 AMMONIACS	=AMMONIAC
@@ -2123,11 +2284,15 @@ AMNIOTE	any member of the Amniota
 AMNIOTES	=AMNIOTE
 AMNIOTIC	of or related to the amnion or characterized by developing an amnion
 AMOEBA	naked freshwater or marine or parasitic protozoa that form temporary pseudopods for feeding and locomotion
+AMOEBAE	=AMOEBA
 AMOEBAN	pertaining to or resembling amoebae
 AMOEBAS	=AMOEBA
 AMOEBIC	pertaining to or resembling amoebae
 AMOEBOID	like an amoeba (especially in having a variable irregular shape)
 AMOK	wildly frenzied and out of control
+AMONG	in the middle of or one of
+AMONGST	in the middle of or one of
+AMORAL	with no sense of right or wrong
 AMORALISM	the doctrine that moral distinctions are invalid
 AMORALIST	someone who adheres to the doctrine that ordinary moral distinctions are invalid
 AMORALITY	the quality of being amoral
@@ -2149,6 +2314,8 @@ AMOUNT	a quantity of money|the relative magnitude of something with reference to
 AMOUNTED	=AMOUNT
 AMOUNTING	=AMOUNT
 AMOUNTS	=AMOUNT
+AMOUR	a usually secretive or illicit sexual relationship
+AMOURS	=AMOUR
 AMP	the basic unit of electric current adopted under the Systeme International d’Unites
 AMPERAGE	the strength of an electrical current measured in amperes
 AMPERAGES	=AMPERAGE
@@ -2164,6 +2331,7 @@ AMPHIOXUS	small translucent lancet-shaped burrowing marine animal
 AMPHIPOD	a kind of malacostracan crustacean
 AMPHIPODS	=AMPHIPOD
 AMPHORA	an ancient jar with two handles and a narrow neck
+AMPHORAE	=AMPHORA
 AMPHORAS	=AMPHORA
 AMPHORIC	the sound heard in auscultation resembling the hollow sound made by blowing across the mouth of a bottle
 AMPLE	more than enough in size or scope or capacity
@@ -2193,12 +2361,19 @@ AMPUTATOR	a surgeon who removes part or all of a limb
 AMPUTEE	someone who has had a limb removed by amputation
 AMPUTEES	=AMPUTEE
 AMSINCKIA	rough annual herbs of Europe and the Americas: fiddlenecks
+AMU	a tiny unit for the weight of atoms
 AMUCK	wildly frenzied and out of control
 AMULET	a trinket or piece of jewelry usually hung about the neck and thought to be a magical protection against evil or disease
 AMULETS	=AMULET
+AMUS	=AMU
+AMUSABLE	=AMUSE
 AMUSE	occupy in an agreeable, entertaining or pleasant fashion
+AMUSEABLE	=AMUSE
 AMUSED	pleasantly occupied
+AMUSEDLY	=AMUSED
 AMUSEMENT	a feeling of delight at being entertained
+AMUSER	=AMUSE
+AMUSERS	=AMUSE
 AMUSES	=AMUSE
 AMUSING	=AMUSE
 AMUSINGLY	in an entertaining and amusing manner
@@ -2215,6 +2390,7 @@ AMYLS	=AMYL
 AMYLUM	a complex carbohydrate found chiefly in seeds, fruits, tubers, roots and stem pith of plants, notably in corn, potatoes, wheat, and rice
 AMYLUMS	=AMYLUM
 AMYOTONIA	lack of normal muscular tension or tonus
+AN	one, used before a vowel sound
 ANA	a collection of anecdotes about a person or place
 ANABAS	the type genus of the family Anabantidae
 ANABASES	=ANABAS
@@ -2242,12 +2418,14 @@ ANAGOGES	=ANAGOGE
 ANAGOGIC	based on or exemplifying anagoge
 ANAGRAM	a word or phrase spelled by rearranging the letters of another word or phrase
 ANAGRAMS	=ANAGRAM
+ANAL	a stage in psychosexual development when the child’s interest is concentrated on the anal region
 ANALECTA	a collection of excerpts from a literary work
 ANALECTS	a collection of excerpts from a literary work
 ANALEPTIC	stimulating the central nervous system
 ANALGESIA	absence of the sense of pain without loss of consciousness
 ANALGESIC	a medicine used to relieve pain
 ANALGETIC	capable of relieving pain
+ANALLY	=ANAL
 ANALOG	something having the property of being analogous to something else
 ANALOGIES	=ANALOGY
 ANALOGISE	make an analogy
@@ -2263,7 +2441,7 @@ ANALYSE	consider in detail and subject to an analysis in order to discover essen
 ANALYSED	=ANALYSE
 ANALYSER	an instrument that performs analyses
 ANALYSERS	=ANALYSER
-ANALYSES	=ANALYSE
+ANALYSES	=ANALYSIS
 ANALYSING	=ANALYSE
 ANALYSIS	an investigation of the component parts of a whole and their relations in making up the whole
 ANALYST	someone who is skilled at analyzing data
@@ -2333,6 +2511,7 @@ ANCIENTER	=ANCIENT
 ANCIENTLY	in ancient times
 ANCIENTS	=ANCIENT
 ANCILLARY	furnishing added support
+AND	as well as
 ANDANTE	a moderately slow tempo (a walking pace)
 ANDANTES	=ANDANTE
 ANDANTINO	(of tempo) moderately fast
@@ -2341,10 +2520,13 @@ ANDESITES	=ANDESITE
 ANDIRON	metal supports for logs in a fireplace
 ANDIRONS	=ANDIRON
 ANDRADITE	a garnet consisting of calcium iron silicate and having any color ranging from yellow and green to brown and black
+ANDROGEN	male sex hormone that is produced in the testes and responsible for typical male sexual characteristics
+ANDROGENS	=ANDROGEN
 ANDROGYNY	showing characteristics of both sexes
 ANDROID	an automaton that resembles a human being
 ANDROIDS	=ANDROID
 ANDROMEDA	broad-leaved evergreen Asiatic shrub with glossy leaves and drooping clusters of white flowers
+ANDS	=AND
 ANE	used of a single unit or thing
 ANECDOTAL	having the character of an anecdote
 ANECDOTE	short account of an incident (especially a biographical one)
@@ -2360,6 +2542,7 @@ ANEMIAS	=ANEMIA
 ANEMIC	lacking vigor or energy
 ANEMONE	any woodland plant of the genus Anemone grown for its beautiful flowers and whorls of dissected leaves
 ANEMONES	=ANEMONE
+ANENT	about, in Scotland
 ANERGIES	=ANERGY
 ANERGY	reduction or lack of an immune response to a specific antigen
 ANEROID	a barometer that measures pressure without using fluids
@@ -2386,6 +2569,7 @@ ANGELUSES	=ANGELUS
 ANGER	a strong emotion
 ANGERED	=ANGER
 ANGERING	=ANGER
+ANGERLESS	without anger
 ANGERS	=ANGER
 ANGINA	any disease of the throat or fauces marked by spasmodic attacks of intense suffocative pain
 ANGINAL	of or related to the pain of angina pectoris
@@ -2406,7 +2590,7 @@ ANGLICISE	make English in appearance
 ANGLICISM	an expression that is used in Great Britain
 ANGLICIZE	make English in appearance
 ANGLING	=ANGLE
-ANGLINGS	=ANGLING
+ANGLINGS	=ANGLE
 ANGLOPHIL	an admirer of England and things English
 ANGOLA	a republic in southwestern Africa on the Atlantic Ocean
 ANGORA	the capital of Turkey
@@ -2426,6 +2610,7 @@ ANGUISH	extreme mental distress
 ANGUISHED	experiencing intense pain especially mental pain
 ANGUISHES	=ANGUISH
 ANGULAR	measured by an angle or by the rate of change of an angle
+ANGULARLY	=ANGULAR
 ANGULATE	make or become angular
 ANGULATED	=ANGULATE
 ANGULATES	=ANGULATE
@@ -2446,11 +2631,14 @@ ANIMALISE	represent in the form of an animal
 ANIMALISM	the doctrine that human beings are purely animal in nature and lacking a spiritual nature
 ANIMALITY	the physical (or animal) side of a person as opposed to the spirit or intellect
 ANIMALIZE	represent in the form of an animal
+ANIMALLY	=ANIMAL
 ANIMALS	=ANIMAL
 ANIMAS	=ANIMA
 ANIMATE	heighten or intensify
 ANIMATED	having life or vigor or spirit
+ANIMATELY	=ANIMATE
 ANIMATER	=ANIMATE
+ANIMATERS	=ANIMATE
 ANIMATES	=ANIMATE
 ANIMATING	=ANIMATE
 ANIMATION	the condition of living or the state of being alive
@@ -2494,6 +2682,7 @@ ANKYLOSIS	abnormal adhesion and rigidity of the bones of a joint
 ANKYLOTIC	relating to or characteristic of the abnormality ankylosis
 ANLAGE	an organ in its earliest stage of development
 ANLAGES	=ANLAGE
+ANN	a payment to a minister’s widow, in old Scottish law
 ANNA	a former copper coin of Pakistan and India
 ANNALIST	a historian who writes annals
 ANNALISTS	=ANNALIST
@@ -2528,6 +2717,7 @@ ANNOYER	someone given to teasing (as by mocking or stirring curiosity)
 ANNOYERS	=ANNOYER
 ANNOYING	causing irritation or annoyance
 ANNOYS	=ANNOY
+ANNS	=ANN
 ANNUAL	completing its life cycle within a year
 ANNUALLY	without missing a year
 ANNUALS	=ANNUAL
@@ -2578,6 +2768,7 @@ ANOMIE	personal state of isolation and anxiety resulting from a lack of social c
 ANOMIES	=ANOMY
 ANOMY	personal state of isolation and anxiety resulting from a lack of social control and regulation
 ANON	at another time
+ANONS	=ANON
 ANONYM	a fictitious name used when the person performs a particular social role
 ANONYMITY	the state of being anonymous
 ANONYMOUS	having no known name or identity or known source
@@ -2606,7 +2797,7 @@ ANOXEMIC	relating to or marked by abnormally little oxygen in arterial blood
 ANOXIA	severe hypoxia
 ANOXIAS	=ANOXIA
 ANOXIC	relating to or marked by a severe deficiency of oxygen in tissues or organs
-ANS	the part of the nervous system of vertebrates that controls involuntary actions of the smooth muscles and heart and glands
+ANS	=AN
 ANSERINE	of or resembling a goose
 ANSWER	react verbally|a statement that is made to reply to a question or request or criticism or accusation
 ANSWERED	=ANSWER
@@ -2661,51 +2852,122 @@ ANTHRAXES	=ANTHRAX
 ANTHROPIC	relating to mankind or the period of mankind’s existence
 ANTHURIUM	any of various tropical American plants cultivated for their showy foliage and flowers
 ANTI	not in favor of (an action or proposal etc.)
+ANTIABUSE	against abuse
+ANTIAIR	against air
+ANTIALIEN	against alien
+ANTIARMOR	against armor
+ANTIATOM	against atom
+ANTIBIAS	against bias
 ANTIBLACK	discriminatory especially on the basis of race or religion
 ANTIBODY	any of a large variety of proteins normally present in the body or produced in response to an antigen which it neutralizes, thus producing an immune response
+ANTIBOSS	against boss
+ANTIBUG	against bug
+ANTIBUS	against bus
+ANTIBUSER	=ANTIBUS
 ANTIC	ludicrously odd
+ANTICAR	against car
+ANTICITY	against city
+ANTICLY	=ANTIC
+ANTICOLD	against cold
+ANTICRACK	against crack
+ANTICRIME	against crime
 ANTICS	=ANTIC
+ANTICULT	against cult
 ANTIDOTAL	counteracting the effects of a poison
 ANTIDOTE	a remedy that stops or controls the effects of a poison
 ANTIDOTES	=ANTIDOTE
+ANTIDRAFT	against draft
+ANTIDRUG	against drug
+ANTIDUNE	against dune
+ANTIELITE	against elite
+ANTIFAT	against fat
+ANTIFLU	against flu
+ANTIFOAM	against foam
+ANTIFOG	against fog
+ANTIFRAUD	against fraud
+ANTIFUR	against fur
+ANTIGANG	against gang
 ANTIGEN	any substance that stimulates an immune response in the body
 ANTIGENIC	of or relating to antigens
 ANTIGENS	=ANTIGEN
+ANTIGLARE	against glare
+ANTIGUN	against gun
 ANTIHERO	a protagonist who lacks the characteristics that would make him a hero (or her a heroine)
+ANTIHUMAN	against human
+ANTIJAM	against jam
+ANTIKING	against king
 ANTIKNOCK	any of various compounds that are added to gasoline to reduce engine knocking
+ANTILABOR	against labor
+ANTILEAK	against leak
+ANTILEFT	against left
+ANTILIFE	against life
+ANTILIFER	=ANTILIFE
+ANTILOCK	against lock
 ANTILOG	the number of which a given number is the logarithm
 ANTILOGS	=ANTILOG
+ANTIMALE	against male
+ANTIMAN	against man
+ANTIMASK	against mask
+ANTIMINE	against mine
 ANTIMONIC	relating to or derived from antimony
 ANTIMONY	a metallic element having four allotropic forms
 ANTIMUON	the antiparticle of a muon
 ANTIMUONS	=ANTIMUON
+ANTIMUSIC	against music
 ANTIMYCIN	a crystalline antibiotic active against various fungi
 ANTING	=ANTE
 ANTINODE	the point of maximum displacement in a periodic system
 ANTINODES	=ANTINODE
+ANTINOISE	against noise
 ANTINOMY	a contradiction between two statements that seem equally reasonable
+ANTINOVEL	against novel
+ANTIPARTY	against party
+ANTIPASTI	=ANTIPASTO
 ANTIPASTO	a course of appetizers in an Italian meal
 ANTIPATHY	a feeling of intense dislike
 ANTIPHON	a verse or song to be chanted or sung in response
 ANTIPHONS	=ANTIPHON
 ANTIPHONY	alternate (responsive) singing by a choir in two parts
+ANTIPILL	against pill
 ANTIPODAL	the relation of opposition along a diameter
 ANTIPODE	direct opposite
 ANTIPODES	=ANTIPODE
+ANTIPOLE	against pole
 ANTIPOPE	someone who is elected pope in opposition to another person who is held to be canonically elected
 ANTIPOPES	=ANTIPOPE
+ANTIPOT	against pot
+ANTIPRESS	against press
 ANTIQUARK	the antiparticle of a quark
 ANTIQUARY	an expert or collector of antiquities
 ANTIQUATE	make obsolete or old-fashioned
 ANTIQUE	made in or typical of earlier times and valued for its age
 ANTIQUED	=ANTIQUE
+ANTIQUELY	=ANTIQUE
 ANTIQUER	=ANTIQUE
 ANTIQUES	=ANTIQUE
 ANTIQUING	=ANTIQUE
 ANTIQUITY	the historic period preceding the Middle Ages in Europe
+ANTIRADAR	against radar
+ANTIRED	against red
+ANTIRIOT	against riot
+ANTIROCK	against rock
+ANTIROLL	against roll
 ANTIS	=ANTI
+ANTISENSE	against sense
 ANTISERUM	blood serum containing antibodies against specific antigens
+ANTISEX	against sex
+ANTISHARK	against shark
+ANTISHIP	against ship
+ANTISHOCK	against shock
+ANTISLEEP	against sleep
+ANTISLIP	against slip
+ANTISMOKE	against smoke
+ANTISTATE	against state
+ANTISTICK	against stick
+ANTISTORY	against story
+ANTISTYLE	against style
 ANTITANK	designed for defense against armored vehicles
+ANTITAX	against tax
 ANTITOXIC	counteracting a toxin or poison
 ANTITOXIN	an antibody that can neutralize a specific toxin
 ANTITRADE	winds blowing from west to east and lying above the trade winds in the tropics
@@ -2714,12 +2976,22 @@ ANTITUMOR	used in the treatment of cancer
 ANTITYPE	a person or thing represented or foreshadowed by an earlier type or symbol
 ANTITYPES	=ANTITYPE
 ANTITYPIC	of or relating to an antitype that represents an opposite
+ANTIULCER	against ulcer
+ANTIUNION	against union
 ANTIVENIN	an antitoxin that counteracts the effects of venom from the bite of a snake or insect or other animal
+ANTIVENOM	medicine that treats a snake bite
 ANTIVIRAL	any drug that destroys viruses
+ANTIVIRUS	against virus
+ANTIWAR	against war
+ANTIWEED	against weed
+ANTIWHITE	against white
+ANTIWOMAN	against woman
+ANTIWORLD	against world
 ANTLER	deciduous horn of a member of the deer family
 ANTLERED	having antlers
 ANTLERS	=ANTLER
 ANTLIA	a faint constellation in the southern hemisphere near Hydra and Vela
+ANTLIKE	like ant
 ANTLION	the larva of any of several insects
 ANTLIONS	=ANTLION
 ANTONY	Roman general under Julius Caesar in the Gallic wars
@@ -2744,9 +3016,16 @@ ANXIETY	a relatively permanent state of worry and nervousness occurring in a var
 ANXIOUS	eagerly desirous
 ANXIOUSLY	with anxiety or apprehension
 ANY	one or some or every or all without specification
+ANYBODIES	=ANYBODY
+ANYBODY	any person at all
 ANYHOW	used to indicate that a statement explains or supports a previous statement
 ANYMORE	at the present or from now on
+ANYONE	any person at all
+ANYONES	=ANYONE
 ANYPLACE	at or in or to any place
+ANYTHING	any thing at all
+ANYTHINGS	=ANYTHING
+ANYTIME	at any time
 ANYWAY	used to indicate that a statement explains or supports a previous statement
 ANYWAYS	used to indicate that a statement explains or supports a previous statement
 ANYWHERE	at or in or to any place
@@ -2770,6 +3049,7 @@ APANAGES	=APANAGE
 APART	separated or at a distance in place or position or time|not taken into account or excluded from consideration
 APARTHEID	a social policy or racial segregation involving political and economic and legal discrimination against people who are not Whites
 APARTMENT	a suite of rooms usually on one floor of an apartment house
+APARTNESS	=APART
 APATHETIC	showing little or no emotion or animation
 APATHIES	=APATHY
 APATHY	an absence of emotion or enthusiasm
@@ -2839,14 +3119,18 @@ APIARIST	a farmer who keeps bees for their honey
 APIARISTS	=APIARIST
 APIARY	a shed containing a number of beehives
 APICAL	situated at an apex
+APICALLY	=APICAL
+APICES	=APEX
 APICULATE	(of a leaf shape) having a short sharply pointed tip
 APIECE	to or from every one of two or more (considered individually)
 APING	=APE
 APISH	being or given to servile imitation
+APISHLY	=APISH
 APIVOROUS	feeding on bees
 APLANATIC	free from or corrected for spherical aberration
 APLASIA	failure of some tissue or organ to develop
 APLASIAS	=APLASIA
+APLENTY	in large amounts
 APLITE	light-colored and fine-grained granitic rock consisting chiefly of quartz and feldspars
 APLITES	=APLITE
 APLITIC	of or related to aplite
@@ -2893,6 +3177,7 @@ APOPHASIS	mentioning something by saying it will not be mentioned
 APOPHATIC	of or relating to the belief that God can be known to humans only in terms of what He is not
 APOPHYSIS	a natural swelling or enlargement: at the base of the stalk or seta in certain mosses or on the cone scale of certain conifers
 APOPLEXY	a sudden loss of consciousness resulting when the rupture or occlusion of a blood vessel leads to oxygen lack in the brain
+APOPTOSIS	a type of cell death in which the cell uses specialized cellular machinery to kill itself
 APOSTASY	the state of having rejected your religious beliefs or your political party or a cause
 APOSTATE	a disloyal person who betrays or deserts his cause or religion or political party or friend etc.
 APOSTATES	=APOSTATE
@@ -2901,6 +3186,7 @@ APOSTLES	=APOSTLE
 APOSTOLIC	of or relating to or deriving from the Apostles or their teachings
 APOTHEGM	a short pithy instructive saying
 APOTHEGMS	=APOTHEGM
+APP	a program for a phone or computer
 APPAL	strike with disgust or revulsion
 APPALL	strike with disgust or revulsion
 APPALLED	=APPAL
@@ -2918,10 +3204,14 @@ APPARENCY	the property of being apparent
 APPARENT	clearly revealed to the mind or the senses or judgment|appearing as such but not necessarily so
 APPEAL	earnest or urgent request|attractiveness that interests or pleases or stimulates
 APPEALED	=APPEAL
+APPEALER	=APPEAL
+APPEALERS	=APPEAL
 APPEALING	able to attract interest or draw favorable attention
 APPEALS	=APPEAL
 APPEAR	give a certain impression or have a certain outward aspect|come into sight or view
 APPEARED	=APPEAR
+APPEARER	=APPEAR
+APPEARERS	=APPEAR
 APPEARING	=APPEAR
 APPEARS	=APPEAR
 APPEASE	cause to be more favorably inclined
@@ -2959,6 +3249,7 @@ APPLEJACK	distilled from hard cider
 APPLES	=APPLE
 APPLET	a Java application
 APPLETS	=APPLET
+APPLIABLE	=APPLY
 APPLIANCE	a device or control that is very useful for a particular job
 APPLICANT	a person who requests or seeks something such as assistance or employment or admission
 APPLIED	=APPLY
@@ -2973,6 +3264,8 @@ APPLYING	=APPLY
 APPOINT	create and charge with a task or function|assign a duty, responsibility or obligation to
 APPOINTED	subject to appointment
 APPOINTEE	an official who is appointed
+APPOINTER	=APPOINT
+APPOINTOR	=APPOINT
 APPOINTS	=APPOINT
 APPORTION	distribute according to a plan or set apart for a special purpose
 APPOSABLE	capable of being placed opposite to something
@@ -3008,6 +3301,7 @@ APPROVER	an authority with power to approve
 APPROVERS	=APPROVER
 APPROVES	=APPROVE
 APPROVING	=APPROVE
+APPS	=APP
 APRACTIC	having uncoordinated muscular movements, symptomatic of a CNS disorder
 APRAXIA	inability to make purposeful movements
 APRAXIAS	=APRAXIA
@@ -3015,6 +3309,7 @@ APRAXIC	having uncoordinated muscular movements, symptomatic of a CNS disorder
 APRICOT	Asian tree having clusters of usually white blossoms and edible fruit resembling the peach
 APRICOTS	=APRICOT
 APRON	a garment of cloth or leather or plastic that is tied about the waist and worn to protect your clothing
+APRONLIKE	like apron
 APRONS	=APRON
 APROPOS	of an appropriate or pertinent nature
 APSE	a domed or vaulted recess or projection on a building especially the east end of a church
@@ -3039,6 +3334,7 @@ AQUALUNGS	=AQUALUNG
 AQUANAUT	an underwater swimmer equipped with a face mask and foot fins and either a snorkel or an air cylinder
 AQUANAUTS	=AQUANAUT
 AQUAPLANE	a board that is pulled by a speedboat as a person stands on it and skims over the top of the water
+AQUARIA	=AQUARIUM
 AQUARIUM	a tank or pool or bowl filled with water for keeping live fish and underwater animals
 AQUARIUMS	=AQUARIUM
 AQUAS	=AQUA
@@ -3051,6 +3347,7 @@ AQUAVITS	=AQUAVIT
 AQUEDUCT	a conduit that resembles a bridge but carries water over a valley
 AQUEDUCTS	=AQUEDUCT
 AQUEOUS	similar to or containing or dissolved in water
+AQUEOUSLY	=AQUEOUS
 AQUIFER	underground bed or layer yielding ground water for wells and springs etc
 AQUIFERS	=AQUIFER
 AQUILEGIA	a plant of the genus Aquilegia having irregular showy spurred flowers
@@ -3134,6 +3431,7 @@ ARCHAIST	a person who archaizes
 ARCHAISTS	=ARCHAIST
 ARCHAIZE	give an archaic appearance of character to
 ARCHAIZED	=ARCHAIZE
+ARCHAIZER	=ARCHAIZE
 ARCHAIZES	=ARCHAIZE
 ARCHANGEL	an angel ranked above the highest rank in the celestial hierarchy
 ARCHDUCAL	belonging to or befitting an archduke or his archduchy
@@ -3142,18 +3440,21 @@ ARCHDUKE	a sovereign prince of the former ruling house of Austria
 ARCHDUKES	=ARCHDUKE
 ARCHEAN	of or relating to the earliest known rocks formed during the Precambrian Eon
 ARCHED	constructed with or in the form of an arch or arches
+ARCHENEMY	a chief enemy
 ARCHER	=ARCH
 ARCHERIES	=ARCHERY
-ARCHERS	=ARCHER
+ARCHERS	=ARCH
 ARCHERY	the sport of shooting arrows with a bow
 ARCHES	=ARCH
 ARCHEST	=ARCH
 ARCHETYPE	something that serves as a model or a basis for making copies
+ARCHFIEND	a chief devil
 ARCHIL	a purplish dye obtained from orchil lichens
 ARCHILS	=ARCHIL
 ARCHINE	a Russian unit of length (71 cm)
 ARCHINES	=ARCHINE
 ARCHING	forming or resembling an arch
+ARCHINGS	=ARCH
 ARCHITECT	someone who creates plans to be used in making something (such as buildings)
 ARCHIVAL	of or relating to or contained in or serving as an archive
 ARCHIVE	a depository containing historical records and documents
@@ -3183,6 +3484,7 @@ ARCTIIDS	=ARCTIID
 ARCUATE	forming or resembling an arch
 ARCUS	a whitish deposit in the shape of an arc that is sometimes seen in the cornea
 ARCUSES	=ARCUS
+ARD	an early kind of plough
 ARDEB	a unit of dry measure used in Egypt
 ARDEBS	=ARDEB
 ARDENT	characterized by intense emotion
@@ -3191,9 +3493,10 @@ ARDOR	a feeling of strong eagerness (usually in favor of a person or cause)
 ARDORS	=ARDOR
 ARDOUR	a feeling of strong eagerness (usually in favor of a person or cause)
 ARDOURS	=ARDOUR
-ARDS	acute lung injury characterized by coughing and rales
+ARDS	=ARD
 ARDUOUS	characterized by effort to the point of exhaustion
 ARDUOUSLY	in an arduous manner
+ARE	exist or have a quality, as in “you are”
 AREA	a particular geographical region of indefinite boundary|a subject of study
 AREAL	of or relating to or involving an area
 AREAS	=AREA
@@ -3201,6 +3504,7 @@ AREAWAY	a passageway between buildings or giving access to a basement
 AREAWAYS	=AREAWAY
 ARECA	any of several tall tropical palms native to southeastern Asia having egg-shaped nuts
 ARECAS	=ARECA
+ARED	=ARE
 ARENA	a large space with seats all round, for sports or shows
 ARENAS	=ARENA
 AREOLA	small space in a tissue or body part such as the area between veins on a leaf or an insect’s wing
@@ -3208,11 +3512,13 @@ AREOLAR	relating to or like or divided into areolae
 AREOLAS	=AREOLA
 AREOLATE	relating to or like or divided into areolae
 ARERE	large west African tree having large palmately lobed leaves and axillary cymose panicles of small white flowers and one-winged seeds
-ARES	Greek god of war
+ARES	=ARE
 ARETE	a sharp narrow ridge found in rugged mountains
 ARETES	=ARETE
 ARETHUSA	any of several bog orchids of the genus Arethusa having 1 or 2 showy flowers
 ARETHUSAS	=ARETHUSA
+ARF	the sound of a dog’s bark
+ARFS	=ARF
 ARGAL	wild sheep of semidesert regions in central Asia
 ARGALI	wild sheep of semidesert regions in central Asia
 ARGALIS	=ARGALI
@@ -3225,6 +3531,7 @@ ARGENTINE	any of various small silver-scaled salmon-like marine fishes
 ARGENTITE	a valuable silver ore consisting of silver sulfide (Ag2S)
 ARGENTOUS	relating to compounds in which silver is univalent
 ARGENTS	=ARGENT
+ARGH	a cry of frustration
 ARGIL	a white clay (especially a white clay used by potters)
 ARGILLITE	a sedimentary rock differing from shale in being bound by silica and from slate in having no slate cleavages
 ARGILS	=ARGIL
@@ -3269,6 +3576,7 @@ ARIDER	=ARID
 ARIDEST	=ARID
 ARIDITIES	=ARIDITY
 ARIDITY	the quality of yielding nothing of value
+ARIDLY	=ARID
 ARIDNESS	a deficiency of moisture (especially when resulting from a permanent absence of rainfall)
 ARIEL	the spirit who serves Prospero in The Tempest
 ARIELS	=ARIEL
@@ -3308,6 +3616,8 @@ ARMBANDS	=ARMBAND
 ARMCHAIR	chair with a support on each side for arms
 ARMCHAIRS	=ARMCHAIR
 ARMED	(used of persons or the military) characterized by having or bearing arms
+ARMER	=ARM
+ARMERS	=ARM
 ARMET	a medieval helmet with a visor and a neck guard
 ARMETS	=ARMET
 ARMFUL	the quantity that can be contained in the arms
@@ -3321,12 +3631,14 @@ ARMILLA	a celestial globe consisting of metal hoops
 ARMILLARY	of or relating to bracelets
 ARMILLAS	=ARMILLA
 ARMING	=ARM
-ARMINGS	=ARMING
+ARMINGS	=ARM
 ARMISTICE	a state of peace agreed to between opponents so they can discuss peace terms
 ARMLESS	having no arms
 ARMLET	a band worn around the arm for decoration
 ARMLETS	=ARMLET
 ARMLIKE	resembling an arm
+ARMLOAD	as much as the arms can carry
+ARMLOADS	=ARMLOAD
 ARMOIRE	a large wardrobe or cabinet
 ARMOIRES	=ARMOIRE
 ARMOR	protective covering made of metal and used in combat
@@ -3336,6 +3648,7 @@ ARMORERS	=ARMORER
 ARMORIAL	of or relating to heraldry or heraldic arms
 ARMORIES	=ARMORY
 ARMORING	=ARMOR
+ARMORLESS	without armor
 ARMORS	=ARMOR
 ARMORY	a collection of resources
 ARMOUR	a military unit consisting of armored fighting vehicles
@@ -3361,10 +3674,12 @@ AROIDS	=AROID
 AROMA	any property detected by the olfactory system
 AROMAS	=AROMA
 AROMATIC	of or relating to or containing one or more benzene rings
+AROMATICS	=AROMATIC
 AROMATISE	fill or impregnate with an odor
 AROMATIZE	fill or impregnate with an odor
 AROSE	=ARISE
 AROUND	in the area or vicinity|by a circular or circuitous route
+AROUSABLE	=AROUSE
 AROUSAL	the act of arousing
 AROUSALS	=AROUSAL
 AROUSE	call forth (emotions, feelings, and responses)|stop sleeping
@@ -3382,6 +3697,7 @@ ARRACK	any of various strong liquors distilled from the fermented sap of toddy p
 ARRACKS	=ARRACK
 ARRAIGN	call before a court to answer an indictment
 ARRAIGNED	=ARRAIGN
+ARRAIGNER	=ARRAIGN
 ARRAIGNS	=ARRAIGN
 ARRANGE	put into a proper or systematic order|make arrangements for
 ARRANGED	disposed or placed in a particular kind of order
@@ -3389,10 +3705,13 @@ ARRANGER	a person who brings order and organization to an enterprise
 ARRANGERS	=ARRANGER
 ARRANGES	=ARRANGE
 ARRANGING	=ARRANGE
+ARRANT	without qualification
 ARRAS	a wall hanging of heavy handwoven fabric often with pictorial designs
 ARRASES	=ARRAS
 ARRAY	an orderly arrangement
 ARRAYED	=ARRAY
+ARRAYER	=ARRAY
+ARRAYERS	=ARRAY
 ARRAYING	=ARRAY
 ARRAYS	=ARRAY
 ARREARS	the state of being behind in payments
@@ -3401,6 +3720,8 @@ ARRESTED	=ARREST
 ARRESTER	a restraint that slows airplanes as they land on the flight deck of an aircraft carrier
 ARRESTERS	=ARRESTER
 ARRESTING	=ARREST
+ARRESTOR	=ARREST
+ARRESTORS	=ARREST
 ARRESTS	=ARREST
 ARRIVAL	accomplishment of an objective|the act of arriving at a certain place
 ARRIVALS	=ARRIVAL
@@ -3421,14 +3742,17 @@ ARROGATES	=ARROGATE
 ARROGATOR	a person who through conceit makes pretentious claims to rights or advantages that he or she is not entitled to or to qualities that he or she does not possess
 ARROW	a mark to indicate a direction or relation|a projectile with a straight thin shaft and an arrowhead on one end and stabilizing vanes on the other
 ARROWHEAD	the pointed head or striking tip of an arrow
+ARROWLESS	without arrow
+ARROWLIKE	like arrow
 ARROWROOT	a nutritive starch obtained from the root of the arrowroot plant
 ARROWS	=ARROW
 ARROWWORM	any worm of the Chaetognatha
 ARROYO	a stream or brook
 ARROYOS	=ARROYO
 ARRR	what a pirate says
-ARS	=AR
+ARS	the letters R
 ARSE	the fleshy part of the human body that you sit on
+ARSED	=ARS
 ARSENAL	all the weapons and equipment that a country has
 ARSENALS	=ARSENAL
 ARSENATE	a salt or ester of arsenic acid
@@ -3442,6 +3766,7 @@ ARSENIOUS	relating to compounds in which arsenic is trivalent
 ARSES	=ARSE
 ARSINE	a poisonous colorless flammable gas used in organic synthesis and to dope transistors and as a poison gas in warfare
 ARSINES	=ARSINE
+ARSING	=ARS
 ARSON	malicious burning to destroy property
 ARSONIST	a criminal who illegally sets fire to property
 ARSONISTS	=ARSONIST
@@ -3475,6 +3800,8 @@ ARTIFICE	a deceptive maneuver (especially to avoid capture)
 ARTIFICER	someone who is the first to think of or make something
 ARTIFICES	=ARTIFICE
 ARTILLERY	large but transportable armament|an army unit that uses big guns
+ARTILY	=ARTY
+ARTINESS	=ARTY
 ARTISAN	a skilled worker who practices some trade or handicraft
 ARTISANS	=ARTISAN
 ARTIST	a person whose creative work shows sensitivity and imagination
@@ -3486,6 +3813,9 @@ ARTISTS	=ARTIST
 ARTLESS	characterized by an inability to mask your feelings
 ARTLESSLY	in a crude and unskilled manner
 ARTS	studies intended to provide general knowledge and intellectual skills
+ARTSIER	=ARTS
+ARTSIEST	=ARTS
+ARTSY	=ARTS
 ARTWORK	photographs or other visual representations in a printed publication
 ARTWORKS	=ARTWORK
 ARTY	showily imitative of art or artists
@@ -3493,7 +3823,10 @@ ARUGULA	erect European annual often grown as a salad crop to be harvested when y
 ARUGULAS	=ARUGULA
 ARUM	starch resembling sago that is obtained from cuckoopint root
 ARUMS	=ARUM
+ARVO	afternoon, in Australia
+ARVOS	=ARVO
 ARYTENOID	either of two small cartilages at the back of the larynx to which the vocal folds are attached
+AS	to the same degree|while
 ASAFETIDA	the brownish gum resin of various plants
 ASANA	a posture or manner of sitting (as in the practice of yoga)
 ASANAS	=ASANA
@@ -3537,6 +3870,7 @@ ASDICS	=ASDIC
 ASEA	in the direction of the sea
 ASEPSIS	(of non-living objects) the state of being free of pathogenic organisms
 ASEPTIC	free of or using methods to keep free of pathological microorganisms
+ASEXUAL	not having or involving sex
 ASEXUALLY	in an asexual manner
 ASH	the residue that remains when something is burned
 ASHAMED	feeling shame or guilt or embarrassment or remorse
@@ -3554,6 +3888,7 @@ ASHIEST	=ASHY
 ASHING	=ASH
 ASHLAR	a rectangular block of hewn stone used for building purposes
 ASHLARS	=ASHLAR
+ASHLESS	without ash
 ASHORE	towards the shore from the water
 ASHRAM	a place of religious retreat modeled after the Indian ashram
 ASHRAMS	=ASHRAM
@@ -3563,6 +3898,7 @@ ASHY	of a light grey
 ASIDE	on or to one side|out of the way (especially away from one’s thoughts)
 ASIDES	=ASIDE
 ASININE	extremely silly or stupid
+ASININELY	=ASININE
 ASININITY	the quality of being asinine
 ASK	make a request or demand for something to somebody
 ASKANCE	directed to one side with or as if with doubt or suspicion or envy
@@ -3572,7 +3908,7 @@ ASKER	someone who asks a question
 ASKERS	=ASKER
 ASKEW	turned or twisted toward one side
 ASKING	=ASK
-ASKINGS	=ASKING
+ASKINGS	=ASK
 ASKS	=ASK
 ASLANT	having an oblique or slanted direction
 ASLEEP	in a state of sleep
@@ -3594,6 +3930,7 @@ ASPERSE	charge falsely or with malicious intent
 ASPERSED	=ASPERSE
 ASPERSES	=ASPERSE
 ASPERSING	=ASPERSE
+ASPERSION	a nasty remark that harms someone’s name
 ASPHALT	mixed asphalt and crushed gravel or sand
 ASPHALTED	=ASPHALT
 ASPHALTIC	containing asphalt
@@ -3629,6 +3966,8 @@ ASSAGAIS	=ASSAGAI
 ASSAIL	attack someone physically or emotionally
 ASSAILANT	someone who attacks
 ASSAILED	=ASSAIL
+ASSAILER	=ASSAIL
+ASSAILERS	=ASSAIL
 ASSAILING	=ASSAIL
 ASSAILS	=ASSAIL
 ASSAM	state in northeastern India
@@ -3640,10 +3979,12 @@ ASSAULTED	=ASSAULT
 ASSAULTER	someone who attacks
 ASSAULTS	=ASSAULT
 ASSAY	an appraisal of the state of affairs
+ASSAYABLE	=ASSAY
 ASSAYED	=ASSAY
 ASSAYER	an analyst who assays (performs chemical tests on) metals
 ASSAYERS	=ASSAYER
 ASSAYING	=ASSAY
+ASSAYINGS	=ASSAY
 ASSAYS	=ASSAY
 ASSEGAI	the slender spear of the Bantu-speaking people of Africa
 ASSEGAIS	=ASSEGAI
@@ -3657,6 +3998,8 @@ ASSENTED	=ASSENT
 ASSENTER	a person who assents
 ASSENTERS	=ASSENTER
 ASSENTING	=ASSENT
+ASSENTOR	=ASSENT
+ASSENTORS	=ASSENT
 ASSENTS	=ASSENT
 ASSERT	state categorically|to declare or affirm solemnly and formally as true
 ASSERTED	=ASSERT
@@ -3665,6 +4008,8 @@ ASSERTERS	=ASSERTER
 ASSERTING	=ASSERT
 ASSERTION	a declaration that is made emphatically (as if no supporting evidence were necessary)
 ASSERTIVE	aggressively self-assured
+ASSERTOR	=ASSERT
+ASSERTORS	=ASSERT
 ASSERTS	=ASSERT
 ASSESS	evaluate or estimate the nature, quality, ability, extent, or significance of
 ASSESSED	=ASSESS
@@ -3673,6 +4018,7 @@ ASSESSING	=ASSESS
 ASSESSOR	an official who evaluates property for the purpose of taxing it
 ASSESSORS	=ASSESSOR
 ASSET	a useful or valuable quality
+ASSETLESS	without asset
 ASSETS	=ASSET
 ASSIDUITY	great and constant diligence and attention
 ASSIDUOUS	marked by care and persistent effort
@@ -3680,6 +4026,8 @@ ASSIGN	give an assignment to (a person) to a post, or assign a task to (a person
 ASSIGNED	appointed to a post or duty
 ASSIGNEE	the party to whom something is assigned
 ASSIGNEES	=ASSIGNEE
+ASSIGNER	=ASSIGN
+ASSIGNERS	=ASSIGN
 ASSIGNING	the act of distributing something to designated places or persons
 ASSIGNOR	the party who makes an assignment
 ASSIGNORS	=ASSIGNOR
@@ -3687,11 +4035,16 @@ ASSIGNS	=ASSIGN
 ASSIST	give help or assistance|act as an assistant in a subordinate or supportive function
 ASSISTANT	a person who contributes to the fulfillment of a need or furtherance of an effort or purpose|of or relating to a person who is subordinate to another
 ASSISTED	=ASSIST
+ASSISTER	=ASSIST
+ASSISTERS	=ASSIST
 ASSISTING	=ASSIST
 ASSISTIVE	giving assistance
+ASSISTOR	=ASSIST
+ASSISTORS	=ASSIST
 ASSISTS	=ASSIST
 ASSIZE	the regulation of weights and measures of articles offered for sale
 ASSIZES	=ASSIZE
+ASSLIKE	like ass
 ASSOCIATE	make a logical or causal connection|a person who joins with others in some activity or endeavor
 ASSOIL	pronounce not guilty of criminal charges
 ASSOILED	=ASSOIL
@@ -3699,6 +4052,7 @@ ASSOILING	=ASSOIL
 ASSOILS	=ASSOIL
 ASSONANCE	the repetition of similar vowels in the stressed syllables of successive words
 ASSONANT	having the same sound occurring in successive stressed syllables
+ASSONANTS	=ASSONANT
 ASSONATE	correspond in vowel sounds
 ASSONATED	=ASSONATE
 ASSONATES	=ASSONATE
@@ -3711,17 +4065,27 @@ ASSUAGED	=ASSUAGE
 ASSUAGES	=ASSUAGE
 ASSUAGING	=ASSUAGE
 ASSUASIVE	freeing from fear and anxiety
+ASSUMABLE	=ASSUME
 ASSUME	take to be the case or to be true|take on titles, offices, duties, responsibilities
 ASSUMED	=ASSUME
+ASSUMER	=ASSUME
+ASSUMERS	=ASSUME
 ASSUMES	=ASSUME
 ASSUMING	=ASSUME
+ASSUMINGS	=ASSUME
+ASSURABLE	=ASSURE
 ASSURANCE	freedom from doubt
 ASSURE	make certain of|inform positively and with certainty and confidence
 ASSURED	marked by assurance
 ASSUREDLY	without a doubt
+ASSUREDS	=ASSURED
+ASSURER	=ASSURE
+ASSURERS	=ASSURE
 ASSURES	=ASSURE
 ASSURGENT	rising from the sea
 ASSURING	=ASSURE
+ASSUROR	=ASSURE
+ASSURORS	=ASSURE
 ASTASIA	inability to stand due to muscular incoordination
 ASTASIAS	=ASTASIA
 ASTATIC	not static or stable
@@ -3761,6 +4125,7 @@ ASTRAGAL	the bone in the ankle that articulates with the leg bones to form the a
 ASTRAGALS	=ASTRAGAL
 ASTRAKHAN	the fur of young lambs
 ASTRAL	being or relating to or resembling or emanating from stars
+ASTRALLY	=ASTRAL
 ASTRANTIA	any plant of the genus Astrantia
 ASTRAY	away from the right path or direction
 ASTRIDE	with one leg on each side
@@ -3789,6 +4154,7 @@ ASYNERGIA	absence of coordination of organs or body parts that usually work toge
 ASYNERGY	absence of coordination of organs or body parts that usually work together harmoniously
 ASYSTOLE	absence of systole
 ASYSTOLES	=ASYSTOLE
+AT	in the place or time of
 ATABRINE	a drug used to treat certain worm infestations and once used to treat malaria
 ATABRINES	=ATABRINE
 ATACTIC	lacking motor coordination
@@ -3804,6 +4170,7 @@ ATAVISTS	=ATAVIST
 ATAXIA	inability to coordinate voluntary muscle movements
 ATAXIAS	=ATAXIA
 ATAXIC	lacking motor coordination
+ATAXICS	=ATAXIC
 ATAXIES	=ATAXY
 ATAXY	inability to coordinate voluntary muscle movements
 ATE	=EAT
@@ -3811,7 +4178,7 @@ ATELIER	a studio especially for an artist or designer
 ATELIERS	=ATELIER
 ATENOLOL	an oral beta blocker (trade name Tenormin) used in treating hypertension and angina
 ATENOLOLS	=ATENOLOL
-ATES	=ATE
+ATES	=EAT
 ATHANOR	a furnace that feeds itself so as to maintain a uniform temperature
 ATHANORS	=ATHANOR
 ATHEISM	a lack of belief in the existence of God or gods
@@ -3835,6 +4202,8 @@ ATHODYD	a simple type of jet engine
 ATHODYDS	=ATHODYD
 ATHWART	at right angles to the center line of a ship
 ATILT	departing or being caused to depart from the true vertical or horizontal
+ATISHOO	the sound of a sneeze
+ATISHOOS	=ATISHOO
 ATLAS	a collection of maps in book form
 ATLASES	=ATLAS
 ATMOMETER	an instrument that measures rate of evaporation of water
@@ -3858,13 +4227,17 @@ ATOMIZERS	=ATOMIZER
 ATOMIZES	=ATOMIZE
 ATOMIZING	=ATOMIZE
 ATOMS	=ATOM
+ATONABLE	=ATONE
 ATONAL	characterized by avoidance of traditional western tonality
 ATONALISM	the absence of a key
 ATONALITY	the absence of a key
 ATONALLY	without tonality
 ATONE	make amends for
+ATONEABLE	=ATONE
 ATONED	=ATONE
 ATONEMENT	compensation for a wrong
+ATONER	=ATONE
+ATONERS	=ATONE
 ATONES	=ATONE
 ATONIA	lack of normal muscular tension or tonus
 ATONIAS	=ATONIA
@@ -3880,6 +4253,7 @@ ATRAZINE	a synthetic compound derived from triazine that is widely used as an ag
 ATRAZINES	=ATRAZINE
 ATRESIA	an abnormal condition in which a normal opening or tube in the body is closed or absent
 ATRESIAS	=ATRESIA
+ATRIA	=ATRIUM
 ATRIAL	of or relating to a cavity or chamber in the body
 ATRIP	(of an anchor) just clear of the bottom
 ATRIUM	any chamber that is connected to other chambers or passageways
@@ -3892,9 +4266,13 @@ ATROPHIES	=ATROPHY
 ATROPHY	a decrease in size of an organ caused by disease or disuse
 ATROPINE	a poisonous crystalline alkaloid extracted from the nightshade family
 ATROPINES	=ATROPINE
+ATS	=AT
+ATTABOY	a shout of praise
 ATTACH	cause to be attached|be attached
 ATTACHE	a specialist assigned to the staff of a diplomatic mission
 ATTACHED	being joined in close association
+ATTACHER	=ATTACH
+ATTACHERS	=ATTACH
 ATTACHES	=ATTACHE
 ATTACHING	=ATTACH
 ATTACK	launch an attack or assault on|attack in speech or writing
@@ -3906,6 +4284,8 @@ ATTACKS	=ATTACK
 ATTAIN	to gain with effort|reach a point in time, or a certain state or level
 ATTAINDER	cancellation of civil rights
 ATTAINED	achieved or reached
+ATTAINER	=ATTAIN
+ATTAINERS	=ATTAIN
 ATTAINING	=ATTAIN
 ATTAINS	=ATTAIN
 ATTAINT	bring shame or dishonor upon
@@ -3995,6 +4375,7 @@ AUDIOLOGY	the measurement of hearing
 AUDIOS	=AUDIO
 AUDIOTAPE	a tape recording of sound
 AUDIT	an inspection of the accounting procedures and records by a trained accountant or CPA
+AUDITABLE	=AUDIT
 AUDITED	=AUDIT
 AUDITING	=AUDIT
 AUDITION	perform in order to get a role
@@ -4015,9 +4396,13 @@ AUGITES	=AUGITE
 AUGITIC	of or relating to or containing the mineral augite
 AUGMENT	enlarge or increase
 AUGMENTED	=AUGMENT
+AUGMENTER	=AUGMENT
+AUGMENTOR	=AUGMENT
 AUGMENTS	=AUGMENT
 AUGUR	indicate, as with a sign or an omen
 AUGURED	=AUGUR
+AUGURER	=AUGUR
+AUGURERS	=AUGUR
 AUGURIES	=AUGURY
 AUGURING	=AUGUR
 AUGURS	=AUGUR
@@ -4025,6 +4410,7 @@ AUGURY	an event that is experienced as indicating important things to come
 AUGUST	of or befitting a lord
 AUGUSTER	=AUGUST
 AUGUSTEST	=AUGUST
+AUGUSTLY	=AUGUST
 AUGUSTS	=AUGUST
 AUGUSTUS	Roman statesman who established the Roman Empire and became emperor in 27 BC
 AUK	black-and-white short-necked web-footed diving bird of northern seas
@@ -4037,6 +4423,7 @@ AULDEST	=AULD
 AUNT	the sister of your father or mother
 AUNTIE	the sister of your father or mother
 AUNTIES	=AUNTY
+AUNTLIKE	like aunt
 AUNTS	=AUNT
 AUNTY	the sister of your father or mother
 AURA	a sensation that precedes the onset of certain disorders such as a migraine attack or epileptic seizure
@@ -4129,6 +4516,7 @@ AUTOLYSIS	lysis of plant or animal tissue by an internal process
 AUTOLYTIC	of or relating to self-digestion
 AUTOMAKER	a business engaged in the manufacture of automobiles
 AUTOMAT	a vending machine from which you can get food
+AUTOMATA	=AUTOMATON
 AUTOMATE	make automatic or control or operate automatically
 AUTOMATED	=AUTOMATE
 AUTOMATES	=AUTOMATE
@@ -4161,19 +4549,28 @@ AUXILIARY	someone who acts as assistant
 AUXIN	a plant hormone that promotes root formation and bud growth
 AUXINIC	relating to or containing auxins
 AUXINS	=AUXIN
+AVA	at all, in Scotland
 AVADAVAT	red Asian weaverbirds often kept as cage birds
 AVADAVATS	=AVADAVAT
 AVAIL	use to one’s advantage
 AVAILABLE	obtainable or accessible and ready for use or service
+AVAILABLY	=AVAILABLE
 AVAILED	=AVAIL
 AVAILING	=AVAIL
 AVAILS	=AVAIL
 AVALANCHE	a slide of large masses of snow and ice and mud down a mountain
 AVARICE	reprehensible acquisitiveness
 AVARICES	=AVARICE
+AVAS	=AVA
 AVASCULAR	without blood vessels
+AVAST	stop, to a sailor
 AVATAR	a new personification of a familiar idea
 AVATARS	=AVATAR
+AVAUNT	go away, in old writing
+AVAUNTED	=AVAUNT
+AVAUNTING	=AVAUNT
+AVAUNTS	=AVAUNT
+AVE	a greeting or a prayer
 AVELLAN	pertaining to filberts or hazelnuts
 AVELLANE	pertaining to filberts or hazelnuts
 AVENGE	take revenge for a perceived wrong
@@ -4188,16 +4585,17 @@ AVENTAIL	a medieval hood of mail suspended from a basinet to protect the head an
 AVENTAILS	=AVENTAIL
 AVENUE	a line of approach
 AVENUES	=AVENUE
-AVER	report or maintain
+AVER	=AVE
 AVERAGE	approximating the statistical norm or average or expected value|amount to or come to an average, without loss or gain
 AVERAGED	=AVERAGE
+AVERAGELY	=AVERAGE
 AVERAGES	=AVERAGE
 AVERAGING	=AVERAGE
 AVERMENT	a declaration that is made emphatically (as if no supporting evidence were necessary)
 AVERMENTS	=AVERMENT
-AVERRED	=AVER
-AVERRING	=AVER
-AVERS	=AVER
+AVERRED	=AVE
+AVERRING	=AVE
+AVERS	=AVE
 AVERSE	strongly opposed
 AVERSION	a feeling of intense dislike
 AVERSIONS	=AVERSION
@@ -4205,10 +4603,12 @@ AVERSIVE	tending to repel or dissuade
 AVERT	prevent the occurrence of
 AVERTABLE	capable of being avoided or warded off
 AVERTED	=AVERT
+AVERTER	=AVERT
+AVERTERS	=AVERT
 AVERTIBLE	capable of being avoided or warded off
 AVERTING	=AVERT
 AVERTS	=AVERT
-AVES	the class of birds
+AVES	=AVE
 AVIAN	pertaining to or characteristic of birds
 AVIANISE	to modify microorganisms by repeated culture in the developing chick embryo
 AVIANISED	=AVIANISE
@@ -4250,8 +4650,11 @@ AVOCET	long-legged web-footed black-and-white shorebird with slender upward-curv
 AVOCETS	=AVOCET
 AVOID	stay clear from|prevent the occurrence of
 AVOIDABLE	capable of being avoided or warded off
+AVOIDABLY	=AVOIDABLE
 AVOIDANCE	deliberately avoiding
 AVOIDED	=AVOID
+AVOIDER	=AVOID
+AVOIDERS	=AVOID
 AVOIDING	=AVOID
 AVOIDS	=AVOID
 AVON	a river in southwestern England rising in Gloucestershire and flowing through Bristol to empty into the estuary of the Severn
@@ -4276,20 +4679,32 @@ AVULSING	=AVULSE
 AVULSION	an abrupt change in the course of a stream that forms the boundary between two parcels of land resulting in the loss of part of the land of one landowner and a consequent increase in the land of another
 AVULSIONS	=AVULSION
 AVUNCULAR	resembling a uncle in kindness or indulgence
+AW	a sound of sympathy or disappointment
+AWA	away, in Scotland
 AWAIT	look forward to the probable occurrence of
 AWAITED	expected hopefully
+AWAITER	=AWAIT
+AWAITERS	=AWAIT
 AWAITING	=AWAIT
 AWAITS	=AWAIT
 AWAKE	not in a state of sleep|stop sleeping
 AWAKED	=AWAKE
 AWAKEN	cause to become awake or conscious|stop sleeping
 AWAKENED	aroused or activated
+AWAKENER	=AWAKEN
+AWAKENERS	=AWAKEN
 AWAKENING	the act of waking
 AWAKENS	=AWAKEN
 AWAKES	=AWAKE
 AWAKING	=AWAKE
+AWAKINGS	=AWAKE
 AWARD	a grant made by a law court|give, especially as an honor or reward
+AWARDABLE	=AWARD
 AWARDED	=AWARD
+AWARDEE	a person who is given an award
+AWARDEES	=AWARDEE
+AWARDER	=AWARD
+AWARDERS	=AWARD
 AWARDING	a grant made by a law court
 AWARDS	=AWARD
 AWARE	having or showing knowledge or understanding or realization or perception
@@ -4307,12 +4722,18 @@ AWEING	=AWE
 AWELESS	devoid of any feeling of awe or reverence
 AWES	=AWE
 AWESOME	inspiring awe or admiration or wonder
+AWESOMELY	=AWESOME
 AWESTRUCK	having or showing a feeling of mixed reverence and respect and wonder and dread
+AWFUL	exceptionally bad or displeasing|used as intensifiers
+AWFULLER	=AWFUL
+AWFULLEST	=AWFUL
 AWFULLY	used as intensifiers
 AWFULNESS	a quality of extreme unpleasantness
 AWHEEL	traveling by wheeled vehicle such as bicycle or automobile e.g.
 AWHILE	for a short time
 AWING	=AWE
+AWK	a simple computer language for text
+AWKS	=AWK
 AWKWARD	causing inconvenience
 AWKWARDER	=AWKWARD
 AWKWARDLY	in an awkward manner
@@ -4332,10 +4753,11 @@ AWNLESS	lacking or having only very short awns
 AWNS	=AWN
 AWNY	having awns i.e. bristlelike or hairlike appendages on the flowering parts of some cereals and grasses
 AWOKE	=AWAKE
+AWOKEN	=AWAKE
 AWOL	absent without permission
 AWOLS	=AWOL
 AWRY	turned or twisted toward one side
-AX	an edge tool with a heavy bladed head mounted across a handle
+AX	a tool with a heavy blade for chopping
 AXE	an edge tool with a heavy bladed head mounted across a handle
 AXED	=AXE
 AXENIC	(of experimental animals) raised under sterile conditions
@@ -4370,6 +4792,7 @@ AXONES	=AXONE
 AXONS	=AXON
 AXSEED	European herb resembling vetch
 AXSEEDS	=AXSEED
+AY	yes, in old or northern speech
 AYAH	a native nursemaid who looks after children
 AYAHS	=AYAH
 AYATOLLAH	a high-ranking Shiite religious leader who is regarded as an authority on religious law and its interpretation and who has political power as well
@@ -4377,8 +4800,11 @@ AYE	yes, as a sailor says it
 AYES	=AYE
 AYIN	the 16th letter of the Hebrew alphabet
 AYINS	=AYIN
+AYS	=AY
+AYU	a small Japanese fish
 AYURVEDA	an ancient medical treatise summarizing the Hindu art of healing and prolonging life
 AYURVEDAS	=AYURVEDA
+AYUS	=AYU
 AZALEA	any of numerous ornamental shrubs grown for their showy flowers of various colors
 AZALEAS	=AZALEA
 AZEDARACH	tree of northern India and China having purple blossoms and small inedible yellow fruits

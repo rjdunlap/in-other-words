@@ -1,10 +1,10 @@
 // From WordNet: see LICENSE.txt.
-export default `VA	a state in the eastern United States
-VAC	informal term for vacation
+export default `VAC	a vacation or a vacuum cleaner
 VACANCIES	=VACANCY
 VACANCY	being unoccupied
 VACANT	void of intelligence or thought
 VACANTLY	in a vacant manner
+VACATABLE	=VACATE
 VACATE	leave (a job, post, or position) voluntarily
 VACATED	=VACATE
 VACATES	=VACATE
@@ -35,15 +35,21 @@ VACUUM	the absence of matter
 VACUUMED	=VACUUM
 VACUUMING	=VACUUM
 VACUUMS	=VACUUM
+VAG	a homeless wanderer, for short
 VAGABOND	anything that resembles a vagabond in having no fixed place
 VAGABONDS	=VAGABOND
 VAGAL	of or relating to the vagus nerve
 VAGARIES	=VAGARY
 VAGARY	an unexpected and inexplicable change in something
+VAGGED	=VAG
+VAGGING	=VAG
 VAGILE	having freedom to move about
+VAGINAL	of or relating to the vagina
+VAGINALLY	=VAGINAL
 VAGRANCY	the state of wandering from place to place
 VAGRANT	a wanderer who has no established residence or visible means of support
 VAGRANTS	=VAGRANT
+VAGS	=VAG
 VAGUE	not clearly expressed or understood|not precisely limited, determined, or distinguished
 VAGUELY	in a vague way
 VAGUENESS	unclearness by virtue of being poorly expressed or not coherent in meaning
@@ -55,6 +61,7 @@ VAINER	=VAIN
 VAINEST	=VAIN
 VAINGLORY	outspoken conceit
 VAINLY	to no avail
+VAINNESS	=VAIN
 VALANCE	a decorative framework to conceal curtain fixtures at the top of a window casing
 VALANCES	=VALANCE
 VALE	a long depression in the surface of the land that usually contains a river
@@ -110,6 +117,7 @@ VALSE	a ballroom dance in triple time with a strong accent on the first beat
 VALSES	=VALSE
 VALUABLE	having great material or monetary value especially for use or exchange|having worth or merit or value
 VALUABLES	=VALUABLE
+VALUABLY	=VALUABLE
 VALUATE	evaluate or estimate the nature, quality, ability, extent, or significance of
 VALUATED	=VALUATE
 VALUATES	=VALUATE
@@ -126,9 +134,12 @@ VALUES	beliefs of a person or social group in which they have an emotional inves
 VALUING	=VALUE
 VALVE	a structure in a hollow organ with a flap to insure one-way flow of fluid through it
 VALVED	(of brass instruments) having valves
+VALVELESS	without valve
 VALVELET	a small valve
 VALVELETS	=VALVELET
+VALVELIKE	like valve
 VALVES	=VALVE
+VALVING	=VALVE
 VALVULA	a small valve
 VALVULAR	relating to or operating by means of valves
 VALVULE	a small valve
@@ -139,9 +150,13 @@ VAMOOSE	leave suddenly
 VAMOOSED	=VAMOOSE
 VAMOOSES	=VAMOOSE
 VAMOOSING	=VAMOOSE
+VAMP	make up
+VAMPED	=VAMP
+VAMPING	=VAMP
 VAMPIRE	a corpse that rises at night to drink the blood of the living
 VAMPIRES	=VAMPIRE
 VAMPIRISM	belief in the existence of vampires
+VAMPS	=VAMP
 VAN	any creative group active in the innovation and application of new concepts and techniques in a given field
 VANADATE	a salt or ester of vanadic acid
 VANADATES	=VANADATE
@@ -175,16 +190,22 @@ VANISHES	=VANISH
 VANISHING	=VANISH
 VANITIES	=VANITY
 VANITY	feelings of excessive pride
+VANNED	=VAN
+VANNING	=VAN
 VANQUISH	come out better in a competition, race, or conflict
 VANS	=VAN
 VANTAGE	place or situation affording some advantage
 VANTAGES	=VANTAGE
+VAPE	breathe in mist from an electronic cigarette
+VAPED	=VAPE
+VAPES	=VAPE
 VAPID	lacking taste or flavor or tang
 VAPIDER	=VAPID
 VAPIDEST	=VAPID
 VAPIDITY	the quality of being vapid and unsophisticated
 VAPIDLY	in a vapid manner
 VAPIDNESS	the quality of being vapid and unsophisticated
+VAPING	=VAPE
 VAPOR	a visible suspension in the air of particles of some substance
 VAPORIFIC	(used of substances) capable of being volatilized
 VAPORING	an instance of boastful talk
@@ -198,14 +219,18 @@ VAPORIZE	kill with or as if with a burst of gunfire or electric current or as if
 VAPORIZED	=VAPORIZE
 VAPORIZER	a device that puts out a substance in the form of a vapor
 VAPORIZES	=VAPORIZE
+VAPORLESS	without vapor
+VAPORLIKE	like vapor
 VAPOROUS	so thin as to transmit light
 VAPORS	=VAPOR
+VAPORY	=VAPOR
 VAPOUR	a visible suspension in the air of particles of some substance
 VAPOURISH	resembling or characteristic of vapor
 VAPOURS	=VAPOUR
+VAPOURY	=VAPOUR
 VAQUERO	local names for a cowboy
 VAQUEROS	=VAQUERO
-VAR	a unit of electrical power in an AC circuit equal to the power dissipated when 1 volt produces a current of 1 ampere
+VAR	an electrical unit
 VARA	a Spanish unit of length (about a yard) having different values in different localities
 VARAN	any of various large tropical carnivorous lizards of Africa and Asia and Australia
 VARANS	=VARAN
@@ -224,7 +249,10 @@ VARICELLA	an acute contagious disease caused by herpes varicella zoster virus
 VARICOSE	abnormally swollen or knotty
 VARICOSIS	pathological condition of being varicose or having varicose veins
 VARIED	characterized by variety
+VARIEDLY	=VARIED
 VARIEGATE	change the appearance of, especially by marking with different colors
+VARIER	=VARY
+VARIERS	=VARY
 VARIES	=VARY
 VARIETAL	a wine made principally from one grape and carrying the name of that grape
 VARIETALS	=VARIETAL
@@ -259,10 +287,13 @@ VARUS	a deformity in which part of a limb is turned inward to an abnormal degree
 VARUSES	=VARUS
 VARY	become different in some particular way, without permanently losing one’s or its former characteristics or essence|be at variance with
 VARYING	marked by diversity or difference
-VAS	=VA
+VARYINGLY	=VARYING
+VARYINGS	=VARY
+VAS	a tube in the body
 VASCULAR	of or relating to or having vessels that conduct and circulate fluids
 VASE	an open jar of glass or porcelain used as an ornament or to hold flowers
 VASECTOMY	surgical procedure that removes all or part of the vas deferens
+VASELIKE	like vase
 VASELINE	a trademarked brand of petroleum jelly
 VASELINES	=VASELINE
 VASES	=VASE
@@ -277,16 +308,21 @@ VASTER	=VAST
 VASTEST	=VAST
 VASTLY	to an exceedingly great extent or degree
 VASTNESS	unusual largeness in size or extent or number
+VASTS	=VAST
 VAT	a large open vessel for holding or storing liquids
 VATIC	resembling or characteristic of a prophet or prophecy
 VATICAL	resembling or characteristic of a prophet or prophecy
 VATS	=VAT
+VATTED	=VAT
+VATTING	=VAT
+VAU	a letter of the Hebrew alphabet
 VAULT	a strong room for keeping valuables safe
 VAULTED	=VAULT
 VAULTER	=VAULT
-VAULTERS	=VAULTER
+VAULTERS	=VAULT
 VAULTING	=VAULT
-VAULTINGS	=VAULTING
+VAULTINGS	=VAULT
+VAULTLIKE	like vault
 VAULTS	=VAULT
 VAUNT	extravagant self-praise
 VAUNTED	=VAUNT
@@ -294,46 +330,77 @@ VAUNTER	a very boastful and talkative person
 VAUNTERS	=VAUNTER
 VAUNTING	=VAUNT
 VAUNTS	=VAUNT
+VAUS	=VAU
+VAV	a letter of the Hebrew alphabet
+VAVS	=VAV
+VAW	a letter of the Hebrew alphabet
+VAWS	=VAW
 VEAL	meat from a calf
 VEALS	=VEAL
 VECTOR	a variable quantity that can be resolved into components
+VECTORED	=VECTOR
+VECTORING	=VECTOR
 VECTORS	=VECTOR
 VEDALIA	native to Australia
 VEDALIAS	=VEDALIA
+VEE	the letter V
+VEEJAY	a person who presents music videos
+VEEJAYS	=VEEJAY
+VEEP	a vice president
+VEEPS	=VEEP
 VEER	turn sharply
 VEERED	=VEER
 VEERIES	=VEERY
 VEERING	=VEER
-VEERINGS	=VEERING
+VEERINGS	=VEER
 VEERS	=VEER
 VEERY	tawny brown North American thrush noted for its song
-VEG	edible seeds or roots or stems or leaves or bulbs or tubers or nonsweet fruits of any of numerous herbaceous plant
+VEES	=VEE
+VEG	vegetables
 VEGA	prolific Spanish playwright (1562-1635)
 VEGAN	a strict vegetarian
+VEGANISM	living without using animal products
+VEGANISMS	=VEGANISM
 VEGANS	=VEGAN
 VEGAS	=VEGA
+VEGE	a vegetable
+VEGES	=VEGE
 VEGETABLE	edible seeds or roots or stems or leaves or bulbs or tubers or nonsweet fruits of any of numerous herbaceous plant
 VEGETAL	composed of vegetation or plants
 VEGETATE	lead a passive existence without using one’s body or mind
 VEGETATED	=VEGETATE
 VEGETATES	=VEGETATE
 VEGETIVE	of or relating to an activity that is passive and monotonous
-VEGGIE	edible seeds or roots or stems or leaves or bulbs or tubers or nonsweet fruits of any of numerous herbaceous plant
+VEGGE	a vegetable
+VEGGED	=VEG
+VEGGES	=VEGGE
+VEGGIE	a vegetable
 VEGGIES	=VEGGIE
+VEGGING	=VEG
 VEHEMENCE	intensity or forcefulness of expression
+VEHEMENCY	=VEHEMENCE
 VEHEMENT	marked by extreme intensity of emotions or convictions
 VEHICLE	a conveyance that transports people or objects|a medium for the expression or achievement of something
 VEHICLES	=VEHICLE
 VEHICULAR	of or relating to or intended for (motor) vehicles
 VEIL	to obscure, or conceal with or as if with a veil
 VEILED	having or as if having a veil or concealing cover
+VEILEDLY	=VEILED
+VEILER	=VEIL
+VEILERS	=VEIL
 VEILING	=VEIL
-VEILINGS	=VEILING
+VEILINGS	=VEIL
+VEILLESS	without veil
+VEILLIKE	like veil
 VEILS	=VEIL
 VEIN	a blood vessel that carries blood from the capillaries toward the heart|a distinctive style or manner
 VEINAL	relating to the veins of plants
 VEINED	having or showing markings that resemble veins
+VEINER	=VEIN
+VEINERS	=VEIN
 VEINING	=VEIN
+VEININGS	=VEIN
+VEINLESS	without vein
 VEINLIKE	having or showing markings that resemble veins
 VEINS	=VEIN
 VELA	a constellation in the southern hemisphere between Carina and Pyxis
@@ -363,6 +430,7 @@ VELVETS	=VELVET
 VELVETY	smooth and soft to sight or hearing or touch or taste
 VENA	a blood vessel that carries blood from the capillaries toward the heart
 VENAL	capable of being corrupted
+VENALITY	prostitution of talents or offices or services for reward
 VENALLY	in a corrupt and deceitful manner
 VENATION	the arrangement of veins in a leaf
 VENATIONS	=VENATION
@@ -389,10 +457,12 @@ VENEERED	=VENEER
 VENEERING	=VENEER
 VENEERS	=VENEER
 VENERABLE	impressive by reason of age
+VENERABLY	=VENERABLE
 VENERATE	regard with feelings of respect and reverence
 VENERATED	=VENERATE
 VENERATES	=VENERATE
 VENERATOR	someone who regards with deep respect or reverence
+VENEREAL	of or relating to the external sex organs
 VENETIAN	a resident of Venice
 VENETIANS	=VENETIAN
 VENGEANCE	the act of taking revenge especially in the next life
@@ -419,7 +489,8 @@ VENTER	a speaker who expresses or gives vent to a personal opinion or grievance
 VENTERS	=VENTER
 VENTILATE	expose to cool or cold air so as to cool or freshen
 VENTING	=VENT
-VENTINGS	=VENTING
+VENTINGS	=VENT
+VENTLESS	without vent
 VENTOSE	sixth month of the Revolutionary calendar (February and March)
 VENTRAL	toward or on or near the belly (front of a primate or lower surface of a lower animal)
 VENTRALLY	in a ventral location or direction
@@ -455,6 +526,7 @@ VERBALISE	be verbose
 VERBALISM	the communication (in speech or writing) of your beliefs or opinions
 VERBALIZE	be verbose
 VERBALLY	as a verb
+VERBALS	=VERBAL
 VERBASCUM	genus of coarse herbs and subshrubs mostly with woolly leaves
 VERBATIM	in precisely the same words used by a writer or speaker
 VERBENA	any of numerous tropical or subtropical American plants of the genus Verbena grown for their showy spikes of variously colored flowers
@@ -464,6 +536,7 @@ VERBIAGES	=VERBIAGE
 VERBIFIED	=VERBIFY
 VERBIFIES	=VERBIFY
 VERBIFY	make into a verb
+VERBLESS	without verb
 VERBOSE	using or containing too many words
 VERBOSELY	in a verbose manner
 VERBOSER	=VERBOSE
@@ -473,6 +546,7 @@ VERBOTEN	excluded from use or mention
 VERBS	=VERB
 VERDANCY	the lush appearance of flourishing vegetation
 VERDANT	characterized by abundance of verdure
+VERDANTLY	=VERDANT
 VERDI	Italian operatic composer (1813-1901)
 VERDICT	the findings of a jury on issues of fact submitted to it for decision
 VERDICTS	=VERDICT
@@ -498,6 +572,7 @@ VERIFY	confirm the truth of
 VERIFYING	=VERIFY
 VERILY	in truth
 VERITABLE	often used as intensifiers
+VERITABLY	=VERITABLE
 VERITIES	=VERITY
 VERITY	conformity to reality or actuality
 VERMICIDE	an agent that kills worms (especially those in the intestines)
@@ -505,11 +580,13 @@ VERMIFORM	resembling a worm
 VERMIFUGE	a medication capable of causing the evacuation of parasitic intestinal worms
 VERMILION	of a vivid red to reddish-orange color
 VERMIN	an irritating or obnoxious person
+VERMINOUS	of the nature of vermin
 VERMINS	=VERMIN
 VERMIS	the narrow central part of the cerebellum between the two hemispheres
 VERMOUTH	any of several white wines flavored with aromatic herbs
 VERMOUTHS	=VERMOUTH
 VERNAL	suggestive of youth
+VERNALLY	=VERNAL
 VERNATION	the arrangement of young leaves in a leaf bud before it opens
 VERNIER	a small movable scale that slides along a main scale
 VERNIERS	=VERNIER
@@ -521,8 +598,10 @@ VERONALS	=VERONAL
 VERONICA	any plant of the genus Veronica
 VERONICAS	=VERONICA
 VERRUCA	a firm abnormal elevated blemish on the skin
+VERRUCAE	=VERRUCA
 VERRUCAS	=VERRUCA
 VERRUCOSE	(of skin) covered with warts or projections that resemble warts
+VERSA	turned about, as in “vice versa”
 VERSANT	the side or slope of a mountain
 VERSANTS	=VERSANT
 VERSATILE	having great diversity or variety
@@ -537,18 +616,22 @@ VERSIFIES	=VERSIFY
 VERSIFY	compose verses or put into verse
 VERSING	=VERSE
 VERSION	an interpretation of a matter from a particular viewpoint|something a little different from others of the same type
+VERSIONED	=VERSION
 VERSIONS	=VERSION
 VERSO	left-hand page
 VERSOS	=VERSO
 VERST	a Russian unit of length (1.067 km)
 VERSTS	=VERST
+VERSUS	against, in a contest
 VERTEBRA	one of the bony segments of the spinal column
+VERTEBRAE	=VERTEBRA
 VERTEBRAL	of or relating to or constituting vertebrae
 VERTEBRAS	=VERTEBRA
 VERTEX	the point of intersection of lines or the point opposite the base of a figure
 VERTEXES	=VERTEX
 VERTICAL	at right angles to the plane of the horizon or a base line
 VERTICALS	=VERTICAL
+VERTICES	=VERTEX
 VERTICIL	a whorl of leaves growing around a stem
 VERTICILS	=VERTICIL
 VERTIGO	a reeling sensation
@@ -592,7 +675,10 @@ VESTIGE	an indication that something has been present
 VESTIGES	=VESTIGE
 VESTIGIAL	not fully developed in mature animals
 VESTING	=VEST
+VESTINGS	=VEST
 VESTITURE	an archaic term for clothing
+VESTLESS	without vest
+VESTLIKE	like vest
 VESTMENT	gown (especially ceremonial garments) worn by the clergy
 VESTMENTS	=VESTMENT
 VESTRIES	=VESTRY
@@ -614,37 +700,46 @@ VETERAN	rendered competent through trial and experience|a serviceman who has see
 VETERANS	=VETERAN
 VETO	a vote that blocks a decision
 VETOED	=VETO
+VETOER	=VETO
+VETOERS	=VETO
 VETOES	=VETO
 VETOING	=VETO
+VETOLESS	without veto
 VETS	=VET
 VETTED	=VET
 VETTING	=VET
-VEX	cause annoyance in
+VEX	annoy
 VEXATION	anger produced by some annoying irritation
 VEXATIONS	=VEXATION
 VEXATIOUS	causing irritation or annoyance
 VEXED	=VEX
-VEXER	someone given to teasing (as by mocking or stirring curiosity)
-VEXERS	=VEXER
+VEXER	=VEX
+VEXERS	=VEX
 VEXES	=VEX
 VEXING	=VEX
+VEXINGS	=VEX
 VI	denoting a quantity consisting of six items or units
+VIA	by way of
 VIABILITY	(of living things) capable of normal growth and development
 VIABLE	capable of being done with means at hand and circumstances as they are
+VIABLY	=VIABLE
 VIADUCT	bridge consisting of a series of arches supported by piers used to carry a road over a valley
 VIADUCTS	=VIADUCT
 VIAL	a small bottle that contains a drug
 VIALS	=VIAL
 VIAND	a choice or delicious dish
 VIANDS	=VIAND
+VIAS	=VIA
 VIATICAL	pertaining to the purchase of insurance policies from terminally ill policy holders
-VIBE	a distinctive emotional aura experienced instinctively
+VIBE	a mood or feeling a place gives off
 VIBES	=VIBE
+VIBEY	with a good mood
 VIBIST	a musician who plays the vibraphone
 VIBISTS	=VIBIST
 VIBRAHARP	a percussion instrument similar to a xylophone but having metal bars and rotating disks in the resonators that produce a vibrato sound
 VIBRANCY	having the character of a loud deep sound
 VIBRANT	vigorous and animated
+VIBRANTLY	=VIBRANT
 VIBRATE	shake, quiver, or throb
 VIBRATED	=VIBRATE
 VIBRATES	=VIBRATE
@@ -669,6 +764,9 @@ VICARIOUS	experienced at secondhand
 VICARS	=VICAR
 VICARSHIP	the religious institution under the authority of a vicar
 VICE	moral weakness
+VICED	=VICE
+VICELESS	without vice
+VICELIKE	like vice
 VICENARY	of or relating to or based on 20
 VICENNIAL	occurring once every 20 years
 VICEREGAL	of or relating to a viceroy
@@ -679,6 +777,7 @@ VICES	=VICE
 VICHIES	=VICHY
 VICHY	a town in central France (south of Paris) noted for hot mineral springs
 VICINAL	belonging to or limited to a vicinity
+VICING	=VICE
 VICINITY	a surrounding or nearby region
 VICIOUS	(of persons or their actions) able or disposed to inflict pain or suffering
 VICIOUSLY	in a vicious manner
@@ -700,16 +799,21 @@ VICUGNA	a genus of Camelidae
 VICUGNAS	=VICUGNA
 VICUNA	the wool of the vicuna
 VICUNAS	=VICUNA
+VID	a video
 VIDELICET	as follows
 VIDEO	the visible part of a television transmission
 VIDEODISC	a digital recording on an optical disk that can be played on a computer or a television set
 VIDEODISK	a digital recording on an optical disk that can be played on a computer or a television set
+VIDEOED	=VIDEO
+VIDEOING	=VIDEO
 VIDEOS	=VIDEO
 VIDEOTAPE	a video recording made on magnetic tape
+VIDS	=VID
 VIE	compete for something
 VIED	=VIE
 VIENNA	the capital and largest city of Austria
 VIER	=VI
+VIERS	=VIE
 VIES	=VIE
 VIEW	a way of regarding situations or topics etc.|deem to be
 VIEWABLE	capable of being viewed
@@ -717,10 +821,11 @@ VIEWED	=VIEW
 VIEWER	a close observer
 VIEWERS	the audience reached by television
 VIEWING	=VIEW
-VIEWINGS	=VIEWING
+VIEWINGS	=VIEW
 VIEWLESS	not having or expressing opinions or views
 VIEWPOINT	a mental position from which things are viewed
 VIEWS	=VIEW
+VIG	a gambling house’s cut
 VIGESIMAL	relating to or based on the number twenty
 VIGIL	a period of sleeplessness
 VIGILANCE	the process of paying close and continuous attention
@@ -728,6 +833,7 @@ VIGILANT	carefully observant or attentive
 VIGILANTE	member of a vigilance committee
 VIGILS	=VIGIL
 VIGNETTE	a brief literary description
+VIGNETTED	=VIGNETTE
 VIGNETTES	=VIGNETTE
 VIGOR	forceful exertion
 VIGORISH	an exorbitant or unlawful rate of interest
@@ -735,6 +841,7 @@ VIGOROUS	characterized by forceful and energetic action or activity
 VIGORS	=VIGOR
 VIGOUR	forceful exertion
 VIGOURS	=VIGOUR
+VIGS	=VIG
 VIKING	any of the Scandinavian people who raided the coasts of Europe from the 8th to the 11th centuries
 VIKINGS	=VIKING
 VILE	morally reprehensible
@@ -742,8 +849,12 @@ VILELY	in a vile manner
 VILENESS	the quality of being wicked
 VILER	=VILE
 VILEST	=VILE
+VILIFIED	=VILIFY
 VILIFIER	one who attacks the reputation of another by slander or libel
 VILIFIERS	=VILIFIER
+VILIFIES	=VILIFY
+VILIFY	spread negative information about
+VILIFYING	=VILIFY
 VILIPEND	belittle
 VILIPENDS	=VILIPEND
 VILLA	detached or semidetached suburban house
@@ -760,15 +871,20 @@ VILLEINS	=VILLEIN
 VILLUS	a minute hairlike projection on mucous membrane
 VIM	a healthy capacity for vigorous activity
 VIMS	=VIM
+VIN	wine, in French
 VINACEOUS	of or relating to wine
 VINCA	periwinkles: low creeping evergreen perennials
 VINCAS	=VINCA
 VINCIBLE	susceptible to being defeated
 VINDICATE	show to be right by providing justification or proof
 VINE	a plant with a weak stem that derives support from climbing, twining, or creeping along a surface
+VINED	=VIN
 VINEGAR	sour-tasting liquid produced usually by oxidation of the alcohol in wine or cider and used as a condiment or food preservative
 VINEGARS	=VINEGAR
 VINEGARY	tasting or smelling like vinegar
+VINELESS	without vine
+VINELIKE	like vine
+VINER	=VIN
 VINERIES	=VINERY
 VINERY	a farm of grapevines where wine grapes are produced
 VINES	=VINE
@@ -780,9 +896,11 @@ VINIFIED	=VINIFY
 VINIFIES	=VINIFY
 VINIFY	convert a juice into wine by fermentation
 VINIFYING	=VINIFY
+VINING	=VIN
 VINO	fermented juice (of grapes especially)
 VINOS	=VINO
 VINOUS	of or relating to wine
+VINS	=VIN
 VINTAGE	a season’s yield of wine from a vineyard
 VINTAGER	a person who harvests grapes for making wine
 VINTAGERS	=VINTAGER
@@ -797,6 +915,8 @@ VIOLABLE	capable of being violated
 VIOLAS	=VIOLA
 VIOLATE	fail to agree with|act in disregard of laws, rules, contracts, or promises
 VIOLATED	=VIOLATE
+VIOLATER	=VIOLATE
+VIOLATERS	=VIOLATE
 VIOLATES	=VIOLATE
 VIOLATING	=VIOLATE
 VIOLATION	a crime less serious than a felony
@@ -838,6 +958,8 @@ VIRGINALS	=VIRGINAL
 VIRGINIA	a state in the eastern United States
 VIRGINIAS	=VIRGINIA
 VIRGINITY	the condition or quality of being a virgin
+VIRGINLY	=VIRGIN
+VIRGINS	=VIRGIN
 VIRGO	a person who is born while the sun is in Virgo
 VIRGULE	a punctuation mark (/) used to separate related items of information
 VIRGULES	=VIRGULE
@@ -846,9 +968,11 @@ VIRICIDE	an agent (physical or chemical) that inactivates or destroys viruses
 VIRICIDES	=VIRICIDE
 VIRIDITY	green color or pigment
 VIRILE	characterized by energy and vigor
+VIRILELY	=VIRILE
 VIRILISE	produce virilism in or cause to assume masculine characteristics, as through a hormonal imbalance or hormone therapy
 VIRILISED	=VIRILISE
 VIRILISES	=VIRILISE
+VIRILITY	the trait of being manly
 VIRILIZE	produce virilism in or cause to assume masculine characteristics, as through a hormonal imbalance or hormone therapy
 VIRILIZED	=VIRILIZE
 VIRILIZES	=VIRILIZE
@@ -876,9 +1000,10 @@ VIRULENCY	extreme harmfulness (as the capacity of a microorganism to cause disea
 VIRULENT	extremely poisonous or injurious
 VIRUS	ultramicroscopic infectious agent that replicates itself only within cells of living hosts
 VIRUSES	=VIRUS
+VIRUSLIKE	like virus
 VIRUSOID	the smallest of viruses
 VIRUSOIDS	=VIRUSOID
-VIS	=VI
+VIS	force, in Latin
 VISA	an endorsement made in a passport that allows the bearer to enter the country issuing it
 VISAED	=VISA
 VISAGE	the human face
@@ -904,19 +1029,26 @@ VISCUM	type genus of the Viscaceae: Old World evergreen shrubs parasitic on many
 VISCUMS	=VISCUM
 VISCUS	a main organ that is situated inside the body
 VISE	a holding device attached to a workbench
+VISED	=VIS
 VISELIKE	clamped as in a vise
 VISES	=VISE
 VISIBLE	capable of being seen
 VISIBLY	in a visible manner
+VISING	=VIS
 VISION	a vivid mental image|the ability to see
 VISIONARY	a person given to fanciful speculations and enthusiasms with little regard for what is actually possible
+VISIONED	=VISION
+VISIONING	=VISION
 VISIONS	=VISION
 VISIT	go to see a place, as for entertainment|go to certain places as for sightseeing
+VISITABLE	=VISIT
 VISITANT	someone who visits
 VISITANTS	=VISITANT
 VISITED	=VISIT
+VISITER	=VISIT
+VISITERS	=VISIT
 VISITING	=VISIT
-VISITINGS	=VISITING
+VISITINGS	=VISIT
 VISITOR	someone who visits
 VISITORS	=VISITOR
 VISITS	=VISIT
@@ -924,11 +1056,14 @@ VISOR	a piece of armor plate fixed or hinged to a medieval helmet to protect the
 VISORED	having or provided with a visor or a visor of a particular kind
 VISORS	=VISOR
 VISTA	the visual percept of a region
+VISTALESS	without vista
 VISTAS	=VISTA
 VISUAL	relating to or using sight
 VISUALISE	view the outline of by means of an X-ray
 VISUALIZE	imagine
 VISUALLY	with respect to vision
+VISUALS	=VISUAL
+VITA	a short account of someone’s life
 VITAL	urgently needed
 VITALISE	give life to
 VITALISED	=VITALISE
@@ -948,6 +1083,7 @@ VITALNESS	the quality possessed by something that you cannot possibly do without
 VITALS	a bodily organ that is essential for life
 VITAMIN	any of a group of organic substances essential in small quantities to normal metabolism
 VITAMINS	=VITAMIN
+VITAS	=VITA
 VITELLUS	nutritive material of an ovum stored for the nutrition of an embryo
 VITIATE	corrupt morally or by intemperance or sensuality
 VITIATED	=VITIATE
@@ -966,6 +1102,7 @@ VITRIOL	a highly corrosive acid made from sulfur dioxide
 VITRIOLED	=VITRIOL
 VITRIOLIC	harsh or corrosive in tone
 VITRIOLS	=VITRIOL
+VITTLES	food, in old speech
 VIVA	an examination conducted by spoken communication
 VIVACE	(of tempo) very fast and lively
 VIVACIOUS	vigorous and animated
@@ -982,6 +1119,8 @@ VIVIDEST	=VIVID
 VIVIDLY	in a vivid manner
 VIVIDNESS	interest and variety and intensity
 VIVIFIED	=VIVIFY
+VIVIFIER	=VIVIFY
+VIVIFIERS	=VIVIFY
 VIVIFIES	=VIVIFY
 VIVIFY	give new life or energy to
 VIVIFYING	=VIVIFY
@@ -996,6 +1135,12 @@ VIZOR	a piece of armor plate fixed or hinged to a medieval helmet to protect the
 VIZORS	=VIZOR
 VIZSLA	Hungarian hunting dog resembling the Weimaraner but having a rich deep red coat
 VIZSLAS	=VIZSLA
+VLIES	=VLY
+VLOG	a video diary online
+VLOGGER	=VLOG
+VLOGGING	=VLOG
+VLOGS	=VLOG
+VLY	a swamp or marsh
 VOCABLE	a word that is spoken aloud
 VOCABLES	=VOCABLE
 VOCAL	relating to or designed for or using the singing voice
@@ -1013,6 +1158,7 @@ VOCALIZED	=VOCALIZE
 VOCALIZER	an organism that can utter vocal sounds
 VOCALIZES	=VOCALIZE
 VOCALLY	in a vocal manner
+VOCALNESS	=VOCAL
 VOCALS	=VOCAL
 VOCATION	the particular occupation for which you are trained
 VOCATIONS	=VOCATION
@@ -1022,6 +1168,8 @@ VODKA	unaged colorless liquor originating in Russia
 VODKAS	=VODKA
 VODOUN	a religious cult practiced chiefly in Caribbean countries (especially Haiti)
 VODOUNS	=VODOUN
+VOE	a small bay in Shetland
+VOES	=VOE
 VOGUE	the popular taste at a given time
 VOGUES	=VOGUE
 VOGUISH	elegant and stylish
@@ -1033,19 +1181,22 @@ VOICER	someone who regulates the tone of organ pipes
 VOICERS	=VOICER
 VOICES	=VOICE
 VOICING	=VOICE
-VOICINGS	=VOICING
+VOICINGS	=VOICE
 VOID	lacking any legal or binding force
 VOIDABLE	capable of being rescinded or voided
 VOIDANCE	the act of removing the contents of something
 VOIDANCES	=VOIDANCE
 VOIDED	=VOID
 VOIDER	=VOID
-VOIDERS	=VOIDER
+VOIDERS	=VOID
 VOIDING	=VOID
-VOIDINGS	=VOIDING
+VOIDINGS	=VOID
+VOIDNESS	=VOID
 VOIDS	=VOID
+VOILA	there it is
 VOILE	a light semitransparent fabric
 VOILES	=VOILE
+VOL	a pair of wings, on a coat of arms
 VOLANT	with wings extended in a flying position
 VOLAR	relating to the palm of the hand or the sole of the foot
 VOLARIES	=VOLARY
@@ -1058,13 +1209,16 @@ VOLCANO	a fissure in the earth’s crust through which molten lava and gases eru
 VOLCANOES	=VOLCANO
 VOLCANOS	=VOLCANO
 VOLE	any of various small mouselike rodents of the family Cricetidae having a stout short-tailed body and inconspicuous ears and inhabiting fields or meadows
+VOLED	=VOL
 VOLES	=VOLE
+VOLING	=VOL
 VOLITION	the capability of conscious choice and decision and intention
 VOLITIONS	=VOLITION
 VOLLEY	rapid simultaneous discharge of firearms
 VOLLEYED	=VOLLEY
 VOLLEYING	=VOLLEY
 VOLLEYS	=VOLLEY
+VOLS	=VOL
 VOLT	a unit of potential equal to the potential difference between two points on a conductor carrying a current of 1 ampere when the power dissipated between the two points is 1 watt
 VOLTA	Italian physicist after whom the volt is named
 VOLTAGE	the rate at which energy is drawn from a source that produces a flow of electricity in a circuit
@@ -1109,13 +1263,20 @@ VOODOOED	=VOODOO
 VOODOOING	=VOODOO
 VOODOOISM	a religious cult practiced chiefly in Caribbean countries (especially Haiti)
 VOODOOS	=VOODOO
+VOR	warn, in old writing
 VORACIOUS	excessively greedy and grasping
 VORACITY	excessive desire to eat
+VORRED	=VOR
+VORRING	=VOR
+VORS	=VOR
 VORTEX	the shape of something rotating rapidly
 VORTEXES	=VORTEX
+VORTICES	=VORTEX
+VOTABLE	=VOTE
 VOTARIES	=VOTARY
 VOTARY	one bound by vows to a religion or life of worship or service
 VOTE	express one’s preference for a candidate or for a measure or resolution|a choice that is made by counting the number of people in favor of each alternative
+VOTEABLE	=VOTE
 VOTED	=VOTE
 VOTELESS	deprived of the rights of citizenship especially the right to vote
 VOTER	a citizen who has a legal right to vote
@@ -1124,6 +1285,7 @@ VOTES	=VOTE
 VOTING	a choice that is made by counting the number of people in favor of each alternative
 VOTINGS	=VOTING
 VOTIVE	dedicated in fulfillment of a vow
+VOTIVELY	=VOTIVE
 VOUCH	give personal assurance
 VOUCHED	=VOUCH
 VOUCHEE	a person called into court to defend a title
@@ -1148,28 +1310,39 @@ VOWELISES	=VOWELISE
 VOWELIZE	pronounce as a vowel
 VOWELIZED	=VOWELIZE
 VOWELIZES	=VOWELIZE
+VOWELLESS	without vowel
 VOWELS	=VOWEL
 VOWER	someone who makes a solemn promise to do something or behave in a certain way
 VOWERS	=VOWER
 VOWING	=VOW
 VOWS	=VOW
-VOX	the sound made by the vibration of vocal folds modified by the resonance of the vocal tract
+VOX	a voice
 VOYAGE	an act of traveling by water
 VOYAGED	=VOYAGE
 VOYAGER	a traveler to a distant land (especially one who travels by sea)
 VOYAGERS	=VOYAGER
 VOYAGES	=VOYAGE
+VOYAGEUR	a boatman of the old Canadian fur trade
+VOYAGEURS	=VOYAGEUR
 VOYAGING	=VOYAGE
+VOYEURISM	a perversion in which a person receives sexual gratification from seeing the genitalia of others or witnessing others’ sexual behavior
 VROOM	the roaring sound made by a motor that is running at high speed
 VROOMED	=VROOM
 VROOMING	=VROOM
 VROOMS	=VROOM
+VUG	a small hole in a rock lined with crystals
+VUGS	=VUG
 VULCAN	god of fire and metal working
 VULCANISE	undergo vulcanization
 VULCANITE	a hard nonresilient rubber formed by vulcanizing natural rubber
 VULCANIZE	undergo vulcanization
 VULCANS	=VULCAN
+VULGAR	lacking refinement or cultivation or taste
+VULGARER	=VULGAR
+VULGAREST	=VULGAR
+VULGARIAN	a vulgar person (especially someone who makes a vulgar display of wealth)
 VULGARISE	cater to popular taste to make popular and present to the general public
+VULGARISM	the quality of lacking taste and refinement
 VULGARITY	the quality of lacking taste and refinement
 VULGARIZE	cater to popular taste to make popular and present to the general public
 VULGARLY	in a smutty manner
@@ -1179,4 +1352,7 @@ VULPINE	resembling or characteristic of a fox
 VULTURE	any of various large diurnal birds of prey having naked heads and weak claws and feeding chiefly on carrion
 VULTURES	=VULTURE
 VULTURINE	living by preying on other animals especially by catching living prey
-VULTUROUS	living by preying on other animals especially by catching living prey`;
+VULTUROUS	living by preying on other animals especially by catching living prey
+VUVUZELA	a loud plastic horn blown at soccer games
+VUVUZELAS	=VUVUZELA
+VYING	=VIE`;

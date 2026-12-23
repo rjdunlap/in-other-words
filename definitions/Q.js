@@ -7,7 +7,7 @@ QADI	an Islamic judge
 QADIS	=QADI
 QAT	the leaves of the shrub Catha edulis which are chewed like tobacco or used to make tea
 QATS	=QAT
-QI	the circulating life energy that in Chinese philosophy is thought to be inherent in all things
+QI	life energy, in Chinese thought
 QIBLA	the direction of the Kaaba toward which Muslims turn for their daily prayers
 QIBLAS	=QIBLA
 QIN	the Chinese dynasty that established the first centralized imperial government and built much of the Great Wall
@@ -15,14 +15,16 @@ QINDARKA	100 qindarka equal 1 lek in Albania
 QINS	=QIN
 QINTAR	100 qindarka equal 1 lek in Albania
 QINTARS	=QINTAR
-QIS	=QI
+QIS	life energies, in Chinese thought
 QOPH	the 19th letter of the Hebrew alphabet
 QOPHS	=QOPH
+QUA	in the role of
 QUAALUDE	sedative-hypnotic drug (trade name Quaalude) that is a drug of abuse
 QUAALUDES	=QUAALUDE
 QUACK	an untrained person who pretends to be a physician and who dispenses medical advice|medically unqualified
 QUACKED	=QUACK
 QUACKER	=QUACK
+QUACKERS	=QUACK
 QUACKERY	medical practice and advice based on observation and experience in ignorance of scientific findings
 QUACKING	=QUACK
 QUACKS	=QUACK
@@ -64,6 +66,7 @@ QUAHOGS	=QUAHOG
 QUAIL	draw back, as with fear or pain
 QUAILED	=QUAIL
 QUAILING	=QUAIL
+QUAILINGS	=QUAIL
 QUAILS	=QUAIL
 QUAINT	strange in an interesting or pleasing way
 QUAINTER	=QUAINT
@@ -75,6 +78,8 @@ QUAKER	one who quakes and trembles with (or as with) fear
 QUAKERS	=QUAKER
 QUAKES	=QUAKE
 QUAKING	=QUAKE
+QUAKINGS	=QUAKE
+QUAKY	=QUAKE
 QUALIFIED	meeting the proper standards and requirements and training for an office or position or task
 QUALIFIER	a contestant who meets certain requirements and so qualifies to take part in the next stage of competition
 QUALIFIES	=QUALIFY
@@ -82,6 +87,8 @@ QUALIFY	prove capable or fit|pronounce fit or able
 QUALITIES	=QUALITY
 QUALITY	an essential and distinguishing attribute of something or someone|a degree or grade of excellence or worth
 QUALM	uneasiness about the fitness of an action
+QUALMISH	=QUALM
+QUALMLESS	without qualm
 QUALMS	=QUALM
 QUAMASH	any of several plants of the genus Camassia
 QUAMASHES	=QUAMASH
@@ -92,6 +99,7 @@ QUANDONG	Australian tree with edible flesh and edible nutlike seed
 QUANDONGS	=QUANDONG
 QUANGO	a quasi nongovernmental organization
 QUANGOS	=QUANGO
+QUANTA	=QUANTUM
 QUANTAL	of or relating to a quantum or capable of existing in only one of two states
 QUANTIC	a homogeneous polynomial having at least two variables
 QUANTICS	=QUANTIC
@@ -148,6 +156,8 @@ QUASAR	a starlike object that may send out radio waves and other forms of energy
 QUASARS	=QUASAR
 QUASH	put down by force or intimidation
 QUASHED	=QUASH
+QUASHER	=QUASH
+QUASHERS	=QUASH
 QUASHES	=QUASH
 QUASHING	=QUASH
 QUASI	having some resemblance
@@ -161,10 +171,13 @@ QUAVER	a tremulous sound
 QUAVERED	=QUAVER
 QUAVERING	(of the voice) quivering as from weakness or fear
 QUAVERS	=QUAVER
+QUAVERY	=QUAVER
 QUAY	wharf usually built parallel to the shoreline
 QUAYAGE	a fee charged for the use of a wharf or quay
 QUAYAGES	=QUAYAGE
 QUAYS	=QUAY
+QUAYSIDE	the area beside a quay
+QUAYSIDES	=QUAYSIDE
 QUEASIER	=QUEASY
 QUEASIEST	=QUEASY
 QUEASILY	in a queasy manner
@@ -175,17 +188,29 @@ QUEEN	the only fertile female in a colony of social insects such as bees and ant
 QUEENED	=QUEEN
 QUEENFISH	silvery and bluish drumfish of shallow California coastal waters
 QUEENING	=QUEEN
+QUEENLESS	without queen
 QUEENLIER	=QUEENLY
 QUEENLY	having the rank of or resembling or befitting a queen
 QUEENS	=QUEEN
+QUEER	strange|not heterosexual
+QUEERED	=QUEER
+QUEERER	=QUEER
+QUEEREST	=QUEER
+QUEERING	=QUEER
 QUEERLY	in a strange manner
 QUEERNESS	a strange attitude or habit
+QUEERS	=QUEER
 QUELL	suppress or crush completely
+QUELLABLE	=QUELL
 QUELLED	=QUELL
+QUELLER	=QUELL
+QUELLERS	=QUELL
 QUELLING	=QUELL
 QUELLS	=QUELL
 QUENCH	satisfy (thirst)
 QUENCHED	=QUENCH
+QUENCHER	=QUENCH
+QUENCHERS	=QUENCH
 QUENCHES	=QUENCH
 QUENCHING	=QUENCH
 QUERIED	=QUERY
@@ -197,6 +222,7 @@ QUERNS	=QUERN
 QUERULOUS	habitually complaining
 QUERY	pose a question
 QUERYING	=QUERY
+QUERYINGS	=QUERY
 QUEST	a search for an alternative that meets cognitive criteria
 QUESTED	=QUEST
 QUESTER	someone making a search or inquiry
@@ -231,6 +257,7 @@ QUICKENER	an agent that gives or restores life or vigor
 QUICKENS	=QUICKEN
 QUICKER	more quickly
 QUICKEST	=QUICK
+QUICKFIRE	following very fast
 QUICKIE	hurried repair
 QUICKIES	=QUICKY
 QUICKLIME	a white crystalline oxide used in the production of calcium hydroxide
@@ -258,8 +285,10 @@ QUIETEN	become quiet or quieter
 QUIETENED	=QUIETEN
 QUIETENS	=QUIETEN
 QUIETER	=QUIET
+QUIETERS	=QUIET
 QUIETEST	=QUIET
 QUIETING	=QUIET
+QUIETINGS	=QUIET
 QUIETISM	a form of religious mysticism requiring withdrawal from all human effort and passive contemplation of God
 QUIETISMS	=QUIETISM
 QUIETIST	a religious mystic who follows quietism
@@ -278,8 +307,10 @@ QUILLS	=QUILL
 QUILLWORT	any of several spore-bearing aquatic or marsh plants having short rhizomes and leaves resembling quills
 QUILT	bedding made of two layers of cloth filled with stuffing and stitched together
 QUILTED	made of layers of fabric held together by patterned stitching
+QUILTER	a person who makes quilts
+QUILTERS	=QUILTER
 QUILTING	=QUILT
-QUILTINGS	=QUILTING
+QUILTINGS	=QUILT
 QUILTS	=QUILT
 QUIN	one of five children born at the same time from the same pregnancy
 QUINCE	small Asian tree with pinkish flowers and pear-shaped fruit
@@ -289,6 +320,8 @@ QUINES	=QUINE
 QUINIDINE	cardiac drug (trade names Quinidex and Quinora) used to treat certain heart arrhythmias
 QUININE	a bitter alkaloid extracted from chinchona bark
 QUININES	=QUININE
+QUINOA	a grain-like seed from South America
+QUINOAS	=QUINOA
 QUINONE	any of a class of aromatic yellow compounds including several that are biologically important as coenzymes or acceptors or vitamins
 QUINONES	=QUINONE
 QUINS	=QUIN
@@ -304,8 +337,12 @@ QUINTS	=QUINT
 QUINTUPLE	a set of five similar things considered as a unit
 QUIP	make jokes or quips
 QUIPPED	=QUIP
+QUIPPER	=QUIP
+QUIPPERS	=QUIP
 QUIPPING	=QUIP
 QUIPS	=QUIP
+QUIPSTER	a person who makes witty remarks
+QUIPSTERS	=QUIPSTER
 QUIPU	calculator consisting of a cord with attached cords
 QUIPUS	=QUIPU
 QUIRE	a quantity of paper
@@ -332,24 +369,36 @@ QUITTED	=QUIT
 QUITTER	a person who gives up too easily
 QUITTERS	=QUITTER
 QUITTING	=QUIT
+QUITTOR	=QUIT
+QUITTORS	=QUIT
 QUIVER	shake with fast, tremulous movements
 QUIVERED	=QUIVER
+QUIVERER	=QUIVER
+QUIVERERS	=QUIVER
 QUIVERING	=QUIVER
 QUIVERS	=QUIVER
+QUIVERY	=QUIVER
 QUIXOTIC	not sensible about practical matters
 QUIXOTISM	quixotic (romantic and impractical) behavior
 QUIZ	an examination consisting of a few short questions
 QUIZZED	=QUIZ
 QUIZZER	someone who administers a test to determine your qualifications
 QUIZZERS	=QUIZZER
+QUIZZES	=QUIZ
 QUIZZICAL	playfully vexing (especially by ridicule)
 QUIZZING	=QUIZ
+QUO	something, as in “quid pro quo”
 QUODLIBET	an issue that is presented for formal disputation
 QUOIN	expandable metal or wooden wedge used by printers to lock up a form within a chase
 QUOINS	=QUOIN
 QUOIT	game equipment consisting of a ring of iron or circle of rope used in playing the game of quoits
+QUOITED	=QUOIT
+QUOITING	=QUOIT
 QUOITS	=QUOIT
+QUOKKA	a small smiling Australian animal
+QUOKKAS	=QUOKKA
 QUONDAM	belonging to some prior time
+QUORATE	with enough people present to vote
 QUORUM	a gathering of the minimal number of members of an organization to conduct business
 QUORUMS	=QUORUM
 QUOTA	a prescribed number
@@ -361,9 +410,13 @@ QUOTED	=QUOTE
 QUOTER	a communicator (speaker or writer) who uses quotations
 QUOTERS	=QUOTER
 QUOTES	=QUOTE
+QUOTH	said, in old writing
 QUOTIDIAN	found in the ordinary course of events
 QUOTIENT	the ratio of two quantities to be divided
 QUOTIENTS	=QUOTIENT
 QUOTING	=QUOTE
 QURUSH	20 qurush equal 1 riyal in Saudi Arabia
-QURUSHES	=QURUSH`;
+QURUSHES	=QURUSH
+QWERTIES	=QWERTY
+QWERTY	the usual layout of a keyboard
+QWERTYS	=QWERTY`;

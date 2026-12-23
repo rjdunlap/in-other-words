@@ -1,17 +1,20 @@
 // From WordNet: see LICENSE.txt.
-export default `PABLUM	worthless or oversimplified ideas
+export default `PA	a father
+PABLUM	worthless or oversimplified ideas
 PABLUMS	=PABLUM
 PABULUM	any substance that can be used as food
 PABULUMS	=PABULUM
-PAC	committee formed by a special-interest group to raise money for their favorite political candidates
+PAC	a warm boot liner
 PACA	large burrowing rodent of South America and Central America
+PACABLE	=PACE
 PACAS	=PACA
 PACE	the rate of moving (especially walking or running)|walk with slow or fast paces
 PACED	=PACE
 PACEMAKER	a leading instance in its field
-PACER	a horse used to set the pace in racing
-PACERS	=PACER
+PACER	=PAC
+PACERS	=PAC
 PACES	=PACE
+PACEY	=PACE
 PACHA	a civil or military authority in Turkey or Egypt
 PACHAS	=PACHA
 PACHINKO	a Japanese pinball game played on a vertical board
@@ -24,6 +27,8 @@ PACHUCO	a Mexican-American teenager who belongs to a neighborhood gang and who d
 PACHUCOS	=PACHUCO
 PACHYDERM	any of various nonruminant hoofed mammals having very thick skin: elephant
 PACHYTENE	the third stage of the prophase of meiosis
+PACIER	=PAC
+PACIEST	=PAC
 PACIFIC	disposed to peace or of a peaceful nature
 PACIFIED	=PACIFY
 PACIFIER	a rubber teat for a baby to suck on
@@ -40,6 +45,8 @@ PACK	arrange in a container
 PACKABLE	capable of being packed
 PACKAGE	a collection of things wrapped or boxed together|a wrapped container
 PACKAGED	=PACKAGE
+PACKAGER	=PACKAGE
+PACKAGERS	=PACKAGE
 PACKAGES	=PACKAGE
 PACKAGING	the business of packing
 PACKED	extremely crowed or filled to capacity
@@ -60,22 +67,27 @@ PACKSACKS	=PACKSACK
 PACS	=PAC
 PACT	a written agreement between two states or sovereigns
 PACTS	=PACT
+PACY	=PAC
 PAD	a number of sheets of paper fastened together along one edge
 PADAUK	tree native to southeastern Asia having reddish wood with a mottled or striped black grain
 PADAUKS	=PADAUK
 PADDED	softened by the addition of cushions or padding
 PADDER	a highwayman who robs on foot
 PADDERS	=PADDER
+PADDIES	=PADDY
 PADDING	=PAD
-PADDINGS	=PADDING
+PADDINGS	=PAD
 PADDLE	propel with a paddle
 PADDLED	=PADDLE
 PADDLER	someone paddling a canoe
 PADDLERS	=PADDLER
 PADDLES	=PADDLE
 PADDLING	=PADDLE
+PADDLINGS	=PADDLE
 PADDOCK	pen where racehorses are saddled and paraded before a race
+PADDOCKED	=PADDOCK
 PADDOCKS	=PADDOCK
+PADDY	a wet field where rice grows
 PADEMELON	small reddish-brown wallabies of scrubby areas of Australia and New Guinea
 PADLOCK	a detachable lock
 PADLOCKED	=PADLOCK
@@ -120,12 +132,14 @@ PAGING	calling out the name of a person (especially by a loudspeaker system)
 PAGINGS	=PAGING
 PAGODA	an Asian temple
 PAGODAS	=PAGODA
+PAH	a sound of scorn
 PAHAUTEA	evergreen tree of New Zealand resembling the kawaka
 PAHAUTEAS	=PAHAUTEA
 PAHLAVI	Shah of Iran who was deposed in 1979 by Islamic fundamentalists (1919-1980)
 PAHLAVIS	=PAHLAVI
 PAHOEHOE	freely flowing lava
 PAHOEHOES	=PAHOEHOE
+PAHS	=PAH
 PAID	marked by the reception of pay
 PAIGLE	Eurasian primrose with yellow flowers clustered in a one-sided umbel
 PAIGLES	=PAIGLE
@@ -152,11 +166,14 @@ PAINTERS	=PAINTER
 PAINTING	graphic art consisting of an artistic composition made by applying paints to a surface|creating a picture with paints
 PAINTINGS	=PAINTING
 PAINTS	=PAINT
+PAINTWORK	a painted surface
 PAIR	a set of two similar things considered as a unit|two items of the same kind
 PAIRED	occurring in pairs or as a pair
+PAIRER	=PAIR
 PAIRING	=PAIR
-PAIRINGS	=PAIRING
+PAIRINGS	=PAIR
 PAIRS	=PAIR
+PAIRWISE	in pairs
 PAISA	a fractional monetary unit in Bangladesh and India and Nepal and Pakistan
 PAISAS	=PAISA
 PAISLEY	a soft wool fabric with a colorful swirled pattern of curved shapes
@@ -185,6 +202,9 @@ PALATINES	=PALATINE
 PALAVER	flattery intended to persuade
 PALAVERED	=PALAVER
 PALAVERS	=PALAVER
+PALAZZI	=PALAZZO
+PALAZZO	a grand Italian house
+PALAZZOS	=PALAZZO
 PALE	very light colored|(of light) lacking in intensity or brightness
 PALED	=PALE
 PALELY	in a manner lacking interest or vitality
@@ -205,7 +225,7 @@ PALFREYS	=PALFREY
 PALILALIA	a pathological condition in which a word is rapidly and involuntarily repeated
 PALIMONY	support paid by one half of an unmarried partnership after the relationship ends
 PALING	=PALE
-PALINGS	=PALING
+PALINGS	=PALE
 PALISADE	fortification consisting of a strong fence made of stakes driven into the ground
 PALISADED	=PALISADE
 PALISADES	=PALISADE
@@ -257,6 +277,8 @@ PALMITIN	an ester of glycerol and palmitic acid
 PALMITINS	=PALMITIN
 PALMLIKE	resembling a palm tree
 PALMS	=PALM
+PALMTOP	a computer that fits in the hand
+PALMTOPS	=PALMTOP
 PALMY	very lively and profitable
 PALMYRA	tall fan palm of Africa and India and Malaysia yielding a hard wood and sweet sap that is a source of palm wine and sugar
 PALMYRAS	=PALMYRA
@@ -265,6 +287,7 @@ PALOMINOS	=PALOMINO
 PALOOKA	a second-rate prize fighter
 PALOOKAS	=PALOOKA
 PALOVERDE	a thorny shrub of the genus Cercidium that grows in dry parts of the southwestern United States and adjacent Mexico
+PALP	a feeler near an insect’s mouth
 PALPABLE	capable of being perceived
 PALPABLY	so as to be palpable
 PALPATE	examine (a body part) by palpation
@@ -275,8 +298,11 @@ PALPATION	a method of examination in which the examiner feels the size or shape 
 PALPATORY	relating to or involving palpation
 PALPEBRA	either of two folds of skin that can be moved to cover or open the eye
 PALPEBRAS	=PALPEBRA
+PALPED	=PALP
+PALPING	=PALP
 PALPITANT	having a slight and rapid trembling motion
 PALPITATE	cause to throb or beat rapidly
+PALPS	=PALP
 PALS	=PAL
 PALSGRAVE	the lord of a palatinate who exercised sovereign powers over his lands
 PALSIED	=PALSY
@@ -290,6 +316,8 @@ PALTERS	=PALTER
 PALTRIER	=PALTRY
 PALTRIEST	=PALTRY
 PALTRY	not worth considering
+PALY	=PALE
+PAM	the jack of clubs in some card games
 PAMPAS	the vast grassy plains of northern Argentina
 PAMPASES	=PAMPAS
 PAMPER	treat with excessive indulgence
@@ -300,6 +328,7 @@ PAMPERING	=PAMPER
 PAMPERS	=PAMPER
 PAMPHLET	a small book usually having a paper cover
 PAMPHLETS	=PAMPHLET
+PAMS	=PAM
 PAN	cooking utensil consisting of a wide metal vessel
 PANACEA	hypothetical remedy for all ills or diseases
 PANACEAS	=PANACEA
@@ -309,10 +338,13 @@ PANAMA	a republic on the Isthmus of Panama
 PANAMAS	=PANAMA
 PANATELA	a long slender cigar
 PANATELAS	=PANATELA
+PANATELLA	a long thin cigar
 PANAX	perennial herbs of eastern North America and Asia having aromatic tuberous roots: ginseng
 PANAXES	=PANAX
 PANCAKE	a flat cake of thin batter fried on both sides on a griddle
+PANCAKED	=PANCAKE
 PANCAKES	=PANCAKE
+PANCAKING	=PANCAKE
 PANCHAYAT	a village council in India or southern Pakistan
 PANCREAS	a large elongated exocrine gland located behind the stomach
 PANDA	a large black and white bear that eats bamboo
@@ -337,6 +369,7 @@ PANED	=PAN
 PANEGYRIC	a formal expression of praise
 PANEL	sheet that forms a distinct section or component of something
 PANELED	=PANEL
+PANELESS	without pane
 PANELING	a panel or section of panels in a wall or door
 PANELINGS	=PANELING
 PANELIST	a member of a panel
@@ -354,6 +387,7 @@ PANFISHES	=PANFISH
 PANG	a sudden sharp feeling
 PANGA	a large heavy knife used in Central and South America as a weapon or for cutting vegetation
 PANGAS	=PANGA
+PANGLESS	without pang
 PANGOLIN	toothless mammal of southern Africa and Asia having a body covered with horny scales and a long snout for feeding on ants and termites
 PANGOLINS	=PANGOLIN
 PANGS	=PANG
@@ -361,6 +395,7 @@ PANHANDLE	a relatively narrow strip of land projecting from some larger area
 PANIC	an overwhelming feeling of fear and anxiety
 PANICKED	thrown into a state of intense fear or desperation
 PANICKIER	=PANICKY
+PANICKING	=PANIC
 PANICKY	thrown into a state of intense fear or desperation
 PANICLE	compound raceme or branched cluster of flowers
 PANICLED	having panicles
@@ -372,11 +407,14 @@ PANING	=PAN
 PANINI	Indian grammarian whose grammatical rules for Sanskrit are the first known example of descriptive linguistics
 PANINIS	=PANINI
 PANNED	=PAN
+PANNER	=PAN
+PANNERS	=PAN
 PANNIER	either of a pair of bags or boxes hung over the rear wheel of a vehicle (as a bicycle)
 PANNIERS	=PANNIER
 PANNIKIN	a small pan or cup (usually of tin)
 PANNIKINS	=PANNIKIN
 PANNING	=PAN
+PANNINGS	=PAN
 PANOCHA	fudge made with brown sugar and butter and milk and nuts
 PANOCHAS	=PANOCHA
 PANOCHE	fudge made with brown sugar and butter and milk and nuts
@@ -394,8 +432,11 @@ PANS	=PAN
 PANSIES	=PANSY
 PANSY	large-flowered garden plant derived chiefly from the wild pansy of Europe and having velvety petals of various colors
 PANT	breathe noisily, as when one is exhausted
+PANTABLE	=PANT
 PANTALOON	trousers worn in former times
 PANTED	=PANT
+PANTER	=PANT
+PANTERS	=PANT
 PANTHEISM	worship that admits or tolerates all gods
 PANTHEIST	someone who believes that God and the universe are the same
 PANTHEON	all the gods of a religion
@@ -428,6 +469,8 @@ PAPACY	the government of the Roman Catholic Church
 PAPAIN	a proteolytic enzyme obtained from the unripe papaya
 PAPAINS	=PAPAIN
 PAPAL	proceeding from or ordered by or subject to a pope or the papacy regarded as the successor of the Apostles
+PAPALLY	=PAPAL
+PAPARAZZI	photographers who chase famous people
 PAPARAZZO	a freelance photographer who pursues celebrities trying to take candid photographs of them to sell to newspapers or magazines
 PAPAS	=PAPA
 PAPAW	small tree native to the eastern United States having oblong leaves and fleshy fruit
@@ -436,20 +479,24 @@ PAPAYA	tropical American shrub or small tree having huge deeply palmately cleft 
 PAPAYAS	=PAPAYA
 PAPER	a material made of cellulose pulp derived mainly from wood or rags or certain grasses|an essay (especially one written as an assignment)
 PAPERBACK	a book with paper covers
+PAPERBARK	an Australian tree with peeling bark
 PAPERBOY	a boy who sells or delivers newspapers
 PAPERBOYS	=PAPERBOY
 PAPERCLIP	a wire or plastic clip for holding sheets of paper together
 PAPERED	=PAPER
 PAPERER	one whose occupation is decorating walls with wallpaper
 PAPERERS	=PAPERER
+PAPERGIRL	a girl who delivers newspapers
 PAPERIER	=PAPERY
 PAPERIEST	=PAPERY
 PAPERING	=PAPER
-PAPERINGS	=PAPERING
+PAPERINGS	=PAPER
+PAPERLESS	without paper
 PAPERS	writing that provides information (especially information of an official nature)
 PAPERWORK	work that involves handling papers: forms or letters or reports etc.
 PAPERY	thin and paperlike
 PAPILLA	a tiny outgrowth on the surface of a petal or leaf
+PAPILLAE	=PAPILLA
 PAPILLARY	of or relating to or resembling papilla
 PAPILLATE	resembling or covered with papillae
 PAPILLOMA	a benign epithelial tumor forming a rounded mass
@@ -459,16 +506,21 @@ PAPILLOSE	of or relating to or resembling papilla
 PAPISTIC	of or relating to or supporting Romanism
 PAPOOSE	an American Indian infant
 PAPOOSES	=PAPOOSE
+PAPPIER	=PAPPY
+PAPPIES	=PAPPY
+PAPPIEST	=PAPPY
 PAPPOOSE	an American Indian infant
 PAPPOOSES	=PAPPOOSE
 PAPPOSE	having pappi or tufts of featherlike hairs or delicate bristles
 PAPPUS	calyx composed of scales or bristles or featherlike hairs in plants of the Compositae such as thistles and dandelions
 PAPPUSES	=PAPPUS
+PAPPY	a father
 PAPRIKA	plant bearing large mild thick-walled usually bell-shaped fruits
 PAPRIKAS	=PAPRIKA
 PAPS	=PAP
 PAPULE	a small inflamed elevation of skin that is nonsuppurative (as in chicken pox)
 PAPULES	=PAPULE
+PAPYRI	=PAPYRUS
 PAPYRUS	paper made from the papyrus plant by cutting it in strips and pressing it flat
 PAPYRUSES	=PAPYRUS
 PAR	the standard number of strokes set for each hole on a golf course, or for the entire course
@@ -491,6 +543,8 @@ PARADING	=PARADE
 PARADISAL	relating to or befitting Paradise
 PARADISE	any place of complete bliss and delight and peace
 PARADISES	=PARADISE
+PARADOR	=PARADE
+PARADORS	=PARADE
 PARADOX	a statement that contradicts itself
 PARADOXES	=PARADOX
 PARAFFIN	from crude petroleum
@@ -511,6 +565,7 @@ PARALYSIS	loss of the ability to move a body part
 PARALYTIC	a person suffering from paralysis
 PARALYZE	make powerless and unable to function
 PARALYZED	=PARALYZE
+PARALYZER	=PARALYZE
 PARALYZES	=PARALYZE
 PARAMECIA	any member of the genus Paramecium
 PARAMEDIC	a person trained to assist medical professionals and to give emergency medical treatment
@@ -542,6 +597,7 @@ PARASITIC	relating to or caused by parasites
 PARASOL	a handheld collapsible source of shade
 PARASOLS	=PARASOL
 PARATHION	a colorless and odorless toxic oil used as an insecticide
+PARATROOP	to do with soldiers who parachute
 PARAZOA	multicellular organisms having less-specialized cells than in the Metazoa
 PARAZOAN	primitive multicellular marine animal whose porous body is supported by a fibrous skeletal framework
 PARAZOANS	=PARAZOAN
@@ -555,6 +611,7 @@ PARCELLED	=PARCEL
 PARCELS	=PARCEL
 PARCH	cause to wither or parch from exposure to heat
 PARCHED	dried out by heat or excessive exposure to sunlight
+PARCHEDLY	=PARCHED
 PARCHEESI	a modern board game based on pachisi
 PARCHES	=PARCH
 PARCHESI	an ancient board game resembling backgammon
@@ -563,6 +620,8 @@ PARCHING	=PARCH
 PARCHISI	an ancient board game resembling backgammon
 PARCHISIS	=PARCHISI
 PARCHMENT	a superior paper resembling sheepskin
+PARDNER	an associate in an activity or endeavor or sphere of common interest
+PARDNERS	=PARDNER
 PARDON	accept an excuse for
 PARDONED	=PARDON
 PARDONER	a person who pardons or forgives or excuses a fault or offense
@@ -599,7 +658,7 @@ PARIAHS	=PARIAH
 PARIES	a layer (a lining or membrane) that encloses a structure
 PARIETAL	of or relating to or associated with the parietal bones in the cranium
 PARING	=PARE
-PARINGS	=PARING
+PARINGS	=PARE
 PARIS	the capital and largest city of France
 PARISES	=PARIS
 PARISH	a local church community
@@ -618,6 +677,9 @@ PARKING	space in which vehicles can be parked
 PARKINGS	=PARKING
 PARKLAND	a large area of land preserved in its natural state as public property
 PARKLANDS	=PARKLAND
+PARKLIKE	like park
+PARKOUR	running, jumping and climbing through a city
+PARKOURS	=PARKOUR
 PARKS	=PARK
 PARKWAY	a wide scenic road planted with trees
 PARKWAYS	=PARKWAY
@@ -665,6 +727,7 @@ PAROUSIAS	=PAROUSIA
 PAROXYSM	a sudden uncontrollable attack
 PAROXYSMS	=PAROXYSM
 PARQUET	a floor made of parquetry
+PARQUETED	=PARQUET
 PARQUETRY	a patterned wood inlay used to cover a floor
 PARQUETS	=PARQUET
 PARR	a young salmon up to 2 years old
@@ -672,6 +735,8 @@ PARRAKEET	any of numerous small slender long-tailed parrots
 PARRED	=PAR
 PARRICIDE	someone who kills his or her parent
 PARRIED	=PARRY
+PARRIER	=PARRY
+PARRIERS	=PARRY
 PARRIES	=PARRY
 PARRING	=PAR
 PARROKET	any of numerous small slender long-tailed parrots
@@ -679,6 +744,8 @@ PARROKETS	=PARROKET
 PARROQUET	any of numerous small slender long-tailed parrots
 PARROT	usually brightly colored zygodactyl tropical birds with short hooked beaks and the ability to mimic sounds
 PARROTED	=PARROT
+PARROTER	=PARROT
+PARROTERS	=PARROT
 PARROTING	=PARROT
 PARROTS	=PARROT
 PARRS	=PARR
@@ -703,13 +770,16 @@ PARSONAGE	an official residence provided by a church for its parson or vicar or 
 PARSONS	=PARSON
 PART	something determined in relation to something that includes it|something less than the whole of a human artifact
 PARTAKE	have some of the qualities or attributes of something
+PARTAKEN	=PARTAKE
 PARTAKER	someone who has or gives or receives a part or a share
 PARTAKERS	=PARTAKER
 PARTAKES	=PARTAKE
 PARTAKING	=PARTAKE
 PARTED	having a margin incised almost to the base so as to create distinct divisions or lobes
+PARTER	=PART
 PARTERRE	an ornamental flower garden
 PARTERRES	=PARTERRE
+PARTERS	=PART
 PARTIAL	being or affecting only a part
 PARTIALLY	to some extent
 PARTIALS	=PARTIAL
@@ -732,8 +802,10 @@ PARTLY	to some extent
 PARTNER	a person’s partner in marriage
 PARTNERED	=PARTNER
 PARTNERS	=PARTNER
+PARTOOK	=PARTAKE
 PARTRIDGE	flesh of either quail or grouse
 PARTS	the local environment
+PARTWAY	some of the way
 PARTY	an organization to gain political power|a group of people gathered together for pleasure
 PARTYGOER	someone who is attending a party
 PARTYING	=PARTY
@@ -745,13 +817,13 @@ PARVIS	a courtyard or portico in front of a building (especially a cathedral)
 PARVISES	=PARVIS
 PARVO	any of a group of viruses containing DNA in an icosahedral protein shell and causing disease in dogs and cattle
 PARVOS	=PARVO
-PAS	a step in dancing (especially in classical ballet)
+PAS	=PA
 PASCAL	a unit of pressure equal to one newton per square meter
 PASCALS	=PASCAL
 PASCHAL	of or relating to Passover or Easter
 PASEO	a path set aside for walking
 PASEOS	=PASEO
-PASES	=PAS
+PASES	=PA
 PASHA	a civil or military authority in Turkey or Egypt
 PASHAS	=PASHA
 PASPALUM	tall tufted perennial tropical American grass naturalized as pasture and forage grass in southern United States
@@ -776,10 +848,12 @@ PASSENGER	a traveler riding in a vehicle who is not operating it
 PASSER	=PASS
 PASSERBY	a person who passes by casually or by chance
 PASSERINE	perching birds mostly small and living near the ground with feet having 4 toes arranged to allow for gripping the perch
-PASSERS	=PASSER
+PASSERS	=PASS
+PASSERSBY	=PASSERBY
 PASSES	=PASS
 PASSIM	used to refer to cited works
 PASSING	a play that involves one player throwing the ball to a teammate
+PASSINGLY	=PASSING
 PASSINGS	=PASSING
 PASSION	a strong feeling or emotion|the trait of being intensely emotional
 PASSIONS	=PASSION
@@ -790,6 +864,7 @@ PASSIVISM	the doctrine that all violence is unjustifiable
 PASSIVITY	the trait of remaining inactive
 PASSKEY	key that secures entrance everywhere
 PASSKEYS	=PASSKEY
+PASSLESS	without pass
 PASSOVER	a Jewish festival celebrating the exodus of the Israelites from Egypt
 PASSOVERS	=PASSOVER
 PASSPORT	any authorization to pass or go somewhere
@@ -806,7 +881,7 @@ PASTELS	=PASTEL
 PASTER	=PAST
 PASTERN	the part between the fetlock and the hoof
 PASTERNS	=PASTERN
-PASTERS	=PASTER
+PASTERS	=PAST
 PASTES	=PASTE
 PASTICHE	a musical composition consisting of a series of songs or other musical pieces from various sources
 PASTICHES	=PASTICHE
@@ -817,11 +892,15 @@ PASTIL	a medicated lozenge used to soothe the throat
 PASTILLE	a medicated lozenge used to soothe the throat
 PASTILLES	=PASTILLE
 PASTILS	=PASTIL
+PASTILY	=PASTY
 PASTIME	a diversion that occupies one’s time and thoughts (usually pleasantly)
 PASTIMES	=PASTIME
+PASTINESS	=PASTY
 PASTING	=PASTE
+PASTINGS	=PASTE
 PASTIS	similar to absinthe but containing no wormwood
 PASTISES	=PASTIS
+PASTLESS	without past
 PASTNESS	the quality of being past
 PASTOR	a person authorized to conduct religious worship
 PASTORAL	of or relating to a pastor
@@ -844,13 +923,16 @@ PAT	pat or squeeze fondly or playfully, especially under the chin
 PATACA	the basic unit of money in Macao
 PATACAS	=PATACA
 PATCH	a small contrasting part of something|a small area of ground covered by specific vegetation
+PATCHABLE	=PATCH
 PATCHED	mended usually clumsily by covering a hole with a patch
+PATCHER	=PATCH
+PATCHERS	=PATCH
 PATCHES	=PATCH
 PATCHIER	=PATCHY
 PATCHIEST	=PATCHY
 PATCHILY	in spots
 PATCHING	=PATCH
-PATCHINGS	=PATCHING
+PATCHINGS	=PATCH
 PATCHOULI	small East Indian shrubby mint
 PATCHOULY	small East Indian shrubby mint
 PATCHWORK	a theory or argument made up of miscellaneous or incongruous ideas
@@ -858,6 +940,7 @@ PATCHY	irregular or uneven in quality, texture, etc.
 PATE	liver or meat or fowl finely minced or ground and variously seasoned
 PATED	=PAT
 PATELLA	a small flat triangular bone in front of the knee that protects the knee joint
+PATELLAE	=PATELLA
 PATELLAR	near or relating to the patella or kneecap
 PATELLAS	=PATELLA
 PATENCIES	=PATENCY
@@ -868,11 +951,13 @@ PATENTEE	the inventor to whom a patent is issued
 PATENTEES	=PATENTEE
 PATENTING	=PATENT
 PATENTLY	unmistakably (‘plain’ is often used informally for ‘plainly’)
+PATENTOR	=PATENT
+PATENTORS	=PATENT
 PATENTS	=PATENT
 PATER	=PAT
 PATERNAL	belonging to or inherited from one’s father
 PATERNITY	the state of being a father
-PATERS	=PATER
+PATERS	=PAT
 PATES	=PATE
 PATH	a course of conduct|a way especially designed for a particular use
 PATHETIC	deserving or inciting pity
@@ -936,6 +1021,8 @@ PATRONIZE	assume sponsorship of
 PATRONNE	a woman who is a patron or the wife of a patron
 PATRONNES	=PATRONNE
 PATRONS	=PATRON
+PATROON	a landowner in old Dutch New York
+PATROONS	=PATROON
 PATS	=PAT
 PATSIES	=PATSY
 PATSY	a person who is gullible and easy to take advantage of
@@ -969,8 +1056,13 @@ PAUPERIZE	reduce to beggary
 PAUPERS	=PAUPER
 PAUSE	interrupt temporarily an activity before continuing|a time interval during which there is a temporary cessation of something
 PAUSED	=PAUSE
+PAUSELESS	without pause
+PAUSER	=PAUSE
+PAUSERS	=PAUSE
 PAUSES	=PAUSE
 PAUSING	=PAUSE
+PAUSINGS	=PAUSE
+PAV	a meringue dessert, for short
 PAVAGE	a tax toward paving streets
 PAVAGES	=PAVAGE
 PAVAN	music composed for dancing the pavane
@@ -982,11 +1074,12 @@ PAVED	covered with a firm surface
 PAVEED	=PAVE
 PAVEMENT	the paved surface of a thoroughfare
 PAVEMENTS	=PAVEMENT
+PAVER	=PAV
 PAVES	=PAVE
 PAVILION	large and often sumptuous tent
 PAVILIONS	=PAVILION
 PAVING	=PAVE
-PAVINGS	=PAVING
+PAVINGS	=PAVE
 PAVIOR	a machine for laying pavement
 PAVIORS	=PAVIOR
 PAVIOUR	a machine for laying pavement
@@ -996,6 +1089,7 @@ PAVISE	a large heavy oblong shield protecting the whole body
 PAVISES	=PAVISE
 PAVLOVA	a dessert consisting of a meringue base or cup filled with fruit and whipped cream
 PAVLOVAS	=PAVLOVA
+PAVS	=PAV
 PAW	a clawed foot of an animal especially a quadruped
 PAWED	=PAW
 PAWER	a person who handles or caresses in a clumsy or overfamiliar manner
@@ -1023,6 +1117,7 @@ PAXES	=PAX
 PAY	give money, usually in exchange for goods or services|convey, as of a compliment, regards, attention, etc.
 PAYABLE	subject to or requiring payment especially as specified
 PAYABLES	=PAYABLE
+PAYABLY	=PAYABLE
 PAYBACK	financial return or reward (especially returns equal to the initial investment)
 PAYBACKS	=PAYBACK
 PAYCHECK	a check issued in payment of wages or salary
@@ -1037,6 +1132,7 @@ PAYERS	=PAYER
 PAYGRADE	rank in a military organization
 PAYGRADES	=PAYGRADE
 PAYING	=PAY
+PAYINGS	=PAY
 PAYLOAD	the front part of a guided missile or rocket or torpedo that carries the nuclear or explosive charge or the chemical or biological agents
 PAYLOADS	=PAYLOAD
 PAYMASTER	a person in charge of paying wages
@@ -1048,17 +1144,26 @@ PAYOFF	the final payment of a debt
 PAYOFFS	=PAYOFF
 PAYOLA	a bribe given to a disc jockey to induce him to promote a particular record
 PAYOLAS	=PAYOLA
+PAYOR	=PAY
+PAYORS	=PAY
+PAYOUT	a large sum paid
+PAYOUTS	=PAYOUT
+PAYPHONE	a public phone that takes money
+PAYPHONES	=PAYPHONE
 PAYROLL	a list of employees and their salaries
 PAYROLLS	=PAYROLL
 PAYS	=PAY
 PAYSLIP	a slip of paper included with your pay that records how much money you have earned and how much tax or insurance etc. has been taken out
 PAYSLIPS	=PAYSLIP
-PE	the 17th letter of the Hebrew alphabet
+PAYWALL	a block on a website for those who have not paid
+PAYWALLS	=PAYWALL
+PE	a letter of the Hebrew alphabet
 PEA	seed of a pea plant used for food
 PEACE	the state prevailing during the absence of war|harmonious relations
 PEACEABLE	inclined or disposed to peace
 PEACEABLY	in a peaceable manner
 PEACEFUL	not disturbed by strife or turmoil or war
+PEACELESS	without peace
 PEACENIK	someone who prefers negotiations to armed conflict in the conduct of foreign relations
 PEACENIKS	=PEACENIK
 PEACES	=PEACE
@@ -1087,10 +1192,13 @@ PEAKED	somewhat ill or prone to illness
 PEAKIER	=PEAKY
 PEAKIEST	=PEAKY
 PEAKING	=PEAK
+PEAKLESS	without peak
+PEAKLIKE	like peak
 PEAKS	=PEAK
 PEAKY	having or as if having especially high-pitched spots
 PEAL	a deep prolonged sound (as of thunder or large bells)
 PEALED	=PEAL
+PEALIKE	like pea
 PEALING	a deep prolonged sound (as of thunder or large bells)
 PEALS	=PEAL
 PEAN	a hymn of praise (especially one sung in ancient Greece to invoke or thank a deity)
@@ -1101,7 +1209,7 @@ PEAR	sweet juicy gritty-textured fruit available in many varieties
 PEARL	a smooth, round gem that forms inside an oyster
 PEARLED	=PEARL
 PEARLER	=PEARL
-PEARLERS	=PEARLER
+PEARLERS	=PEARL
 PEARLIER	=PEARLY
 PEARLIES	=PEARLY
 PEARLIEST	=PEARLY
@@ -1132,10 +1240,13 @@ PEAVY	a stout lever with a sharp spike
 PEBA	having nine hinged bands of bony plates
 PEBAS	=PEBA
 PEBBLE	a small smooth rounded rock
+PEBBLED	=PEBBLE
 PEBBLES	=PEBBLE
 PEBBLIER	=PEBBLY
 PEBBLIEST	=PEBBLY
+PEBBLING	=PEBBLE
 PEBBLY	abounding in small stones
+PEC	a chest muscle
 PECAN	wood of a pecan tree
 PECANS	=PECAN
 PECCABLE	liable to sin
@@ -1144,7 +1255,10 @@ PECCARIES	=PECCARY
 PECCARY	nocturnal gregarious pig-like wild animals of North America and South America
 PECK	hit lightly with a picking motion
 PECKED	=PECK
+PECKER	bird with strong claws and a stiff tail adapted for climbing and a hard chisel-like bill for boring into wood for insects
+PECKERS	=PECKER
 PECKING	=PECK
+PECKINGS	=PECK
 PECKISH	somewhat hungry
 PECKS	=PECK
 PECS	either of two large muscles of the chest
@@ -1161,6 +1275,7 @@ PECULATES	=PECULATE
 PECULATOR	someone who violates a trust by taking (money) for his own use
 PECULIAR	beyond or deviating from the usual or expected|unique or specific to a person or thing or category
 PECUNIARY	relating to or involving money
+PED	a pedestrian, for short
 PEDAGOG	someone who educates young people
 PEDAGOGIC	of or relating to pedagogy
 PEDAGOGS	=PEDAGOG
@@ -1169,25 +1284,32 @@ PEDAGOGY	the principles and methods of instruction
 PEDAL	a sustained bass note
 PEDALED	=PEDAL
 PEDALER	=PEDAL
-PEDALERS	=PEDALER
+PEDALERS	=PEDAL
 PEDALING	=PEDAL
 PEDALLED	=PEDAL
 PEDALLER	=PEDAL
-PEDALLERS	=PEDALLER
+PEDALLERS	=PEDAL
 PEDALLING	=PEDAL
+PEDALO	a small boat moved by pedals
+PEDALOES	=PEDALO
+PEDALOS	=PEDALO
 PEDALS	=PEDAL
 PEDANT	a person who pays more attention to formal rules and book learning than they merit
 PEDANTIC	marked by a narrow focus on or display of learning especially its trivial aspects
 PEDANTRY	an ostentatious and inappropriate display of learning
 PEDANTS	=PEDANT
 PEDATE	of a leaf shape
+PEDDER	=PED
 PEDDLE	sell or offer for sale from place to place
 PEDDLED	=PEDDLE
 PEDDLER	someone who travels about selling his wares (as on the streets or at carnivals)
 PEDDLERS	=PEDDLER
 PEDDLES	=PEDDLE
 PEDDLING	=PEDDLE
-PEDDLINGS	=PEDDLING
+PEDDLINGS	=PEDDLE
+PEDERAST	a man who has sex (usually sodomy) with a boy as the passive partner
+PEDERASTS	=PEDERAST
+PEDERASTY	sexual relations between a man and a boy
 PEDESIS	the random motion of small particles suspended in a gas or liquid
 PEDESTAL	a support or foundation
 PEDESTALS	=PEDESTAL
@@ -1212,8 +1334,12 @@ PEDLAR	someone who travels about selling his wares (as on the streets or at carn
 PEDLARS	=PEDLAR
 PEDOLOGY	the branch of medicine concerned with the treatment of infants and children
 PEDOMETER	measuring instrument for recording the number of steps taken in walking
+PEDS	=PED
 PEDUNCLE	the thin process of tissue that attaches a polyp to the body
 PEDUNCLES	=PEDUNCLE
+PEE	liquid excretory product
+PEED	=PEE
+PEEING	=PE
 PEEK	a secret look
 PEEKABOO	a game played with young children
 PEEKABOOS	=PEEKABOO
@@ -1221,16 +1347,20 @@ PEEKED	=PEEK
 PEEKING	=PEEK
 PEEKS	=PEEK
 PEEL	strip the skin off
+PEELABLE	=PEEL
 PEELED	=PEEL
 PEELER	a worker who peels the skins from fruits and vegetables
 PEELERS	=PEELER
 PEELING	=PEEL
-PEELINGS	=PEELING
+PEELINGS	=PEEL
 PEELS	=PEEL
 PEEN	the part of a hammerhead opposite the flat striking surface (may have various shapes)
 PEENS	=PEEN
 PEEP	look furtively
+PEEPBO	a game of hiding the face, for babies
 PEEPED	=PEEP
+PEEPER	an informal term referring to the eye
+PEEPERS	=PEEPER
 PEEPHOLE	a hole (in a door or an oven etc) through which you can peep
 PEEPHOLES	=PEEPHOLE
 PEEPING	=PEEP
@@ -1248,12 +1378,15 @@ PEERESSES	=PEERESS
 PEERING	=PEER
 PEERLESS	eminent beyond or above comparison
 PEERS	=PEER
+PEES	=PEE
 PEEVE	an annoyed or irritated mood
 PEEVED	=PEEVE
 PEEVES	=PEEVE
 PEEVING	=PEEVE
 PEEVISH	easily irritated or annoyed
 PEEVISHLY	in a peevish manner
+PEEWEE	a small person or thing
+PEEWEES	=PEEWEE
 PEEWIT	large crested Old World plover having wattles and spurs
 PEEWITS	=PEEWIT
 PEG	a wooden pin pushed or driven into a surface
@@ -1262,14 +1395,21 @@ PEGASUSES	=PEGASUS
 PEGBOARD	a board perforated with regularly spaced holes into which pegs can be fitted
 PEGBOARDS	=PEGBOARD
 PEGGED	=PEG
+PEGLESS	without peg
+PEGLIKE	like peg
 PEGMATITE	a form of igneous rock consisting of extremely coarse granite resulting from the crystallization of magma rich in rare elements
 PEGS	=PEG
+PEH	a letter of the Hebrew alphabet
+PEHS	=PEH
 PEIGNOIR	a loose dressing gown for women
 PEIGNOIRS	=PEIGNOIR
 PEKAN	large dark brown North American arboreal carnivorous mammal
 PEKANS	=PEKAN
 PEKE	a Chinese breed of small short-legged dogs with a long silky coat and broad flat muzzle
 PEKES	=PEKE
+PEKINESE	a Chinese breed of small short-legged dogs with a long silky coat and broad flat muzzle
+PEKINESES	=PEKINESE
+PEKINGESE	a Chinese breed of small short-legged dogs with a long silky coat and broad flat muzzle
 PEKOE	a superior grade of black tea
 PEKOES	=PEKOE
 PEL	the smallest discrete component of an image or picture on a CRT screen
@@ -1288,6 +1428,8 @@ PELISSES	=PELISSE
 PELLAGRA	a disease caused by deficiency of niacin or tryptophan
 PELLAGRAS	=PELLAGRA
 PELLET	a small sphere
+PELLETED	=PELLET
+PELLETING	=PELLET
 PELLETS	=PELLET
 PELLICLE	thin protective membrane in some protozoa
 PELLICLES	=PELLICLE
@@ -1331,6 +1473,8 @@ PENANCE	remorse for your past conduct
 PENANCES	=PENANCE
 PENANG	the second smallest Malaysian state
 PENANGS	=PENANG
+PENCE	more than one penny, in Britain
+PENCES	=PENCE
 PENCHANT	a strong liking
 PENCHANTS	=PENCHANT
 PENCIL	a thin cylindrical pointed writing implement
@@ -1338,12 +1482,15 @@ PENCILED	drawn or written with a pencil
 PENCILING	=PENCIL
 PENCILLED	=PENCIL
 PENCILS	=PENCIL
+PEND	wait to be decided
 PENDANT	an adornment that hangs from a piece of jewelry (necklace or earring)
 PENDANTS	=PENDANT
+PENDED	=PEND
 PENDENT	an adornment that hangs from a piece of jewelry (necklace or earring)
 PENDENTS	=PENDENT
 PENDING	awaiting conclusion or confirmation
 PENDRAGON	the supreme war chief of the ancient Britons
+PENDS	=PEND
 PENDULOUS	having branches or flower heads that bend downward
 PENDULUM	an apparatus consisting of an object mounted so that it swings freely under the influence of gravity
 PENDULUMS	=PENDULUM
@@ -1351,16 +1498,19 @@ PENED	=PEN
 PENEPLAIN	a more or less level land surface representing an advanced stage of erosion undisturbed by crustal movements
 PENEPLANE	a more or less level land surface representing an advanced stage of erosion undisturbed by crustal movements
 PENETRATE	pass into or through, often by overcoming resistance|come to understand
+PENFRIEND	a friend you write letters to
 PENGO	formerly the basic unit of money in Hungary until it was replaced by the forint in 1946
 PENGOS	=PENGO
 PENGUIN	short-legged flightless birds of cold southern especially Antarctic regions having webbed feet and wings modified as flippers
 PENGUINS	=PENGUIN
+PENILE	of or relating to the penis
 PENING	=PEN
 PENINSULA	a large mass of land projecting into a body of water
 PENITENCE	remorse for your past conduct
 PENITENT	a person who repents for wrongdoing
 PENITENTS	=PENITENT
 PENKNIFE	a small pocketknife
+PENKNIVES	=PENKNIFE
 PENLIGHT	a small flashlight resembling a fountain pen
 PENLIGHTS	=PENLIGHT
 PENMAN	informal terms for journalists
@@ -1371,6 +1521,8 @@ PENNATE	having feathered wings
 PENNATULA	type genus of the family Pennatulidae: sea pens
 PENNE	pasta in short tubes with diagonally cut ends
 PENNED	=PEN
+PENNER	=PEN
+PENNERS	=PEN
 PENNES	=PENNE
 PENNI	100 pennia formerly equaled 1 markka in Finland
 PENNIES	=PENNY
@@ -1434,6 +1586,8 @@ PEONS	=PEON
 PEONY	any of numerous plants widely cultivated for their showy single or double red or pink or white flowers
 PEOPLE	any group of human beings (men or women or children) collectively
 PEOPLED	furnished with people
+PEOPLER	=PEOPLE
+PEOPLERS	=PEOPLE
 PEOPLES	=PEOPLE
 PEOPLING	=PEOPLE
 PEP	liveliness and energy
@@ -1444,8 +1598,11 @@ PEPLUM	a flared ruffle attached to the waistline of a dress or jacket or blouse
 PEPLUMS	=PEPLUM
 PEPLUS	a garment worn by women in ancient Greece
 PEPLUSES	=PEPLUS
+PEPPED	=PEP
 PEPPER	add pepper to
 PEPPERED	=PEPPER
+PEPPERER	=PEPPER
+PEPPERERS	=PEPPER
 PEPPERIER	=PEPPERY
 PEPPERING	=PEPPER
 PEPPERONI	a pork and beef sausage (or a thin slice of this sausage)
@@ -1454,11 +1611,13 @@ PEPPERY	having the piquant burning taste of peppers
 PEPPIER	=PEPPY
 PEPPIEST	=PEPPY
 PEPPINESS	liveliness and energy
+PEPPING	=PEP
 PEPPY	marked by lively action
 PEPS	=PEP
 PEPSIN	an enzyme produced in the stomach that splits proteins into peptones
 PEPSINS	=PEPSIN
 PEPTIC	relating to or promoting digestion
+PEPTICS	=PEPTIC
 PEPTIDASE	any enzyme that catalyzes the splitting of proteins into smaller peptide fractions and amino acids by a process known as proteolysis
 PEPTIDE	amide combining the amino group of one amino acid with the carboxyl group of another
 PEPTIDES	=PEPTIDE
@@ -1472,6 +1631,7 @@ PEPTIZES	=PEPTIZE
 PEPTIZING	=PEPTIZE
 PEPTONE	any of various water-soluble compounds that form by hydrolysis in the digestion of proteins to amino acids
 PEPTONES	=PEPTONE
+PER	for each
 PERCALE	a fine closely woven cotton fabric
 PERCALES	=PERCALE
 PERCEIVE	to become aware of through the senses|become conscious of
@@ -1490,6 +1650,7 @@ PERCHERON	one of a breed of grey or black draft horses originally used in France
 PERCHERS	=PERCHER
 PERCHES	=PERCH
 PERCHING	=PERCH
+PERCHINGS	=PERCH
 PERCOID	any of numerous spiny-finned fishes of the order Perciformes
 PERCOIDS	=PERCOID
 PERCOLATE	the product of percolation
@@ -1507,6 +1668,7 @@ PERFECTAS	=PERFECTA
 PERFECTED	=PERFECT
 PERFECTER	=PERFECT
 PERFECTLY	completely and without qualification
+PERFECTOR	=PERFECT
 PERFECTS	=PERFECT
 PERFERVID	characterized by intense emotion
 PERFIDIES	=PERFIDY
@@ -1564,6 +1726,8 @@ PERILYMPH	the bodily fluid that fills the space between the bony labyrinth and t
 PERIMETER	the boundary line or the area immediately inside the boundary
 PERINATAL	occurring during the period around birth (5 months before and 1 month after)
 PERINEAL	of or relating to the perineum
+PERINEUM	the general region between the anus and the genital organs
+PERINEUMS	=PERINEUM
 PERIOD	an amount of time
 PERIODIC	happening or recurring at regular intervals
 PERIODS	=PERIOD
@@ -1609,12 +1773,14 @@ PERMEANT	spreading or spread throughout
 PERMEATE	spread or diffuse through
 PERMEATED	=PERMEATE
 PERMEATES	=PERMEATE
+PERMEATOR	=PERMEATE
 PERMED	=PERM
 PERMIAN	from 280 million to 230 million years ago
 PERMING	=PERM
 PERMIT	consent to, give permission|make it possible through a specific action or lack of action for something to happen
 PERMITS	=PERMIT
 PERMITTED	=PERMIT
+PERMITTER	=PERMIT
 PERMS	=PERM
 PERMUTE	change the order or arrangement of
 PERMUTED	=PERMUTE
@@ -1631,10 +1797,12 @@ PERORATES	=PERORATE
 PEROXIDE	a viscous liquid with strong oxidizing properties
 PEROXIDED	=PEROXIDE
 PEROXIDES	=PEROXIDE
+PERP	a person who commits a crime
 PERPETUAL	continuing forever or indefinitely
 PERPLEX	be a mystery or bewildering to
 PERPLEXED	full of difficulty or confusion or bewilderment
 PERPLEXES	=PERPLEX
+PERPS	=PERP
 PERRIES	=PERRY
 PERRY	a fermented and often effervescent beverage made from juice of pears
 PERSECUTE	cause to suffer
@@ -1643,9 +1811,11 @@ PERSIAN	a native or inhabitant of Iran
 PERSIMMON	any of several tropical trees of the genus Diospyros
 PERSIST	continue to exist|be persistent, refuse to stop
 PERSISTED	=PERSIST
+PERSISTER	=PERSIST
 PERSISTS	=PERSIST
 PERSON	a human being
 PERSONA	an actor’s portrayal of someone in a play
+PERSONAE	=PERSONA
 PERSONAGE	another word for person
 PERSONAL	concerning or affecting a particular person or his or her private life and personality|particular to a given individual
 PERSONALS	=PERSONAL
@@ -1674,26 +1844,39 @@ PERTLY	in an impudent or impertinent manner
 PERTNESS	inappropriate playfulness
 PERTURB	disturb in mind or make uneasy or cause to be worried or alarmed
 PERTURBED	=PERTURB
+PERTURBER	=PERTURB
 PERTURBS	=PERTURB
 PERTUSSIS	a disease of the respiratory mucous membrane
 PERUKE	a wig for men that was fashionable in the 17th and 18th centuries
 PERUKED	wearing a wig popular for men in the 17th and 18th centuries
 PERUKES	=PERUKE
+PERUSABLE	=PERUSE
 PERUSAL	reading carefully with intent to remember
 PERUSALS	=PERUSAL
 PERUSE	examine or consider with attention and in detail
 PERUSED	=PERUSE
+PERUSER	=PERUSE
+PERUSERS	=PERUSE
 PERUSES	=PERUSE
 PERUSING	=PERUSE
+PERV	a creepy person
 PERVADE	spread or diffuse through
 PERVADED	=PERVADE
+PERVADER	=PERVADE
+PERVADERS	=PERVADE
 PERVADES	=PERVADE
 PERVADING	=PERVADE
 PERVASION	the process of permeating or infusing something with a substance
 PERVASIVE	spreading or spread throughout
+PERVED	=PERV
 PERVERSE	marked by a disposition to oppose and contradict
 PERVERSER	=PERVERSE
+PERVERT	corrupt morally or by intemperance or sensuality
+PERVERTED	=PERVERT
+PERVERTS	=PERVERT
+PERVING	=PERV
 PERVIOUS	admitting of passage or entrance
+PERVS	=PERV
 PES	=PE
 PESETA	formerly the basic unit of money in Spain
 PESETAS	=PESETA
@@ -1701,6 +1884,8 @@ PESEWA	100 pesewas equal 1 cedi in Ghana
 PESEWAS	=PESEWA
 PESKIER	=PESKY
 PESKIEST	=PESKY
+PESKILY	=PESKY
+PESKINESS	=PESKY
 PESKY	causing irritation or annoyance
 PESO	the basic unit of money in Uruguay
 PESOS	=PESO
@@ -1710,7 +1895,7 @@ PESSIMAL	of an organism’s environment
 PESSIMISM	the feeling that things will turn out badly
 PESSIMIST	a person who expects the worst
 PESSIMUM	of an organism’s environment
-PEST	a serious infection of rodents caused by Yersinia pestis and accidentally transmitted to humans by the bite of a flea that has bitten an infected animal
+PEST	=PE
 PESTER	annoy persistently
 PESTERED	troubled persistently especially with petty annoyances
 PESTERER	a persistently annoying person
@@ -1728,7 +1913,7 @@ PESTLES	=PESTLE
 PESTLING	=PESTLE
 PESTO	a sauce typically served with pasta
 PESTOS	=PESTO
-PESTS	=PEST
+PESTS	=PE
 PET	a domesticated animal kept for companionship or amusement
 PETABYTE	a unit of information equal to 1000 terabytes or 10^15 bytes
 PETABYTES	=PETABYTE
@@ -1745,7 +1930,9 @@ PETCHARY	a kingbird that breeds in the southeastern United States and winters in
 PETCOCK	regulator consisting of a small cock or faucet or valve for letting out air or releasing compression or draining
 PETCOCKS	=PETCOCK
 PETECHIA	a minute red or purple spot on the surface of the skin as the result of tiny hemorrhages of blood vessels in the skin
-PETER	=PET
+PETER	fade away, as in “peter out”
+PETERED	=PETER
+PETERING	=PETER
 PETERS	=PETER
 PETIOLE	the slender stem that supports the blade of a leaf
 PETIOLES	=PETIOLE
@@ -1758,6 +1945,7 @@ PETREL	relatively small long-winged tube-nosed bird that flies far from land
 PETRELS	=PETREL
 PETRI	the shallow dish used in a lab
 PETRIFIED	=PETRIFY
+PETRIFIER	=PETRIFY
 PETRIFIES	=PETRIFY
 PETRIFY	cause to become stonelike or stiff or dazed and stunned from fright
 PETROL	a volatile flammable mixture of hydrocarbons derived from petroleum
@@ -1766,9 +1954,10 @@ PETROLOGY	the branch of geology that studies rocks: their origin and formation a
 PETROLS	=PETROL
 PETROUS	(of bone especially the temporal bone) resembling stone in hardness
 PETS	=PET
+PETTABLE	=PET
 PETTED	=PET
 PETTER	=PET
-PETTERS	=PETTER
+PETTERS	=PET
 PETTICOAT	undergarment worn under a skirt
 PETTIER	=PETTY
 PETTIES	=PETTY
@@ -1777,7 +1966,8 @@ PETTIFOG	argue over petty things
 PETTIFOGS	=PETTIFOG
 PETTILY	in a petty way
 PETTINESS	narrowness of mind or ideas or views
-PETTING	=PET
+PETTING	affectionate play (or foreplay without contact with the genital organs)
+PETTINGS	=PETTING
 PETTISH	easily irritated or annoyed
 PETTISHLY	in a petulant manner
 PETTY	larceny of property having a value less than some amount (the amount varies by locale)
@@ -1797,6 +1987,7 @@ PEYOTE	a small spineless globe-shaped cactus
 PEYOTES	=PEYOTE
 PFENNIG	100 pfennigs formerly equaled 1 Deutsche Mark in Germany
 PFENNIGS	=PFENNIG
+PFFT	the sound of something fizzling out
 PHACELIA	any plant of the genus Phacelia
 PHACELIAS	=PHACELIA
 PHAETON	large open car seating four with folding top
@@ -1805,6 +1996,7 @@ PHAGE	a virus that is parasitic (reproduces itself) in bacteria
 PHAGES	=PHAGE
 PHAGOCYTE	a cell that engulfs and digests debris and invading microorganisms
 PHALANGER	small furry Australian arboreal marsupials having long usually prehensile tails
+PHALANGES	=PHALANX
 PHALANX	any of the bones of the fingers or toes
 PHALANXES	=PHALANX
 PHALAROPE	small sandpiper-like shorebird having lobate toes and being good swimmers
@@ -1828,14 +2020,21 @@ PHARMACY	the art and science of preparing and dispensing drugs and medicines,
 PHARMAS	=PHARMA
 PHAROS	a tower with a light that gives warning of shoals to passing ships
 PHAROSES	=PHAROS
+PHARYNGES	=PHARYNX
 PHARYNX	the passage to the stomach and lungs
 PHARYNXES	=PHARYNX
 PHASE	any distinct time period in a sequence of events|a distinct state of matter in a system
 PHASED	=PHASE
+PHASELESS	without phase
+PHASEOUT	a gradual end
+PHASEOUTS	=PHASEOUT
 PHASES	=PHASE
 PHASING	=PHASE
 PHASMID	large cylindrical or flattened mostly tropical insects with long strong legs that feed on plants
 PHASMIDS	=PHASMID
+PHAT	excellent, in slang
+PHATTER	=PHAT
+PHATTEST	=PHAT
 PHEASANT	large long-tailed gallinaceous bird native to the Old World but introduced elsewhere
 PHEASANTS	=PHEASANT
 PHELLEM	outer tissue of bark
@@ -1844,10 +2043,15 @@ PHENOL	any of a class of weakly acidic organic compounds
 PHENOLIC	a thermosetting resin
 PHENOLICS	=PHENOLIC
 PHENOLS	=PHENOL
+PHENOM	a person with amazing talent
+PHENOMENA	=PHENOMENON
+PHENOMENON	any state or process known through the senses rather than by intuition or reasoning|a remarkable development
+PHENOMS	=PHENOM
 PHENOTYPE	what an organism looks like as a consequence of the interaction of its genotype and the environment
 PHENYTOIN	an anticonvulsant drug used to treat epilepsy and that is not a sedative
 PHERESIS	a procedure in which blood is drawn and separated into its components by dialysis
 PHEROMONE	a chemical substance secreted externally by some animals that influences the physiology or behavior of other animals of the same species
+PHEW	a sound of relief
 PHI	the 21st letter of the Greek alphabet
 PHIAL	a small bottle that contains a drug
 PHIALS	=PHIAL
@@ -1864,6 +2068,11 @@ PHILTRE	a drink credited with magical power
 PHILTRES	=PHILTRE
 PHIMOSIS	an abnormal tightness of the foreskin preventing retraction over the glans
 PHIS	=PHI
+PHISH	trick people online into giving secrets
+PHISHED	=PHISH
+PHISHER	=PHISH
+PHISHERS	=PHISH
+PHISHING	=PHISH
 PHIZ	the human face
 PHIZES	=PHIZ
 PHLEBITIS	inflammation of a vein (usually in the legs)
@@ -1877,9 +2086,11 @@ PHLOMIS	any of various plants of the genus Phlomis
 PHLOMISES	=PHLOMIS
 PHLOX	any polemoniaceous plant of the genus Phlox
 PHLOXES	=PHLOX
+PHO	a Vietnamese noodle soup
 PHOBIA	an anxiety disorder characterized by extreme and irrational fear of simple things or social situations
 PHOBIAS	=PHOBIA
-PHOBIC	suffering from irrational fears
+PHOBIC	having a strong fear
+PHOBICS	=PHOBIC
 PHOCA	type genus of the Phocidae: earless seals
 PHOCAS	=PHOCA
 PHOCINE	of or relating to seals
@@ -1897,6 +2108,7 @@ PHONATES	=PHONATE
 PHONATING	=PHONATE
 PHONATION	the sound made by the vibration of vocal folds modified by the resonance of the vocal tract
 PHONE	electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds|get or try to get into communication (with someone) by telephone
+PHONECARD	a card used to pay for calls
 PHONED	=PHONE
 PHONEME	one of a small set of speech sounds that are distinguished by the speakers of a particular language
 PHONEMES	=PHONEME
@@ -1908,19 +2120,27 @@ PHONES	=PHONE
 PHONETIC	of or relating to speech sounds
 PHONETICS	the branch of acoustics concerned with speech processes including its production and perception and acoustic analysis
 PHONEY	a person who professes beliefs and opinions that he or she does not hold in order to conceal his or her real feelings or motives
+PHONEYED	=PHONEY
+PHONEYING	=PHONEY
 PHONEYS	=PHONEY
 PHONIC	pertaining to the phonic method of teaching reading
 PHONICS	teaching reading by training beginners to associate letters with their sound values
+PHONIED	=PHONY
 PHONIER	=PHONY
 PHONIES	=PHONY
 PHONIEST	=PHONY
+PHONILY	=PHONY
+PHONINESS	=PHONY
 PHONING	=PHONE
 PHONOGRAM	any written symbol standing for a sound or syllable or morpheme or word
 PHONOLOGY	the study of the sound system of a given language and the analysis and classification of its phonemes
 PHONS	=PHON
 PHONY	fraudulent
+PHONYING	=PHONY
+PHOOEY	a cry of disbelief or disgust
 PHORONID	hermaphrodite wormlike animal living in mud of the sea bottom
 PHORONIDS	=PHORONID
+PHOS	=PHO
 PHOSGENE	a colorless poisonous gas that smells like new-mown hay
 PHOSGENES	=PHOSGENE
 PHOSPHATE	a salt of phosphoric acid
@@ -1934,6 +2154,8 @@ PHOTINIAS	=PHOTINIA
 PHOTO	a representation of a person or scene in the form of a print or transparent slide or in digital format
 PHOTOCELL	a transducer used to detect and measure light and other radiations
 PHOTOCOPY	a photographic copy of written or printed or graphic work
+PHOTOED	=PHOTO
+PHOTOING	=PHOTO
 PHOTON	a quantum of electromagnetic radiation
 PHOTONS	=PHOTON
 PHOTOS	=PHOTO
@@ -1942,6 +2164,8 @@ PHOTS	=PHOT
 PHRASAL	of or relating to or functioning as a phrase
 PHRASE	an expression consisting of one or more words forming a grammatical constituent of a sentence|put into words or an expression
 PHRASED	=PHRASE
+PHRASER	=PHRASE
+PHRASERS	=PHRASE
 PHRASES	=PHRASE
 PHRASING	the grouping of musical phrases in a melodic line
 PHRASINGS	=PHRASING
@@ -1951,8 +2175,10 @@ PHREATIC	of or relating to ground water
 PHRENETIC	excessively agitated
 PHRENIC	of or relating to the diaphragm
 PHRENITIS	inflammation of the brain usually caused by a virus
+PHT	a sound of mild annoyance
 PHTHISIS	involving the lungs with progressive wasting of the body
 PHYCOLOGY	the branch of botany that studies algae
+PHYLA	=PHYLUM
 PHYLE	a tribe of ancient Athenians
 PHYLETIC	of or relating to the evolutionary development of organisms
 PHYLLO	tissue thin sheets of pastry used especially in Greek dishes
@@ -1968,13 +2194,17 @@ PHYSETER	type genus of the Physeteridae
 PHYSETERS	=PHYSETER
 PHYSIC	a purging medicine
 PHYSICAL	involving the body as distinguished from the mind or spirit|relating to the sciences dealing with matter and energy
+PHYSICALS	=PHYSICAL
 PHYSICIAN	a licensed medical practitioner
 PHYSICIST	a scientist trained in physics
 PHYSICS	the science of matter and energy and their interactions
+PHYSIO	treatment of the body with exercise
+PHYSIOS	=PHYSIO
 PHYSIQUE	constitution of the human body
 PHYSIQUES	=PHYSIQUE
 PHYTOLOGY	the branch of biology that studies plants
-PIA	perennial herb of East Indies to Polynesia and Australia
+PI	the distance round a circle divided by the distance across, about 3.14
+PIA	a thin layer around the brain
 PIAFFE	a cadenced trot executed by the horse in one spot
 PIAFFES	=PIAFFE
 PIANISM	performance by or technique of a pianist
@@ -1983,6 +2213,8 @@ PIANIST	a person who plays the piano
 PIANISTIC	skilled at or adapted for the piano
 PIANISTS	=PIANIST
 PIANO	a keyboard instrument that is played by depressing keys that cause hammers to strike tuned strings and produce sounds
+PIANOLA	a mechanically operated piano that uses a roll of perforated paper to activate the keys
+PIANOLAS	=PIANOLA
 PIANOS	=PIANO
 PIAS	=PIA
 PIASTER	a fractional monetary unit in Egypt and Lebanon and Sudan and Syria
@@ -1993,19 +2225,23 @@ PIAZZA	a public square with room for pedestrians
 PIAZZAS	=PIAZZA
 PIBROCH	martial music with variations
 PIBROCHS	=PIBROCH
-PIC	a form of entertainment that enacts a story by sound and a sequence of images giving the illusion of continuous movement
+PIC	a picture or film
 PICA	an eating disorder, frequent in children, in which non-nutritional objects are eaten persistently
 PICADOR	the horseman who pricks the bull with a lance early in the bullfight to goad the bull and to make it keep its head low
 PICADORS	=PICADOR
+PICANTE	hot and spicy
 PICAS	=PICA
 PICAYUNE	small and of little importance
 PICCOLO	a small flute
 PICCOLOS	=PICCOLO
 PICK	select carefully from a group|look for and gather
 PICKABACK	on a railroad flatcar
+PICKABLE	=PICK
 PICKAX	a heavy iron tool with a wooden handle and a curved head that is pointed on both ends
 PICKAXE	a heavy iron tool with a wooden handle and a curved head that is pointed on both ends
+PICKAXED	=PICKAX
 PICKAXES	=PICKAXE
+PICKAXING	=PICKAX
 PICKED	=PICK
 PICKER	a person who chooses or selects out
 PICKEREL	flesh of young or small pike
@@ -2013,12 +2249,15 @@ PICKERELS	=PICKEREL
 PICKERS	=PICKER
 PICKET	a person employed to keep watch for some anticipated event
 PICKETED	=PICKET
+PICKETER	=PICKET
+PICKETERS	=PICKET
 PICKETING	=PICKET
 PICKETS	=PICKET
 PICKIER	=PICKY
 PICKIEST	=PICKY
+PICKINESS	=PICKY
 PICKING	=PICK
-PICKINGS	=PICKING
+PICKINGS	=PICK
 PICKLE	vegetables (especially cucumbers) preserved in brine or vinegar
 PICKLED	=PICKLE
 PICKLES	=PICKLE
@@ -2028,6 +2267,7 @@ PICKUP	a light truck with an open body and low sides and a tailboard
 PICKUPS	=PICKUP
 PICKY	exacting especially about details
 PICNIC	a day devoted to an outdoor social gathering
+PICNICKED	=PICNIC
 PICNICKER	a person who is picnicking
 PICNICS	=PICNIC
 PICOFARAD	a unit of capacitance equal to one trillionth of a farad
@@ -2036,6 +2276,7 @@ PICOMETRE	a metric unit of length equal to one trillionth of a meter
 PICOT	an edging of small loops, as on lace or ribbon
 PICOTS	=PICOT
 PICS	=PIC
+PICTOGRAM	a picture that stands for a word
 PICTORIAL	pertaining to or consisting of pictures
 PICTURAL	pertaining to or consisting of pictures
 PICTURE	a visual representation produced on a surface|graphic art consisting of an artistic composition made by applying paints to a surface
@@ -2046,29 +2287,44 @@ PICUL	a unit of weight used in some parts of Asia
 PICULET	small woodpeckers of South America and Africa and East Indies having soft rounded tail feathers
 PICULETS	=PICULET
 PICULS	=PICUL
-PIDDLING	small and of little importance
+PIDDLE	waste time
+PIDDLED	=PIDDLE
+PIDDLES	=PIDDLE
+PIDDLING	=PIDDLE
+PIDDLY	=PIDDLE
 PIDDOCK	marine bivalve that bores into rock or clay or wood by means of saw-like shells
 PIDDOCKS	=PIDDOCK
 PIDGIN	an artificial language used for trade between speakers of different languages
 PIDGINS	=PIDGIN
 PIE	dish baked in pastry-lined pan often with a pastry top
 PIEBALD	having sections or patches colored differently and usually brightly
+PIEBALDS	=PIEBALD
 PIECE	a separate part of a whole|an item that is an instance of some type
 PIECED	=PIECE
+PIECELESS	without piece
 PIECEMEAL	one thing at a time
+PIECER	=PIECE
+PIECERS	=PIECE
 PIECES	=PIECE
 PIECEWORK	work paid for according to the quantity produced
 PIECING	=PIECE
-PIED	having sections or patches colored differently and usually brightly
+PIECINGS	=PIECE
+PIECRUST	the pastry part of a pie
+PIECRUSTS	=PIECRUST
+PIED	=PI
 PIEDMONT	a gentle slope leading from the base of a mountain to a region of flat land
 PIEDMONTS	=PIEDMONT
+PIEING	=PIE
 PIEPLANT	long pinkish sour leafstalks usually eaten cooked and sweetened
 PIEPLANTS	=PIEPLANT
 PIER	a platform built out from the shore into the water and supported by piles
 PIERCE	cut or make a way through
 PIERCED	=PIERCE
+PIERCER	=PIERCE
+PIERCERS	=PIERCE
 PIERCES	=PIERCE
 PIERCING	=PIERCE
+PIERCINGS	=PIERCE
 PIERID	any of numerous pale-colored butterflies having three pairs of well-developed legs
 PIERIDS	=PIERID
 PIERIS	decorative evergreen shrubs of woody vines
@@ -2109,6 +2365,7 @@ PIGGYBACK	the act of carrying something piggyback
 PIGHEADED	obstinate and stupid
 PIGLET	a young pig
 PIGLETS	=PIGLET
+PIGLIKE	like pig
 PIGMENT	dry coloring material
 PIGMENTED	=PIGMENT
 PIGMENTS	=PIGMENT
@@ -2133,11 +2390,16 @@ PIGWASH	wet feed consisting of mostly kitchen waste mixed with water or skimmed 
 PIGWASHES	=PIGWASH
 PIGWEED	common weedy European plant introduced into North America
 PIGWEEDS	=PIGWEED
+PIING	=PI
 PIKA	small short-eared burrowing mammal of rocky uplands of Asia and western North America
 PIKAS	=PIKA
 PIKE	a broad highway designed for high-speed traffic
+PIKED	=PIKE
+PIKER	a stingy person
+PIKERS	=PIKER
 PIKES	=PIKE
 PIKESTAFF	the staff of a pike
+PIKING	=PIKE
 PILAF	rice cooked in well-seasoned broth with onions or celery and usually poultry or game or shellfish and sometimes tomatoes
 PILAFF	rice cooked in well-seasoned broth with onions or celery and usually poultry or game or shellfish and sometimes tomatoes
 PILAFFS	=PILAFF
@@ -2155,6 +2417,9 @@ PILE	a collection of objects laid on top of each other|arrange in stacks
 PILEA	low-growing tropical perennials grown for their stingless foliage
 PILEAS	=PILEA
 PILED	=PILE
+PILELESS	without pile
+PILER	=PILE
+PILERS	=PILE
 PILES	=PILE
 PILEUP	multiple collisions of vehicles
 PILEUPS	=PILEUP
@@ -2171,7 +2436,7 @@ PILFERS	=PILFER
 PILGRIM	someone who journeys in foreign lands
 PILGRIMS	=PILGRIM
 PILING	=PILE
-PILINGS	=PILING
+PILINGS	=PILE
 PILL	something that resembles a tablet of medicine in shape or size
 PILLAGE	goods or money obtained illegally
 PILLAGED	=PILLAGE
@@ -2184,6 +2449,8 @@ PILLARED	having pillars
 PILLARS	=PILLAR
 PILLBOX	a small round woman’s hat
 PILLBOXES	=PILLBOX
+PILLED	=PILL
+PILLING	=PILL
 PILLION	a seat behind the rider of a horse or motorbike etc.
 PILLIONS	=PILLION
 PILLOCK	a person who is not very bright
@@ -2198,6 +2465,7 @@ PILLOWS	=PILLOW
 PILLS	=PILL
 PILLWORT	European water fern found around margins of bodies of water or in wet acid soil having small globose sporocarps
 PILLWORTS	=PILLWORT
+PILLY	=PILL
 PILOSE	covered with hairs especially fine soft ones
 PILOSITY	the quality of having hair
 PILOT	someone who is licensed to operate an aircraft in flight
@@ -2206,7 +2474,7 @@ PILOTAGES	=PILOTAGE
 PILOTED	=PILOT
 PILOTFISH	small pelagic fish often accompanying sharks or mantas
 PILOTING	=PILOT
-PILOTINGS	=PILOTING
+PILOTINGS	=PILOT
 PILOTLESS	lacking a pilot
 PILOTS	=PILOT
 PILOUS	covered with hairs especially fine soft ones
@@ -2222,7 +2490,9 @@ PIMENTOS	=PIMENTO
 PIMIENTO	plant bearing large mild thick-walled usually bell-shaped fruits
 PIMIENTOS	=PIMIENTO
 PIMP	someone who procures customers for whores (in England they call a pimp a ponce)
+PIMPED	=PIMP
 PIMPERNEL	European garden herb with purple-tinged flowers and leaves that are sometimes used for salads
+PIMPING	=PIMP
 PIMPLE	a small inflamed elevation of the skin
 PIMPLED	(of complexion) blemished by imperfections of the skin
 PIMPLES	=PIMPLE
@@ -2243,20 +2513,27 @@ PINCH	squeeze tightly between the fingers
 PINCHBECK	an alloy of copper and zinc that is used in cheap jewelry to imitate gold
 PINCHE	South American tamarin with a tufted head
 PINCHED	sounding as if the nose were pinched
+PINCHER	=PINCH
+PINCHERS	=PINCH
 PINCHES	=PINCHE
 PINCHGUT	a niggardly person who starves himself (and others)
 PINCHGUTS	=PINCHGUT
 PINCHING	=PINCH
+PINCHINGS	=PINCH
 PINE	a coniferous tree
 PINEAL	relating to the pineal body
 PINEAPPLE	a tropical American plant bearing a large fleshy edible fruit with a terminal tuft of stiff leaves
 PINECONE	the seed-producing cone of a pine tree
 PINECONES	=PINECONE
 PINED	=PIN
+PINELIKE	like pine
 PINES	=PINE
 PINESAP	fleshy tawny or reddish saprophytic herb resembling the Indian pipe and growing in woodland humus of eastern North America
 PINESAPS	=PINESAP
 PINETUM	an area planted with pine trees or related conifers
+PINEWOOD	a wood of pine trees
+PINEWOODS	=PINEWOOD
+PINEY	=PINE
 PINFISH	similar to sea bream
 PINFISHES	=PINFISH
 PINFOLD	a pen where stray animals are confined
@@ -2271,6 +2548,8 @@ PINHEAD	an ignorant or foolish person
 PINHEADS	=PINHEAD
 PINHOLE	a small puncture that might have been made by a pin
 PINHOLES	=PINHOLE
+PINIER	=PIN
+PINIEST	=PIN
 PINING	=PIN
 PINION	a gear with a small number of teeth designed to mesh with a larger wheel or rack
 PINIONED	=PINION
@@ -2288,6 +2567,7 @@ PINKIE	the finger farthest from the thumb
 PINKIES	=PINKY
 PINKING	=PINK
 PINKISH	of a light shade of red
+PINKLY	=PINK
 PINKNESS	the quality of being pink
 PINKO	a person with mildly leftist political views
 PINKOES	=PINKO
@@ -2334,6 +2614,7 @@ PINPRICKS	=PINPRICK
 PINS	=PIN
 PINSCHER	any of three breeds of dogs whose ears and tail are usually cropped
 PINSCHERS	=PINSCHER
+PINSETTER	a machine that sets up bowling pins
 PINSTRIPE	a suit made from a fabric with very thin stripes
 PINT	a British imperial capacity measure equal to 4 gills or 568.26 cubic centimeters
 PINTADO	large edible mackerel of temperate United States coastal Atlantic waters
@@ -2347,8 +2628,11 @@ PINTO	a spotted or calico horse or pony
 PINTOES	=PINTO
 PINTOS	=PINTO
 PINTS	=PINT
+PINUP	a picture of an attractive person
+PINUPS	=PINUP
 PINWHEEL	perennial subshrub of Tenerife having leaves in rosettes resembling pinwheels
 PINWHEELS	=PINWHEEL
+PINYIN	Chinese written in our alphabet
 PINYON	any of several low-growing pines of western North America
 PINYONS	=PINYON
 PIOLET	an ax used by mountain climbers for cutting footholds in ice
@@ -2375,6 +2659,8 @@ PIPED	=PIPE
 PIPEFISH	fish with long tubular snout and slim body covered with bony plates
 PIPEFUL	the quantity of tobacco that can be smoked in a pipe at one time
 PIPEFULS	=PIPEFUL
+PIPELESS	without pipe
+PIPELIKE	like pipe
 PIPELINE	gossip spread by spoken communication
 PIPELINES	=PIPELINE
 PIPER	someone who plays the bagpipe
@@ -2391,7 +2677,7 @@ PIPEWORKS	=PIPEWORK
 PIPEWORT	aquatic perennial of North America and Ireland and Hebrides having translucent green leaves in a basal spiral and dense buttonlike racemes of minute white flowers
 PIPEWORTS	=PIPEWORT
 PIPING	=PIPE
-PIPINGS	=PIPING
+PIPINGS	=PIPE
 PIPISTREL	small European brown bat
 PIPIT	a songbird that lives mainly on the ground in open country
 PIPITS	=PIPIT
@@ -2400,6 +2686,7 @@ PIPPIN	any of numerous superior eating apples with yellow or greenish yellow ski
 PIPPING	=PIP
 PIPPINS	=PIPPIN
 PIPS	=PIP
+PIPSQUEAK	a small person who does not matter
 PIPUL	fig tree of India noted for great size and longevity
 PIPULS	=PIPUL
 PIQUANCE	a tart spicy quality
@@ -2431,6 +2718,7 @@ PIROPLASM	minute parasite of red blood cells of mammals transmitted by a tick an
 PIROSHKI	small fruit or meat turnover baked or fried
 PIROUETTE	a rapid spin of the body (especially on the toes as in ballet)
 PIROZHKI	small fruit or meat turnover baked or fried
+PIS	=PI
 PISCARIES	=PISCARY
 PISCARY	a workplace where fish are caught and processed and sold
 PISCATORY	relating to or characteristic of the activity of fishing
@@ -2439,9 +2727,13 @@ PISIFORM	a small wrist bone that articulates only with the triquetral
 PISIFORMS	=PISIFORM
 PISMIRE	social insect living in organized colonies
 PISMIRES	=PISMIRE
-PISSED	aroused to impatience or anger
+PISS	eliminate urine
+PISSED	=PISS
+PISSER	a very disagreeable difficulty
+PISSERS	=PISSER
+PISSES	=PISS
 PISTACHIO	small tree of southern Europe and Asia Minor bearing small hard-shelled nuts
-PISTE	a flat rectangular area for fencing bouts
+PISTE	a ski run
 PISTES	=PISTE
 PISTIL	the female ovule-bearing part of a flower composed of ovary and style and stigma
 PISTILS	=PISTIL
@@ -2454,6 +2746,8 @@ PIT	a sizeable hole (usually in the ground)
 PITA	usually small round bread that can open into a pocket for filling
 PITAHAYA	cactus of the southwestern United States and northern Mexico having edible juicy fruit
 PITAHAYAS	=PITAHAYA
+PITAPAT	a quick tapping sound
+PITAPATS	=PITAPAT
 PITAS	=PITA
 PITCH	throw or toss with a light motion|the property of sound that varies with variation in the frequency of vibration
 PITCHED	(of sound) set to a certain pitch or key
@@ -2481,11 +2775,15 @@ PITHIEST	=PITHY
 PITHILY	in a pithy sententious manner
 PITHINESS	terseness and economy in writing and speaking achieved by expressing a great deal in just a few words
 PITHING	=PITH
+PITHLESS	without pith
+PITHLIKE	like pith
 PITHS	=PITH
 PITHY	concise and full of meaning
 PITIABLE	inspiring mixed contempt and pity
 PITIABLY	in a manner arousing sympathy and compassion
 PITIED	=PITY
+PITIER	=PITY
+PITIERS	=PITY
 PITIES	=PITY
 PITIFUL	inspiring mixed contempt and pity
 PITIFULLY	to a pitiful degree
@@ -2505,19 +2803,26 @@ PITTANCE	an inadequate payment
 PITTANCES	=PITTANCE
 PITTAS	=PITTA
 PITTED	=PIT
+PITTER	=PIT
+PITTERS	=PIT
 PITTING	=PIT
-PITTINGS	=PITTING
+PITTINGS	=PIT
 PITUITARY	the master gland of the endocrine system
 PITY	a feeling of sympathy and sorrow for the misfortunes of others|share the suffering of
 PITYING	=PITY
 PITYINGLY	in a compassionate manner
+PIU	more, in music
 PIVOT	turn on a pivot
+PIVOTABLE	=PIVOT
 PIVOTAL	being of crucial importance
 PIVOTED	=PIVOT
+PIVOTER	=PIVOT
+PIVOTERS	=PIVOT
 PIVOTING	=PIVOT
+PIVOTINGS	=PIVOT
 PIVOTS	=PIVOT
 PIX	a chest in which coins from the mint are held to await assay
-PIXEL	the smallest discrete component of an image or picture on a CRT screen
+PIXEL	one of the tiny dots in a screen’s picture
 PIXELS	=PIXEL
 PIXES	=PIX
 PIXIE	fairies that are somewhat mischievous
@@ -2525,6 +2830,7 @@ PIXIES	=PIXY
 PIXILATED	naughtily or annoyingly playful
 PIXY	creeping evergreen shrub having narrow overlapping leaves and early white star-shaped flowers
 PIZZA	Italian open pie made of thin bread dough spread with a spiced mixture of e.g. tomato sauce and cheese
+PIZZALIKE	like pizza
 PIZZAS	=PIZZA
 PIZZAZ	the activeness of an energetic personality
 PIZZAZES	=PIZZAZ
@@ -2542,12 +2848,15 @@ PLACATED	=PLACATE
 PLACATES	=PLACATE
 PLACATING	=PLACATE
 PLACATION	the act of placating and overcoming distrust and animosity
+PLACATORY	intended to pacify by acceding to demands or granting concessions
 PLACE	put into a certain place or abstract location|a point located with respect to surface features of some region
 PLACEABLE	capable of being recognized
 PLACEBO	an innocuous or inert medication
 PLACEBOES	=PLACEBO
 PLACEBOS	=PLACEBO
 PLACED	=PLACE
+PLACEKICK	a kick at a ball set on the ground
+PLACELESS	without place
 PLACEMENT	the spatial property of the way in which something is placed
 PLACENTA	that part of the ovary of a flowering plant where the ovules form
 PLACENTAL	mammals having a placenta
@@ -2561,6 +2870,7 @@ PLACIDEST	=PLACID
 PLACIDITY	a feeling of calmness
 PLACIDLY	in a quiet and tranquil manner
 PLACING	=PLACE
+PLACINGS	=PLACE
 PLACKET	a piece of cloth sewn under an opening
 PLACKETS	=PLACKET
 PLACODERM	fish-like vertebrate with bony plates on head and upper body
@@ -2569,6 +2879,8 @@ PLAGE	the beach at a seaside resort
 PLAGES	=PLAGE
 PLAGUE	cause to suffer a blight
 PLAGUED	=PLAGUE
+PLAGUER	=PLAGUE
+PLAGUERS	=PLAGUE
 PLAGUES	=PLAGUE
 PLAGUEY	likely to spread and cause an epidemic disease
 PLAGUIER	=PLAGUY
@@ -2612,9 +2924,10 @@ PLANCHET	a flat metal disk ready for stamping as a coin
 PLANCHETS	=PLANCHET
 PLANE	an aircraft that has a fixed wing and is powered by propellers or jets|an unbounded two-dimensional shape
 PLANED	=PLAN
+PLANELOAD	as many as a plane can carry
 PLANENESS	the property of having two dimensions
 PLANER	=PLANE
-PLANERS	=PLANER
+PLANERS	=PLANE
 PLANES	=PLANE
 PLANET	any of the nine large celestial bodies in the solar system that revolve around the sun and shine by reflected light
 PLANETARY	of or relating to or resembling the physical or orbital characteristics of a planet or the planets
@@ -2626,7 +2939,7 @@ PLANING	=PLAN
 PLANK	a stout length of sawn timber
 PLANKED	=PLANK
 PLANKING	=PLANK
-PLANKINGS	=PLANKING
+PLANKINGS	=PLANK
 PLANKS	=PLANK
 PLANKTON	the aggregate of small plant and animal organisms that float or drift in great numbers in fresh or salt water
 PLANKTONS	=PLANKTON
@@ -2638,17 +2951,20 @@ PLANNING	an act of formulating a program for a definite course of action|the act
 PLANNINGS	=PLANNING
 PLANS	=PLAN
 PLANT	buildings for carrying on industrial labor|a living organism lacking the power of locomotion
+PLANTABLE	=PLANT
 PLANTAE	the taxonomic kingdom comprising all living or extinct plants
 PLANTAIN	any of numerous plants of the genus Plantago
 PLANTAINS	=PLANTAIN
-PLANTAR	relating to or occurring on the undersurface of the foot
+PLANTAR	to do with the sole of the foot
 PLANTED	(used especially of ideas or principles) deeply rooted
 PLANTER	the owner or manager of a plantation
 PLANTERS	=PLANTER
 PLANTING	the act of fixing firmly in place
 PLANTINGS	=PLANTING
+PLANTLESS	without plant
 PLANTLET	a young plant or a small plant
 PLANTLETS	=PLANTLET
+PLANTLIKE	like plant
 PLANTS	=PLANT
 PLANTSMAN	an expert in the science of cultivating plants
 PLANTSMEN	=PLANTSMAN
@@ -2672,6 +2988,7 @@ PLASTERED	(of hair) made smooth by applying a sticky or glossy substance
 PLASTERER	a worker skilled in applying plaster
 PLASTERS	=PLASTER
 PLASTIC	generic name for certain synthetic or semisynthetic materials that can be molded or extruded into objects or films or filaments or used for making e.g. coatings and adhesives
+PLASTICLY	=PLASTIC
 PLASTICS	=PLASTIC
 PLASTID	any of various small particles in the cytoplasm of the cells of plants and some animals containing pigments or starch or oil or protein
 PLASTIDS	=PLASTID
@@ -2683,7 +3000,9 @@ PLATAN	any of several trees of the genus Platanus having thin pale bark that sca
 PLATANS	=PLATAN
 PLATE	base consisting of a rubber slab where the batter stands|a sheet of metal or wood or glass or plastic
 PLATEAU	a relatively flat highland
+PLATEAUED	=PLATEAU
 PLATEAUS	=PLATEAU
+PLATEAUX	=PLATEAU
 PLATED	=PLAT
 PLATEFUL	the quantity contained in a plate
 PLATEFULS	=PLATEFUL
@@ -2699,7 +3018,7 @@ PLATFORM	a raised horizontal surface
 PLATFORMS	=PLATFORM
 PLATIES	=PLATY
 PLATING	=PLAT
-PLATINGS	=PLATING
+PLATINGS	=PLAT
 PLATINIZE	coat with metallic platinum
 PLATINUM	a heavy precious metallic element
 PLATINUMS	=PLATINUM
@@ -2708,12 +3027,14 @@ PLATO	ancient Athenian philosopher
 PLATONIC	free from physical desire
 PLATONISM	the philosophical doctrine that abstract concepts exist independent of their names
 PLATOON	a military unit that is a subdivision of a company
+PLATOONED	=PLATOON
 PLATOONS	=PLATOON
 PLATS	=PLAT
 PLATTED	=PLAT
 PLATTER	a large shallow dish used for serving food
 PLATTERS	=PLATTER
 PLATTING	=PLAT
+PLATTINGS	=PLAT
 PLATY	small stocky Mexican fish
 PLATYPUS	small densely furred aquatic monotreme of Australia and Tasmania having a broad bill and tail and webbed feet
 PLATYS	=PLATY
@@ -2745,11 +3066,14 @@ PLAYFUL	full of fun and high spirits
 PLAYFULLY	in a playful manner
 PLAYGOER	someone who attends the theater
 PLAYGOERS	=PLAYGOER
+PLAYGROUP	a group where small children play together
 PLAYHOUSE	plaything consisting of a small model of a house that children can play inside of
 PLAYING	the act of playing a musical instrument
+PLAYLESS	without play
 PLAYLET	a short play
 PLAYLETS	=PLAYLET
-PLAYLIST	a list of musical selections for performance or for broadcast by radio
+PLAYLIKE	like play
+PLAYLIST	a list of songs to play
 PLAYLISTS	=PLAYLIST
 PLAYMAKER	a player in a team sport who leads attacks or maneuvers in such a way that a teammate can score
 PLAYMATE	a companion at play
@@ -2774,49 +3098,63 @@ PLEACHED	=PLEACH
 PLEACHES	=PLEACH
 PLEACHING	=PLEACH
 PLEAD	appeal or request earnestly|offer as an excuse or plea
+PLEADABLE	=PLEAD
 PLEADED	=PLEAD
 PLEADER	a lawyer who pleads cases in court
 PLEADERS	=PLEADER
 PLEADING	=PLEAD
-PLEADINGS	=PLEADING
+PLEADINGS	=PLEAD
 PLEADS	=PLEAD
 PLEAS	=PLEA
+PLEASABLE	=PLEASE
 PLEASANCE	a pleasant and secluded part of a garden
 PLEASANT	affording pleasure
 PLEASE	give pleasure to or be pleasing to|be the will of or have the will (to)
 PLEASED	experiencing or manifesting pleasure|feeling pleasurable satisfaction over something by which you measures your self-worth
+PLEASEDLY	=PLEASED
 PLEASER	a pleasing entertainer
 PLEASERS	=PLEASER
 PLEASES	=PLEASE
 PLEASING	giving pleasure and satisfaction
 PLEASINGS	=PLEASING
 PLEASURE	a fundamental feeling that is hard to define but that people desire to experience|something or someone that provides a source of happiness
+PLEASURED	=PLEASURE
 PLEASURES	=PLEASURE
 PLEAT	any of various types of fold formed by doubling fabric back upon itself and then pressing or stitching into shape
 PLEATED	=PLEAT
 PLEATING	=PLEAT
+PLEATLESS	without pleat
 PLEATS	=PLEAT
 PLEB	one of the common people
+PLEBBY	=PLEB
 PLEBE	a military trainee (as at a military academy)
 PLEBEIAN	one of the common people
 PLEBEIANS	=PLEBEIAN
 PLEBES	=PLEBE
 PLEBS	=PLEB
+PLECTRA	=PLECTRUM
 PLECTRON	a small thin device (of metal or plastic or ivory) used to pluck a stringed instrument
 PLECTRONS	=PLECTRON
 PLECTRUM	a small thin device (of metal or plastic or ivory) used to pluck a stringed instrument
 PLECTRUMS	=PLECTRUM
+PLED	=PLEAD
+PLEDGABLE	=PLEDGE
 PLEDGE	promise solemnly and formally
 PLEDGED	=PLEDGE
 PLEDGEE	someone to whom a pledge is made or someone with whom something is deposited as a pledge
 PLEDGEES	=PLEDGEE
+PLEDGEOR	=PLEDGE
+PLEDGEORS	=PLEDGE
 PLEDGER	someone who makes or gives a pledge
 PLEDGERS	=PLEDGER
 PLEDGES	=PLEDGE
 PLEDGING	=PLEDGE
+PLEDGOR	=PLEDGE
+PLEDGORS	=PLEDGE
 PLEIADES	7 daughters of Atlas and half-sisters of the Hyades
+PLENARIES	=PLENARY
 PLENARILY	in a plenary manner
-PLENARY	full in all respects
+PLENARY	attended by all members|full
 PLENITUDE	a full supply
 PLENTEOUS	affording an abundant supply
 PLENTIES	=PLENTY
@@ -2846,6 +3184,7 @@ PLIABLE	susceptible to being led or directed
 PLIANCIES	=PLIANCY
 PLIANCY	the property of being pliant and flexible
 PLIANT	capable of being influenced or formed
+PLIANTLY	=PLIANT
 PLICA	a folded part (as in skin or muscle)
 PLICATE	fold into pleats
 PLICATED	=PLICATE
@@ -2855,7 +3194,7 @@ PLICATION	an angular or rounded shape made by folding
 PLIE	a bending of the knees in ballet
 PLIED	=PLY
 PLIER	=PLIE
-PLIERS	=PLIER
+PLIERS	=PLIE
 PLIES	=PLY
 PLIGHT	a situation from which extrication is difficult especially an unpleasant or trying one
 PLIGHTED	=PLIGHT
@@ -2863,6 +3202,11 @@ PLIGHTING	=PLIGHT
 PLIGHTS	=PLIGHT
 PLIMSOLL	a light gym shoe with a rubber sole and a canvas top
 PLIMSOLLS	=PLIMSOLL
+PLINK	make a short high ringing sound
+PLINKED	=PLINK
+PLINKER	=PLINK
+PLINKING	=PLINK
+PLINKS	=PLINK
 PLINTH	an architectural support or base (as for a column or statue)
 PLINTHS	=PLINTH
 PLIOCENE	from 13 million to 2 million years ago
@@ -2875,6 +3219,8 @@ PLODDINGS	=PLODDING
 PLODS	=PLOD
 PLONK	a cheap wine of inferior quality
 PLONKED	=PLONK
+PLONKER	=PLONK
+PLONKERS	=PLONK
 PLONKING	=PLONK
 PLONKS	=PLONK
 PLOP	the noise of a rounded object dropping into a liquid without a splash
@@ -2886,11 +3232,13 @@ PLOSIONS	=PLOSION
 PLOSIVE	a consonant produced by stopping the flow of air at some point and suddenly releasing it
 PLOSIVES	=PLOSIVE
 PLOT	a secret scheme to do something (especially something underhand or illegal)|plan secretly, usually something illegal
+PLOTLESS	without plot
 PLOTS	=PLOT
 PLOTTED	=PLOT
 PLOTTER	a planner who draws up a personal scheme of action
 PLOTTERS	=PLOTTER
 PLOTTING	=PLOT
+PLOTTINGS	=PLOT
 PLOUGH	move in a way resembling that of a plow cutting into or going through the soil
 PLOUGHBOY	a boy who leads the animals that draw a plow
 PLOUGHED	=PLOUGH
@@ -2901,6 +3249,7 @@ PLOUGHS	=PLOUGH
 PLOVER	any of numerous chiefly shorebirds of relatively compact build having straight bills and large pointed wings
 PLOVERS	=PLOVER
 PLOW	to break and turn over earth especially with a plow
+PLOWABLE	=PLOW
 PLOWBOY	a boy who leads the animals that draw a plow
 PLOWBOYS	=PLOWBOY
 PLOWED	=PLOW
@@ -2915,8 +3264,11 @@ PLOWS	=PLOW
 PLOWSHARE	a sharp steel wedge that cuts loose the top layer of soil
 PLOY	an opening remark intended to secure an advantage for the speaker
 PLOYS	=PLOY
+PLU	plural, for short
 PLUCK	pull or pull out sharply
 PLUCKED	=PLUCK
+PLUCKER	=PLUCK
+PLUCKERS	=PLUCK
 PLUCKIER	=PLUCKY
 PLUCKIEST	=PLUCKY
 PLUCKILY	in a plucky manner
@@ -2929,8 +3281,12 @@ PLUGGED	=PLUG
 PLUGGER	someone who is an active supporter and advocate
 PLUGGERS	=PLUGGER
 PLUGGING	=PLUG
+PLUGGINGS	=PLUG
 PLUGHOLE	a hole into which a plug fits (especially a hole where water drains away)
 PLUGHOLES	=PLUGHOLE
+PLUGIN	a small program added to a larger one
+PLUGINS	=PLUGIN
+PLUGLESS	without plug
 PLUGS	=PLUG
 PLUM	a round purple fruit with a stone
 PLUMAGE	the light horny waterproof structure forming the external covering of birds
@@ -2978,6 +3334,7 @@ PLUMPED	=PLUMP
 PLUMPER	=PLUMP
 PLUMPEST	=PLUMP
 PLUMPING	very large
+PLUMPLY	=PLUMP
 PLUMPNESS	the bodily property of being well rounded
 PLUMPS	=PLUMP
 PLUMS	=PLUM
@@ -2994,6 +3351,7 @@ PLUNGER	a rubber cup on a stick for clearing drains
 PLUNGERS	=PLUNGER
 PLUNGES	=PLUNGE
 PLUNGING	=PLUNGE
+PLUNGINGS	=PLUNGE
 PLUNK	make or move along with a sound as of a horse’s hooves striking the ground
 PLUNKED	=PLUNK
 PLUNKER	hitting a baseball so that it drops suddenly
@@ -3007,14 +3365,16 @@ PLURALIST	a cleric who holds more than one benefice at a time
 PLURALITY	the state of being plural
 PLURALIZE	mark with a grammatical morpheme that indicates plural
 PLURALS	=PLURAL
-PLUS	a useful or valuable quality
-PLUSES	=PLUS
+PLUS	=PLU
+PLUSES	=PLU
 PLUSH	characterized by extravagance and profusion
 PLUSHER	=PLUSH
 PLUSHES	=PLUSH
 PLUSHEST	=PLUSH
 PLUSHIER	=PLUSHY
 PLUSHIEST	=PLUSHY
+PLUSHLY	=PLUSH
+PLUSHNESS	=PLUSH
 PLUSHY	(of textures) resembling plush
 PLUTEUS	a large genus of fungi belonging to the family Pluteaceae
 PLUTEUSES	=PLUTEUS
@@ -3025,6 +3385,8 @@ PLUTONIAN	of or relating to or characteristic of Hades or Tartarus
 PLUTONIC	of igneous rock that has solidified beneath the earth’s surface
 PLUTONIUM	a solid silvery grey radioactive transuranic element whose atoms can be split when bombarded with neutrons
 PLUTONS	=PLUTON
+PLUVIAL	to do with rain
+PLUVIALS	=PLUVIAL
 PLUVIOSE	fifth month of the Revolutionary calendar (January and February)
 PLY	give what is desired or needed, especially support, food or sustenance
 PLYER	someone who plies a trade
@@ -3035,15 +3397,16 @@ PLYWOODS	=PLYWOOD
 PNEUMATIC	of or relating to or using air (or a similar gas)
 PNEUMONIA	respiratory disease characterized by inflammation of the lung parenchyma with congestion caused by viruses or bacteria or irritants
 PNEUMONIC	pertaining to or characterized by or affected by pneumonia
-PO	a radioactive metallic element that is similar to tellurium and bismuth
+PO	a chamber pot
 POA	chiefly perennial grasses of cool temperate regions
 POACH	hunt illegally
+POACHABLE	=POACH
 POACHED	=POACH
 POACHER	someone who hunts or fishes illegally on the property of another
 POACHERS	=POACHER
 POACHES	=POACH
 POACHING	=POACH
-POACHINGS	=POACHING
+POACHINGS	=POACH
 POAS	=POA
 POCHARD	heavy-bodied Old World diving duck having a grey-and-black body and reddish head
 POCHARDS	=POCHARD
@@ -3051,6 +3414,8 @@ POCK	a pustule in an eruptive disease
 POCKED	=POCK
 POCKET	a small pouch inside a garment for carrying small articles
 POCKETED	=POCKET
+POCKETER	=POCKET
+POCKETERS	=POCKET
 POCKETFUL	the quantity a pocket will hold
 POCKETING	=POCKET
 POCKETS	=POCKET
@@ -3060,8 +3425,9 @@ POCKMARKS	=POCKMARK
 POCKS	=POCK
 POD	the vessel that contains the seeds of a plant (not the seeds themselves)
 PODARGUS	type genus of the Podargidae
-PODCAST	distribute over the internet for playback on a mobile device or a personal computer
+PODCAST	a radio-like show to download
 PODCASTED	=PODCAST
+PODCASTER	=PODCAST
 PODCASTS	=PODCAST
 PODDED	=POD
 PODDING	=POD
@@ -3102,6 +3468,8 @@ POETIZER	a writer who composes rhymes
 POETIZERS	=POETIZER
 POETIZES	=POETIZE
 POETIZING	=POETIZE
+POETLESS	without poet
+POETLIKE	like poet
 POETRIES	=POETRY
 POETRY	literature in metrical form
 POETS	=POET
@@ -3122,6 +3490,7 @@ POGOS	=POGO
 POGROM	organized persecution of an ethnic group (especially Jews)
 POGROMS	=POGROM
 POGY	money received from the state
+POH	a sound of disgust
 POI	Hawaiian dish of taro root pounded to a paste and often allowed to ferment
 POIGNANCE	a state of deeply felt distress or sorrow
 POIGNANCY	a state of deeply felt distress or sorrow
@@ -3130,20 +3499,27 @@ POILU	a French soldier (especially in World War I)
 POILUS	=POILU
 POINCIANA	a tropical flowering shrub having bright orange or red flowers
 POINT	a geometric element that has position but no extension|indicate a place, direction, person, or thing
+POINTABLE	=POINT
 POINTED	having a point
 POINTEDLY	in such a manner as to make something clearly evident
 POINTEL	a tool used by an engraver
 POINTELS	=POINTEL
 POINTER	a mark to indicate a direction or relation
 POINTERS	=POINTER
+POINTIER	=POINT
+POINTIEST	=POINT
 POINTING	=POINT
+POINTINGS	=POINT
 POINTLESS	not having a point especially a sharp point
 POINTS	=POINT
 POINTSMAN	a policeman stationed at an intersection to direct traffic
 POINTSMEN	=POINTSMAN
+POINTY	=POINT
 POIS	=POI
 POISE	be motionless, in suspension
 POISED	marked by balance or equilibrium and readiness for action
+POISER	=POISE
+POISERS	=POISE
 POISES	=POISE
 POISING	=POISE
 POISON	any substance that causes injury or illness or death of a living organism|spoil as if by poison
@@ -3153,6 +3529,7 @@ POISONERS	=POISONER
 POISONING	=POISON
 POISONOUS	having the qualities or effects of a poison
 POISONS	=POISON
+POKABLE	=POKE
 POKE	poke or thrust abruptly|search or inquire in a meddlesome way
 POKED	=POKE
 POKER	a card game of betting and bluffing
@@ -3162,12 +3539,13 @@ POKEWEED	perennial of the genus Phytolacca
 POKEWEEDS	=POKEWEED
 POKEY	a correctional institution used to detain persons who are in the lawful custody of the government
 POKEYS	=POKEY
+POKIE	a slot machine, in Australia
 POKIER	=POKY
 POKIES	=POKY
 POKIEST	=POKY
 POKING	=POKE
 POKY	a correctional institution used to detain persons who are in the lawful custody of the government
-POL	a person active in party politics
+POL	a politician
 POLAR	having a pair of equal and opposite charges
 POLARIS	the brightest star in Ursa Minor
 POLARISE	cause to vibrate in a definite pattern
@@ -3176,6 +3554,7 @@ POLARISES	=POLARISE
 POLARITY	a relation between two opposite attributes or tendencies
 POLARIZE	cause to vibrate in a definite pattern
 POLARIZED	=POLARIZE
+POLARIZER	=POLARIZE
 POLARIZES	=POLARIZE
 POLDER	low-lying land that has been reclaimed and is protected by dikes
 POLDERS	=POLDER
@@ -3188,6 +3567,7 @@ POLEAXING	=POLEAXE
 POLECAT	American musteline mammal typically ejecting an intensely malodorous fluid when startled
 POLECATS	=POLECAT
 POLED	=POLE
+POLELESS	without pole
 POLEMIC	a writer who argues in opposition to others (especially in theology)
 POLEMICAL	of or involving dispute or controversy
 POLEMICS	=POLEMIC
@@ -3201,8 +3581,8 @@ POLEMIZED	=POLEMIZE
 POLEMIZES	=POLEMIZE
 POLENTA	a thick mush made of cornmeal boiled in stock or water
 POLENTAS	=POLENTA
-POLER	a draft horse harnessed alongside the shaft or pole of a vehicle
-POLERS	=POLER
+POLER	=POL
+POLERS	=POL
 POLES	=POLE
 POLESTAR	the brightest star in Ursa Minor
 POLESTARS	=POLESTAR
@@ -3210,17 +3590,22 @@ POLICE	the force of policemen and officers
 POLICED	=POLICE
 POLICEMAN	a member of a police force
 POLICEMEN	=POLICEMAN
+POLICER	=POLICE
+POLICERS	=POLICE
 POLICES	=POLICE
 POLICIES	=POLICY
 POLICING	=POLICE
+POLICINGS	=POLICE
 POLICY	a plan of action adopted by an individual or social group|a line of argument rationalizing the course of action of a government
+POLIES	=POLY
 POLING	=POLE
+POLINGS	=POLE
 POLIO	an acute viral disease marked by inflammation of nerve cells of the brain stem and spinal cord
 POLIOS	=POLIO
 POLISH	make (a surface) shine|improve or perfect by pruning or polishing
 POLISHED	perfected or made shiny and smooth
 POLISHER	=POLISH
-POLISHERS	=POLISHER
+POLISHERS	=POLISH
 POLISHES	=POLISH
 POLISHING	=POLISH
 POLITBURO	the chief executive and political committee of the Communist Party
@@ -3233,6 +3618,7 @@ POLITIC	marked by artful prudence, expedience, and shrewdness
 POLITICAL	involving or characteristic of politics or parties or politicians|of or relating to your views about social relationships involving authority or power
 POLITICK	engage in political activities
 POLITICKS	=POLITICK
+POLITICLY	=POLITIC
 POLITICO	a person active in party politics
 POLITICOS	=POLITICO
 POLITICS	social relations involving intrigue to gain authority or power|the study of government of states and other political units
@@ -3250,13 +3636,18 @@ POLLACKS	=POLLACK
 POLLARD	a tree with limbs cut back to promote a more bushy growth of foliage
 POLLARDED	=POLLARD
 POLLARDS	=POLLARD
-POLLED	=POLL
+POLLED	=POL
 POLLEN	the fine spores that contain male gametes and that are borne by an anther in a flowering plant
 POLLENATE	fertilize by transfering pollen
 POLLENS	=POLLEN
+POLLER	=POL
+POLLERS	=POLL
 POLLEX	the thick short innermost digit of the forelimb
+POLLIE	a politician, in Australia
+POLLIES	=POLLIE
 POLLINATE	fertilize by transfering pollen
-POLLING	=POLL
+POLLING	=POL
+POLLINGS	=POLL
 POLLINIUM	a coherent mass of pollen grains (as in orchids)
 POLLIWOG	a larval frog or toad
 POLLIWOGS	=POLLIWOG
@@ -3286,7 +3677,9 @@ POLOS	=POLO
 POLS	=POL
 POLTROON	an abject coward
 POLTROONS	=POLTROON
+POLY	a kind of plastic or cloth, for short
 POLYAMIDE	a polymer containing repeated amide groups
+POLYAMORY	having more than one partner, openly
 POLYANDRY	polygamy in which a woman has more than one husband at a time
 POLYCHETE	chiefly marine annelids possessing both sexes and having paired appendages bearing bristles
 POLYESTER	any of numerous synthetic resins
@@ -3326,6 +3719,7 @@ POLYPORES	=POLYPORE
 POLYPS	=POLYP
 POLYPUS	a small vascular growth on the surface of a mucous membrane
 POLYPUSES	=POLYPUS
+POLYS	=POLY
 POLYSEMY	the ambiguity of an individual word or phrase that can be used to express two or more different meanings
 POLYSOMY	congenital defect of having one or more extra chromosomes in somatic cells
 POLYTHENE	a lightweight thermoplastic
@@ -3338,6 +3732,8 @@ POMADE	hairdressing consisting of a perfumed oil or ointment
 POMADED	(of hair) groomed with pomade
 POMADES	=POMADE
 POMADING	=POMADE
+POMANDER	an orange stuck with cloves for its scent
+POMANDERS	=POMANDER
 POMATUM	hairdressing consisting of a perfumed oil or ointment
 POMATUMS	=POMATUM
 POME	a fleshy fruit having seed chambers and an outer fleshy part
@@ -3351,6 +3747,7 @@ POMMELED	=POMMEL
 POMMELING	=POMMEL
 POMMELLED	=POMMEL
 POMMELS	=POMMEL
+POMMY	=POM
 POMO	a member of an Indian people of northern California living along the Russian River valley and adjacent Pacific coast
 POMOLOGY	the branch of botany that studies and cultivates fruits
 POMOS	=POMO
@@ -3361,6 +3758,8 @@ POMPANOS	=POMPANO
 POMPEII	ancient city to the southeast of Naples that was buried by a volcanic eruption from Vesuvius
 POMPEY	Roman general and statesman who quarrelled with Caesar and fled to Egypt where he was murdered
 POMPEYS	=POMPEY
+POMPOM	a fluffy ball on a hat or for cheering
+POMPOMS	=POMPOM
 POMPON	decoration consisting of a ball of tufted wool or silk
 POMPONS	=POMPON
 POMPOSITY	lack of elegance as a consequence of being pompous and puffed up with vanity
@@ -3369,9 +3768,12 @@ POMPOUSLY	in a pompous manner
 POMPS	=POMP
 POMS	=POM
 PONCE	a man who is effeminate in his manner and fussy in the way he dresses
+PONCED	=PONCE
 PONCES	=PONCE
 PONCHO	a blanket-like cloak with a hole in the center for the head
 PONCHOS	=PONCHO
+PONCING	=PONCE
+PONCY	=PONCE
 POND	a small lake
 PONDER	reflect deeply on a subject
 PONDERED	=PONDER
@@ -3387,10 +3789,12 @@ PONDWEEDS	=PONDWEED
 PONE	cornbread often made without milk or eggs and baked or fried (southern)
 PONES	=PONE
 PONG	an unpleasant smell
+PONGED	=PONG
 PONGEE	a soft thin cloth woven from raw silk (or an imitation)
 PONGEES	=PONGEE
 PONGID	any of the large anthropoid apes of the family Pongidae
 PONGIDS	=PONGID
+PONGING	=PONG
 PONGO	type genus of the family Pongidae: orangutans
 PONGOES	=PONGO
 PONGOS	=PONGO
@@ -3398,6 +3802,7 @@ PONGS	=PONG
 PONIARD	a dagger with a slender blade
 PONIARDED	=PONIARD
 PONIARDS	=PONIARD
+PONIED	=PONY
 PONIES	=PONY
 PONS	a band of nerve fibers linking the medulla oblongata and the cerebellum with the midbrain
 PONTIFEX	a member of the highest council of priests in ancient Rome
@@ -3406,8 +3811,10 @@ PONTIFFS	=PONTIFF
 PONTOON	a floating structure that serves as a dock or to support a bridge
 PONTOONS	=PONTOON
 PONY	a range horse of the western United States
+PONYING	=PONY
 PONYTAIL	a hair style that draws the hair back so that it hangs down in back of the head like a pony’s tail
 PONYTAILS	=PONYTAIL
+POO	droppings
 POOCH	round one’s lips as if intending to kiss
 POOCHED	=POOCH
 POOCHES	=POOCH
@@ -3416,7 +3823,15 @@ POOD	a Russian unit of weight equal to approximately 36 pounds
 POODLE	an intelligent dog with a heavy curly solid-colored coat that is usually clipped
 POODLES	=POODLE
 POODS	=POOD
+POOED	=PO
 POOF	the sound of something vanishing
+POOH	a sound of scorn, or make one
+POOHED	=POOH
+POOHING	=POOH
+POOHS	=POOH
+POOING	=PO
+POOKA	a mischievous Irish goblin
+POOKAS	=POOKA
 POOL	an excavation that is (usually) filled with water|combine into a common fund
 POOLED	=POOL
 POOLER	someone who shares in and contributes to a general fund for use by all
@@ -3425,6 +3840,12 @@ POOLING	=POOL
 POOLROOM	a room with pool tables where pool is played
 POOLROOMS	=POOLROOM
 POOLS	=POOL
+POOLSIDE	the area beside a swimming pool
+POOLSIDES	=POOLSIDE
+POOP	a stupid foolish person
+POOPED	=POOP
+POOPING	=POOP
+POOPS	=POOP
 POOR	deserving or inciting pity|having little money or few possessions
 POORER	=POOR
 POOREST	=POOR
@@ -3435,10 +3856,13 @@ POORLY	in a poor or improper or unsatisfactory manner
 POORNESS	the state of having little or no money and few or no material possessions
 POORWILL	goatsucker of western North America
 POORWILLS	=POORWILL
+POOS	=POO
 POP	bulge outward|hit a pop-fly
 POPCORN	corn having small ears and kernels that burst when exposed to dry heat
 POPCORNS	=POPCORN
 POPE	the head of the Roman Catholic Church
+POPELESS	without pope
+POPELIKE	like pope
 POPES	=POPE
 POPEYED	with eyes or mouth open in surprise
 POPGUN	plaything consisting of a toy gun that makes a popping sound
@@ -3454,9 +3878,13 @@ POPLINS	=POPLIN
 POPLITEAL	of or relating to the area behind the knee joint
 POPOVER	light hollow muffin made of a puff batter baked in a deep muffin cup
 POPOVERS	=POPOVER
+POPPA	a father
+POPPADOM	a thin crisp Indian bread
+POPPADOMS	=POPPADOM
+POPPAS	=POPPA
 POPPED	=POP
 POPPER	=POP
-POPPERS	=POPPER
+POPPERS	=POP
 POPPET	a mushroom-shaped valve that rises perpendicularly from its seat
 POPPETS	=POPPET
 POPPIES	=POPPY
@@ -3478,6 +3906,8 @@ POPULISMS	=POPULISM
 POPULIST	someone who advocates the rights of the common people over those of the elite
 POPULISTS	=POPULIST
 POPULOUS	densely populated
+POPUP	a window or shop that appears suddenly
+POPUPS	=POPUP
 PORBEAGLE	voracious pointed-nose shark of northern Atlantic and Pacific
 PORCELAIN	ceramic ware made of a more or less translucent ceramic
 PORCH	a structure attached to the exterior of a building often forming a covered entrance
@@ -3486,6 +3916,8 @@ PORCINE	relating to or suggesting swine
 PORCUPINE	relatively large rodents with sharp erectile bristles mingled with the fur
 PORE	any tiny hole admitting passage of a liquid (fluid or gas)
 PORED	=PORE
+PORER	=PORE
+PORERS	=PORE
 PORES	=PORE
 PORGIES	=PORGY
 PORGY	lean flesh of fish found in warm waters of southern Atlantic coast of the United States
@@ -3494,17 +3926,23 @@ PORING	=PORE
 PORK	meat from a domestic hog or pig
 PORKER	a pig fattened to provide meat
 PORKERS	=PORKER
+PORKIER	=PORKY
+PORKIES	=PORKY
+PORKIEST	=PORKY
 PORKPIE	man’s hat with a low, flat crown and a snap brim
 PORKPIES	=PORKPIE
 PORKS	=PORK
+PORKY	fat, or like pork|a lie, in Britain
 POROSE	forming a continuous series of pores
 POROSITY	the property of being porous
 POROUS	able to absorb fluids
+POROUSLY	=POROUS
 PORPHYRIA	a genetic abnormality of metabolism causing abdominal pains and mental confusion
 PORPHYRIN	any of various pigments distributed widely in living tissues
 PORPHYRIO	Old World purple gallinules
 PORPHYRY	any igneous rock with crystals embedded in a finer groundmass of minerals
 PORPOISE	any of several small gregarious cetacean mammals having a blunt snout and many teeth
+PORPOISED	=PORPOISE
 PORPOISES	=PORPOISE
 PORRIDGE	soft food made by boiling oatmeal or other meal or legumes in water or milk until thick
 PORRIDGES	=PORRIDGE
@@ -3513,8 +3951,11 @@ PORT	a place (seaport or airport) where people and merchandise can enter or leav
 PORTA	an aperture or hole that opens into a bodily cavity
 PORTABLE	easily or conveniently transported
 PORTABLES	=PORTABLE
+PORTABLY	=PORTABLE
 PORTAGE	the cost of carrying or transporting
+PORTAGED	=PORTAGE
 PORTAGES	=PORTAGE
+PORTAGING	=PORTAGE
 PORTAL	a grand and imposing entrance (often extended metaphorically)
 PORTALS	=PORTAL
 PORTAS	=PORTA
@@ -3545,6 +3986,7 @@ PORTIONED	=PORTION
 PORTIONS	=PORTION
 PORTLAND	freshwater port and largest city in Oregon
 PORTLANDS	=PORTLAND
+PORTLESS	without port
 PORTLIER	=PORTLY
 PORTLIEST	=PORTLY
 PORTLY	euphemisms for ‘fat’
@@ -3556,9 +3998,12 @@ PORTRAYED	=PORTRAY
 PORTRAYER	a painter or drawer of portraits
 PORTRAYS	=PORTRAY
 PORTS	=PORT
+PORTSIDE	the left side of a ship
 PORTULACA	a plant of the genus Portulaca having pink or red or purple or white ephemeral flowers
 POS	=PO
+POSABLE	=POSE
 POSE	introduce|assume a posture as for artistic purposes
+POSEABLE	=POSE
 POSED	=POSE
 POSEIDON	the god of the sea and earthquakes in ancient mythology
 POSER	a person who habitually pretends to be something he is not
@@ -3573,7 +4018,7 @@ POSHER	=POSH
 POSHEST	=POSH
 POSIES	=POSY
 POSING	=POSE
-POSINGS	=POSING
+POSINGS	=POSE
 POSIT	a proposition that is accepted as true in order to provide a basis for logical reasoning
 POSITED	=POSIT
 POSITING	=POSIT
@@ -3628,14 +4073,17 @@ POSTERNS	=POSTERN
 POSTERS	=POSTER
 POSTFIX	an affix that is added at the end of the word
 POSTFIXES	=POSTFIX
+POSTHASTE	as fast as possible
 POSTHOLE	a hole dug in the ground to hold a fence post
 POSTHOLES	=POSTHOLE
 POSTHOUSE	an inn for exchanging post horses and accommodating riders
 POSTICHE	a covering or bunch of human or artificial hair used for disguise or adornment
 POSTICHES	=POSTICHE
+POSTIE	a person who delivers mail
+POSTIES	=POSTIE
 POSTILION	someone who rides the near horse of a pair in order to guide the horses pulling a carriage
 POSTING	=POST
-POSTINGS	=POSTING
+POSTINGS	=POST
 POSTLUDE	a voluntary played at the end of a religious service
 POSTLUDES	=POSTLUDE
 POSTMAN	a man who delivers the mail
@@ -3662,6 +4110,8 @@ POSTURERS	=POSTURER
 POSTURES	=POSTURE
 POSTURING	=POSTURE
 POSTWAR	belonging to the period after a war
+POSTWOMAN	a woman who delivers mail
+POSTWOMEN	=POSTWOMAN
 POSY	an arrangement of flowers that is usually given as a present
 POT	metal or earthenware cooking vessel that is usually round and deep
 POTABLE	any liquid suitable for drinking
@@ -3705,6 +4155,7 @@ POTHOLED	used of paved surfaces having holes or pits
 POTHOLER	a person who explores caves
 POTHOLERS	=POTHOLER
 POTHOLES	=POTHOLE
+POTHOLING	=POTHOLE
 POTHOOK	an S-shaped hook to suspend a pot over a fire
 POTHOOKS	=POTHOOK
 POTHOS	any of various tropical lianas of the genus Scindapsus
@@ -3715,6 +4166,7 @@ POTING	=POT
 POTION	a medicinal or magical or poisonous beverage
 POTIONS	=POTION
 POTLATCH	a ceremonial feast held by some Indians of the northwestern coast of North America in which the host gives gifts to tribesmen and others to display his superior wealth
+POTLIKE	like pot
 POTLUCK	whatever happens to be available especially when offered to an unexpected guest or when brought by guests and shared by all
 POTLUCKS	=POTLUCK
 POTMAN	a worker in an inn or public house who serves customers and does various chores
@@ -3729,6 +4181,7 @@ POTSHERD	a shard of pottery
 POTSHERDS	=POTSHERD
 POTSHOT	a shot taken at an easy or casual target (as by a pothunter)
 POTSHOTS	=POTSHOT
+POTTABLE	=POT
 POTTAGE	a stew of vegetables and (sometimes) meat
 POTTAGES	=POTTAGE
 POTTED	=POT
@@ -3741,7 +4194,9 @@ POTTERING	=POTTER
 POTTERS	=POTTER
 POTTERY	ceramic ware made from clay and baked in a kiln
 POTTIER	=POTTY
+POTTIES	=POTTY
 POTTIEST	=POTTY
+POTTINESS	=POTTY
 POTTING	=POT
 POTTLE	a pot that holds 2 quarts
 POTTLES	=POTTLE
@@ -3752,8 +4207,14 @@ POUCH	a small or medium size container for holding or carrying things
 POUCHED	=POUCH
 POUCHES	=POUCH
 POUCHING	=POUCH
+POUF	a large firm cushion used as a seat
+POUFED	=POUF
 POUFFE	thick cushion used as a seat
+POUFFED	=POUF
 POUFFES	=POUFFE
+POUFFING	=POUF
+POUFING	=POUF
+POUFS	=POUF
 POULTERER	a dealer in poultry and poultry products
 POULTICE	a medical dressing consisting of a soft heated mass of meal or clay that is spread on a cloth and applied to the skin to treat inflamed areas or improve circulation etc.
 POULTICED	=POULTICE
@@ -3762,6 +4223,8 @@ POULTRIES	=POULTRY
 POULTRY	a domesticated gallinaceous bird thought to be descended from the red jungle fowl
 POUNCE	move down on as if in an attack
 POUNCED	=POUNCE
+POUNCER	=POUNCE
+POUNCERS	=POUNCE
 POUNCES	=POUNCE
 POUNCING	=POUNCE
 POUND	16 ounces avoirdupois
@@ -3776,9 +4239,13 @@ POUNDING	repeated heavy blows
 POUNDINGS	=POUNDING
 POUNDS	=POUND
 POUR	cause to run|move in large numbers
+POURABLE	=POUR
 POURBOIRE	a relatively small amount of money given for services rendered (as by a waiter)
 POURED	=POUR
+POURER	=POUR
+POURERS	=POUR
 POURING	=POUR
+POURINGS	=POUR
 POURS	=POUR
 POUSSIN	French painter in the classical style (1594-1665)
 POUSSINS	=POUSSIN
@@ -3786,9 +4253,12 @@ POUT	a disdainful grimace
 POUTED	=POUT
 POUTER	someone with a habitually sullen or gloomy expression
 POUTERS	=POUTER
+POUTIER	=POUTY
+POUTIEST	=POUTY
 POUTING	=POUT
 POUTINGLY	with a pout or in a pouting manner
 POUTS	=POUT
+POUTY	sulky, with lips pushed out
 POVERTIES	=POVERTY
 POVERTY	the state of having little or no money and few or no material possessions
 POW	a person who surrenders to (or is taken by) the enemy in time of war
@@ -3814,15 +4284,21 @@ POWWOWING	=POWWOW
 POWWOWS	=POWWOW
 POX	a common venereal disease caused by the treponema pallidum spirochete
 POXES	=POX
+POXIER	=POXY
+POXIEST	=POXY
 POXVIRUS	any of a group of viruses that can cause pox diseases in vertebrates
+POXY	worthless, in Britain
 POYOU	Argentine armadillo with six movable bands and hairy underparts
 POYOUS	=POYOU
 PRACTICAL	concerned with actual use or practice
 PRACTICE	a customary way of operation or behavior|carry out or practice
 PRACTICED	having or showing knowledge and skill and aptitude
+PRACTICER	=PRACTICE
 PRACTICES	=PRACTICE
+PRACTICUM	a course of practical training
 PRACTISE	engage in a rehearsal (of)
 PRACTISED	skillful after much practice
+PRACTISER	=PRACTISE
 PRACTISES	=PRACTISE
 PRAENOMEN	the first name of a citizen of ancient Rome
 PRAETOR	an annually elected magistrate of the ancient Roman Republic
@@ -3833,8 +4309,11 @@ PRAIRIES	=PRAIRIE
 PRAISE	express approval of|an expression of approval and commendation
 PRAISED	=PRAISE
 PRAISEFUL	full of or giving praise
+PRAISER	=PRAISE
+PRAISERS	=PRAISE
 PRAISES	=PRAISE
 PRAISING	=PRAISE
+PRAISINGS	=PRAISE
 PRALINE	cookie-sized candy made of brown sugar and butter and pecans
 PRALINES	=PRALINE
 PRAM	a small vehicle with four wheels in which a baby or child is pushed around
@@ -3845,6 +4324,7 @@ PRANCER	a mettlesome or fiery horse
 PRANCERS	=PRANCER
 PRANCES	=PRANCE
 PRANCING	=PRANCE
+PRANCINGS	=PRANCE
 PRANDIAL	of or relating to a meal
 PRANG	a crash involving a car or plane
 PRANGED	=PRANG
@@ -3862,6 +4342,8 @@ PRATED	=PRATE
 PRATER	an obnoxious and foolish and loquacious talker
 PRATERS	=PRATER
 PRATES	=PRATE
+PRATFALL	an embarrassing mistake
+PRATFALLS	=PRATFALL
 PRATING	=PRATE
 PRATS	=PRAT
 PRATTLE	speak (about unimportant matters) rapidly and incessantly
@@ -3882,22 +4364,85 @@ PRAYER	the act of communicating with a deity|reverent petition to a deity
 PRAYERFUL	disposed to pray or appearing to pray
 PRAYERS	=PRAYER
 PRAYING	=PRAY
+PRAYINGS	=PRAY
 PRAYS	=PRAY
+PRE	before
+PREABSORB	absorb beforehand
+PREACCUSE	accuse beforehand
 PREACH	deliver a sermon|speak, plead, or argue in favor of
+PREACHE	ache beforehand
 PREACHED	=PREACH
 PREACHER	someone whose occupation is preaching the gospel
 PREACHERS	=PREACHER
-PREACHES	=PREACH
+PREACHES	=PREACHE
 PREACHIER	=PREACHY
 PREACHIFY	speak as if delivering a sermon
 PREACHING	an address of a religious nature (usually delivered during a church service)
 PREACHY	inclined to or marked by tedious moralization
+PREACT	act beforehand
+PREACTED	=PREACT
+PREACTING	=PREACT
+PREACTS	=PREACT
+PREADAPT	adapt beforehand
+PREADAPTS	=PREADAPT
+PREADJUST	adjust beforehand
+PREADMIT	admit beforehand
+PREADMITS	=PREADMIT
+PREADOPT	adopt beforehand
+PREADOPTS	=PREADOPT
+PREAGE	age beforehand
+PREAGED	=PREAGE
+PREALLOT	allot beforehand
+PREALLOTS	=PREALLOT
+PREALTER	alter beforehand
+PREALTERS	=PREALTER
 PREAMBLE	a preliminary introduction to a statute or constitution (usually explaining its purpose)
 PREAMBLED	=PREAMBLE
 PREAMBLES	=PREAMBLE
+PREAPPLY	apply beforehand
+PREARM	arm beforehand
+PREARMED	=PREARM
+PREARMING	=PREARM
+PREARMS	=PREARM
+PREASSIGN	assign beforehand
+PREASSURE	assure beforehand
+PREATTUNE	attune beforehand
+PREAUDIT	audit beforehand
+PREAUDITS	=PREAUDIT
+PREBAKE	bake beforehand
+PREBAKED	=PREBAKE
+PREBAKES	=PREBAKE
+PREBAKING	=PREBAKE
+PREBATTLE	battle beforehand
 PREBEND	the stipend assigned by a cathedral to a canon
 PREBENDS	=PREBEND
+PREBID	bid beforehand
+PREBIDS	=PREBID
+PREBILL	bill beforehand
+PREBILLED	=PREBILL
+PREBILLS	=PREBILL
+PREBIND	bind beforehand
+PREBINDS	=PREBIND
+PREBLESS	bless beforehand
+PREBOARD	board beforehand
+PREBOARDS	=PREBOARD
+PREBOIL	boil beforehand
+PREBOILED	=PREBOIL
+PREBOILS	=PREBOIL
+PREBOOK	book beforehand
+PREBOOKED	=PREBOOK
+PREBOOKS	=PREBOOK
+PREBOOM	boom beforehand
+PREBOUND	bound beforehand
+PREBUDGET	budget beforehand
+PREBUILD	build beforehand
+PREBUILDS	=PREBUILD
+PREBUY	buy beforehand
+PREBUYING	=PREBUY
+PREBUYS	=PREBUY
+PRECANCEL	cancel beforehand
 PRECAST	of structural members especially of concrete
+PRECASTS	=PRECAST
 PRECATIVE	expressing entreaty or supplication
 PRECATORY	expressing entreaty or supplication
 PRECAVA	receives blood from the head and arms and chest and empties into the right atrium of the heart
@@ -3913,6 +4458,12 @@ PRECEPTS	=PRECEPT
 PRECESS	move in a gyrating fashion
 PRECESSED	=PRECESS
 PRECESSES	=PRECESS
+PRECHARGE	charge beforehand
+PRECHECK	check beforehand
+PRECHECKS	=PRECHECK
+PRECHILL	chill beforehand
+PRECHILLS	=PRECHILL
+PRECHOOSE	choose beforehand
 PRECINCT	a district of a city or town marked out for administrative purposes
 PRECINCTS	=PRECINCT
 PRECIOUS	characterized by feeling or showing fond affection for|of high worth or cost
@@ -3926,16 +4477,38 @@ PRECISES	=PRECIS
 PRECISEST	=PRECISE
 PRECISING	=PRECIS
 PRECISION	the quality of being reproducible in amount or performance
+PRECITE	cite beforehand
+PRECITED	=PRECITE
+PRECLEAN	clean beforehand
+PRECLEANS	=PRECLEAN
+PRECLEAR	clear beforehand
+PRECLEARS	=PRECLEAR
 PRECLUDE	keep from happening or arising
 PRECLUDED	=PRECLUDE
 PRECLUDES	=PRECLUDE
 PRECOCIAL	(of hatchlings) covered with down and having eyes open
 PRECOCITY	intelligence achieved far ahead of normal developmental schedules
+PRECODE	code beforehand
+PRECODED	=PRECODE
+PRECODES	=PRECODE
+PRECODING	=PRECODE
 PRECOOK	cook beforehand so that the actual preparation won’t take long
 PRECOOKED	cooked partially or completely beforehand
 PRECOOKS	=PRECOOK
+PRECOOL	cool beforehand
 PRECOOLED	cooled in advance
+PRECOOLS	=PRECOOL
+PRECRASH	crash beforehand
+PRECREASE	crease beforehand
+PRECURE	cure beforehand
+PRECURED	=PRECURE
+PRECURES	=PRECURE
+PRECURING	=PRECURE
+PRECURSE	curse beforehand
+PRECURSES	=PRECURSE
 PRECURSOR	a substance from which another substance is formed (especially by a metabolic reaction)
+PRECUT	cut beforehand
+PRECUTS	=PRECUT
 PREDATE	be earlier in time
 PREDATED	=PREDATE
 PREDATES	=PREDATE
@@ -3944,12 +4517,45 @@ PREDATION	an act of plundering and pillaging and marauding
 PREDATOR	someone who attacks in search of booty
 PREDATORS	=PREDATOR
 PREDATORY	characterized by plundering or pillaging or marauding
+PREDAWN	dawn beforehand
+PREDAWNS	=PREDAWN
+PREDEBATE	debate beforehand
+PREDEDUCT	deduct beforehand
+PREDEFINE	define beforehand
+PREDESIGN	design beforehand
+PREDEVOTE	devote beforehand
+PREDIAL	dial beforehand
+PREDIALS	=PREDIAL
 PREDICATE	what is predicated of the subject of a proposition
 PREDICT	make a prediction about
 PREDICTED	=PREDICT
+PREDICTER	=PREDICT
 PREDICTOR	someone who makes predictions of the future (usually on the basis of special knowledge)
 PREDICTS	=PREDICT
+PREDIE	die beforehand
+PREDIED	=PREDIE
+PREDIES	=PREDIE
 PREDIGEST	digest (food) beforehand
+PREDIVE	dive beforehand
+PREDOOM	doom beforehand
+PREDOOMED	=PREDOOM
+PREDOOMS	=PREDOOM
+PREDRAFT	draft beforehand
+PREDRIED	=PREDRY
+PREDRIES	=PREDRY
+PREDRILL	drill beforehand
+PREDRILLS	=PREDRILL
+PREDRY	dry beforehand
+PREDRYING	=PREDRY
+PREDYE	dye beforehand
+PREDYING	=PREDYE
+PREED	=PRE
+PREEDIT	edit beforehand
+PREEDITED	=PREEDIT
+PREEDITS	=PREEDIT
+PREEING	=PRE
+PREELECT	elect beforehand
+PREELECTS	=PREELECT
 PREEMIE	an infant that is born prior to 37 weeks of gestation
 PREEMIES	=PREEMIE
 PREEMPT	acquire for oneself before others can do so
@@ -3957,34 +4563,68 @@ PREEMPTED	=PREEMPT
 PREEMPTOR	someone who acquires land by preemption
 PREEMPTS	=PREEMPT
 PREEN	clean with one’s bill
+PREENACT	enact beforehand
+PREENACTS	=PREENACT
 PREENED	=PREEN
 PREENING	=PREEN
 PREENS	=PREEN
+PREERECT	erect beforehand
+PREERECTS	=PREERECT
+PREEXCITE	excite beforehand
+PREEXEMPT	exempt beforehand
 PREEXIST	exist beforehand or prior to a certain point in time
 PREEXISTS	=PREEXIST
+PREEXPOSE	expose beforehand
 PREFAB	a prefabricated structure
+PREFABBED	=PREFAB
 PREFABS	=PREFAB
 PREFACE	a short introductory essay preceding the text of a book
 PREFACED	=PREFACE
+PREFACER	=PREFACE
+PREFACERS	=PREFACE
 PREFACES	=PREFACE
 PREFACING	=PREFACE
-PREFADED	having been given a faded appearance by artificial means
+PREFADE	fade beforehand
+PREFADED	=PREFADE
+PREFADES	=PREFADE
+PREFADING	=PREFADE
 PREFATORY	serving as an introduction or preface
 PREFECT	a chief officer or chief magistrate
 PREFECTS	=PREFECT
 PREFER	like better|select as an alternative over another
 PREFERRED	more desirable than another
+PREFERRER	=PREFER
 PREFERS	=PREFER
+PREFIGHT	fight beforehand
 PREFIGURE	imagine or consider beforehand
+PREFILE	file beforehand
+PREFILED	=PREFILE
+PREFILES	=PREFILE
+PREFILING	=PREFILE
+PREFILL	fill beforehand
+PREFILLED	=PREFILL
+PREFIRE	fire beforehand
+PREFIRED	=PREFIRE
+PREFIRES	=PREFIRE
+PREFIRING	=PREFIRE
 PREFIX	an affix that is added in front of the word
 PREFIXED	=PREFIX
 PREFIXES	=PREFIX
 PREFIXING	=PREFIX
+PREFOCUS	focus beforehand
 PREFORM	form into a shape resembling the final, desired one
 PREFORMED	=PREFORM
 PREFORMS	=PREFORM
+PREFREEZE	freeze beforehand
+PREGAME	before a game
+PREGAMES	=PREGAME
 PREGNANCY	the state of being pregnant
 PREGNANT	carrying developing offspring within the body or being about to produce new life
+PREGUIDE	guide beforehand
+PREGUIDED	=PREGUIDE
+PREGUIDES	=PREGUIDE
+PREHANDLE	handle beforehand
+PREHARDEN	harden beforehand
 PREHEAT	heat beforehand
 PREHEATED	=PREHEAT
 PREHEATS	=PREHEAT
@@ -3992,6 +4632,14 @@ PREHEND	take hold of
 PREHENDED	=PREHEND
 PREHENDS	=PREHEND
 PREHENSOR	the anterior pair of legs of a centipede that are modified to seize prey and inject venom from the toxicognaths
+PREHIRE	hire beforehand
+PREHIRING	=PREHIRE
+PREHUMAN	from before humans existed
+PREHUMANS	=PREHUMAN
+PREIMPOSE	impose beforehand
+PREINFORM	inform beforehand
+PREINSERT	insert beforehand
+PREINVITE	invite beforehand
 PREJUDGE	judge beforehand, especially without sufficient evidence
 PREJUDGED	=PREJUDGE
 PREJUDGES	=PREJUDGE
@@ -4001,13 +4649,30 @@ PRELACY	prelates collectively
 PRELATE	a senior clergyman and dignitary
 PRELATES	=PRELATE
 PRELATURE	prelates collectively
+PRELAUNCH	launch beforehand
 PRELIM	a minor match preceding the main event
+PRELIMIT	limit beforehand
+PRELIMITS	=PRELIMIT
 PRELIMS	=PRELIM
+PRELIVE	live beforehand
+PRELIVES	=PRELIVE
+PRELOAD	load beforehand
+PRELOADED	=PRELOAD
+PRELOADS	=PRELOAD
+PRELOCATE	locate beforehand
+PRELOVE	love beforehand
+PRELOVED	=PRELOVE
 PRELUDE	something that serves as a preceding event or introduces what follows
 PRELUDED	=PRELUDE
 PRELUDES	=PRELUDE
 PRELUDING	=PRELUDE
+PRELUNCH	lunch beforehand
+PREMAN	man beforehand
+PREMARKET	market beforehand
 PREMATURE	born after a gestation period of less than the normal time
+PREMED	a student getting ready for medical school
+PREMEDS	=PREMED
+PREMEET	meet beforehand
 PREMIE	an infant that is born prior to 37 weeks of gestation
 PREMIER	the person who holds the position of head of the government in the United Kingdom
 PREMIERE	the first public performance of a play or movie
@@ -4025,35 +4690,98 @@ PREMISSES	=PREMISS
 PREMIUM	payment for insurance
 PREMIUMS	=PREMIUM
 PREMIX	a commercially prepared mixture of dry ingredients
+PREMIXED	=PREMIX
 PREMIXES	=PREMIX
+PREMIXING	=PREMIX
+PREMODIFY	modify beforehand
 PREMOLAR	a tooth having two cusps or points
 PREMOLARS	=PREMOLAR
+PREMOLD	mold beforehand
+PREMOLDED	=PREMOLD
+PREMOLDS	=PREMOLD
+PREMOTION	motion beforehand
+PREMOVE	move beforehand
+PREMOVED	=PREMOVE
+PREMOVES	=PREMOVE
+PREMOVING	=PREMOVE
+PRENAME	name beforehand
+PRENAMES	=PRENAME
 PRENATAL	occurring or existing before birth
+PRENEED	need beforehand
+PRENOTIFY	notify beforehand
 PRENTICE	works for an expert to learn a trade
 PRENTICES	=PRENTICE
+PRENUMBER	number beforehand
+PRENUP	a contract made before a wedding
+PRENUPS	=PRENUP
+PREOBTAIN	obtain beforehand
 PREOCCUPY	engage or engross the interest or attention of beforehand or occupy urgently or obsessively
 PREORDAIN	foreordain or determine beforehand
-PREP	preparatory school work done outside school (especially at home)
-PREPACKED	prepared and wrapped beforehand and ready for sale
+PREORDER	order beforehand
+PREORDERS	=PREORDER
+PREOWN	own beforehand
+PREOWNED	=PREOWN
+PREP	get ready
+PREPACK	pack beforehand
+PREPACKED	=PREPACK
+PREPACKS	=PREPACK
 PREPAID	used especially of mail
 PREPARE	make ready or suitable or equip in advance for a particular purpose or for some use, event, etc|prepare for eating by applying heat
 PREPARED	made ready or fit or suitable beforehand
+PREPARER	=PREPARE
+PREPARERS	=PREPARE
 PREPARES	=PREPARE
 PREPARING	=PREPARE
+PREPASTE	paste beforehand
+PREPASTED	=PREPASTE
+PREPASTES	=PREPASTE
 PREPAY	pay for something before receiving it
 PREPAYING	=PREPAY
 PREPAYS	=PREPAY
+PREPLACE	place beforehand
+PREPLACED	=PREPLACE
+PREPLACES	=PREPLACE
+PREPLAN	plan beforehand
+PREPLANS	=PREPLAN
+PREPLANT	plant beforehand
 PREPOSE	place before another constituent in the sentence
 PREPOSED	=PREPOSE
 PREPOSES	=PREPOSE
 PREPOSING	=PREPOSE
+PREPPED	=PREP
+PREPPIE	neat and like a private school student
+PREPPIER	=PREPPY
+PREPPIES	=PREPPY
+PREPPIEST	=PREPPY
+PREPPING	=PREP
+PREPPY	neat and like a private school student
+PREPRESS	press beforehand
+PREPRICE	price beforehand
+PREPRICED	=PREPRICE
+PREPRICES	=PREPRICE
+PREPRINT	print beforehand
+PREPRINTS	=PREPRINT
 PREPS	=PREP
 PREPUCE	a fold of skin covering the tip of the clitoris
 PREPUCES	=PREPUCE
+PREPUNCH	punch beforehand
 PREPUPAL	of an inactive stage in the development of some insects, between the larval and the pupal stages
+PREQUEL	a story set before an earlier one
+PREQUELS	=PREQUEL
+PRERACE	race beforehand
+PRERADIO	radio beforehand
 PRERECORD	record before presentation, as of a broadcast
+PREREFORM	reform beforehand
+PRERETURN	return beforehand
+PREREVIEW	review beforehand
+PRERINSE	rinse beforehand
+PRERINSED	=PRERINSE
+PRERINSES	=PRERINSE
+PREROCK	rock beforehand
 PRESAGE	indicate, as with a sign or an omen
 PRESAGED	=PRESAGE
+PRESAGER	=PRESAGE
+PRESAGERS	=PRESAGE
 PRESAGES	=PRESAGE
 PRESAGING	=PRESAGE
 PRESBYOPE	a person with presbyopia
@@ -4061,9 +4789,16 @@ PRESBYTER	an elder in the Presbyterian Church
 PRESBYTES	langurs
 PRESCHOOL	an educational institution for children too young for elementary school
 PRESCIENT	perceiving the significance of events before they occur
+PRESCORE	score beforehand
+PRESCORED	=PRESCORE
+PRESCORES	=PRESCORE
+PRESCREEN	screen beforehand
 PRESCRIBE	issue commands or orders for
 PRESCRIPT	prescribed guide for conduct or action
 PRESEASON	a period prior to the beginning of the regular season which is devoted to training and preparation
+PRESELECT	select beforehand
+PRESELL	sell beforehand
+PRESELLS	=PRESELL
 PRESENCE	the state of being present|the immediate proximity of someone or something
 PRESENCES	=PRESENCE
 PRESENT	temporal sense|give an exhibition of to an interested audience
@@ -4076,17 +4811,54 @@ PRESERVED	prevented from decaying or spoiling and prepared for future use
 PRESERVER	a skilled worker who is employed to restore or refinish buildings or antique furniture
 PRESERVES	=PRESERVE
 PRESET	set in advance
+PRESETS	=PRESET
+PRESETTLE	settle beforehand
+PRESHAPE	shape beforehand
+PRESHAPED	=PRESHAPE
+PRESHAPES	=PRESHAPE
+PRESHIP	ship beforehand
+PRESHIPS	=PRESHIP
+PRESHOW	show beforehand
+PRESHOWED	=PRESHOW
+PRESHOWS	=PRESHOW
+PRESHRANK	=PRESHRINK
+PRESHRINK	shrink cloth before it is made into clothes
+PRESHRUNK	=PRESHRINK
 PRESIDE	act as president
 PRESIDED	=PRESIDE
 PRESIDENT	an executive officer of a firm or corporation|the chief executive of a republic
+PRESIDER	=PRESIDE
+PRESIDERS	=PRESIDE
 PRESIDES	=PRESIDE
 PRESIDING	=PRESIDE
 PRESIDIO	a fortress established in the southwestern United States by the Spanish in order to protect their missions and other holdings
 PRESIDIOS	=PRESIDIO
 PRESIDIUM	a permanent executive committee in socialist countries that has all the powers of some larger legislative body and that acts for it when it is not in session
+PRESIFT	sift beforehand
+PRESIFTED	=PRESIFT
+PRESIFTS	=PRESIFT
+PRESIGNAL	signal beforehand
+PRESLEEP	sleep beforehand
+PRESLICE	slice beforehand
+PRESLICED	=PRESLICE
+PRESLICES	=PRESLICE
+PRESOAK	soak beforehand
+PRESOAKED	=PRESOAK
+PRESOAKS	=PRESOAK
+PRESOLVE	solve beforehand
+PRESOLVED	=PRESOLVE
+PRESOLVES	=PRESOLVE
+PRESORT	sort beforehand
+PRESORTED	=PRESORT
+PRESORTS	=PRESORT
+PRESPLIT	split beforehand
 PRESS	exert pressure or force to or upon|force or impel in an indicated direction
 PRESSED	=PRESS
+PRESSER	=PRESS
+PRESSERS	=PRESS
 PRESSES	=PRESS
+PRESSIE	a gift, in Britain
+PRESSIES	=PRESSIE
 PRESSING	compelling immediate action
 PRESSINGS	=PRESSING
 PRESSMAN	someone whose occupation is printing
@@ -4097,15 +4869,37 @@ PRESSORS	=PRESSOR
 PRESSURE	the force applied to a unit area of surface|a force that compels
 PRESSURED	=PRESSURE
 PRESSURES	=PRESSURE
+PREST	=PRE
+PRESTAMP	stamp beforehand
+PRESTAMPS	=PRESTAMP
 PRESTIGE	a high standing achieved through success or influence or wealth etc.
 PRESTIGES	=PRESTIGE
+PRESTING	sting beforehand
 PRESTO	(of tempo) very fast
+PRESTORE	store beforehand
+PRESTORED	=PRESTORE
+PRESTORES	=PRESTORE
+PRESTOS	=PRESTO
+PRESTRESS	stress beforehand
+PRESTRIKE	strike beforehand
 PRESUME	take to be the case or to be true
 PRESUMED	=PRESUME
+PRESUMER	=PRESUME
+PRESUMERS	=PRESUME
 PRESUMES	=PRESUME
 PRESUMING	=PRESUME
+PRESURVEY	survey beforehand
+PRETAP	tap beforehand
+PRETAPED	=PRETAP
+PRETAPING	=PRETAP
+PRETASTE	taste beforehand
+PRETASTED	=PRETASTE
+PRETASTES	=PRETASTE
+PRETAX	tax beforehand
 PRETEEN	a preadolescent boy or girl (usually between 9 and 12 years of age)
 PRETEENS	=PRETEEN
+PRETELL	tell beforehand
+PRETELLS	=PRETELL
 PRETENCE	a false or unsupportable quality
 PRETENCES	=PRETENCE
 PRETEND	make believe with the intent to deceive|behave unnaturally or affectedly
@@ -4118,31 +4912,59 @@ PRETERIST	a theologian who believes that the Scripture prophecies of the Apocaly
 PRETERIT	a term formerly used to refer to the simple past tense
 PRETERITE	a term formerly used to refer to the simple past tense
 PRETERITS	=PRETERIT
+PRETERM	term beforehand
 PRETERMIT	disregard intentionally or let pass
+PRETERMS	=PRETERM
+PRETEST	test beforehand
+PRETESTED	=PRETEST
+PRETESTS	=PRETEST
 PRETEXT	something serving to conceal plans
 PRETEXTS	=PRETEXT
 PRETOR	an annually elected magistrate of the ancient Roman Republic
 PRETORIAL	of or relating to a Roman praetor
 PRETORIAN	of or relating to a Roman praetor
 PRETORS	=PRETOR
+PRETRAIN	train beforehand
+PRETRAINS	=PRETRAIN
+PRETRAVEL	travel beforehand
+PRETREAT	treat beforehand
+PRETREATS	=PRETREAT
 PRETRIAL	a conference held before the trial begins to bring the parties together to outline discovery proceedings and to define the issues to be tried
 PRETRIALS	=PRETRIAL
+PRETRIM	trim beforehand
+PRETRIMS	=PRETRIM
+PRETTIED	=PRETTY
 PRETTIER	=PRETTY
+PRETTIES	=PRETTY
 PRETTIEST	=PRETTY
 PRETTIFY	make more beautiful
 PRETTILY	in a pretty manner
-PRETTY	to certain extent or degree|pleasing by delicacy or grace
+PRETTY	nice to look at
+PRETTYING	=PRETTY
+PRETYPE	type beforehand
+PRETYPED	=PRETYPE
+PRETYPES	=PRETYPE
+PRETYPING	=PRETYPE
 PRETZEL	glazed and salted cracker typically in the shape of a loose knot
 PRETZELS	=PRETZEL
+PREUNITE	unite beforehand
+PREUNITED	=PREUNITE
+PREUNITES	=PREUNITE
 PREVAIL	be larger in number, quantity, power, status or importance|be valid, applicable, or true
 PREVAILED	=PREVAIL
+PREVAILER	=PREVAIL
 PREVAILS	=PREVAIL
 PREVALENT	most frequent or common
+PREVALUE	value beforehand
+PREVALUED	=PREVALUE
+PREVALUES	=PREVALUE
 PREVENT	keep from happening or arising|stop (someone or something) from doing something or being in a certain state
 PREVENTED	=PREVENT
+PREVENTER	=PREVENT
 PREVENTS	=PREVENT
 PREVIEW	an advertisement consisting of short scenes from a motion picture that will appear in the near future
 PREVIEWED	=PREVIEW
+PREVIEWER	a person or program that shows something early
 PREVIEWS	=PREVIEW
 PREVIOUS	just preceding something else in time or order|(used especially of persons) of the immediate past
 PREVISE	warn in advance or beforehand
@@ -4150,20 +4972,50 @@ PREVISED	=PREVISE
 PREVISES	=PREVISE
 PREVISING	=PREVISE
 PREVISION	a prophetic vision (as in a dream)
+PREVISIT	visit beforehand
+PREVISITS	=PREVISIT
 PREVUE	an advertisement consisting of short scenes from a motion picture that will appear in the near future
 PREVUES	=PREVUE
 PREWAR	existing or belonging to a time before a war
+PREWARM	warm beforehand
+PREWARMED	=PREWARM
+PREWARMS	=PREWARM
+PREWARN	warn beforehand
+PREWARNED	=PREWARN
+PREWARNS	=PREWARN
+PREWASH	wash beforehand
+PREWASHED	=PREWASH
+PREWASHES	=PREWASH
+PREWEIGH	weigh beforehand
+PREWEIGHS	=PREWEIGH
+PREWIRE	wire beforehand
+PREWIRED	=PREWIRE
+PREWIRES	=PREWIRE
+PREWIRING	=PREWIRE
+PREWORK	work beforehand
+PREWORKED	=PREWORK
+PREWORKS	=PREWORK
+PREWRAP	wrap beforehand
+PREWRAPS	=PREWRAP
 PREXIES	=PREXY
 PREXY	the head administrative officer of a college or university
 PREY	a person who is the aim of an attack by some hostile person or influence
 PREYED	=PREY
+PREYER	=PREY
+PREYERS	=PREY
 PREYING	=PREY
 PREYS	=PREY
+PREZZIE	a gift, in Britain
+PREZZIES	=PREZZIE
+PRIAPIC	overly concerned with masculinity and male sexuality
 PRIAPUS	god of male procreative power and guardian of gardens and vineyards
 PRIAPUSES	=PRIAPUS
 PRICE	the property of having material worth|the amount of money needed to purchase something
+PRICEABLE	=PRICE
 PRICED	=PRICE
 PRICELESS	having incalculable monetary, intellectual, or spiritual worth
+PRICER	=PRICE
+PRICERS	=PRICE
 PRICES	=PRICE
 PRICEY	having a high price
 PRICIER	=PRICY
@@ -4177,7 +5029,7 @@ PRICKERS	=PRICKER
 PRICKET	a sharp metal spike to hold a candle
 PRICKETS	=PRICKET
 PRICKING	=PRICK
-PRICKINGS	=PRICKING
+PRICKINGS	=PRICK
 PRICKLE	a small sharp-pointed tip resembling a spike on a stem or leaf
 PRICKLED	=PRICKLE
 PRICKLES	=PRICKLE
@@ -4188,9 +5040,13 @@ PRICKS	=PRICK
 PRICY	having a high price
 PRIDE	a feeling of self-respect and personal worth|satisfaction with your (or another’s) achievements
 PRIDED	=PRIDE
+PRIDEFUL	joyful and proud especially because of triumph or success
+PRIDELESS	without pride
 PRIDES	=PRIDE
 PRIDING	=PRIDE
 PRIED	=PRY
+PRIER	=PRY
+PRIERS	=PRY
 PRIES	=PRY
 PRIEST	a clergyman in Christian churches who has the authority to perform or administer various religious rites|a person who performs religious duties and ceremonies in a non-Christian religion
 PRIESTESS	a woman priest
@@ -4214,6 +5070,8 @@ PRIMATE	a senior clergyman and dignitary
 PRIMATES	=PRIMATE
 PRIME	first in rank or degree|used of the first or originating agent
 PRIMED	on the point of or strongly disposed
+PRIMELY	=PRIME
+PRIMENESS	=PRIME
 PRIMER	an introductory textbook
 PRIMERS	=PRIMER
 PRIMES	=PRIME
@@ -4260,6 +5118,7 @@ PRINTER	a machine that puts words and pictures on paper
 PRINTERS	=PRINTER
 PRINTING	text handwritten in the style of printed matter
 PRINTINGS	=PRINTING
+PRINTLESS	without print
 PRINTOUT	the output of a computer in printed form
 PRINTOUTS	=PRINTOUT
 PRINTS	=PRINT
@@ -4269,11 +5128,14 @@ PRIOR	earlier in time
 PRIORESS	the superior of a group of nuns
 PRIORIES	=PRIORY
 PRIORITY	status established in order of importance or urgency
+PRIORLY	=PRIOR
 PRIORS	=PRIOR
 PRIORSHIP	the office of prior
 PRIORY	religious residence in a monastery governed by a prior or a convent governed by a prioress
 PRISE	to move or force, especially in an effort to get something open
 PRISED	=PRISE
+PRISER	=PRISE
+PRISERS	=PRISE
 PRISES	=PRISE
 PRISING	=PRISE
 PRISM	a polyhedron with two congruent and parallel faces and whose lateral faces are parallelograms
@@ -4285,11 +5147,16 @@ PRISON	a correctional institution where persons are confined while on trial or f
 PRISONER	a person who is confined
 PRISONERS	=PRISONER
 PRISONS	=PRISON
+PRISS	a prim person
+PRISSED	=PRISS
+PRISSES	=PRISS
 PRISSIER	=PRISSY
 PRISSIEST	=PRISSY
 PRISSILY	in a prissy manner
+PRISSING	=PRISS
 PRISSY	exaggeratedly proper
 PRISTINE	completely free from dirt or contamination
+PRITHEE	please, in old writing
 PRIVACIES	=PRIVACY
 PRIVACY	the quality of being secluded from the presence or view of others
 PRIVATE	confined to particular persons or groups or providing privacy|an enlisted man of the lowest rank in the Army or Marines
@@ -4309,13 +5176,16 @@ PRIVIEST	=PRIVY
 PRIVILEGE	a special advantage or immunity or benefit not enjoyed by all|a right reserved exclusively by a particular person or group
 PRIVILY	confidentially or in secret
 PRIVY	a room or building equipped with one or more toilets
+PRIZABLE	=PRIZE
 PRIZE	something given for victory or superiority in a contest or competition or for winning a lottery
 PRIZED	=PRIZE
 PRIZER	=PRIZE
+PRIZERS	=PRIZE
 PRIZES	=PRIZE
 PRIZING	=PRIZE
-PRO	in favor of (an action or proposal etc.)
+PRO	an expert who is paid|a point in favor
 PROACTIVE	descriptive of any event or stimulus or process that has an effect on events or stimuli or processes that occur subsequently
+PROB	a problem, for short
 PROBABLE	likely but not certain to be or become true or real
 PROBABLES	=PROBABLE
 PROBABLY	with considerable certainty
@@ -4327,23 +5197,30 @@ PROBATION	a trial period during which your character and abilities are tested to
 PROBATIVE	tending to prove a particular proposition or to persuade you of the truth of an allegation
 PROBATORY	tending to prove a particular proposition or to persuade you of the truth of an allegation
 PROBE	question or examine thoroughly and closely
+PROBEABLE	=PROBE
 PROBED	=PROBE
+PROBER	=PROB
+PROBERS	=PROBE
 PROBES	=PROBE
 PROBING	=PROBE
+PROBINGS	=PROBE
 PROBIOTIC	a beneficial bacterium found in the intestinal tract of healthy mammals
 PROBITIES	=PROBITY
 PROBITY	complete and confirmed integrity
 PROBLEM	a state of difficulty that needs to be resolved|a question raised for consideration or solution
 PROBLEMS	=PROBLEM
 PROBOSCIS	the human nose (especially when it is large)
+PROBS	=PROB
 PROCAINE	a white crystalline powder administered near nerves as a local anesthetic in dentistry and medicine
 PROCAINES	=PROCAINE
 PROCEDURE	a particular course of action intended to achieve a result|a process or series of acts especially of a practical or mechanical nature involved in a particular form of work
 PROCEED	continue talking|move ahead
 PROCEEDED	=PROCEED
+PROCEEDER	=PROCEED
 PROCEEDS	the income or profit arising from such transactions as the sale of land or other property
 PROCESS	a particular course of action intended to achieve a result
 PROCESSED	subjected to a special process or treatment
+PROCESSER	=PROCESS
 PROCESSES	=PROCESS
 PROCESSOR	a business engaged in processing agricultural products and preparing them for market
 PROCLAIM	declare formally|state or announce
@@ -4365,6 +5242,8 @@ PROCURING	=PROCURE
 PROCYONID	plantigrade carnivorous mammals
 PROD	to push against gently
 PRODDED	=PROD
+PRODDER	=PROD
+PRODDERS	=PROD
 PRODDING	=PROD
 PRODIGAL	a recklessly extravagant consumer
 PRODIGALS	=PRODIGAL
@@ -4391,22 +5270,29 @@ PROFANELY	with curses
 PROFANER	=PROFANE
 PROFANES	=PROFANE
 PROFANING	=PROFANE
+PROFANITY	vulgar or irreverent speech or action
 PROFESS	practice as a profession, teach, or claim to be knowledgeable about|confess one’s faith in, or allegiance to
 PROFESSED	=PROFESS
 PROFESSES	=PROFESS
 PROFESSOR	someone who is a member of the faculty at a college or university
 PROFFER	present for acceptance or rejection
 PROFFERED	=PROFFER
+PROFFERER	=PROFFER
 PROFFERS	=PROFFER
 PROFILE	an analysis representing the extent to which something exhibits various characteristics|an outline of something (especially a human face as seen from one side)
 PROFILED	=PROFILE
+PROFILER	a person who works out what a criminal is like
+PROFILERS	=PROFILER
 PROFILES	=PROFILE
 PROFILING	=PROFILE
 PROFIT	the excess of revenues over outlays in a given period of time
 PROFITED	=PROFIT
 PROFITEER	someone who makes excessive profit (especially on goods in short supply)
+PROFITER	=PROFIT
+PROFITERS	=PROFIT
 PROFITING	=PROFIT
 PROFITS	the excess of revenues over outlays in a given period of time
+PROFORMA	a standard form
 PROFOUND	showing intellectual penetration or emotional depth|of the greatest intensity
 PROFS	=PROF
 PROFUSE	produced or growing in extreme abundance
@@ -4418,9 +5304,11 @@ PROGENY	the immediate descendants of a person
 PROGERIA	a rare abnormality marked by premature aging in a child
 PROGERIAS	=PROGERIA
 PROGESTIN	any of a group of steroid hormones that have the effect of progesterone
+PROGNOSES	=PROGNOSIS
 PROGNOSIS	a prediction about how something (as the weather) will develop
 PROGRAM	a series of steps to be carried out or goals to be accomplished|a system of projects or services intended to meet a public need
 PROGRAMED	=PROGRAM
+PROGRAMER	=PROGRAM
 PROGRAMME	an announcement of the events that will occur as part of a theatrical or sporting event
 PROGRAMS	=PROGRAM
 PROGRESS	gradual improvement or growth or development|develop in a positive way
@@ -4433,6 +5321,7 @@ PROJECTS	=PROJECT
 PROLACTIN	gonadotropic hormone secreted by the anterior pituitary
 PROLAMINE	a simple protein found in plants
 PROLAPSE	the slipping or falling out of place of an organ (as the uterus)
+PROLAPSED	=PROLAPSE
 PROLAPSES	=PROLAPSE
 PROLAPSUS	the slipping or falling out of place of an organ (as the uterus)
 PROLATE	having the polar diameter greater than the equatorial diameter
@@ -4444,6 +5333,7 @@ PROLINE	an amino acid that is found in many proteins (especially collagen)
 PROLINES	=PROLINE
 PROLIX	tediously prolonged or tending to speak or write at great length
 PROLIXITY	boring verbosity
+PROLIXLY	=PROLIX
 PROLOG	a computer language designed in Europe to support natural language processing
 PROLOGISE	write or speak a prologue
 PROLOGIZE	write or speak a prologue
@@ -4453,6 +5343,7 @@ PROLOGUES	=PROLOGUE
 PROLONG	lengthen in time
 PROLONGE	a rope fitted with a hook and used for towing a gun carriage
 PROLONGED	relatively long in duration
+PROLONGER	=PROLONG
 PROLONGES	=PROLONGE
 PROLONGS	=PROLONG
 PROLUSION	a short introductory essay preceding the text of a book
@@ -4480,10 +5371,12 @@ PROMOTES	=PROMOTE
 PROMOTING	=PROMOTE
 PROMOTION	a message issued in behalf of some product or cause or idea or person or institution
 PROMOTIVE	tending to further or encourage
+PROMOTOR	=PROMOTE
+PROMOTORS	=PROMOTE
 PROMPT	give an incentive for action
 PROMPTED	=PROMPT
 PROMPTER	=PROMPT
-PROMPTERS	=PROMPTER
+PROMPTERS	=PROMPT
 PROMPTEST	=PROMPT
 PROMPTING	=PROMPT
 PROMPTLY	with little or no delay|in a punctual manner
@@ -4497,6 +5390,7 @@ PRONATION	rotation of the hands and forearms so that the palms face downward
 PRONATOR	a muscle that produces or assists in pronation
 PRONATORS	=PRONATOR
 PRONE	having a tendency (to)
+PRONELY	=PRONE
 PRONENESS	being disposed to do something
 PRONER	=PRONE
 PRONEST	=PRONE
@@ -4512,11 +5406,12 @@ PRONKS	=PRONK
 PRONOUN	a function word that is used in place of a noun or noun phrase
 PRONOUNCE	speak, pronounce, or utter in a certain way|pronounce judgment on
 PRONOUNS	=PRONOUN
-PRONTO	in a punctual manner
+PRONTO	right away
 PROOF	any factual evidence that helps to establish the truth of something|a formal series of statements showing that if one thing is true something else necessarily follows from it
 PROOFED	=PROOF
 PROOFER	=PROOF
 PROOFING	=PROOF
+PROOFLESS	without proof
 PROOFREAD	read for errors
 PROOFS	=PROOF
 PROP	a support placed beneath or against something to keep it from shaking or falling
@@ -4539,6 +5434,7 @@ PROPER	marked by suitability or rightness or appropriateness
 PROPERER	=PROPER
 PROPEREST	=PROPER
 PROPERLY	in the right manner
+PROPERS	=PROP
 PROPERTY	something owned|a basic or essential attribute shared by all members of a class
 PROPHASE	the first stage of meiosis
 PROPHASES	=PROPHASE
@@ -4584,6 +5480,7 @@ PROSAIC	not fanciful or imaginative
 PROSCRIBE	command against
 PROSE	ordinary writing as distinguished from verse
 PROSECUTE	conduct a prosecution in a court of law|bring a criminal action against (in a trial)
+PROSELIKE	like prose
 PROSELYTE	a new convert
 PROSES	=PROSE
 PROSIER	=PROSY
@@ -4600,6 +5497,8 @@ PROSPER	make steady progress
 PROSPERED	=PROSPER
 PROSPERO	the magician in The Tempest
 PROSPERS	=PROSPER
+PROSTATE	relating to the prostate gland
+PROSTATES	=PROSTATE
 PROSTATIC	relating to the prostate gland
 PROSTRATE	stretched out and lying at full length along the ground
 PROSTYLE	marked by columniation having free columns in a portico only across the opening to the structure
@@ -4612,6 +5511,7 @@ PROTEASE	any enzyme that catalyzes the splitting of proteins into smaller peptid
 PROTEASES	=PROTEASE
 PROTECT	shield from danger, injury, destruction, or damage
 PROTECTED	=PROTECT
+PROTECTER	=PROTECT
 PROTECTOR	a person who cares for persons or property
 PROTECTS	=PROTECT
 PROTEGE	a person who receives support and protection from an influential patron who furthers the protege’s career
@@ -4625,6 +5525,7 @@ PROTEOMES	=PROTEOME
 PROTEST	utter words of protest|a formal and solemn declaration of objection
 PROTESTED	=PROTEST
 PROTESTER	a person who dissents from some established policy
+PROTESTOR	=PROTEST
 PROTESTS	=PROTEST
 PROTEUS	a prophetic god who served Poseidon
 PROTEUSES	=PROTEUS
@@ -4655,14 +5556,18 @@ PROUD	feeling self-respect or pleasure in something by which you measure your se
 PROUDER	=PROUD
 PROUDEST	=PROUD
 PROUDLY	with pride
+PROUDNESS	=PROUD
 PROVABLE	capable of being demonstrated or proved
 PROVABLY	in an obvious and provable manner
 PROVE	be shown or be found to be|establish the validity of something, as by an example, explanation or experiment
+PROVEABLE	=PROVE
 PROVED	established beyond doubt
-PROVEN	established beyond doubt
+PROVEN	=PROVE
 PROVENDER	food for domestic livestock
+PROVER	=PROVE
 PROVERB	a condensed but memorable saying embodying some important fact of experience that is taken as true by many people
 PROVERBS	=PROVERB
+PROVERS	=PROVE
 PROVES	=PROVE
 PROVIDE	give something useful or necessary to
 PROVIDED	=PROVIDE
@@ -4671,9 +5576,12 @@ PROVIDER	someone whose business is to supply a particular service or commodity
 PROVIDERS	=PROVIDER
 PROVIDES	=PROVIDE
 PROVIDING	=PROVIDE
+PROVIDOR	=PROVIDE
+PROVIDORS	=PROVIDE
 PROVINCE	the territory occupied by one of the constituent administrative districts of a nation
 PROVINCES	=PROVINCE
 PROVING	=PROVE
+PROVINGS	=PROVE
 PROVIRUS	cDNA copy of the RNA genome of a retrovirus
 PROVISION	a stipulated condition|the activity of supplying or providing something
 PROVISO	a stipulated condition
@@ -4686,6 +5594,7 @@ PROVOKER	someone who deliberately foments trouble
 PROVOKERS	=PROVOKER
 PROVOKES	=PROVOKE
 PROVOKING	=PROVOKE
+PROVOLONE	a firm Italian cheese
 PROVOST	a high-ranking university administrator
 PROVOSTS	=PROVOST
 PROW	front part of a vessel or aircraft
@@ -4696,6 +5605,7 @@ PROWLED	=PROWL
 PROWLER	someone who prowls or sneaks about
 PROWLERS	=PROWLER
 PROWLING	=PROWL
+PROWLINGS	=PROWL
 PROWLS	=PROWL
 PROWS	=PROW
 PROXEMICS	the study of spatial distances between individuals in different cultures and situations
@@ -4723,16 +5633,21 @@ PRUNER	a worker who thins out and trims trees and shrubs
 PRUNERS	=PRUNER
 PRUNES	=PRUNE
 PRUNING	=PRUNE
-PRUNINGS	=PRUNING
+PRUNINGS	=PRUNE
 PRUNUS	a genus of shrubs and trees of the family Rosaceae that is widely distributed in temperate regions
 PRUNUSES	=PRUNUS
+PRURIENCE	feeling morbid sexual desire or a propensity to lewdness
+PRURIENT	characterized by lust
 PRURIGO	chronic inflammatory disease of the skin characterized by blister capped papules and intense itching
 PRURIGOS	=PRURIGO
 PRURITUS	an intense itching sensation that can have various causes
 PRUSSIAN	a German inhabitant of Prussia
 PRY	to move or force, especially in an effort to get something open
+PRYER	=PRY
+PRYERS	=PRY
 PRYING	=PRY
 PRYINGLY	in a curious and prying manner
+PRYINGS	=PRY
 PRYS	=PRY
 PSALM	sing or celebrate in psalms
 PSALMED	=PSALM
@@ -4750,6 +5665,11 @@ PSEUDONYM	a fictitious name used when the person performs a particular social ro
 PSEUDOPOD	temporary outgrowth used by some microorganisms as an organ of feeding or locomotion
 PSEUDOS	=PSEUDO
 PSEUDS	=PSEUD
+PSEUDY	=PSEUD
+PSHAW	a sound of scorn, or make one
+PSHAWED	=PSHAW
+PSHAWING	=PSHAW
+PSHAWS	=PSHAW
 PSI	a unit of pressure
 PSILOCIN	a hallucinogenic compound obtained from a mushroom
 PSILOCINS	=PSILOCIN
@@ -4761,16 +5681,23 @@ PSOCID	small winged insect living on the bark and leaves of trees and feeding on
 PSOCIDS	=PSOCID
 PSORALEA	widely distributed genus of herbs or shrubs with glandular compound leaves and spicate or racemose purple or white flowers
 PSORALEAS	=PSORALEA
-PST	standard time in the 8th time zone west of Greenwich, reckoned at the 120th meridian west
+PSORIASIS	a chronic skin disease characterized by dry red patches covered with scales
+PSST	a sound to get attention quietly
+PST	a sound to get attention quietly
+PSYCH	prepare the mind|psychology, for short
 PSYCHE	that which is responsible for one’s thoughts, feelings, and conscious brain functions
+PSYCHED	=PSYCH
 PSYCHES	=PSYCHE
 PSYCHIC	a person apparently sensitive to things beyond the natural range of perception
 PSYCHICAL	affecting or influenced by the human mind
 PSYCHICS	=PSYCHIC
+PSYCHING	=PSYCH
 PSYCHO	a person afflicted with psychosis
 PSYCHOS	=PSYCHO
+PSYCHOSES	=PSYCHOSIS
 PSYCHOSIS	any severe mental disorder in which contact with reality is lost or highly distorted
 PSYCHOTIC	characteristic of or suffering from psychosis
+PSYCHS	=PSYCH
 PSYLLA	small active cicada-like insect with hind legs adapted for leaping
 PSYLLAS	=PSYLLA
 PSYLLID	small active cicada-like insect with hind legs adapted for leaping
@@ -4801,6 +5728,10 @@ PTYALIZES	=PTYALIZE
 PU	a solid silvery grey radioactive transuranic element whose atoms can be split when bombarded with neutrons
 PUB	tavern consisting of a building with a bar and public rooms
 PUBERTAL	of or related to puberty
+PUBERTIES	=PUBERTY
+PUBERTY	the time of life when sex glands become functional
+PUBESCENT	covered with fine soft hairs or down
+PUBIC	relating or near the pubis
 PUBIS	one of the three sections of the hipbone
 PUBISES	=PUBIS
 PUBLIC	not private|people in general considered as a whole
@@ -4826,6 +5757,8 @@ PUCK	a vulcanized rubber disk 3 inches in diameter that is used instead of a bal
 PUCKA	absolutely first class and genuine
 PUCKER	to gather something into small wrinkles or folds
 PUCKERED	=PUCKER
+PUCKERER	=PUCKER
+PUCKERERS	=PUCKER
 PUCKERING	=PUCKER
 PUCKERS	=PUCKER
 PUCKISH	naughtily or annoyingly playful
@@ -4841,6 +5774,7 @@ PUDDLERS	=PUDDLER
 PUDDLES	=PUDDLE
 PUDDLING	=PUDDLE
 PUDENDAL	of or relating to or near the pudendum
+PUDENDUM	human external genital organs collectively especially of a female
 PUDGE	a short fat person
 PUDGES	=PUDGE
 PUDGIER	=PUDGY
@@ -4862,14 +5796,14 @@ PUFFBIRDS	=PUFFBIRD
 PUFFED	=PUFF
 PUFFER	=PUFF
 PUFFERIES	=PUFFERY
-PUFFERS	=PUFFER
+PUFFERS	=PUFF
 PUFFERY	a flattering commendation (especially when used for promotional purposes)
 PUFFIER	=PUFFY
 PUFFIEST	=PUFFY
 PUFFIN	any of two genera of northern seabirds having short necks and brightly colored compressed bills
 PUFFINESS	an abnormal protuberance or localized enlargement
 PUFFING	=PUFF
-PUFFINGS	=PUFFING
+PUFFINGS	=PUFF
 PUFFINS	=PUFFIN
 PUFFS	=PUFF
 PUFFY	being puffed out
@@ -4927,6 +5861,7 @@ PULPINESS	a mushy pulpy softness
 PULPING	=PULP
 PULPIT	a platform raised above the surrounding level to give prominence to the person on it
 PULPITS	=PULPIT
+PULPLESS	without pulp
 PULPS	=PULP
 PULPWOOD	softwood used to make paper
 PULPWOODS	=PULPWOOD
@@ -4941,9 +5876,13 @@ PULSATED	=PULSATE
 PULSATES	=PULSATE
 PULSATING	=PULSATE
 PULSATION	a sharp transient wave in the normal electrical state (or a series of such transients)
+PULSATOR	=PULSATE
+PULSATORS	=PULSATE
 PULSE	a sharp transient wave in the normal electrical state (or a series of such transients)
 PULSED	=PULSE
 PULSELESS	appearing dead
+PULSER	=PULSE
+PULSERS	=PULSE
 PULSES	=PULSE
 PULSING	=PULSE
 PULVERISE	destroy completely
@@ -4963,26 +5902,42 @@ PUMMELOS	=PUMMELO
 PUMMELS	=PUMMEL
 PUMP	a mechanical device that moves fluid or gas by pressure or suction|operate like a pump
 PUMPED	=PUMP
+PUMPER	=PUMP
+PUMPERS	=PUMP
 PUMPING	=PUMP
+PUMPINGS	=PUMP
 PUMPKIN	a large orange fruit, carved at Halloween
 PUMPKINS	=PUMPKIN
+PUMPLESS	without pump
+PUMPLIKE	like pump
 PUMPS	=PUMP
 PUN	a humorous play on words
 PUNCH	deliver a quick blow to
+PUNCHBAG	a heavy bag that boxers hit
+PUNCHBAGS	=PUNCHBAG
 PUNCHBALL	an inflated ball or bag that is suspended and punched for training in boxing
 PUNCHED	=PUNCH
+PUNCHEON	a large cask
+PUNCHEONS	=PUNCHEON
 PUNCHER	a hired hand who tends cattle and performs other duties on horseback
 PUNCHERS	=PUNCHER
 PUNCHES	=PUNCH
+PUNCHIER	=PUNCH
+PUNCHIEST	=PUNCH
 PUNCHING	=PUNCH
+PUNCHLESS	without punch
+PUNCHLINE	the words that make a joke funny
+PUNCHY	=PUNCH
 PUNCTILIO	a fine point of etiquette or petty formality
 PUNCTUAL	acting or arriving or performed exactly at the time appointed
 PUNCTUATE	insert punctuation marks into
 PUNCTUM	a point or small area
 PUNCTURE	pierce with a pointed object
 PUNCTURED	having a hole cut through
+PUNCTURER	=PUNCTURE
 PUNCTURES	=PUNCTURE
 PUNDIT	someone who has been admitted to membership in a scholarly field
+PUNDITRY	the opinions of experts
 PUNDITS	=PUNDIT
 PUNG	a one-horse sleigh consisting of a box on runners
 PUNGENCY	wit having a sharp and caustic quality
@@ -4995,6 +5950,8 @@ PUNILY	in a puny manner
 PUNINESS	the quality of being unimportant and petty or frivolous
 PUNISH	impose a penalty on
 PUNISHED	=PUNISH
+PUNISHER	=PUNISH
+PUNISHERS	=PUNISH
 PUNISHES	=PUNISH
 PUNISHING	=PUNISH
 PUNITIVE	inflicting punishment
@@ -5014,7 +5971,7 @@ PUNNED	=PUN
 PUNNET	a small light basket used as a measure for fruits
 PUNNETS	=PUNNET
 PUNNING	=PUN
-PUNNINGS	=PUNNING
+PUNNINGS	=PUN
 PUNS	=PUN
 PUNSTER	someone overly fond of making puns
 PUNSTERS	=PUNSTER
@@ -5027,6 +5984,7 @@ PUNTS	=PUNT
 PUNY	inferior in strength or significance
 PUP	young of any of various canines such as a dog or wolf
 PUPA	an insect in the inactive stage of development intermediate between larva and adult
+PUPAE	=PUPA
 PUPAL	of the insects in the chrysalis (cocoon) or post larval stage
 PUPAS	=PUPA
 PUPATE	develop into a pupa
@@ -5047,6 +6005,7 @@ PUPPY	a young dog
 PUPPYISH	characteristic of a puppy
 PUPPYLIKE	characteristic of a puppy
 PUPS	=PUP
+PUR	make a low happy sound, as a cat does
 PURANA	a body of 18 works written between the first and 11th centuries and incorporating legends and speculative histories of the universe and myths and customary observances
 PURANAS	=PURANA
 PURANIC	of or relating to the Purana
@@ -5061,6 +6020,7 @@ PURE	free of extraneous elements of any kind
 PUREBLOOD	a pedigreed animal of unmixed lineage
 PUREBRED	a pedigreed animal of unmixed lineage
 PUREBREDS	=PUREBRED
+PURED	=PUR
 PUREE	food prepared by cooking and straining or processed in a blender
 PUREED	=PUREE
 PUREEING	=PUREE
@@ -5073,7 +6033,10 @@ PURGATION	purging the body by the use of a cathartic to stimulate evacuation of 
 PURGATIVE	a purging medicine
 PURGATORY	a temporary condition of torment or suffering
 PURGE	oust politically
+PURGEABLE	=PURGE
 PURGED	=PURGE
+PURGER	=PURGE
+PURGERS	=PURGE
 PURGES	=PURGE
 PURGING	an act of removing by cleansing
 PURGINGS	=PURGING
@@ -5085,6 +6048,7 @@ PURIFY	remove impurities from, increase the concentration of, and separate throu
 PURIFYING	=PURIFY
 PURINE	any of several bases that are derivatives of purine
 PURINES	=PURINE
+PURING	=PUR
 PURISM	scrupulous or exaggerated insistence on purity or correctness (especially in language)
 PURISMS	=PURISM
 PURIST	someone who insists on great precision and correctness (especially in the use of words)
@@ -5096,11 +6060,15 @@ PURITIES	=PURITY
 PURITY	being undiluted or unmixed with extraneous material
 PURL	flow in a circular current, of liquids
 PURLED	=PURL
+PURLER	=PURL
+PURLERS	=PURL
 PURLIEU	an outer adjacent area of any place
 PURLIEUS	=PURLIEU
 PURLING	=PURL
+PURLINGS	=PURL
 PURLOIN	make off with belongings of others
 PURLOINED	=PURLOIN
+PURLOINER	=PURLOIN
 PURLOINS	=PURLOIN
 PURLS	=PURL
 PURPLE	of a color intermediate between red and blue
@@ -5110,6 +6078,7 @@ PURPLES	=PURPLE
 PURPLEST	=PURPLE
 PURPLING	=PURPLE
 PURPLISH	of a color intermediate between red and blue
+PURPLY	=PURPLE
 PURPORT	have the often specious appearance of being, intending, or claiming
 PURPORTED	=PURPORT
 PURPORTS	=PURPORT
@@ -5122,11 +6091,13 @@ PURPOSIVE	having or showing or acting with a purpose or design
 PURPURA	any of several blood diseases causing subcutaneous bleeding
 PURPURAS	=PURPURA
 PURR	a low vibrating sound typical of a contented cat
-PURRED	=PURR
-PURRING	=PURR
+PURRED	=PUR
+PURRING	=PUR
 PURRS	=PURR
+PURS	=PUR
 PURSE	a container used for carrying money and small personal items or accessories
 PURSED	=PURSE
+PURSELIKE	like purse
 PURSER	an officer aboard a ship who keeps accounts and attends to the passengers’ welfare
 PURSERS	=PURSER
 PURSES	=PURSE
@@ -5135,6 +6106,7 @@ PURSIEST	=PURSY
 PURSING	=PURSE
 PURSLANE	a plant of the family Portulacaceae having fleshy succulent obovate leaves often grown as a potherb or salad herb
 PURSLANES	=PURSLANE
+PURSUABLE	=PURSUE
 PURSUAL	the act of pursuing in an effort to overtake or capture
 PURSUALS	=PURSUAL
 PURSUANCE	a search for an alternative that meets cognitive criteria
@@ -5145,6 +6117,7 @@ PURSUER	a person who is pursuing and trying to overtake or capture
 PURSUERS	=PURSUER
 PURSUES	=PURSUE
 PURSUING	following in order to overtake or capture or as accompaniment to such pursuit
+PURSUINGS	=PURSUE
 PURSUIT	the act of pursuing in an effort to overtake or capture
 PURSUITS	=PURSUIT
 PURSY	breathing laboriously or convulsively
@@ -5160,10 +6133,12 @@ PURVEYS	=PURVEY
 PURVIEW	the range of interest or activity that can be anticipated
 PURVIEWS	=PURVIEW
 PUS	=PU
-PUSES	=PUS
+PUSES	=PU
 PUSH	move with force|press, drive, or impel (someone) to action or completion of an action
 PUSHBALL	a game using a leather ball six feet in diameter
 PUSHBALLS	=PUSHBALL
+PUSHBIKE	a bicycle
+PUSHBIKES	=PUSHBIKE
 PUSHCART	wheeled vehicle that can be pushed by a person
 PUSHCARTS	=PUSHCART
 PUSHCHAIR	a small vehicle with four wheels in which a baby or child is pushed around
@@ -5174,6 +6149,8 @@ PUSHES	=PUSH
 PUSHFUL	marked by aggressive ambition and energy and initiative
 PUSHIER	=PUSHY
 PUSHIEST	=PUSHY
+PUSHILY	=PUSHY
+PUSHINESS	offensive boldness and assertiveness
 PUSHING	the act of applying force in order to move something away
 PUSHOVER	someone who is easily taken advantage of
 PUSHOVERS	=PUSHOVER
@@ -5182,11 +6159,16 @@ PUSHPINS	=PUSHPIN
 PUSHUP	an arm exercise performed lying face to the floor and pushing the body up and down with the arms
 PUSHUPS	=PUSHUP
 PUSHY	marked by aggressive ambition and energy and initiative
-PUSS	=PUS
+PUSS	=PU
+PUSSES	=PU
+PUSSIER	=PUSSY
+PUSSIES	=PUSSY
+PUSSIEST	=PUSSY
 PUSSLEY	weedy trailing mat-forming herb with bright yellow flowers cultivated for its edible mildly acid leaves eaten raw or cooked especially in Indian and Greek and Middle Eastern cuisine
 PUSSLEYS	=PUSSLEY
 PUSSLIES	=PUSSLY
 PUSSLY	weedy trailing mat-forming herb with bright yellow flowers cultivated for its edible mildly acid leaves eaten raw or cooked especially in Indian and Greek and Middle Eastern cuisine
+PUSSY	containing pus
 PUSSYCAT	a person who is regarded as easygoing and agreeable
 PUSSYCATS	=PUSSYCAT
 PUSSYFOOT	to go stealthily or furtively
@@ -5201,6 +6183,9 @@ PUTOFF	a pretext for delay or inaction
 PUTOFFS	=PUTOFF
 PUTOUT	an out resulting from a fielding play (not a strikeout)
 PUTOUTS	=PUTOUT
+PUTREFIED	=PUTREFY
+PUTREFIES	=PUTREFY
+PUTREFY	become putrid
 PUTRID	of or relating to or attended by putrefaction
 PUTRIDER	=PUTRID
 PUTRIDEST	=PUTRID
@@ -5221,18 +6206,25 @@ PUTTERS	=PUTTER
 PUTTIED	=PUTTY
 PUTTIES	=PUTTY
 PUTTING	=PUT
-PUTTINGS	=PUTTING
+PUTTINGS	=PUT
 PUTTS	=PUTT
 PUTTY	a dough-like mixture of whiting and boiled linseed oil
 PUTTYING	=PUTTY
 PUTTYROOT	North American orchid bearing a single leaf and yellowish-brown flowers
+PUTZ	a fool
+PUTZES	=PUTZ
 PUZZLE	be a mystery or bewildering to
 PUZZLED	filled with bewilderment
+PUZZLEDLY	=PUZZLED
 PUZZLER	a particularly baffling problem that is said to have a correct solution
 PUZZLERS	=PUZZLER
 PUZZLES	=PUZZLE
 PUZZLING	not clear to the understanding
-PYA	100 pyas equal 1 kyat in Myanmar
+PWN	beat completely, in a game
+PWNED	=PWN
+PWNING	=PWN
+PWNS	=PWN
+PYA	a coin of Myanmar
 PYAEMIA	septicemia caused by pus-forming bacteria being released from an abscess
 PYAEMIAS	=PYAEMIA
 PYAEMIC	of or relating to pyemia
@@ -5240,11 +6232,14 @@ PYAS	=PYA
 PYCNIDIUM	flask-shaped asexual structure containing conidia
 PYCNOSIS	a degenerative state of the cell nucleus
 PYCNOTIC	of or relating to or exhibiting pyknosis
+PYE	a book of church rules
+PYEING	=PYE
 PYELITIS	inflammation of the renal pelvis
 PYELOGRAM	an X ray of the kidneys and ureters
 PYEMIA	septicemia caused by pus-forming bacteria being released from an abscess
 PYEMIAS	=PYEMIA
 PYEMIC	of or relating to pyemia
+PYES	=PYE
 PYGMIES	=PYGMY
 PYGMY	an unusually small individual
 PYJAMA	a pair of loose trousers tied by a drawstring around the waist
@@ -5286,6 +6281,7 @@ PYRIDINES	=PYRIDINE
 PYRIDOXAL	a B vitamin that is essential for metabolism of amino acids and starch
 PYRITE	a common mineral (iron disulfide) that has a pale yellow color
 PYRITES	=PYRITE
+PYRO	a person who loves lighting fires
 PYROGEN	any substance characterized by its great flammability
 PYROGENIC	produced by or producing fever
 PYROGENS	=PYROGEN
@@ -5299,6 +6295,7 @@ PYROMANIA	an uncontrollable desire to set fire to things
 PYROMETER	a thermometer designed to measure high temperatures
 PYROPE	a deep red garnet used as a gemstone
 PYROPES	=PYROPE
+PYROS	=PYRO
 PYROSCOPE	a pyrometer that uses the color of the light emitted by a hot object
 PYROSIS	a painful burning sensation in the chest caused by gastroesophageal reflux
 PYROSISES	=PYROSIS
@@ -5319,4 +6316,6 @@ PYXES	=PYX
 PYXIDIUM	fruit of such plants as the plantain
 PYXIE	creeping evergreen shrub having narrow overlapping leaves and early white star-shaped flowers
 PYXIES	=PYXIE
-PYXIS	fruit of such plants as the plantain`;
+PYXIS	fruit of such plants as the plantain
+PZAZZ	energy and style
+PZAZZES	=PZAZZ`;

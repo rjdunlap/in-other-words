@@ -1,8 +1,9 @@
 // From WordNet: see LICENSE.txt.
-export default `FA	the syllable naming the fourth (subdominant) note of the diatonic scale in solmization
+export default `FA	the fourth note of a musical scale
 FAA	an agency in the Department of Transportation that is responsible for the safety of civilian aviation
+FAAING	=FA
 FAAS	=FAA
-FAB	extremely pleasing
+FAB	wonderful
 FABBER	=FAB
 FABBEST	=FAB
 FABLE	a deliberately false or improbable account
@@ -11,22 +12,30 @@ FABLES	=FABLE
 FABRIC	artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers
 FABRICATE	put together out of artificial or natural components or parts
 FABRICS	=FABRIC
+FABS	=FAB
 FABULIST	a person who tells or invents fables
 FABULISTS	=FABULIST
 FABULOUS	extremely pleasing
 FACADE	the face or front of a building
 FACADES	=FACADE
 FACE	the front of the human head from the forehead to the chin and ear to ear|deal with (something unpleasant) head on
+FACEABLE	=FACE
+FACECLOTH	a small cloth for washing the face
 FACED	having a face or facing especially of a specified kind or number
+FACEDOWN	with the face to the ground
+FACEDOWNS	=FACEDOWN
 FACELESS	without a face or identity
 FACELIFT	plastic surgery to remove wrinkles and other signs of aging from your face
 FACELIFTS	=FACELIFT
+FACEPALM	cover the face with a hand in dismay
+FACEPALMS	=FACEPALM
 FACEPLATE	a protective covering for the front of a machine or device
 FACER	a serious difficulty with which one is suddenly faced
 FACERS	=FACER
 FACES	=FACE
 FACET	a distinct feature or element in a problem
 FACETED	having facets
+FACETING	=FACET
 FACETIOUS	cleverly amusing in tone
 FACETS	=FACET
 FACIA	a sheet or band of fibrous connective tissue separating or binding together muscles and organs etc
@@ -35,12 +44,14 @@ FACIALLY	with respect to the face
 FACIALS	=FACIAL
 FACIAS	=FACIA
 FACILE	superficially impressive, but lacking depth and attention to the true complexities of a subject
+FACILELY	=FACILE
 FACILITY	a building or place that provides a particular service or is used for a particular industry
 FACING	a lining applied to the edge of a garment for ornamentation or strengthening
 FACINGS	=FACING
 FACSIMILE	an exact copy or reproduction
 FACT	a piece of information about circumstances that exist or events that have occurred|a statement or assertion of verified information about something that is the case or has happened
 FACTION	a clique (often secret) that seeks power usually through intrigue
+FACTIONAL	to do with rival groups
 FACTIONS	=FACTION
 FACTIOUS	dissenting (especially dissenting with the majority opinion)
 FACTOID	something resembling a fact
@@ -63,8 +74,10 @@ FACULA	a bright spot on a planet
 FACULTIES	=FACULTY
 FACULTY	one of the inherent cognitive or perceptual powers of the mind|the body of teachers and administrators at a school
 FAD	an interest followed with exaggerated zeal
+FADABLE	=FADE
 FADDIER	=FADDY
 FADDIEST	=FADDY
+FADDINESS	=FADDY
 FADDISH	intensely fashionable for a short time
 FADDISHLY	in a faddish manner
 FADDIST	a person who subscribes to a variety of fads
@@ -72,28 +85,39 @@ FADDISTS	=FADDIST
 FADDY	intensely fashionable for a short time
 FADE	become less clearly visible or distinguishable|lose freshness, vigor, or vitality
 FADED	having lost freshness or brilliance of color|reduced in strength
+FADEDLY	=FADED
+FADEDNESS	=FADED
 FADEOUT	a slow or gradual disappearance
 FADEOUTS	=FADEOUT
+FADER	=FADE
+FADERS	=FADE
 FADES	=FADE
 FADING	=FADE
-FADINGS	=FADING
+FADINGS	=FADE
 FADO	a sad Portuguese folksong
 FADOS	=FADO
 FADS	=FAD
 FAE	a device consisting of a container of fuel and two explosive charges
+FAECAL	of or relating to feces
 FAECES	solid excretory product evacuated from the bowels
 FAERIE	a small being, human in form, playful and having magical powers
 FAERIES	=FAERY
 FAERY	a small being, human in form, playful and having magical powers
+FAFF	waste time fussing, in Britain
+FAFFED	=FAFF
+FAFFING	=FAFF
+FAFFS	=FAFF
 FAGGED	drained of energy or effectiveness
 FAGOTING	embroidery in which groups of parallel threads are tied together with fagot stitches
 FAGOTINGS	=FAGOTING
+FAH	the fourth note of a musical scale
+FAHS	=FAH
 FAIENCE	glazed earthenware decorated with opaque colors
 FAIENCES	=FAIENCE
 FAIL	fail to do something|be unsuccessful
 FAILED	=FAIL
 FAILING	=FAIL
-FAILINGS	=FAILING
+FAILINGS	=FAIL
 FAILLE	a ribbed woven fabric of silk or rayon or cotton
 FAILLES	=FAILLE
 FAILS	=FAIL
@@ -107,8 +131,10 @@ FAINEST	=FAIN
 FAINT	deficient in magnitude|lacking clarity or distinctness
 FAINTED	=FAINT
 FAINTER	=FAINT
+FAINTERS	=FAINT
 FAINTEST	=FAINT
 FAINTING	=FAINT
+FAINTINGS	=FAINT
 FAINTLY	to a faint degree or weakly perceived
 FAINTNESS	a feeling of faintness and of being ready to swoon
 FAINTS	=FAINT
@@ -118,6 +144,7 @@ FAIRER	=FAIR
 FAIREST	=FAIR
 FAIRIES	=FAIRY
 FAIRING	=FAIR
+FAIRINGS	=FAIR
 FAIRISH	not excessive or extreme
 FAIRLEAD	a pulley-block used to guide a rope forming part of a ship’s rigging to avoid chafing
 FAIRLEADS	=FAIRLEAD
@@ -128,16 +155,19 @@ FAIRWAY	the area between the tee and putting green where the grass is cut short
 FAIRWAYS	=FAIRWAY
 FAIRY	a small being, human in form, playful and having magical powers
 FAIRYLAND	something existing solely in the imagination (but often mistaken for reality)
+FAIRYLIKE	like fairy
 FAIRYTALE	a story about fairies
 FAITH	a strong belief in a supernatural power or powers that control human destiny|complete confidence in a person or plan etc
 FAITHFUL	steadfast in affection or allegiance
 FAITHFULS	=FAITHFUL
 FAITHLESS	having the character of, or characteristic of, a traitor
 FAITHS	=FAITH
+FAJITA	grilled meat strips in a tortilla
+FAJITAS	=FAJITA
 FAKE	fraudulent
 FAKED	=FAKE
 FAKEER	=FAKE
-FAKEERS	=FAKEER
+FAKEERS	=FAKE
 FAKER	a person who makes deceitful pretenses
 FAKERIES	=FAKERY
 FAKERS	=FAKER
@@ -173,18 +203,23 @@ FALLEN	having dropped by the force of gravity
 FALLER	a person who fells trees
 FALLERS	=FALLER
 FALLIBLE	likely to fail or make errors
+FALLIBLY	=FALLIBLE
 FALLING	decreasing in amount or degree
+FALLINGS	=FALL
 FALLOFF	a noticeable deterioration in performance or quality
 FALLOFFS	=FALLOFF
 FALLOUT	the radioactive particles that settle to the ground after a nuclear explosion
 FALLOUTS	=FALLOUT
 FALLOW	left unplowed and unseeded during a growing season
+FALLOWED	=FALLOW
 FALLOWER	=FALLOW
 FALLOWEST	=FALLOW
+FALLOWING	=FALLOW
 FALLOWS	=FALLOW
 FALLS	=FALL
 FALSE	not in accordance with the fact or reality or actuality
 FALSEHOOD	a false statement
+FALSELY	in an incorrect manner
 FALSENESS	the state of being false or untrue
 FALSER	=FALSE
 FALSEST	=FALSE
@@ -201,10 +236,13 @@ FALSITY	the state of being false or untrue
 FALSTAFF	a dissolute character in Shakespeare’s plays
 FALTER	be unsure or weak
 FALTERED	=FALTER
+FALTERER	=FALTER
+FALTERERS	=FALTER
 FALTERING	the act of pausing uncertainly
 FALTERS	=FALTER
 FAME	the state or quality of being widely honored and acclaimed
 FAMED	widely known and esteemed
+FAMELESS	without fame
 FAMES	=FAME
 FAMILIAL	relating to or having the characteristics of a family
 FAMILIAR	well known or easily recognized
@@ -224,15 +262,20 @@ FAN	a device for creating a current of air by movement of a surface or surfaces|
 FANATIC	a person motivated by irrational enthusiasm (as for a cause)
 FANATICAL	marked by excessive enthusiasm for and intense devotion to a cause or idea
 FANATICS	=FANATIC
+FANBOY	a very eager male fan
+FANBOYS	=FANBOY
+FANCIABLE	=FANCY
 FANCIED	=FANCY
 FANCIER	=FANCY
-FANCIERS	=FANCIER
+FANCIERS	=FANCY
 FANCIES	=FANCY
 FANCIEST	=FANCY
 FANCIFIED	=FANCIFY
 FANCIFIES	=FANCIFY
 FANCIFUL	indulging in or influenced by fancy
 FANCIFY	make more beautiful
+FANCILY	=FANCY
+FANCINESS	=FANCY
 FANCY	imagine|not plain
 FANCYING	=FANCY
 FANCYWORK	decorative needlework
@@ -253,8 +296,11 @@ FANLIGHT	a window above a door that is usually hinged to a horizontal crosspiece
 FANLIGHTS	=FANLIGHT
 FANLIKE	resembling a fan
 FANNED	=FAN
+FANNER	=FAN
+FANNERS	=FAN
 FANNIES	=FANNY
 FANNING	=FAN
+FANNINGS	=FAN
 FANNY	the fleshy part of the human body that you sit on
 FANS	=FAN
 FANTAIL	an overhang consisting of the fan-shaped part of the deck extending aft of the sternpost of a ship
@@ -275,6 +321,8 @@ FANTASY	imagination unrestricted by reality
 FANTODS	an ill-defined state of irritability and distress
 FANWORT	common aquatic plant of eastern North America having floating and submerged leaves and white yellow-spotted flowers
 FANWORTS	=FANWORT
+FANZINE	a magazine made by fans
+FANZINES	=FANZINE
 FAQIR	a Muslim or Hindu mendicant monk who is regarded as a holy man
 FAQIRS	=FAQIR
 FAQUIR	a Muslim or Hindu mendicant monk who is regarded as a holy man
@@ -296,6 +344,7 @@ FARDELS	=FARDEL
 FARE	an agenda of things to do
 FARED	=FARE
 FARER	=FAR
+FARERS	=FARE
 FARES	=FARE
 FAREWELL	an acknowledgment or expression of goodwill at parting
 FAREWELLS	=FAREWELL
@@ -305,6 +354,7 @@ FARINA	fine meal made from cereal grain especially wheat
 FARINAS	=FARINA
 FARING	=FARE
 FARM	workplace consisting of farm buildings and cultivated land as a unit
+FARMABLE	=FARM
 FARMED	=FARM
 FARMER	a person who operates a farm
 FARMERS	=FARMER
@@ -334,12 +384,16 @@ FARROWING	=FARROW
 FARROWS	=FARROW
 FARS	=FAR
 FARSEEING	capable of seeing to a great distance
+FART	a reflex that expels intestinal gas through the anus
+FARTED	=FART
 FARTHER	to or at a greater extent or degree or a more advanced stage
 FARTHEST	to the greatest distance in space or time
 FARTHING	a former British bronze coin worth a quarter of a penny
 FARTHINGS	=FARTHING
+FARTING	=FART
 FARTLEK	a method of athletic training in which strenuous effort and normal effort alternate in a continuous exercise
 FARTLEKS	=FARTLEK
+FARTS	=FART
 FAS	=FA
 FASCES	bundle of rods containing an axe with the blade protruding
 FASCIA	a sheet or band of fibrous connective tissue separating or binding together muscles and organs etc
@@ -358,8 +412,11 @@ FASCISTIC	relating to or characteristic of fascism
 FASCISTS	=FASCIST
 FASHION	how something is done or how it happens|make out of components (often in an improvising manner)
 FASHIONED	=FASHION
+FASHIONER	=FASHION
 FASHIONS	=FASHION
 FAST	acting or moving or capable of acting or moving quickly|quickly or rapidly (often used as a combining form)
+FASTBACK	a car with a long sloping back
+FASTBACKS	=FASTBACK
 FASTBALL	a pitch thrown with maximum velocity
 FASTBALLS	=FASTBALL
 FASTED	=FAST
@@ -372,7 +429,8 @@ FASTENS	=FASTEN
 FASTER	more quickly
 FASTEST	=FAST
 FASTING	=FAST
-FASTINGS	=FASTING
+FASTINGS	=FAST
+FASTLY	=FAST
 FASTNESS	a rate (usually rapid) at which something happens
 FASTS	=FAST
 FAT	having an (over)abundance of flesh
@@ -383,6 +441,7 @@ FATALIST	anyone who submits to the belief that they are powerless to change thei
 FATALISTS	=FATALIST
 FATALITY	a death resulting from an accident or a disaster
 FATALLY	with fatal consequences or implications
+FATALNESS	=FATAL
 FATBACK	salt pork from the back of a hog carcass
 FATBACKS	=FATBACK
 FATE	an event (or a course of events) that will inevitably happen in the future|the ultimate agency regarded as predetermining the course of events
@@ -400,6 +459,8 @@ FATHERLY	like or befitting a father or fatherhood
 FATHERS	=FATHER
 FATHOM	come to understand
 FATHOMED	=FATHOM
+FATHOMER	=FATHOM
+FATHOMERS	=FATHOM
 FATHOMING	=FATHOM
 FATHOMS	=FATHOM
 FATIGUE	temporary loss of strength and energy resulting from hard physical or mental work
@@ -408,6 +469,8 @@ FATIGUES	=FATIGUE
 FATIGUING	=FATIGUE
 FATING	=FATE
 FATLESS	without fat or fat solids
+FATLIKE	like fat
+FATLY	=FAT
 FATNESS	excess bodily weight
 FATNESSES	=FATNESS
 FATS	=FAT
@@ -417,6 +480,8 @@ FATSOS	=FATSO
 FATTED	=FAT
 FATTEN	make fat or plump
 FATTENED	=FATTEN
+FATTENER	=FATTEN
+FATTENERS	=FATTEN
 FATTENING	subject to or used in the process of finishing or fattening up for slaughter
 FATTENS	=FATTEN
 FATTER	=FAT
@@ -424,6 +489,7 @@ FATTEST	=FAT
 FATTIER	=FATTY
 FATTIES	=FATTY
 FATTIEST	=FATTY
+FATTILY	=FATTY
 FATTINESS	having the property of containing fat
 FATTING	=FAT
 FATTISH	somewhat fat
@@ -469,16 +535,23 @@ FAUVISMS	=FAUVISM
 FAUVIST	a member of a group of French painters who followed fauvism
 FAUVISTS	=FAUVIST
 FAUX	not genuine or real
+FAVE	favorite
 FAVEOLATE	pitted with cell-like cavities (as a honeycomb)
+FAVER	=FAVE
+FAVES	=FAVE
+FAVEST	=FAVE
 FAVISM	anemia resulting from eating fava beans
 FAVISMS	=FAVISM
 FAVOR	promote over another|an act of gracious kindness
 FAVORABLE	encouraging or approving or pleasing
 FAVORABLY	showing approval
 FAVORED	preferred above all others and treated with partiality
+FAVORER	=FAVOR
+FAVORERS	=FAVOR
 FAVORING	=FAVOR
 FAVORITE	something regarded with special favor or liking
 FAVORITES	=FAVORITE
+FAVORLESS	without favor
 FAVORS	=FAVOR
 FAVOUR	a feeling of favorable regard
 FAVOURED	=FAVOUR
@@ -492,6 +565,7 @@ FAWNED	=FAWN
 FAWNER	someone who humbles himself as a sign of respect
 FAWNERS	=FAWNER
 FAWNING	=FAWN
+FAWNLIKE	like fawn
 FAWNS	=FAWN
 FAX	duplicator that transmits the copy by wire or radio
 FAXED	=FAX
@@ -503,11 +577,13 @@ FAZE	disturb the composure of
 FAZED	=FAZE
 FAZES	=FAZE
 FAZING	=FAZE
-FE	a heavy ductile magnetic metallic element
+FE	a letter of the Hebrew alphabet
 FEALTIES	=FEALTY
 FEALTY	the loyalty that citizens owe to their country (or subjects to their sovereign)
 FEAR	an emotion experienced in anticipation of some specific pain or danger|be afraid or feel anxious or apprehensive about a possible or probable situation or event
 FEARED	=FEAR
+FEARER	=FEAR
+FEARERS	=FEAR
 FEARFUL	experiencing or showing fear
 FEARFULLY	in fear
 FEARING	=FEAR
@@ -518,8 +594,11 @@ FEASIBLE	capable of being done with means at hand and circumstances as they are
 FEASIBLY	in a practicable manner
 FEAST	a ceremonial dinner party for many people
 FEASTED	=FEAST
+FEASTER	=FEAST
+FEASTERS	=FEAST
 FEASTING	=FEAST
-FEASTINGS	=FEASTING
+FEASTINGS	=FEAST
+FEASTLESS	without feast
 FEASTS	=FEAST
 FEAT	a notable achievement
 FEATHER	the light horny waterproof structure forming the external covering of birds
@@ -554,13 +633,14 @@ FEDERATED	=FEDERATE
 FEDERATES	=FEDERATE
 FEDORA	a hat made of felt with a creased crown
 FEDORAS	=FEDORA
-FEDS	=FED
+FEDS	=FEED
 FEE	a fixed charge for a privilege or for professional services
 FEEBLE	pathetically lacking in force or effectiveness
 FEEBLER	=FEEBLE
 FEEBLEST	=FEEBLE
 FEEBLY	in a faint and feeble manner
 FEED	provide as food|food for domestic livestock
+FEEDABLE	=FEED
 FEEDBACK	the process in which part of the output of a system is returned to its input in order to regulate its further output
 FEEDBACKS	=FEEDBACK
 FEEDBAG	a canvas bag that is used to feed an animal (such as a horse)
@@ -573,26 +653,34 @@ FEEDLOT	a building where livestock are fattened for market
 FEEDLOTS	=FEEDLOT
 FEEDS	=FEED
 FEEDSTOCK	the raw material that is required for some industrial process
-FEEING	=FEE
+FEEING	=FE
 FEEL	undergo an emotional sensation or be in a particular state of mind|come to believe on the basis of emotion, intuitions, or indefinite grounds
 FEELER	one of a pair of mobile appendages on the head of e.g. insects and crustaceans
 FEELERS	=FEELER
+FEELESS	without fee
+FEELGOOD	making people feel happy
 FEELING	the experiencing of affective and emotional states|a vague idea in which some confidence is placed
 FEELINGLY	with great feeling
 FEELINGS	emotional or moral sensitivity (especially in relation to personal principles or dignity)
 FEELS	=FEEL
+FEER	=FE
 FEES	=FEE
 FEET	=FOOT
 FEETFIRST	with the feet foremost
+FEH	a sound of disgust
+FEHS	=FEH
 FEIGN	make believe with the intent to deceive
 FEIGNED	=FEIGN
+FEIGNER	=FEIGN
+FEIGNERS	=FEIGN
 FEIGNING	=FEIGN
-FEIGNINGS	=FEIGNING
+FEIGNINGS	=FEIGN
 FEIGNS	=FEIGN
 FEIJOA	South American shrub having edible greenish plumlike fruit
 FEIJOAS	=FEIJOA
 FEINT	deceive by a mock action
 FEINTED	=FEINT
+FEINTER	=FEINT
 FEINTING	=FEINT
 FEINTS	=FEINT
 FEIST	a nervous belligerent little mongrel dog
@@ -610,21 +698,26 @@ FELICITY	pleasing and appropriate manner or style (especially manner or style of
 FELID	any of various lithe-bodied roundheaded fissiped mammals, many with retractile claws
 FELIDS	=FELID
 FELINE	of or relating to cats
+FELINELY	=FELINE
 FELINES	=FELINE
 FELL	cause to fall by or as if by delivering a blow
 FELLA	a boy or man
+FELLABLE	=FELL
 FELLAH	an agricultural laborer in Arab countries
 FELLAHS	=FELLAH
 FELLAS	=FELLA
 FELLED	=FELL
 FELLER	=FELL
-FELLERS	=FELLER
+FELLERS	=FELL
 FELLEST	=FELL
 FELLIES	=FELLY
 FELLING	=FELL
+FELLINGS	=FELL
 FELLOE	rim (or part of the rim) into which spokes are inserted
 FELLOES	=FELLOE
 FELLOW	a boy or man|a friend who is frequently in the company of another
+FELLOWMAN	another human being
+FELLOWMEN	=FELLOWMAN
 FELLOWS	=FELLOW
 FELLS	=FELL
 FELLY	rim (or part of the rim) into which spokes are inserted
@@ -636,13 +729,14 @@ FELONY	a serious crime (such as murder or arson)
 FELSPAR	any of a group of hard crystalline minerals that consist of aluminum silicates of potassium or sodium or calcium or barium
 FELSPARS	=FELSPAR
 FELT	=FEEL
-FELTED	=FELT
-FELTING	=FELT
-FELTS	=FELT
+FELTED	=FEEL
+FELTING	=FEEL
+FELTS	=FEEL
 FELUCCA	a fast narrow sailing ship of the Mediterranean
 FELUCCAS	=FELUCCA
 FELWORT	gentian of Europe and China having creamy white flowers with fringed corollas
 FELWORTS	=FELWORT
+FEM	feminine
 FEMALE	an animal that produces gametes (ova) that can be fertilized by male gametes (spermatozoa)|characteristic of or peculiar to a woman
 FEMALES	=FEMALE
 FEMININE	associated with women and not with men
@@ -657,12 +751,16 @@ FEMINISTS	=FEMINIST
 FEMINIZE	assume (more) feminine characteristics
 FEMINIZED	=FEMINIZE
 FEMINIZES	=FEMINIZE
+FEMME	a woman, in French
+FEMMES	=FEMME
 FEMORAL	of or relating to or near the femur or thigh
+FEMS	=FEM
 FEMUR	the longest and thickest bone of the human skeleton
 FEMURS	=FEMUR
 FEN	100 fen equal 1 yuan in China
 FENCE	a barrier that serves to enclose an area
 FENCED	=FENCE
+FENCELESS	without fence
 FENCELIKE	resembling a fence
 FENCER	someone skilled at fencing
 FENCERS	=FENCER
@@ -688,7 +786,10 @@ FENTANYLS	=FENTANYL
 FENUGREEK	annual herb or southern Europe and eastern Asia having off-white flowers and aromatic seeds used medicinally and in curry
 FEOFF	a piece of land held under the feudal system
 FEOFFS	=FEOFF
+FER	for, in some dialects
 FERAL	wild and menacing
+FERER	=FER
+FEREST	=FER
 FERIA	a weekday on which no festival or holiday is celebrated
 FERIAL	of or relating to or being a feria
 FERIAS	=FERIA
@@ -734,6 +835,7 @@ FERRYING	=FERRY
 FERRYMAN	a man who operates a ferry
 FERRYMEN	=FERRYMAN
 FERTILE	capable of reproducing
+FERTILELY	=FERTILE
 FERTILER	=FERTILE
 FERTILEST	=FERTILE
 FERTILISE	make fertile or productive
@@ -756,26 +858,35 @@ FERVOURS	=FERVOUR
 FES	=FE
 FESCUE	grass with wide flat leaves cultivated in Europe and America for permanent pasture and hay and for lawns
 FESCUES	=FESCUE
-FESS	=FES
+FESS	confess, as in “fess up”
 FESSE	an ordinary consisting of a broad horizontal band across a shield
+FESSED	=FESS
 FESSES	=FESSE
+FESSING	=FESS
+FEST	a gathering or festival
 FESTAL	offering fun and gaiety
-FESTER	a sore that has become inflamed and formed pus
-FESTERED	=FESTER
-FESTERING	=FESTER
-FESTERS	=FESTER
+FESTER	=FEST
+FESTERED	=FEST
+FESTERING	=FEST
+FESTERS	=FEST
 FESTINATE	act or move at high speed
 FESTIVAL	a day or period of time set aside for feasting and celebration
 FESTIVALS	=FESTIVAL
 FESTIVE	offering fun and gaiety
+FESTIVELY	=FESTIVE
 FESTIVITY	any joyous diversion
 FESTOON	a curtain of fabric draped and bound at intervals to form graceful curves
 FESTOONED	=FESTOON
 FESTOONS	=FESTOON
+FESTS	=FEST
 FET	a transistor in which most current flows in a channel whose effective resistance can be controlled by a transverse electric field
+FETA	a crumbly white Greek cheese
 FETAL	of or relating to a fetus
+FETAS	=FETA
 FETCH	go or come after and bring or take back
 FETCHED	=FETCH
+FETCHER	=FETCH
+FETCHERS	=FETCH
 FETCHES	=FETCH
 FETCHING	very attractive
 FETE	have a celebration
@@ -788,12 +899,22 @@ FETICHES	=FETICH
 FETICHISM	a belief in the magical power of fetishes (or the worship of a fetish)
 FETICIDE	the act of destroying a fetus
 FETICIDES	=FETICIDE
+FETID	offensively malodorous
+FETIDER	=FETID
+FETIDEST	=FETID
+FETIDLY	=FETID
+FETIDNESS	the attribute of having a strong offensive smell
 FETING	=FETE
+FETISH	a charm superstitiously believed to embody magical powers
+FETISHES	=FETISH
 FETISHISM	a belief in the magical power of fetishes (or the worship of a fetish)
+FETISHIST	one who engages in fetishism (especially of a sexual nature)
 FETISHIZE	make a fetish of
 FETLOCK	the joint between the cannon bone and the pastern
 FETLOCKS	=FETLOCK
 FETOLOGY	the branch of medicine concerned with the fetus in the uterus
+FETOR	=FETE
+FETORS	=FETE
 FETOSCOPE	a stethoscope placed on the pregnant woman’s abdomen to listen for the fetal heartbeat
 FETOSCOPY	prenatal diagnosis that allows direct observation of a fetus in the uterus and the withdrawal of fetal blood
 FETS	=FET
@@ -807,6 +928,7 @@ FETTLES	=FETTLE
 FETTLING	=FETTLE
 FETUS	an unborn or unhatched vertebrate in the later stages of development showing the main recognizable features of the mature animal
 FETUSES	=FETUS
+FEU	a kind of land right in Scotland
 FEUD	a bitter quarrel between two parties
 FEUDAL	of or relating to or characteristic of feudalism
 FEUDALISM	the social system that developed in Europe in the 8th century
@@ -816,11 +938,15 @@ FEUDATORY	a person holding a fief
 FEUDED	=FEUD
 FEUDING	=FEUD
 FEUDS	=FEUD
+FEUED	=FEU
+FEUING	=FEU
+FEUS	=FEU
 FEVER	a rise in the temperature of the body|intense nervous anticipation
 FEVERED	highly or nervously excited
 FEVERFEW	bushy aromatic European perennial herb having clusters of buttonlike white-rayed flower heads
 FEVERFEWS	=FEVERFEW
 FEVERISH	marked by intense agitation or emotion
+FEVERLESS	without fever
 FEVEROUS	having or affected by a fever
 FEVERROOT	coarse weedy American perennial herb with large usually perfoliate leaves and purple or dull red flowers
 FEVERS	=FEVER
@@ -835,6 +961,7 @@ FEYER	=FEY
 FEYEST	=FEY
 FEZ	a felt cap (usually red) for a man
 FEZES	=FEZ
+FEZZES	=FEZ
 FIANCE	a man who is engaged to be married
 FIANCEE	a woman who is engaged to be married
 FIANCEES	=FIANCEE
@@ -850,6 +977,8 @@ FIBBER	someone who tells lies
 FIBBERS	=FIBBER
 FIBBING	=FIB
 FIBER	a slender and greatly elongated substance capable of being spun into yarn
+FIBERLESS	without fiber
+FIBERLIKE	like fiber
 FIBERS	=FIBER
 FIBRE	a slender and greatly elongated substance capable of being spun into yarn
 FIBRES	=FIBRE
@@ -866,9 +995,12 @@ FIBROSIS	development of excess fibrous connective tissue in an organ
 FIBROUS	having or resembling fibers especially fibers used in making cordage such as those of jute
 FIBS	=FIB
 FIBULA	the outer and thinner of the two bones of the human leg between the knee and ankle
+FIBULAE	=FIBULA
 FIBULAS	=FIBULA
 FICE	a nervous belligerent little mongrel dog
 FICES	=FICE
+FICHE	a sheet of tiny photographs of pages
+FICHES	=FICHE
 FICHU	a lightweight triangular scarf worn by a woman
 FICHUS	=FICHU
 FICKLE	marked by erratic changeableness in affections or attachments
@@ -879,23 +1011,34 @@ FICTION	a literary work based on the imagination and not necessarily on fact
 FICTIONAL	related to or involving literary fiction|formed or conceived by the imagination
 FICTIONS	=FICTION
 FICTIVE	adopted in order to deceive
+FICTIVELY	=FICTIVE
 FICUS	large genus of tropical trees or shrubs or climbers including fig trees
 FICUSES	=FICUS
+FID	a pin for opening the strands of a rope
 FIDDLE	bowed stringed instrument that is the highest member of the violin family
 FIDDLED	=FIDDLE
 FIDDLER	a musician who plays the violin
 FIDDLERS	=FIDDLER
 FIDDLES	=FIDDLE
+FIDDLIER	=FIDDLE
+FIDDLIEST	=FIDDLE
 FIDDLING	=FIDDLE
+FIDDLY	=FIDDLE
 FIDELITY	accuracy with which an electronic system reproduces the sound or image of its input signal
 FIDGET	move restlessly
 FIDGETED	=FIDGET
+FIDGETER	=FIDGET
+FIDGETERS	=FIDGET
 FIDGETIER	=FIDGETY
 FIDGETING	=FIDGET
 FIDGETS	=FIDGET
 FIDGETY	nervous and unable to relax
+FIDO	a common name for a dog
+FIDOS	=FIDO
+FIDS	=FID
 FIDUCIAL	relating to or of the nature of a legal trust
 FIDUCIARY	a person who holds assets in trust for a beneficiary
+FIE	a cry of disapproval, in old writing
 FIEF	a piece of land held under the feudal system
 FIEFDOM	the domain controlled by a feudal lord
 FIEFDOMS	=FIEFDOM
@@ -913,7 +1056,9 @@ FIELDSMEN	=FIELDSMAN
 FIELDWORK	a temporary fortification built by troops in the field
 FIEND	a cruel wicked and inhuman person
 FIENDISH	extremely evil or cruel
+FIENDLIKE	like fiend
 FIENDS	=FIEND
+FIER	=FIE
 FIERCE	marked by extreme and violent energy|marked by extreme intensity of emotions or convictions
 FIERCELY	in a physically fierce manner
 FIERCER	=FIERCE
@@ -923,9 +1068,12 @@ FIERIEST	=FIERY
 FIERILY	with passionate fervor
 FIERINESS	the heat or the color of fire
 FIERY	characterized by intense emotion
+FIEST	=FIE
 FIESTA	an elaborate party (often outdoors)
 FIESTAS	=FIESTA
 FIFE	a small high-pitched flute similar to a piccolo
+FIFER	a person who plays a fife
+FIFERS	=FIFER
 FIFES	=FIFE
 FIFTEEN	being one more than fourteen
 FIFTEENER	=FIFTEEN
@@ -943,6 +1091,8 @@ FIGARO	the clever barber in two famous operas
 FIGEATER	large greenish June beetle of southern United States
 FIGEATERS	=FIGEATER
 FIGHT	be engaged in a fight|fight against or resist strongly
+FIGHTABLE	=FIGHT
+FIGHTBACK	an effort to win after losing ground
 FIGHTER	someone who fights (or is fighting)|a high-speed military or naval airplane designed to destroy enemy aircraft in the air
 FIGHTERS	=FIGHTER
 FIGHTING	the act of fighting|engaged in or ready for military or naval operations
@@ -951,6 +1101,7 @@ FIGHTS	=FIGHT
 FIGMENT	a contrived or fantastic idea
 FIGMENTS	=FIGMENT
 FIGS	=FIG
+FIGURABLE	=FIGURE
 FIGURAL	consisting of or forming human or animal figures
 FIGURE	a diagram or picture illustrating textual material|alternative names for the body of a human being
 FIGURED	=FIGURE
@@ -962,6 +1113,7 @@ FIGURINES	=FIGURINE
 FIGURING	problem solving that involves numbers or quantities
 FIGWORT	any of numerous tall coarse woodland plants of the genus Scrophularia
 FIGWORTS	=FIGWORT
+FIL	a coin of some Arab countries
 FILAGGRIN	the main protein of the keratohyalin granules
 FILAGREE	delicate and intricate ornamentation
 FILAGREES	=FILAGREE
@@ -982,12 +1134,13 @@ FILCHED	=FILCH
 FILCHES	=FILCH
 FILCHING	=FILCH
 FILE	record in a public office or in a court of law|a set of related records (either written or electronic) kept together
+FILEABLE	=FILE
 FILED	=FILE
 FILEFISH	narrow flattened warm-water fishes with leathery skin and a long file-like dorsal spine
 FILENAME	the name given to a computer file in order to distinguish it from other files
 FILENAMES	=FILENAME
-FILER	a party who files a notice with a law court
-FILERS	=FILER
+FILER	=FIL
+FILERS	=FIL
 FILES	=FILE
 FILET	a boneless steak cut from the tenderloin of beef
 FILETED	=FILET
@@ -1008,11 +1161,12 @@ FILIGREES	=FILIGREE
 FILING	the entering of a legal document into the public record
 FILINGS	=FILING
 FILL	make full, also in a metaphorical sense|become full
+FILLABLE	=FILL
 FILLAGREE	delicate and intricate ornamentation
 FILLE	a young female
 FILLED	generously supplied with
-FILLER	used for filling cracks or holes in a surface
-FILLERS	=FILLER
+FILLER	=FIL
+FILLERS	=FIL
 FILLES	=FILLE
 FILLET	a boneless steak cut from the tenderloin of beef
 FILLETED	=FILLET
@@ -1022,6 +1176,8 @@ FILLIES	=FILLY
 FILLING	any material that fills a space or container
 FILLINGS	=FILLING
 FILLIP	anything that tends to arouse
+FILLIPED	=FILLIP
+FILLIPING	=FILLIP
 FILLIPS	=FILLIP
 FILLS	=FILL
 FILLY	a young female horse under the age of four
@@ -1030,19 +1186,34 @@ FILMABLE	(used of a story or literary work) capable of being adapted to motion p
 FILMDOM	the personnel of the film industry
 FILMDOMS	=FILMDOM
 FILMED	recorded on film
+FILMER	=FILM
+FILMERS	=FILM
 FILMIER	=FILMY
 FILMIEST	=FILMY
+FILMINESS	=FILMY
 FILMING	the act of making a film
+FILMLESS	without film
+FILMLIKE	like film
 FILMMAKER	a producer of motion pictures
 FILMS	=FILM
+FILMSTRIP	a strip of still pictures to project
 FILMY	so thin as to transmit light
+FILO	very thin pastry
+FILOS	=FILO
 FILOVIRUS	animal viruses belonging to the family Filoviridae
-FILS	100 Yemeni fils are worth one Yemeni rial
+FILS	=FIL
 FILTER	remove by passing through a filter|device that removes something from whatever passes through it
 FILTERED	=FILTER
+FILTERER	=FILTER
+FILTERERS	=FILTER
 FILTERING	=FILTER
 FILTERS	=FILTER
+FILTH	any substance considered disgustingly foul or unpleasant
+FILTHIER	=FILTHY
+FILTHIEST	=FILTHY
 FILTHILY	in a filthy unclean manner
+FILTHS	=FILTH
+FILTHY	vile
 FILTRATE	the product of filtration
 FILTRATED	=FILTRATE
 FILTRATES	=FILTRATE
@@ -1082,6 +1253,7 @@ FINBACKS	=FINBACK
 FINCH	any of numerous small songbirds with short stout bills adapted for crushing seeds
 FINCHES	=FINCH
 FIND	come upon, as if by accident|discover or determine the existence, presence, or fact of
+FINDABLE	=FIND
 FINDER	someone who comes upon something after searching
 FINDERS	=FINDER
 FINDING	the act of determining the properties of something, usually by research or calculation|the decision of a court on issues of fact or law
@@ -1099,10 +1271,14 @@ FINERY	elaborate or showy attire and accessories
 FINES	=FINE
 FINESPUN	developed with extreme delicacy and subtlety
 FINESSE	subtly skillful handling of a situation
+FINESSED	=FINESSE
 FINESSES	=FINESSE
+FINESSING	=FINESSE
 FINEST	=FINE
 FINGER	any of the terminal members of the hand (sometimes excepting the thumb)
 FINGERED	having or resembling a finger or fingers
+FINGERER	=FINGER
+FINGERERS	=FINGER
 FINGERS	=FINGER
 FINGERTIP	the end (tip) of a finger
 FINIAL	an ornament at the top of a spire or gable
@@ -1130,7 +1306,10 @@ FINKS	=FINK
 FINNAN	haddock usually baked but sometimes broiled with lots of butter
 FINNANS	=FINNAN
 FINNED	=FIN
+FINNIER	=FINNY
+FINNIEST	=FINNY
 FINNING	=FIN
+FINNY	having fins
 FINOCCHIO	aromatic bulbous stem base eaten cooked or raw in salads
 FINS	=FIN
 FIORD	a long narrow inlet of the sea between steep cliffs
@@ -1139,6 +1318,7 @@ FIPPLE	a wooden plug forming a flue pipe (as the mouthpiece of a recorder)
 FIPPLES	=FIPPLE
 FIR	nonresinous wood of a fir tree
 FIRE	the event of something burning (often destructive)|start firing a weapon
+FIREABLE	=FIRE
 FIREARM	a portable gun
 FIREARMS	=FIREARM
 FIREBALL	an especially luminous meteor (sometimes exploding)
@@ -1168,10 +1348,12 @@ FIREDAMPS	=FIREDAMP
 FIREDOG	metal supports for logs in a fireplace
 FIREDOGS	=FIREDOG
 FIREDRAKE	a creature of Teutonic mythology
+FIREFIGHT	a battle with guns
 FIREFLIES	=FIREFLY
 FIREFLY	a beetle that glows in the dark
 FIREGUARD	a narrow field that has been cleared to check the spread of a prairie fire or forest fire
 FIREHOUSE	a station housing fire apparatus and firemen
+FIRELESS	without fire
 FIRELIGHT	the light of a fire (especially in a fireplace)
 FIRELOCK	a muzzle loader that had a flintlock type of gunlock
 FIRELOCKS	=FIRELOCK
@@ -1182,8 +1364,10 @@ FIREPLUG	an upright hydrant for drawing water to use in fighting a fire
 FIREPLUGS	=FIREPLUG
 FIREPOWER	the relative capacity for delivering fire on a target
 FIREPROOF	make resistant to fire
+FIRER	=FIRE
 FIREROOM	chamber or compartment in which the furnaces of a ship are stoked or fired
 FIREROOMS	=FIREROOM
+FIRERS	=FIRE
 FIRES	=FIRE
 FIRESIDE	an area near a fireplace (usually paved and extending out into a room)
 FIRESIDES	=FIRESIDE
@@ -1192,6 +1376,7 @@ FIRESTORM	a storm in which violent winds are drawn into the column of hot air ri
 FIRETHORN	any of various thorny shrubs of the genus Pyracantha bearing small white flowers followed by hard red or orange-red berries
 FIRETRAP	a building that would be hard to escape from if it were to catch fire
 FIRETRAPS	=FIRETRAP
+FIRETRUCK	a truck that carries firefighters
 FIREWALL	the application of maximum thrust
 FIREWALLS	=FIREWALL
 FIREWATER	any strong spirits (such as strong whisky or rum)
@@ -1211,6 +1396,7 @@ FIRMED	=FIRM
 FIRMER	=FIRM
 FIRMEST	=FIRM
 FIRMING	=FIRM
+FIRMLESS	without firm
 FIRMLY	with resolute determination|in a secure manner
 FIRMNESS	the muscle tone of healthy tissue
 FIRMS	=FIRM
@@ -1221,18 +1407,23 @@ FIRST	preceding all others in time or space or degree|indicating the beginning u
 FIRSTBORN	the offspring who came first in the order of birth
 FIRSTHAND	received directly from a source
 FIRSTLY	before anything else
+FIRSTNESS	=FIRST
 FIRSTS	=FIRST
 FIRTH	a long narrow estuary (especially in Scotland)
 FIRTHS	=FIRTH
 FISC	a state treasury or exchequer or a royal treasury
 FISCAL	involving financial matters
 FISCALLY	in financial matters
+FISCALS	=FISCAL
 FISCS	=FISC
 FISH	any of various mostly cold-blooded aquatic vertebrates usually having scales and breathing through gills|the flesh of fish used as food
+FISHABLE	=FISH
 FISHBONE	a bone of a fish
 FISHBONES	=FISHBONE
 FISHBOWL	a state of affairs in which you have no privacy
 FISHBOWLS	=FISHBOWL
+FISHCAKE	a small fried cake of fish and potato
+FISHCAKES	=FISHCAKE
 FISHED	=FISH
 FISHER	someone whose occupation is catching fish
 FISHERIES	=FISHERY
@@ -1249,8 +1440,11 @@ FISHHOOKS	=FISHHOOK
 FISHIER	=FISHY
 FISHIEST	=FISHY
 FISHILY	in a questionably unusual manner
+FISHINESS	=FISHY
 FISHING	the act of someone who fishes as a diversion
 FISHINGS	=FISHING
+FISHLESS	without fish
+FISHLIKE	like fish
 FISHNET	a net that will enclose fish when it is pulled in
 FISHNETS	=FISHNET
 FISHPLATE	metal plate bolted along sides of two rails or beams
@@ -1259,6 +1453,7 @@ FISHPONDS	=FISHPOND
 FISHTAIL	slow down by moving the tail sideways
 FISHTAILS	=FISHTAIL
 FISHWIFE	someone who sells fish
+FISHWIVES	=FISHWIFE
 FISHWORM	terrestrial worm that burrows into and helps aerate soil
 FISHWORMS	=FISHWORM
 FISHY	of or relating to or resembling fish
@@ -1294,9 +1489,10 @@ FITMENTS	=FITMENT
 FITNESS	the quality of being suitable
 FITNESSES	=FITNESS
 FITS	=FIT
+FITTABLE	=FIT
 FITTED	=FIT
 FITTER	=FIT
-FITTERS	=FITTER
+FITTERS	=FIT
 FITTEST	=FIT
 FITTING	in harmony with the spirit of particular persons or occasion
 FITTINGLY	in accordance with what is appropriate or suitable for the circumstances
@@ -1305,9 +1501,10 @@ FIVE	being one more than four
 FIVEFOLD	having five units or components
 FIVEPENCE	a coin worth five cents
 FIVER	=FIVE
-FIVERS	=FIVER
+FIVERS	=FIVE
 FIVES	=FIVE
 FIX	restore by replacing a part or putting together what is torn or broken|cause to be firmly attached
+FIXABLE	=FIX
 FIXATE	attach (oneself) to a person or thing in a neurotic way
 FIXATED	=FIXATE
 FIXATES	=FIXATE
@@ -1328,14 +1525,16 @@ FIXITIES	=FIXITY
 FIXITY	the quality of being fixed in place as by some firm attachment
 FIXTURE	an object firmly fixed in place (especially in a household)
 FIXTURES	=FIXTURE
+FIZ	a hissing or bubbling sound
 FIZGIG	an implement with a shaft and barbed point used for catching fish
 FIZGIGS	=FIZGIG
 FIZZ	an effervescent beverage (usually alcoholic)
-FIZZED	=FIZZ
+FIZZED	=FIZ
+FIZZER	=FIZ
 FIZZES	=FIZZ
 FIZZIER	=FIZZY
 FIZZIEST	=FIZZY
-FIZZING	=FIZZ
+FIZZING	=FIZ
 FIZZLE	end weakly
 FIZZLED	=FIZZLE
 FIZZLES	=FIZZLE
@@ -1349,18 +1548,29 @@ FLABBIEST	=FLABBY
 FLABBILY	in a flabby manner
 FLABBY	out of condition
 FLABS	=FLAB
+FLACCID	out of condition
+FLACCIDER	=FLACCID
+FLACCIDLY	=FLACCID
 FLACK	a slick spokesperson who can turn any criticism to the advantage of their employer
 FLACKS	=FLACK
 FLAG	emblem usually consisting of a rectangular piece of cloth of distinctive design
+FLAGELLA	=FLAGELLUM
 FLAGELLUM	a whip used to inflict punishment (often used for pedantic humor)
 FLAGEOLET	a French bean variety with light-colored seeds
 FLAGGED	=FLAG
+FLAGGER	=FLAG
+FLAGGERS	=FLAG
 FLAGGING	=FLAG
-FLAGGINGS	=FLAGGING
+FLAGGINGS	=FLAG
+FLAGLESS	without flag
+FLAGMAN	a person who signals with a flag
+FLAGMEN	=FLAGMAN
 FLAGON	a large metal or pottery vessel with a handle and spout
 FLAGONS	=FLAGON
 FLAGPOLE	surveying instrument consisting of a straight rod painted in bands of alternate red and white each one foot wide
 FLAGPOLES	=FLAGPOLE
+FLAGRANCE	open and shocking badness
+FLAGRANCY	=FLAGRANCE
 FLAGRANT	conspicuously and outrageously bad or reprehensible
 FLAGS	=FLAG
 FLAGSHIP	the chief one of a related group
@@ -1376,6 +1586,8 @@ FLAIRS	=FLAIR
 FLAK	a slick spokesperson who can turn any criticism to the advantage of their employer
 FLAKE	form into flakes
 FLAKED	=FLAKE
+FLAKER	=FLAKE
+FLAKERS	=FLAKE
 FLAKES	=FLAKE
 FLAKEY	made of or resembling flakes
 FLAKIER	=FLAKY
@@ -1392,6 +1604,8 @@ FLAMBEING	=FLAMBE
 FLAMBES	=FLAMBE
 FLAME	the process of combustion of inflammable materials producing heat and light and smoke
 FLAMED	=FLAME
+FLAMELESS	without flame
+FLAMELIKE	like flame
 FLAMEN	a priest who served a particular deity in ancient Rome
 FLAMENCO	guitar music composed for dancing the flamenco
 FLAMENCOS	=FLAMENCO
@@ -1400,6 +1614,7 @@ FLAMES	=FLAME
 FLAMING	=FLAME
 FLAMINGO	large pink to scarlet web-footed wading bird with down-bent bill
 FLAMINGOS	=FLAMINGO
+FLAMINGS	=FLAME
 FLAMMABLE	easily ignited
 FLAN	open pastry filled with fruit or custard
 FLANGE	a projection used for strength or for attaching to another object
@@ -1411,20 +1626,25 @@ FLANKERS	=FLANKER
 FLANKING	=FLANK
 FLANKS	=FLANK
 FLANNEL	a soft light woolen fabric
+FLANNELED	=FLANNEL
 FLANNELS	=FLANNEL
 FLANS	=FLAN
 FLAP	move in a wavy pattern or with a rising and falling motion|any broad thin and limber covering attached at one edge
 FLAPJACK	a flat cake of thin batter fried on both sides on a griddle
 FLAPJACKS	=FLAPJACK
+FLAPLESS	without flap
+FLAPPABLE	=FLAP
 FLAPPED	=FLAP
 FLAPPER	a young woman in the 1920s who flaunted her unconventional conduct and dress
 FLAPPERS	=FLAPPER
 FLAPPING	=FLAP
-FLAPPINGS	=FLAPPING
+FLAPPINGS	=FLAP
 FLAPS	=FLAP
 FLARE	a shape that spreads outward
 FLARED	=FLARE
 FLARES	=FLARE
+FLAREUP	a sudden outburst
+FLAREUPS	=FLAREUP
 FLARING	=FLARE
 FLASH	gleam or glow intermittently|a sudden intense burst of radiant energy
 FLASHBACK	a transition to an earlier event or scene that interrupts the normal chronological development of the story
@@ -1432,6 +1652,7 @@ FLASHBULB	a lamp for providing momentary light to take a photograph
 FLASHCARD	a card with words or numbers or pictures that is flashed to a class by the teacher
 FLASHED	=FLASH
 FLASHER	=FLASH
+FLASHERS	=FLASH
 FLASHES	=FLASH
 FLASHEST	=FLASH
 FLASHGUN	a lamp for providing momentary light to take a photograph
@@ -1453,6 +1674,7 @@ FLATBOATS	=FLATBOAT
 FLATBREAD	any of various breads made from usually unleavened dough
 FLATCAR	freight car without permanent sides or roof
 FLATCARS	=FLATCAR
+FLATFEET	=FLATFOOT
 FLATFISH	sweet lean whitish flesh of any of numerous thin-bodied fish
 FLATFOOT	a policeman who patrols a given region
 FLATFOOTS	=FLATFOOT
@@ -1460,6 +1682,8 @@ FLATHEAD	food fish of the Indonesian region of the Pacific
 FLATHEADS	=FLATHEAD
 FLATIRON	an iron that was heated by placing it on a stove
 FLATIRONS	=FLATIRON
+FLATLAND	land with no hills
+FLATLANDS	=FLATLAND
 FLATLET	a tiny flat
 FLATLETS	=FLATLET
 FLATLY	in an unqualified manner
@@ -1467,8 +1691,10 @@ FLATMATE	an associate who shares an apartment with you
 FLATMATES	=FLATMATE
 FLATNESS	the property of having two dimensions
 FLATS	footwear (shoes or slippers) with no heel (or a very low heel)
+FLATTED	=FLAT
 FLATTEN	make flat or flatter
 FLATTENED	having been flattened
+FLATTENER	=FLATTEN
 FLATTENS	=FLATTEN
 FLATTER	praise somewhat dishonestly
 FLATTERED	=FLATTER
@@ -1476,9 +1702,13 @@ FLATTERER	a person who uses flattery
 FLATTERS	=FLATTER
 FLATTERY	excessive or insincere praise
 FLATTEST	=FLAT
+FLATTING	=FLAT
+FLATTISH	=FLAT
 FLATTOP	a closely cropped haircut
 FLATTOPS	=FLATTOP
 FLATULENT	generating excessive gas in the alimentary canal
+FLATUS	a reflex that expels intestinal gas through the anus
+FLATUSES	=FLATUS
 FLATWARE	tableware that is relatively flat and fashioned as a single piece
 FLATWARES	=FLATWARE
 FLATWORK	ironing that can be done mechanically
@@ -1487,6 +1717,8 @@ FLATWORM	parasitic or free-living worms having a flattened body
 FLATWORMS	=FLATWORM
 FLAUNT	display proudly
 FLAUNTED	=FLAUNT
+FLAUNTER	=FLAUNT
+FLAUNTERS	=FLAUNT
 FLAUNTIER	=FLAUNTY
 FLAUNTING	=FLAUNT
 FLAUNTS	=FLAUNT
@@ -1529,6 +1761,8 @@ FLEABAG	a run-down hotel
 FLEABAGS	=FLEABAG
 FLEABANE	hairy perennial Eurasian herb with yellow daisylike flowers reputed to destroy or drive away fleas
 FLEABANES	=FLEABANE
+FLEABITE	the bite of a flea
+FLEABITES	=FLEABITE
 FLEAPIT	an old shabby movie theater
 FLEAPITS	=FLEAPIT
 FLEAS	=FLEA
@@ -1537,6 +1771,7 @@ FLEAWORTS	=FLEAWORT
 FLECK	a small fragment of something broken off from the whole
 FLECKED	having a pattern of dots
 FLECKING	=FLECK
+FLECKLESS	without fleck
 FLECKS	=FLECK
 FLECTION	the state of being flexed (as of a joint)
 FLECTIONS	=FLECTION
@@ -1549,6 +1784,8 @@ FLEDGLING	any new participant in some activity
 FLEE	run away quickly
 FLEECE	the wool of a sheep or similar animal
 FLEECED	=FLEECE
+FLEECER	=FLEECE
+FLEECERS	=FLEECE
 FLEECES	=FLEECE
 FLEECIER	=FLEECY
 FLEECIEST	=FLEECY
@@ -1578,9 +1815,13 @@ FLESHED	=FLESH
 FLESHES	=FLESH
 FLESHIER	=FLESHY
 FLESHIEST	=FLESHY
+FLESHILY	=FLESHY
 FLESHING	=FLESH
+FLESHLESS	without flesh
 FLESHLIER	=FLESHLY
 FLESHLY	marked by the appetites and passions of the body
+FLESHPOT	a place of luxury and pleasure
+FLESHPOTS	=FLESHPOT
 FLESHY	usually describes a large person who is fat but has a large frame to carry it
 FLETCHER	prolific English dramatist who collaborated with Francis Beaumont and many other dramatists
 FLETCHERS	=FLETCHER
@@ -1596,10 +1837,14 @@ FLEXION	the state of being flexed (as of a joint)
 FLEXIONS	=FLEXION
 FLEXOR	a skeletal muscle whose contraction bends a joint
 FLEXORS	=FLEXOR
+FLEXTIME	working hours that the worker can choose
+FLEXTIMER	=FLEXTIME
+FLEXTIMES	=FLEXTIME
 FLEXUOUS	having turns or windings
 FLEXURE	the state of being flexed (as of a joint)
 FLEXURES	=FLEXURE
 FLICK	a light sharp contact (usually with something flexible)
+FLICKABLE	=FLICK
 FLICKED	=FLICK
 FLICKER	move back and forth very rapidly
 FLICKERED	=FLICKER
@@ -1608,7 +1853,7 @@ FLICKING	=FLICK
 FLICKS	=FLICK
 FLIED	=FLY
 FLIER	=FLY
-FLIERS	=FLIER
+FLIERS	=FLY
 FLIES	=FLY
 FLIEST	=FLY
 FLIGHT	a formation of aircraft in flight|an instance of traveling by air
@@ -1626,16 +1871,21 @@ FLIMSILY	in a weak and flimsy manner
 FLIMSY	lacking solidity or strength
 FLINCH	draw back, as with fear or pain
 FLINCHED	=FLINCH
+FLINCHER	=FLINCH
+FLINCHERS	=FLINCH
 FLINCHES	=FLINCH
 FLINCHING	=FLINCH
 FLINDERS	bits and splinters and fragments
 FLING	throw with force or recklessness
+FLINGER	=FLING
+FLINGERS	=FLING
 FLINGING	=FLING
 FLINGS	=FLING
 FLINT	a hard kind of stone
 FLINTHEAD	an American stork that resembles the true ibises in having a downward-curved bill
 FLINTIER	=FLINTY
 FLINTIEST	=FLINTY
+FLINTLIKE	like flint
 FLINTLOCK	a muzzle loader that had a flintlock type of gunlock
 FLINTS	=FLINT
 FLINTY	containing flint
@@ -1646,14 +1896,20 @@ FLIPPANCY	inappropriate levity
 FLIPPANT	showing inappropriate levity
 FLIPPED	=FLIP
 FLIPPER	=FLIP
-FLIPPERS	=FLIPPER
+FLIPPERS	=FLIP
 FLIPPEST	=FLIP
 FLIPPING	=FLIP
 FLIPS	=FLIP
 FLIRT	talk or behave amorously, without serious intentions
 FLIRTED	=FLIRT
+FLIRTER	=FLIRT
+FLIRTERS	=FLIRT
+FLIRTIER	=FLIRTY
+FLIRTIEST	=FLIRTY
 FLIRTING	=FLIRT
+FLIRTINGS	=FLIRT
 FLIRTS	=FLIRT
+FLIRTY	behaving in a playful, romantic way
 FLIT	move along rapidly and lightly
 FLITCH	fish steak usually cut from a halibut
 FLITCHES	=FLITCH
@@ -1665,7 +1921,9 @@ FLITTER	move back and forth very rapidly
 FLITTERED	=FLITTER
 FLITTERS	=FLITTER
 FLITTING	=FLIT
+FLITTINGS	=FLIT
 FLOAT	be in motion due to some air or water current|be afloat either on or below a liquid surface and not sink to the bottom
+FLOATABLE	=FLOAT
 FLOATED	=FLOAT
 FLOATER	spots before the eyes caused by opaque cell fragments in the vitreous humor and lens
 FLOATERS	=FLOATER
@@ -1682,41 +1940,55 @@ FLOCCULES	=FLOCCULE
 FLOCK	a church congregation guided by a pastor
 FLOCKED	=FLOCK
 FLOCKING	=FLOCK
+FLOCKINGS	=FLOCK
+FLOCKLESS	without flock
 FLOCKS	=FLOCK
 FLOCS	=FLOC
 FLOE	a flat mass of ice (smaller than an ice field) floating at sea
 FLOES	=FLOE
 FLOG	beat severely with a whip or rod
+FLOGGABLE	=FLOG
 FLOGGED	=FLOG
 FLOGGER	a torturer who flogs or scourges (especially an official whose duty is to whip offenders)
 FLOGGERS	=FLOGGER
 FLOGGING	=FLOG
-FLOGGINGS	=FLOGGING
+FLOGGINGS	=FLOG
 FLOGS	=FLOG
 FLOOD	fill quickly beyond capacity|the rising of a body of water and its overflowing onto normally dry land
+FLOODABLE	=FLOOD
 FLOODED	covered with water
+FLOODER	=FLOOD
+FLOODERS	=FLOOD
 FLOODGATE	something that restrains a flood or outpouring
 FLOODING	=FLOOD
-FLOODINGS	=FLOODING
+FLOODINGS	=FLOOD
+FLOODLESS	without flood
 FLOODLIT	illuminated by means of floodlights
 FLOODS	=FLOOD
 FLOOR	the inside lower horizontal surface (as of a room, hallway, tent, or other structure)|a structure consisting of a room or set of rooms at a single position along a vertical scale
 FLOORED	=FLOOR
 FLOORING	the inside lower horizontal surface (as of a room, hallway, tent, or other structure)
 FLOORINGS	=FLOORING
+FLOORLESS	without floor
 FLOORS	=FLOOR
 FLOORSHOW	a series of acts at a night club
+FLOOZIES	=FLOOZY
+FLOOZY	a prostitute who attracts customers by walking the streets
 FLOP	fall loosely
 FLOPHOUSE	a cheap lodging house
 FLOPPED	=FLOP
+FLOPPER	=FLOP
+FLOPPERS	=FLOP
 FLOPPIER	=FLOPPY
 FLOPPIES	=FLOPPY
 FLOPPIEST	=FLOPPY
+FLOPPILY	=FLOPPY
 FLOPPING	=FLOP
 FLOPPY	a small plastic magnetic disk enclosed in a stiff envelope with a radial slit
 FLOPS	=FLOP
 FLORA	all the plant life in a particular region or period
 FLORAL	resembling or made of or suggestive of flowers
+FLORALLY	=FLORAL
 FLORAS	=FLORA
 FLORENCE	a city in central Italy on the Arno
 FLORENCES	=FLORENCE
@@ -1749,6 +2021,7 @@ FLOUNCE	walk emphatically
 FLOUNCED	=FLOUNCE
 FLOUNCES	=FLOUNCE
 FLOUNCING	=FLOUNCE
+FLOUNCY	=FLOUNCE
 FLOUNDER	walk with great difficulty|behave awkwardly
 FLOUNDERS	=FLOUNDER
 FLOUR	fine powdery foodstuff obtained by grinding and sifting the meal of a cereal grain
@@ -1757,10 +2030,15 @@ FLOURIER	=FLOURY
 FLOURIEST	=FLOURY
 FLOURING	=FLOUR
 FLOURISH	grow vigorously
+FLOURLESS	without flour
 FLOURS	=FLOUR
 FLOURY	resembling flour in fine powdery texture
+FLOUT	laugh at with contempt and derision
+FLOUTED	=FLOUT
 FLOUTER	someone who jeers or mocks or treats something with contempt or calls out in derision
 FLOUTERS	=FLOUTER
+FLOUTING	=FLOUT
+FLOUTS	=FLOUT
 FLOW	the motion characteristic of fluids (liquids or gases)|move or progress freely as if in a stream
 FLOWAGE	gradual internal motion or deformation of a solid body (as by heat)
 FLOWAGES	=FLOWAGE
@@ -1769,6 +2047,8 @@ FLOWED	=FLOW
 FLOWER	a plant cultivated for its blooms or blossoms|reproductive organ of angiosperm plants especially one having showy or colorful parts
 FLOWERBED	a bed in which flowers are growing
 FLOWERED	=FLOWER
+FLOWERER	=FLOWER
+FLOWERERS	=FLOWER
 FLOWERET	a diminutive flower (especially one that is part of a composite flower)
 FLOWERETS	=FLOWERET
 FLOWERIER	=FLOWERY
@@ -1782,6 +2062,8 @@ FLOWS	=FLOW
 FLU	an acute febrile highly contagious viral disease
 FLUB	make a mess of, destroy or ruin
 FLUBBED	=FLUB
+FLUBBER	=FLUB
+FLUBBERS	=FLUB
 FLUBBING	=FLUB
 FLUBS	=FLUB
 FLUCTUATE	cause to fluctuate or move in a wavelike pattern
@@ -1795,11 +2077,14 @@ FLUFF	any light downy material
 FLUFFED	=FLUFF
 FLUFFIER	=FLUFFY
 FLUFFIEST	=FLUFFY
+FLUFFILY	=FLUFFY
 FLUFFING	=FLUFF
 FLUFFS	=FLUFF
 FLUFFY	like down or as soft as down
 FLUID	a substance that is fluid at room temperature and pressure
 FLUIDITY	the property of flowing easily
+FLUIDLIKE	like fluid
+FLUIDLY	=FLUID
 FLUIDNESS	the property of flowing easily
 FLUIDRAM	a British imperial capacity measure equal to 60 minims or 3.5516 cubic centimeters
 FLUIDRAMS	=FLUIDRAM
@@ -1846,24 +2131,31 @@ FLURRY	a rapid active commotion
 FLURRYING	=FLURRY
 FLUS	=FLU
 FLUSH	turn red, as if in embarrassment or shame
+FLUSHABLE	=FLUSH
 FLUSHED	having the pinkish flush of health
 FLUSHER	=FLUSH
+FLUSHERS	=FLUSH
 FLUSHES	=FLUSH
 FLUSHEST	=FLUSH
 FLUSHING	=FLUSH
+FLUSHINGS	=FLUSH
+FLUSHNESS	=FLUSH
 FLUSTER	be flustered
 FLUSTERED	=FLUSTER
 FLUSTERS	=FLUSTER
 FLUTE	a high-pitched woodwind instrument
 FLUTED	=FLUTE
+FLUTELIKE	like flute
 FLUTES	=FLUTE
 FLUTING	=FLUTE
-FLUTINGS	=FLUTING
+FLUTINGS	=FLUTE
 FLUTIST	someone who plays the flute
 FLUTISTS	=FLUTIST
 FLUTTER	the act of moving back and forth
 FLUTTERED	=FLUTTER
+FLUTTERER	=FLUTTER
 FLUTTERS	=FLUTTER
+FLUTTERY	=FLUTTER
 FLUVIAL	of or relating to or happening in a river
 FLUX	the rate of flow of energy or particles across a given surface|a flow or discharge
 FLUXED	=FLUX
@@ -1873,8 +2165,11 @@ FLUXION	a flow or discharge
 FLUXIONS	=FLUXION
 FLUXMETER	meter that measures magnetic flux by the current it generates in a coil
 FLY	travel through the air|move quickly or suddenly
+FLYABLE	=FLY
 FLYAWAY	guided by whim and fancy
 FLYBLOWN	spoiled and covered with eggs and larvae of flies
+FLYBOY	a pilot
+FLYBOYS	=FLYBOY
 FLYBRIDGE	the highest navigational bridge on a ship
 FLYBY	a pass by a spacecraft close to a planet
 FLYBYS	=FLYBY
@@ -1883,13 +2178,19 @@ FLYERS	=FLYER
 FLYEST	=FLY
 FLYING	moving swiftly
 FLYINGS	=FLYING
-FLYLEAF	a blank leaf in the front or back of a book
+FLYLEAF	a blank page at the front of a book
+FLYLEAVES	=FLYLEAF
+FLYLESS	without fly
 FLYOVER	bridge formed by the upper level of a crossing of two highways at different levels
 FLYOVERS	=FLYOVER
 FLYPAPER	paper that is poisoned or coated with a sticky substance to kill flies
 FLYPAPERS	=FLYPAPER
 FLYPAST	a flight at a low altitude (usually of military aircraft) over spectators on the ground
 FLYPASTS	=FLYPAST
+FLYSHEET	the outer cover of a tent
+FLYSHEETS	=FLYSHEET
+FLYSPECK	very small
+FLYSPECKS	=FLYSPECK
 FLYTRAP	a trap for catching flies
 FLYTRAPS	=FLYTRAP
 FLYWAY	the geographic route along which birds customarily migrate
@@ -1902,11 +2203,18 @@ FOALED	=FOAL
 FOALING	=FOAL
 FOALS	=FOAL
 FOAM	a mass of small bubbles formed in or on a liquid
+FOAMABLE	=FOAM
 FOAMED	=FOAM
+FOAMER	=FOAM
+FOAMERS	=FOAM
 FOAMIER	=FOAMY
 FOAMIEST	=FOAMY
+FOAMILY	=FOAMY
 FOAMINESS	the property of being foamy
 FOAMING	=FOAM
+FOAMINGS	=FOAM
+FOAMLESS	without foam
+FOAMLIKE	like foam
 FOAMS	=FOAM
 FOAMY	producing or covered with lathery sweat or saliva from exhaustion or disease
 FOB	a vest pocket to hold a pocket watch
@@ -1921,11 +2229,16 @@ FOCALIZE	concentrate on a particular place or spot
 FOCALIZED	=FOCALIZE
 FOCALIZES	=FOCALIZE
 FOCALLY	in a focal manner
+FOCI	=FOCUS
 FOCUS	the concentration of attention or energy on something|direct one’s attention on something
+FOCUSABLE	=FOCUS
 FOCUSED	=FOCUS
+FOCUSER	=FOCUS
+FOCUSERS	=FOCUS
 FOCUSES	=FOCUS
 FOCUSING	the concentration of attention or energy on something
 FOCUSINGS	=FOCUSING
+FOCUSLESS	without focus
 FOCUSSED	=FOCUS
 FOCUSSING	=FOCUS
 FODDER	soldiers who are regarded as expendable in the face of artillery fire
@@ -1939,6 +2252,9 @@ FOEMAN	an armed adversary (especially a member of an opposing military force)
 FOEMEN	=FOEMAN
 FOES	=FOE
 FOETAL	of or relating to a fetus
+FOETID	offensively malodorous
+FOETIDER	=FOETID
+FOETIDEST	=FOETID
 FOETUS	an unborn or unhatched vertebrate in the later stages of development showing the main recognizable features of the mature animal
 FOETUSES	=FOETUS
 FOG	droplets of water vapor suspended in the air near the ground|an atmosphere in which visibility is reduced because of a cloud of some substance
@@ -1948,12 +2264,14 @@ FOGEYS	=FOGEY
 FOGGED	=FOG
 FOGGIER	=FOGGY
 FOGGIEST	=FOGGY
+FOGGILY	=FOGGY
 FOGGINESS	an atmosphere in which visibility is reduced because of a cloud of some substance
 FOGGING	=FOG
 FOGGY	stunned or confused and slow to react (as from blows or drunkenness or exhaustion)
 FOGHORN	a loud low warning signal that can be heard by fogbound ships
 FOGHORNS	=FOGHORN
 FOGIES	=FOGY
+FOGLESS	without fog
 FOGS	=FOG
 FOGY	someone whose style is out of fashion
 FOGYISH	(used pejoratively) out of fashion
@@ -1962,9 +2280,10 @@ FOHNS	=FOHN
 FOIBLE	a behavioral attribute that is distinctive and peculiar to an individual
 FOIBLES	=FOIBLE
 FOIL	a piece of thin and flexible sheet metal
+FOILABLE	=FOIL
 FOILED	=FOIL
 FOILING	=FOIL
-FOILINGS	=FOILING
+FOILINGS	=FOIL
 FOILS	=FOIL
 FOIST	to force onto another
 FOISTED	=FOIST
@@ -1983,7 +2302,7 @@ FOLDEROL	nonsensical talk or writing
 FOLDEROLS	=FOLDEROL
 FOLDERS	=FOLDER
 FOLDING	=FOLD
-FOLDINGS	=FOLDING
+FOLDINGS	=FOLD
 FOLDOUT	an oversize page that is folded in to a book or magazine
 FOLDOUTS	=FOLDOUT
 FOLDS	=FOLD
@@ -1995,6 +2314,7 @@ FOLIATED	=FOLIATE
 FOLIATES	=FOLIATE
 FOLIATING	=FOLIATE
 FOLIATION	the process of forming leaves
+FOLIC	a kind of acid that is a vitamin
 FOLIE	a psychological disorder of thought or emotion
 FOLIES	=FOLIE
 FOLIO	the system of numbering pages
@@ -2004,8 +2324,10 @@ FOLIOSE	bearing numerous leaves
 FOLIUM	a thin layer or stratum of (especially metamorphic) rock
 FOLIUMS	=FOLIUM
 FOLK	people in general (often used in the plural)
+FOLKLIKE	like folk
 FOLKLORE	the unwritten lore (stories and proverbs and riddles and songs) of a culture
 FOLKLORES	=FOLKLORE
+FOLKLORIC	to do with folklore
 FOLKS	your parents
 FOLKSIER	=FOLKSY
 FOLKSIEST	=FOLKSY
@@ -2014,6 +2336,8 @@ FOLKSONGS	=FOLKSONG
 FOLKSY	belonging to the common people, especially in regard to speech patterns, attitudes, etc.
 FOLKTALE	a tale circulated by word of mouth among the common folk
 FOLKTALES	=FOLKTALE
+FOLKWAY	a custom of a group of people
+FOLKWAYS	=FOLKWAY
 FOLLICLE	any small spherical group of cells containing a cavity
 FOLLICLES	=FOLLICLE
 FOLLIES	=FOLLY
@@ -2035,6 +2359,7 @@ FOMENTS	=FOMENT
 FOMES	genus of bracket fungi forming corky or woody perennial shelflike sporophores often of large size
 FOMITE	any inanimate object that can transmit infectious agents from one person to another
 FOMITES	=FOMITE
+FON	a warm dry mountain wind
 FOND	having or displaying warmth or affection
 FONDA	United States film actress and daughter of Henry Fonda (born in 1937)
 FONDANT	candy made of a thick creamy sugar paste
@@ -2048,18 +2373,22 @@ FONDLER	a lover who gently fondles and caresses the loved one
 FONDLERS	=FONDLER
 FONDLES	=FONDLE
 FONDLING	=FONDLE
+FONDLINGS	=FONDLE
 FONDLY	with fondness
 FONDNESS	a predisposition to like something
 FONDU	cubes of meat or seafood cooked in hot oil and then dipped in any of various sauces
 FONDUE	cubes of meat or seafood cooked in hot oil and then dipped in any of various sauces
 FONDUES	=FONDUE
 FONDUS	=FONDU
+FONNED	=FON
+FONNING	=FON
+FONS	=FON
 FONT	a specific size and style of type within a type family
 FONTANEL	any membranous gap between the bones of the cranium in an infant or fetus
 FONTANELS	=FONTANEL
 FONTS	=FONT
 FOOD	any substance that can be metabolized by an animal to give energy and build tissue
-FOODIE	a person devoted to refined sensuous enjoyment (especially good food and drink)
+FOODIE	a person who loves good food
 FOODIES	=FOODIE
 FOODLESS	being without food
 FOODS	=FOOD
@@ -2070,6 +2399,7 @@ FOOLERIES	=FOOLERY
 FOOLERY	foolish or senseless behavior
 FOOLHARDY	marked by defiant disregard for danger or consequences
 FOOLING	characterized by a feeling of irresponsibility
+FOOLINGS	=FOOL
 FOOLISH	devoid of good sense or judgment
 FOOLISHER	=FOOLISH
 FOOLISHLY	without good sense or judgment
@@ -2097,13 +2427,19 @@ FOOTHILL	a relatively low hill on the lower slope of a mountain
 FOOTHILLS	=FOOTHILL
 FOOTHOLD	an area in hostile territory that has been captured and is held awaiting further troops and supplies
 FOOTHOLDS	=FOOTHOLD
+FOOTIE	soccer, in Britain
+FOOTIER	=FOOTIE
+FOOTIES	=FOOTIE
+FOOTIEST	=FOOTIE
 FOOTING	status with respect to the relations between people or groups
 FOOTINGS	=FOOTING
 FOOTLE	be about
 FOOTLED	=FOOTLE
 FOOTLES	=FOOTLE
 FOOTLESS	having no feet or analogous appendages
+FOOTLIKE	like foot
 FOOTLING	=FOOTLE
+FOOTLINGS	=FOOTLE
 FOOTLOOSE	free to go or do as one pleases
 FOOTMAN	a man employed as a servant in a large establishment to run errands and do chores
 FOOTMARK	a mark of a foot or shoe on a surface
@@ -2123,6 +2459,8 @@ FOOTRACES	=FOOTRACE
 FOOTREST	a low seat or a stool to rest the feet of a seated person
 FOOTRESTS	=FOOTREST
 FOOTS	=FOOT
+FOOTSIE	touching feet under a table
+FOOTSIES	=FOOTSIE
 FOOTSLOG	walk heavily and firmly, as when weary, or through mud
 FOOTSLOGS	=FOOTSLOG
 FOOTSORE	having sore or tired feet
@@ -2136,9 +2474,14 @@ FOOTWEAR	clothing worn on a person’s feet
 FOOTWEARS	=FOOTWEAR
 FOOTWORK	the manner of using the feet
 FOOTWORKS	=FOOTWORK
+FOOTY	=FOOT
 FOP	a man who is much concerned with his dress and appearance
+FOPPERIES	=FOPPERY
+FOPPERY	foolish care about clothes
 FOPPISH	affecting extreme elegance in dress and manner
+FOPPISHLY	=FOPPISH
 FOPS	=FOP
+FOR	meant to help or be given to|in favor of
 FORAGE	bulky food like grass or hay for browsing or grazing horses or cattle
 FORAGED	=FORAGE
 FORAGER	someone who hunts for food and provisions
@@ -2153,18 +2496,26 @@ FORAY	a sudden short attack
 FORAYED	=FORAY
 FORAYING	=FORAY
 FORAYS	=FORAY
+FORBADE	=FORBID
 FORBEAR	a person from whom you are descended
 FORBEARS	=FORBEAR
 FORBID	command against
 FORBIDDEN	excluded from use or mention
+FORBIDDER	=FORBID
 FORBIDS	=FORBID
+FORBORE	=FORBEAR
+FORBORNE	=FORBEAR
 FORCE	to cause to do through pressure or necessity, by physical, moral or intellectual means|a powerful effect or influence
+FORCEABLE	=FORCE
 FORCED	produced by or subjected to forcing
+FORCEDLY	=FORCED
 FORCEFUL	characterized by or full of force or strength (often but not necessarily physical)
 FORCELESS	lacking force
 FORCEMEAT	mixture of ground raw chicken and mushrooms with pistachios and truffles and onions and parsley and lots of butter and bound with eggs
 FORCEPS	an extractor consisting of a pair of pincers used in medical treatment
 FORCEPSES	=FORCEPS
+FORCER	=FORCE
+FORCERS	=FORCE
 FORCES	=FORCE
 FORCIBLE	impelled by physical force especially against resistance
 FORCIBLY	in a forcible manner
@@ -2196,21 +2547,27 @@ FOREDECK	the deck between the bridge and the forecastle
 FOREDECKS	=FOREDECK
 FOREDOOM	doom beforehand
 FOREDOOMS	=FOREDOOM
+FOREFEET	=FOREFOOT
 FOREFEND	prevent the occurrence of
 FOREFENDS	=FOREFEND
 FOREFOOT	a front foot of a quadruped
 FOREFRONT	the part in the front or nearest the viewer
 FOREGO	be earlier in time
+FOREGOER	=FOREGO
+FOREGOERS	=FOREGO
 FOREGOES	=FOREGO
 FOREGOING	especially of writing or speech
-FOREGONE	well in the past
+FOREGONE	=FOREGO
 FOREHAND	a return made with the palm of the hand facing the direction of the stroke
 FOREHANDS	=FOREHAND
 FOREHEAD	the part of the face above the eyes
 FOREHEADS	=FOREHEAD
 FOREIGN	of concern to or concerning the affairs of other nations (other than your own)|relating to or originating in or characteristic of another place or part of the world
 FOREIGNER	a person who comes from a foreign country
-FOREKNOW	realize beforehand
+FOREIGNLY	=FOREIGN
+FOREKNEW	=FOREKNOW
+FOREKNOW	know beforehand
+FOREKNOWN	=FOREKNOW
 FOREKNOWS	=FOREKNOW
 FORELADY	a woman who is foreperson of a jury
 FORELAND	a natural elevation (especially a rocky one that juts out into the sea)
@@ -2229,6 +2586,7 @@ FOREMILK	milky fluid secreted for the first day or two after parturition
 FOREMILKS	=FOREMILK
 FOREMOST	ranking above all others
 FORENAME	the name that precedes the surname
+FORENAMED	=FORENAME
 FORENAMES	=FORENAME
 FORENOON	the time period between dawn and noon
 FORENOONS	=FORENOON
@@ -2238,10 +2596,16 @@ FOREPART	the side that is forward or prominent
 FOREPARTS	=FOREPART
 FOREPAW	front paw
 FOREPAWS	=FOREPAW
+FOREPLAY	mutual sexual fondling prior to sexual intercourse
+FOREPLAYS	=FOREPLAY
 FORES	=FORE
 FORESAIL	the lowest sail on the foremast of a square-rigged vessel
 FORESAILS	=FORESAIL
+FORESAW	=FORESEE
 FORESEE	realize beforehand|picture to oneself
+FORESEEN	=FORESEE
+FORESEER	=FORESEE
+FORESEERS	=FORESEE
 FORESEES	=FORESEE
 FORESHANK	a cut of meat from the upper part of a front leg
 FORESHOCK	a tremor preceding an earthquake
@@ -2267,11 +2631,13 @@ FORETASTE	an early limited awareness of something yet to occur
 FORETELL	foreshadow or presage
 FORETELLS	=FORETELL
 FORETOKEN	an event that is experienced as indicating important things to come
+FORETOLD	=FORETELL
 FORETOP	a platform at the head of a foremast
 FORETOPS	=FORETOP
 FOREVER	for a limitless time
 FOREWARN	warn in advance or beforehand
 FOREWARNS	=FOREWARN
+FOREWENT	=FOREGO
 FOREWING	either of the anterior pair of wings on an insect that has four wings
 FOREWINGS	=FOREWING
 FOREWOMAN	a woman who is foreperson of a jury
@@ -2289,6 +2655,7 @@ FORFICATE	resembling a fork
 FORGATHER	collect in one place
 FORGAVE	=FORGIVE
 FORGE	create by hammering
+FORGEABLE	=FORGE
 FORGED	=FORGE
 FORGER	someone who operates a forge
 FORGERIES	=FORGERY
@@ -2298,30 +2665,41 @@ FORGES	=FORGE
 FORGET	dismiss from the mind|be unable to remember
 FORGETFUL	(of memory) deficient in retentiveness or range
 FORGETS	=FORGET
+FORGETTER	=FORGET
 FORGING	=FORGE
-FORGINGS	=FORGING
+FORGINGS	=FORGE
 FORGIVE	stop blaming or grant forgiveness
+FORGIVEN	=FORGIVE
 FORGIVER	a person who pardons or forgives or excuses a fault or offense
 FORGIVERS	=FORGIVER
 FORGIVES	=FORGIVE
 FORGIVING	=FORGIVE
 FORGO	do without or cease to hold or adhere to
+FORGOER	=FORGO
+FORGOERS	=FORGO
 FORGOES	=FORGO
 FORGOING	=FORGO
+FORGONE	=FORGO
 FORGOT	=FORGET
 FORGOTTEN	not noticed inadvertently
 FORINT	the basic unit of money in Hungary
 FORINTS	=FORINT
 FORK	cutlery used for serving and eating food
 FORKED	resembling a fork
+FORKEDLY	=FORKED
+FORKFUL	as much as a fork holds
+FORKFULS	=FORKFUL
 FORKING	=FORK
+FORKLESS	without fork
 FORKLIFT	a small industrial vehicle with a power operated forked platform in front that can be inserted under loads to lift and move them
 FORKLIFTS	=FORKLIFT
+FORKLIKE	like fork
 FORKS	=FORK
 FORLORN	marked by or showing hopelessness
 FORLORNER	=FORLORN
 FORLORNLY	in a forlorn manner
 FORM	the phonological or orthographic sound or appearance of a word that can be used to describe or identify something|a category of things distinguished by some common characteristic or quality
+FORMABLE	=FORM
 FORMAL	being in accord with established forms and conventions and requirements|characteristic of or befitting a person in authority
 FORMALIN	a 10% solution of formaldehyde in water
 FORMALINS	=FORMALIN
@@ -2348,24 +2726,33 @@ FORMICARY	a mound of earth made by ants as they dig their nest
 FORMICAS	=FORMICA
 FORMICATE	crawl about like ants
 FORMING	=FORM
+FORMINGS	=FORM
 FORMLESS	having no definite form or distinct shape
 FORMOL	a 10% solution of formaldehyde in water
 FORMOLS	=FORMOL
 FORMS	=FORM
 FORMULA	a group of symbols that make a mathematical statement|directions for making something
+FORMULAE	=FORMULA
 FORMULAIC	characterized by or in accordance with some formula
 FORMULARY	a book containing a compilation of pharmaceutical products with their formulas and methods of preparation
 FORMULAS	=FORMULA
 FORMULATE	elaborate, as of theories and hypotheses|come up with (an idea, plan, explanation, theory, or principle) after a mental effort
+FORNICATE	have sex without being married
 FORNIX	generally any arch shaped structure
 FORRAD	at or to or toward the front
 FORRADER	in a forward direction
 FORSAKE	leave someone who needs or counts on you
+FORSAKEN	=FORSAKE
+FORSAKER	=FORSAKE
+FORSAKERS	=FORSAKE
 FORSAKES	=FORSAKE
 FORSAKING	=FORSAKE
+FORSOOK	=FORSAKE
 FORSOOTH	an archaic word originally meaning ‘in truth’ but now usually used to express disbelief
 FORSWEAR	formally reject or disavow a formerly held belief, usually under pressure
 FORSWEARS	=FORSWEAR
+FORSWORE	=FORSWEAR
+FORSWORN	=FORSWEAR
 FORSYTHIA	any of various early blooming oleaceous shrubs of the genus Forsythia
 FORT	a fortified military post where troops are stationed
 FORTE	an asset of special worth or utility
@@ -2377,6 +2764,7 @@ FORTIES	the time of life between 40 and 50
 FORTIETH	position 40 in a countable series of things
 FORTIETHS	=FORTIETH
 FORTIFIED	secured with bastions or fortifications
+FORTIFIER	=FORTIFY
 FORTIFIES	=FORTIFY
 FORTIFY	make strong or stronger
 FORTING	=FORT
@@ -2394,11 +2782,17 @@ FORUMS	=FORUM
 FORWARD	at or to or toward the front|at or near or directed toward the front
 FORWARDED	=FORWARD
 FORWARDER	=FORWARD
+FORWARDLY	=FORWARD
 FORWARDS	=FORWARD
+FORWENT	=FORGO
 FOSSA	a concavity in a surface (especially an anatomical depression)
 FOSSAS	=FOSSA
 FOSSE	ditch dug as a fortification and usually filled with water
 FOSSES	=FOSSE
+FOSSICK	rummage about, in Australia
+FOSSICKED	=FOSSICK
+FOSSICKER	=FOSSICK
+FOSSICKS	=FOSSICK
 FOSSIL	the remains of an ancient plant or animal, preserved in rock
 FOSSILISE	convert to a fossil
 FOSSILIZE	convert to a fossil
@@ -2408,8 +2802,12 @@ FOSTER	promote the growth of
 FOSTERAGE	encouragement
 FOSTERED	=FOSTER
 FOSTERER	=FOSTER
+FOSTERERS	=FOSTER
 FOSTERING	encouragement
 FOSTERS	=FOSTER
+FOU	drunk, in Scotland
+FOUER	=FOU
+FOUEST	=FOU
 FOUGHT	=FIGHT
 FOUL	hit a foul ball
 FOULARD	a light plain-weave or twill-weave silk or silklike fabric (usually with a printed design)
@@ -2418,8 +2816,11 @@ FOULED	made dirty or foul
 FOULER	=FOUL
 FOULEST	=FOUL
 FOULING	=FOUL
+FOULINGS	=FOUL
+FOULLY	in a wicked and shameful manner
 FOULMART	dark brown mustelid of woodlands of Eurasia that gives off an unpleasant odor when threatened
 FOULMARTS	=FOULMART
+FOULNESS	disgusting wickedness and immorality
 FOULS	=FOUL
 FOUMART	dark brown mustelid of woodlands of Eurasia that gives off an unpleasant odor when threatened
 FOUMARTS	=FOUMART
@@ -2452,6 +2853,7 @@ FOURTEENS	=FOURTEEN
 FOURTH	coming next after the third and just before the fifth in position or time or degree or magnitude
 FOURTHLY	in the fourth place
 FOURTHS	=FOURTH
+FOUS	=FOU
 FOVEA	area consisting of a small depression in the retina containing cones and where vision is most acute
 FOVEAS	=FOVEA
 FOWL	a domesticated gallinaceous bird thought to be descended from the red jungle fowl
@@ -2464,6 +2866,8 @@ FOX	alert carnivorous mammal with pointed muzzle and ears and a bushy tail
 FOXBERRY	low evergreen shrub of high north temperate regions of Europe and Asia and America bearing red edible berries
 FOXED	=FOX
 FOXES	=FOX
+FOXFIRE	a glow given off by rotting wood
+FOXFIRES	=FOXFIRE
 FOXGLOVE	any of several plants of the genus Digitalis
 FOXGLOVES	=FOXGLOVE
 FOXHOLE	a small dugout with a pit for individual shelter against enemy fire
@@ -2478,15 +2882,23 @@ FOXIEST	=FOXY
 FOXILY	in an artful manner
 FOXINESS	shrewdness as demonstrated by being skilled in deception
 FOXING	=FOX
+FOXLIKE	like fox
 FOXTAIL	grasses of the genera Alopecurus and Setaria having dense silky or bristly brushlike flowering spikes
 FOXTAILS	=FOXTAIL
 FOXTROT	a ballroom dance in quadruple time
 FOXTROTS	=FOXTROT
 FOXY	marked by skill in deception
+FOY	a farewell feast, in Scotland
 FOYER	a large entrance or reception room or area
 FOYERS	=FOYER
+FOYS	=FOY
+FRA	a title for an Italian monk
 FRACAS	noisy quarrel
 FRACASES	=FRACAS
+FRACK	crack rock with water to get gas out
+FRACKED	=FRACK
+FRACKING	=FRACK
+FRACKS	=FRACK
 FRACTAL	a geometric pattern that is repeated at every scale and so cannot be represented by classical geometry
 FRACTALS	=FRACTAL
 FRACTION	a component of a mixture that has been separated by a fractional process|a small part or item forming a piece of a whole
@@ -2494,8 +2906,13 @@ FRACTIONS	=FRACTION
 FRACTIOUS	stubbornly resistant to authority or control
 FRACTURE	violate or abuse
 FRACTURED	=FRACTURE
+FRACTURER	=FRACTURE
 FRACTURES	=FRACTURE
+FRAG	a hand grenade
+FRAGGED	=FRAG
+FRAGGING	=FRAG
 FRAGILE	easily broken or damaged or destroyed
+FRAGILELY	=FRAGILE
 FRAGILER	=FRAGILE
 FRAGILEST	=FRAGILE
 FRAGILITY	quality of being easily damaged or destroyed
@@ -2504,19 +2921,24 @@ FRAGMENTS	=FRAGMENT
 FRAGRANCE	a distinctive odor that is pleasant
 FRAGRANCY	a pleasingly sweet olfactory property
 FRAGRANT	pleasant-smelling
+FRAGS	=FRAG
 FRAIL	physically weak
 FRAILER	=FRAIL
 FRAILEST	=FRAIL
+FRAILLY	=FRAIL
 FRAILNESS	the state of being weak in health or body (especially from old age)
 FRAILS	=FRAIL
 FRAILTIES	=FRAILTY
 FRAILTY	the state of being weak in health or body (especially from old age)
 FRAISE	a ruff for the neck worn in the 16th century
 FRAISES	=FRAISE
+FRAMABLE	=FRAME
 FRAMBESIA	an infectious tropical disease resembling syphilis in its early stages
 FRAMBOISE	the common European raspberry
 FRAME	the framework for a pair of eyeglasses|a single one of a series of still transparent pictures forming a cinema, television or video film
+FRAMEABLE	=FRAME
 FRAMED	provided with a frame
+FRAMELESS	without frame
 FRAMER	someone who makes frames (as for pictures)
 FRAMERS	=FRAMER
 FRAMES	=FRAME
@@ -2543,18 +2965,21 @@ FRANKLY	(used as intensives reflecting the speaker’s attitude) it is sincerely
 FRANKNESS	the quality of being honest and straightforward in attitude and speech
 FRANKS	=FRANK
 FRANTIC	excessively agitated
+FRANTICLY	=FRANTIC
 FRAP	make secure by lashing
 FRAPPE	liqueur poured over shaved ice
 FRAPPED	=FRAP
 FRAPPES	=FRAPPE
 FRAPPING	=FRAP
 FRAPS	=FRAP
+FRAS	=FRA
 FRAT	a social club for male undergraduates
 FRATERNAL	of or relating to a fraternity or society of usually men
 FRATS	=FRAT
 FRAU	a German courtesy title or form of address for an adult woman
 FRAUD	intentional deception resulting in injury to another person
 FRAUDS	=FRAUD
+FRAUDSTER	a person who cheats others of money
 FRAUGHT	marked by distress
 FRAUGHTER	=FRAUGHT
 FRAULEIN	a German courtesy title or form of address for an unmarried woman
@@ -2580,7 +3005,12 @@ FRECKLE	a small brownish spot (of the pigment melanin) on the skin
 FRECKLED	=FRECKLE
 FRECKLES	=FRECKLE
 FRECKLING	=FRECKLE
+FRECKLY	=FRECKLE
 FREE	not limited or hampered|grant freedom to
+FREEBASE	a pure form of cocaine
+FREEBASED	=FREEBASE
+FREEBASER	=FREEBASE
+FREEBASES	=FREEBASE
 FREEBEE	something that is free (usually provided as part of a promotional scheme)
 FREEBEES	=FREEBEE
 FREEBIE	something that is free (usually provided as part of a promotional scheme)
@@ -2602,7 +3032,10 @@ FREELY	in a free manner
 FREEMAN	a person who is not a serf or a slave
 FREEMASON	a member of a widespread secret fraternal order pledged to mutual assistance and brotherly love
 FREEMEN	=FREEMAN
+FREENESS	=FREE
+FREEPHONE	a phone number that is free to call
 FREER	=FREE
+FREERS	=FREE
 FREES	=FREE
 FREESIA	any of several plants of the genus Freesia valued for their one-sided clusters of usually fragrant yellow or white or pink tubular flowers
 FREESIAS	=FREESIA
@@ -2617,6 +3050,7 @@ FREEWHEEL	a clutch that allows wheels to turn freely
 FREEWILL	done of your own accord
 FREEWOMAN	a person who is not a serf or a slave
 FREEWOMEN	=FREEWOMAN
+FREEZABLE	=FREEZE
 FREEZE	stop moving or become immobilized|change to ice
 FREEZER	electric refrigerator in which food is frozen and stored for long periods of time
 FREEZERS	=FREEZER
@@ -2651,7 +3085,7 @@ FRESHENED	=FRESHEN
 FRESHENER	anything that freshens
 FRESHENS	=FRESHEN
 FRESHER	=FRESH
-FRESHERS	=FRESHER
+FRESHERS	=FRESH
 FRESHEST	=FRESH
 FRESHET	the occurrence of a water flow resulting from sudden rain or melting snow
 FRESHETS	=FRESHET
@@ -2668,7 +3102,10 @@ FRETS	=FRET
 FRETSAW	fine-toothed power saw with a narrow blade
 FRETSAWS	=FRETSAW
 FRETTED	=FRET
+FRETTER	=FRET
+FRETTERS	=FRET
 FRETTING	=FRET
+FRETTINGS	=FRET
 FRETWORK	framework consisting of an ornamental design made of strips of wood or metal
 FRETWORKS	=FRETWORK
 FRI	the sixth day of the week
@@ -2686,6 +3123,8 @@ FRIDGES	=FRIDGE
 FRIED	cooked by frying in fat
 FRIEDCAKE	small cake in the form of a ring or twist or ball or strip fried in deep fat
 FRIEND	a person you know well and regard with affection and trust
+FRIENDED	=FRIEND
+FRIENDING	=FRIEND
 FRIENDLY	characteristic of or befitting a friend|inclined to help or support
 FRIENDS	=FRIEND
 FRIER	flesh of a medium-sized young chicken suitable for frying
@@ -2705,6 +3144,7 @@ FRIGHTS	=FRIGHT
 FRIGID	extremely cold
 FRIGIDER	=FRIGID
 FRIGIDEST	=FRIGID
+FRIGIDITY	the absence of heat
 FRIGIDLY	without warmth or enthusiasm
 FRIJOL	the common bean plant grown for the beans rather than the pods
 FRIJOLE	the common bean plant grown for the beans rather than the pods
@@ -2732,7 +3172,7 @@ FRISKIER	=FRISKY
 FRISKIEST	=FRISKY
 FRISKILY	in a playfully frisky manner
 FRISKING	=FRISK
-FRISKINGS	=FRISKING
+FRISKINGS	=FRISK
 FRISKS	=FRISK
 FRISKY	playful like a lively kitten
 FRISSON	an almost pleasurable sensation of fright
@@ -2742,6 +3182,8 @@ FRITTATAS	=FRITTATA
 FRITTER	small quantity of fried batter containing fruit or meat or vegetables
 FRITTERED	=FRITTER
 FRITTERS	=FRITTER
+FRITZ	broken, as in “on the fritz”
+FRITZES	=FRITZ
 FRIVOL	act frivolously
 FRIVOLED	=FRIVOL
 FRIVOLING	=FRIVOL
@@ -2757,29 +3199,41 @@ FRIZZIEST	=FRIZZY
 FRIZZING	=FRIZZ
 FRIZZLE	fry something until it curls and becomes crisp
 FRIZZLED	=FRIZZLE
+FRIZZLER	=FRIZZLE
+FRIZZLERS	=FRIZZLE
 FRIZZLES	=FRIZZLE
 FRIZZLIER	=FRIZZLY
 FRIZZLING	=FRIZZLE
 FRIZZLY	(of hair) in small tight curls
 FRIZZY	(of hair) in small tight curls
+FRO	back, as in “to and fro”
 FROCK	a long, loose outer garment
 FROCKED	=FROCK
 FROCKING	=FROCK
 FROCKS	=FROCK
+FROES	=FRO
 FROG	any of various tailless stout-bodied amphibians with long hind limbs for leaping
 FROGBIT	European floating plant with roundish heart-shaped leaves and white flowers
 FROGBITS	=FROGBIT
 FROGFISH	fish having a frog-like mouth with a lure on the snout
 FROGGED	=FROG
+FROGGIER	=FROGGY
+FROGGIEST	=FROGGY
 FROGGING	=FROG
+FROGGY	like a frog, or hoarse
+FROGLIKE	like frog
 FROGMAN	someone who works underwater
 FROGMARCH	march a person against his will by any method
 FROGMEN	=FROGMAN
 FROGMOUTH	insectivorous bird of Australia and southeastern Asia having a wide frog-like mouth
 FROGS	=FROG
+FROGSPAWN	a mass of frogs’ eggs
+FROING	=FRO
 FROLIC	gay or light-hearted recreational activity for diversion or amusement
+FROLICKED	=FROLIC
 FROLICKY	given to merry frolicking
 FROLICS	=FROLIC
+FROM	starting at
 FROND	compound leaf of a fern or palm or cycad
 FRONDS	=FROND
 FRONT	the side that is forward or prominent|relating to or located in the front
@@ -2793,11 +3247,15 @@ FRONTER	=FRONT
 FRONTIER	a wilderness at the edge of a settled area of a country
 FRONTIERS	=FRONTIER
 FRONTING	=FRONT
+FRONTLESS	without front
 FRONTLET	an adornment worn on the forehead
 FRONTLETS	=FRONTLET
 FRONTS	=FRONT
 FRONTWARD	at or to or toward the front
 FRORE	very cold
+FROS	=FRO
+FROSH	a first-year student
+FROSHES	=FROSH
 FROST	ice crystals forming a white deposit (especially on objects outside)
 FROSTBITE	destruction of tissue by freezing and characterized by tingling, blistering and possibly gangrene
 FROSTED	=FROST
@@ -2805,7 +3263,9 @@ FROSTIER	=FROSTY
 FROSTIEST	=FROSTY
 FROSTILY	without warmth or enthusiasm
 FROSTING	=FROST
-FROSTINGS	=FROSTING
+FROSTINGS	=FROST
+FROSTLESS	without frost
+FROSTLIKE	like frost
 FROSTS	=FROST
 FROSTY	devoid of warmth and cordiality
 FROTH	a mass of small bubbles formed in or on a liquid
@@ -2814,11 +3274,16 @@ FROTHIER	=FROTHY
 FROTHIEST	=FROTHY
 FROTHILY	in a frothy manner
 FROTHING	=FROTH
+FROTHLESS	without froth
 FROTHS	=FROTH
 FROTHY	emitting or filled with bubbles as from carbonation or fermentation
+FROUFROU	frills and fancy decoration
+FROUFROUS	=FROUFROU
 FROWARD	habitually disposed to disobedience and opposition
 FROWN	look angry or sullen, wrinkle one’s forehead, as if to signal disapproval
 FROWNED	=FROWN
+FROWNER	=FROWN
+FROWNERS	=FROWN
 FROWNING	=FROWN
 FROWNS	=FROWN
 FROWSIER	=FROWSY
@@ -2828,9 +3293,11 @@ FROWSTY	stale and unclean smelling
 FROWSY	negligent of neatness especially in dress and person
 FROWZIER	=FROWZY
 FROWZIEST	=FROWZY
+FROWZILY	=FROWZY
 FROWZY	negligent of neatness especially in dress and person
 FROZE	=FREEZE
 FROZEN	turned into ice
+FROZENLY	=FROZEN
 FRUCTIFY	become productive or fruitful
 FRUCTOSE	a simple sugar found in honey and in many ripe fruits
 FRUCTOSES	=FRUCTOSE
@@ -2852,6 +3319,7 @@ FRUITIONS	=FRUITION
 FRUITLESS	unproductive of success
 FRUITLET	a diminutive fruit, especially one that is part of a multiple fruit
 FRUITLETS	=FRUITLET
+FRUITLIKE	like fruit
 FRUITS	=FRUIT
 FRUITWOOD	wood of various fruit trees (as apple or cherry or pear) used especially in cabinetwork
 FRUITY	tasting or smelling richly of or as of fruit
@@ -2868,12 +3336,17 @@ FRUSTUM	a truncated cone or pyramid
 FRUSTUMS	=FRUSTUM
 FRUTICOSE	of or relating to or resembling a shrub
 FRY	be excessively hot
+FRYABLE	=FRY
 FRYER	flesh of a medium-sized young chicken suitable for frying
 FRYERS	=FRYER
 FRYING	=FRY
-FRYINGS	=FRYING
+FRYINGS	=FRY
 FRYPAN	a pan used for frying foods
 FRYPANS	=FRYPAN
+FUB	cheat or put off
+FUBBED	=FUB
+FUBBING	=FUB
+FUBS	=FUB
 FUCHSIA	any of various tropical shrubs widely cultivated for their showy drooping purplish or reddish or white flowers
 FUCHSIAS	=FUCHSIA
 FUCKER	a stupid despised man
@@ -2886,6 +3359,7 @@ FUCOID	a fossilized cast or impression of algae of the order Fucales
 FUCOIDS	=FUCOID
 FUCUS	any member of the genus Fucus
 FUCUSES	=FUCUS
+FUD	a fussy, old-fashioned person
 FUDDLE	a confused multitude of things
 FUDDLED	=FUDDLE
 FUDDLES	=FUDDLE
@@ -2894,10 +3368,17 @@ FUDGE	soft creamy candy
 FUDGED	=FUDGE
 FUDGES	=FUDGE
 FUDGING	=FUDGE
+FUDS	=FUD
+FUEHRER	a leader with total power
+FUEHRERS	=FUEHRER
 FUEL	a substance that can be consumed to produce energy
 FUELED	heated, driven, or produced by burning fuel
+FUELER	=FUEL
+FUELERS	=FUEL
 FUELING	=FUEL
 FUELLED	=FUEL
+FUELLER	=FUEL
+FUELLERS	=FUEL
 FUELLING	=FUEL
 FUELS	=FUEL
 FUG	an airless smoky smelly atmosphere
@@ -2920,6 +3401,8 @@ FUGU	a blowfish highly prized as a delicacy in Japan but highly dangerous becaus
 FUGUE	dissociative disorder in which a person forgets who they are and leaves home to create a new life
 FUGUES	=FUGUE
 FUGUS	=FUGU
+FUHRER	a leader with total power
+FUHRERS	=FUHRER
 FUJI	shrubby Japanese cherry tree having pale pink blossoms
 FUJIS	=FUJI
 FULCRUM	the pivot about which a lever turns
@@ -2927,6 +3410,7 @@ FULCRUMS	=FULCRUM
 FULFIL	put in effect
 FULFILL	put in effect|meet the requirements or expectations of
 FULFILLED	=FULFIL
+FULFILLER	=FULFIL
 FULFILLS	=FULFILL
 FULFILS	=FULFIL
 FULGENT	shining intensely
@@ -2934,10 +3418,12 @@ FULGID	having brief brilliant points or flashes of light
 FULGURANT	amazingly impressive
 FULGUROUS	amazingly impressive
 FULL	containing as much or as many as is possible or normal|constituting the full quantity or extent
+FULLBACK	play the fullback
+FULLBACKS	=FULLBACK
 FULLED	=FULL
 FULLER	=FULL
 FULLERENE	a form of carbon having a large molecule consisting of an empty cage of sixty or more carbon atoms
-FULLERS	=FULLER
+FULLERS	=FULL
 FULLEST	=FULL
 FULLING	=FULL
 FULLNESS	completeness over a broad scope
@@ -2951,6 +3437,7 @@ FULSOME	unpleasantly and excessively suave or ingratiating in manner or speech
 FULSOMELY	in an unctuous manner
 FULSOMER	=FULSOME
 FULSOMEST	=FULSOME
+FUM	a phoenix in Chinese tales
 FUMBLE	feel about uncertainly or blindly
 FUMBLED	=FUMBLE
 FUMBLER	someone who makes mistakes because of incompetence
@@ -2959,7 +3446,11 @@ FUMBLES	=FUMBLE
 FUMBLING	showing lack of skill or aptitude
 FUME	be mad, angry, or furious
 FUMED	=FUME
+FUMER	=FUM
+FUMERS	=FUME
 FUMES	gases ejected from an engine as waste products
+FUMIER	=FUM
+FUMIEST	=FUM
 FUMIGANT	a chemical substance used in fumigation
 FUMIGANTS	=FUMIGANT
 FUMIGATE	treat with fumes, expose to fumes, especially with the aim of disinfecting or eradicating pests
@@ -2968,6 +3459,8 @@ FUMIGATES	=FUMIGATE
 FUMIGATOR	someone whose job is to fumigate
 FUMING	=FUME
 FUMITORY	delicate European herb with greyish leaves and spikes of purplish flowers
+FUMS	=FUM
+FUMY	=FUM
 FUN	activities that are enjoyable or amusing|verbal wit or mockery (often at another’s expense but not to be taken seriously)
 FUNCTION	a mathematical relation such that each element of a given set is associated with an element of another set|what something is used for
 FUNCTIONS	=FUNCTION
@@ -2975,7 +3468,8 @@ FUND	a reserve of money set aside for some purpose
 FUNDAMENT	the fundamental assumptions from which something is begun or developed or calculated or explained
 FUNDED	=FUND
 FUNDING	=FUND
-FUNDINGS	=FUNDING
+FUNDINGS	=FUND
+FUNDLESS	without fund
 FUNDRAISE	raise money for a cause or project
 FUNDS	assets in the form of money
 FUNDUS	the base of a hollow organ or that part of the organ farthest from its opening
@@ -3000,8 +3494,12 @@ FUNICULAR	a railway up the side of a mountain pulled by a moving cable and havin
 FUNICULUS	the stalk of a plant ovule or seed
 FUNK	a state of nervous depression
 FUNKED	=FUNK
+FUNKIER	=FUNKY
+FUNKIEST	=FUNKY
+FUNKINESS	=FUNKY
 FUNKING	=FUNK
 FUNKS	=FUNK
+FUNKY	offensively malodorous
 FUNNEL	a conical shape with a wider and a narrower opening at the two ends
 FUNNELED	=FUNNEL
 FUNNELING	=FUNNEL
@@ -3013,6 +3511,8 @@ FUNNIEST	=FUNNY
 FUNNILY	in a strange manner
 FUNNINESS	a comic incident or series of incidents
 FUNNY	arousing or provoking laughter|beyond or deviating from the usual or expected
+FUNNYMAN	a comedian
+FUNNYMEN	=FUNNYMAN
 FUNS	=FUN
 FUR	the dressed hairy coat of a mammal
 FURAN	a colorless toxic flammable liquid used in the synthesis of nylon
@@ -3039,7 +3539,11 @@ FURIES	=FURY
 FURIOUS	marked by extreme and violent energy|marked by extreme anger
 FURIOUSLY	(of the elements) in a wild and stormy manner
 FURL	form into a cylinder by rolling
+FURLABLE	=FURL
 FURLED	=FURL
+FURLER	=FURL
+FURLERS	=FURL
+FURLESS	without fur
 FURLING	=FURL
 FURLONG	a unit of length equal to 220 yards
 FURLONGS	=FURLONG
@@ -3050,20 +3554,27 @@ FURNACE	an enclosed chamber in which heat is produced to heat buildings, destroy
 FURNACES	=FURNACE
 FURNISH	give something useful or necessary to
 FURNISHED	provided with whatever is necessary for a purpose (as furniture or equipment or authority)
+FURNISHER	=FURNISH
 FURNISHES	=FURNISH
 FURNITURE	furnishings that make a room or other area ready for occupancy
 FUROR	an interest followed with exaggerated zeal
 FURORE	an interest followed with exaggerated zeal
 FURORES	=FURORE
 FURORS	=FUROR
+FURPHIES	=FURPHY
+FURPHY	a rumor, in Australia
 FURRED	covered with a dense coat of fine silky hairs
 FURRIER	=FURRY
-FURRIERS	=FURRIER
+FURRIERS	=FURRY
 FURRIEST	=FURRY
+FURRILY	=FURRY
+FURRINESS	=FURRY
 FURRING	a furlike coating of matter as on the tongue
 FURRINGS	=FURRING
 FURROW	a long shallow trench in the ground (especially one made by a plow)
 FURROWED	=FURROW
+FURROWER	=FURROW
+FURROWERS	=FURROW
 FURROWING	=FURROW
 FURROWS	=FURROW
 FURRY	covered with a dense coat of fine silky hairs
@@ -3089,6 +3600,8 @@ FUSEE	a spirally grooved spindle in a clock that counteracts the diminishing pow
 FUSEES	=FUSEE
 FUSELAGE	the central body of an airplane that is designed to accommodate the crew and passengers
 FUSELAGES	=FUSELAGE
+FUSELESS	without fuse
+FUSELIKE	like fuse
 FUSES	=FUSE
 FUSIBLE	capable of being melted and fused
 FUSIFORM	tapering at each end
@@ -3102,6 +3615,8 @@ FUSION	an occurrence that involves the production of a union
 FUSIONS	=FUSION
 FUSS	worry unnecessarily or excessively
 FUSSED	=FUSS
+FUSSER	=FUSS
+FUSSERS	=FUSS
 FUSSES	=FUSS
 FUSSIER	=FUSSY
 FUSSIEST	=FUSSY
@@ -3116,6 +3631,7 @@ FUSTIANS	=FUSTIAN
 FUSTIER	=FUSTY
 FUSTIEST	=FUSTY
 FUSTIGATE	strike with a cudgel
+FUSTINESS	=FUSTY
 FUSTY	stale and unclean smelling
 FUTILE	producing no result or effect
 FUTILELY	in a futile and unproductive manner
@@ -3131,6 +3647,10 @@ FUTURISMS	=FUTURISM
 FUTURIST	a theologian who believes that the Scripture prophecies of the Apocalypse will be fulfilled in the future
 FUTURISTS	=FUTURIST
 FUTURITY	the time yet to come
+FUTZ	waste time
+FUTZED	=FUTZ
+FUTZES	=FUTZ
+FUTZING	=FUTZ
 FUZE	any igniter that is used to initiate the burning of a propellant
 FUZEE	a colored flare used as a warning signal by trucks and trains
 FUZEES	=FUZEE
@@ -3140,5 +3660,7 @@ FUZZED	covering with fine light hairs
 FUZZES	=FUZZ
 FUZZIER	=FUZZY
 FUZZIEST	=FUZZY
+FUZZILY	=FUZZY
 FUZZINESS	the quality of being indistinct and without sharp outlines
+FUZZING	=FUZZ
 FUZZY	covering with fine light hairs`;

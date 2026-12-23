@@ -18,6 +18,12 @@ EAGRES	=EAGRE
 EAR	the sense organ for hearing and equilibrium|good hearing
 EARACHE	an ache localized in the middle or inner ear
 EARACHES	=EARACHE
+EARBASH	talk at someone for too long, in Australia
+EARBASHED	=EARBASH
+EARBASHER	=EARBASH
+EARBASHES	=EARBASH
+EARBUD	a tiny earphone
+EARBUDS	=EARBUD
 EARDROP	an earring with a pendant ornament
 EARDROPS	=EARDROP
 EARDRUM	the membrane in the ear that vibrates to sound
@@ -35,6 +41,7 @@ EARLDOMS	=EARLDOM
 EARLESS	lacking external ears
 EARLIER	earlier in time|comparatives of ‘soon’ or ‘early’
 EARLIEST	more early than
+EARLIKE	like ear
 EARLINESS	quality of coming early or earlier in time
 EARLOBE	the fleshy pendulous part of the external human ear
 EARLOBES	=EARLOBE
@@ -70,6 +77,9 @@ EARTH	the 3rd planet from the sun|the loose soft material that makes up a large 
 EARTHBORN	of earthly origin (as mortals are)
 EARTHED	=EARTH
 EARTHEN	made of earth (or baked clay)
+EARTHIER	=EARTHY
+EARTHIEST	=EARTHY
+EARTHILY	=EARTHY
 EARTHING	=EARTH
 EARTHLIER	=EARTHLY
 EARTHLIKE	earth colored
@@ -81,8 +91,10 @@ EARTHNUT	any of various highly prized edible subterranean fungi of the genus Tub
 EARTHNUTS	=EARTHNUT
 EARTHS	=EARTH
 EARTHSTAR	any fungus of the family Geastraceae
+EARTHWARD	towards the earth
 EARTHWORK	an earthen rampart
 EARTHWORM	terrestrial worm that burrows into and helps aerate soil
+EARTHY	not far removed from or suggestive of nature
 EARWAX	a soft yellow wax secreted by glands in the ear canal
 EARWAXES	=EARWAX
 EARWIG	any of numerous insects of the order Dermaptera having elongate bodies and slender many-jointed antennae and a pair of large pincers at the rear of the abdomen
@@ -91,23 +103,26 @@ EAS	=EA
 EASE	move gently or carefully|lessen pain or discomfort
 EASED	=EASE
 EASEL	an upright tripod for displaying something (usually an artist’s canvas)
+EASELESS	without ease
 EASELS	=EASEL
 EASEMENT	the privilege of using something that is not your own
 EASEMENTS	=EASEMENT
+EASER	=EASE
+EASERS	=EASE
 EASES	=EASE
 EASIER	=EASY
 EASIEST	=EASY
 EASILY	with ease (‘easy’ is sometimes used informally for ‘easily’)
 EASINESS	a feeling of refreshing tranquility and an absence of tension or worry
 EASING	=EASE
-EASINGS	=EASING
+EASINGS	=EASE
 EAST	situated in or facing or moving toward the east|the cardinal compass point that is at 90 degrees
 EASTBOUND	moving toward the east
 EASTER	=EAST
 EASTERLY	a wind from the east
 EASTERN	lying toward or situated in the east
 EASTERNER	=EASTERN
-EASTERS	=EASTER
+EASTERS	=EAST
 EASTMOST	farthest to the east
 EASTS	=EAST
 EASTWARD	moving toward the east
@@ -127,7 +142,11 @@ EATERY	a building where people go to eat
 EATING	the act of consuming food
 EATINGS	=EATING
 EATS	=EAT
-EAVES	the overhang at the lower edge of a roof
+EAU	water, in French
+EAUS	=EAU
+EAVE	the edge of a roof that sticks out
+EAVED	=EAVE
+EAVES	=EAVE
 EAVESDROP	listen without the speaker’s knowledge
 EBB	flow back or recede
 EBBED	=EBB
@@ -156,17 +175,23 @@ ECDEMIC	of or relating to a disease that originates outside the locality in whic
 ECDYSIS	periodic shedding of the cuticle in arthropods or the outer skin in reptiles
 ECESIS	the process by which a plant or animal becomes established in a new habitat
 ECESISES	=ECESIS
+ECH	use sparingly and stretch out, an old form of eke
+ECHED	=ECH
 ECHELON	status in a society or organization
 ECHELONS	=ECHELON
+ECHES	=ECH
 ECHIDNA	a burrowing monotreme mammal covered with spines and having a long snout and claws for hunting ants and termites
 ECHIDNAS	=ECHIDNA
 ECHINACEA	small genus of North American coarse perennial herbs
+ECHING	=ECH
 ECHINUS	ovolo molding between the shaft and the abacus of a Doric column
 ECHINUSES	=ECHINUS
 ECHIUM	a genus of bristly herbs and shrubs of the family Boraginaceae
 ECHIUMS	=ECHIUM
 ECHO	the repetition of a sound resulting from reflection of the sound waves|to say again or imitate
 ECHOED	=ECHO
+ECHOER	=ECHO
+ECHOERS	=ECHO
 ECHOES	=ECHO
 ECHOGRAM	an image of a structure that is produced by ultrasonography
 ECHOGRAMS	=ECHOGRAM
@@ -186,6 +211,8 @@ ECLECTIC	selecting what seems best of various styles or ideas
 ECLECTICS	=ECLECTIC
 ECLIPSE	one celestial body obscures another
 ECLIPSED	=ECLIPSE
+ECLIPSER	=ECLIPSE
+ECLIPSERS	=ECLIPSE
 ECLIPSES	=ECLIPSE
 ECLIPSING	=ECLIPSE
 ECLIPSIS	omission or suppression of parts of words or sentences
@@ -193,6 +220,9 @@ ECLIPTIC	the great circle representing the apparent annual path of the sun
 ECLIPTICS	=ECLIPTIC
 ECLOGUE	a short poem descriptive of rural or pastoral life
 ECLOGUES	=ECLOGUE
+ECO	concerned for the environment
+ECOCIDE	the destruction of nature
+ECOCIDES	=ECOCIDE
 ECOLOGIC	characterized by the interdependence of living organisms in an environment
 ECOLOGIES	=ECOLOGY
 ECOLOGIST	a biologist who studies the relation between organisms and their environment
@@ -204,6 +234,7 @@ ECONOMISE	spend sparingly, avoid the waste of
 ECONOMIST	an expert in the science of economics
 ECONOMIZE	use cautiously and frugally
 ECONOMY	the system of production and distribution and consumption
+ECOS	=ECO
 ECOSYSTEM	a system formed by the interaction of a community of organisms with their physical environment
 ECRU	a very light brown
 ECRUS	=ECRU
@@ -225,13 +256,18 @@ ECTOTHERM	an animal whose body temperature varies with the temperature of its su
 ECTOZOAN	any external parasitic organism (as fleas)
 ECTOZOANS	=ECTOZOAN
 ECTOZOON	any external parasitic organism (as fleas)
+ECU	an old European money unit
 ECUMENIC	concerned with promoting unity among churches or religions
 ECUMENISM	a movement promoting union between religions (especially between Christian churches)
+ECUS	=ECU
 ECZEMA	generic term for inflammatory conditions of the skin
 ECZEMAS	=ECZEMA
+ED	education, for short
 EDACIOUS	devouring or craving food in great quantities
 EDACITIES	=EDACITY
 EDACITY	excessive desire to eat
+EDAMAME	young green soybeans
+EDAMAMES	=EDAMAME
 EDDIED	=EDDY
 EDDIES	=EDDY
 EDDO	edible starchy tuberous root of taro plants
@@ -255,10 +291,13 @@ EDGEWAYS	as if by an edge
 EDGEWISE	with the edge forward or on, by, or toward the edge
 EDGIER	=EDGY
 EDGIEST	=EDGY
+EDGILY	=EDGY
 EDGINESS	feelings of anxiety that make you tense and irritable
 EDGING	=EDGE
-EDGINGS	=EDGING
+EDGINGS	=EDGE
 EDGY	being in a tense state
+EDH	a letter once used in English for the sound “th”
+EDHS	=EDH
 EDIBILITY	the property of being fit to eat
 EDIBLE	any substance that can be used as food
 EDIBLES	=EDIBLE
@@ -267,20 +306,25 @@ EDICTS	=EDICT
 EDIFICE	a structure that has a roof and walls and stands more or less permanently in one place
 EDIFICES	=EDIFICE
 EDIFIED	=EDIFY
+EDIFIER	=EDIFY
+EDIFIERS	=EDIFY
 EDIFIES	=EDIFY
 EDIFY	make understand
 EDIFYING	enlightening or uplifting so as to encourage intellectual or moral improvement
 EDIT	prepare for publication or presentation by correcting, revising, or adapting
+EDITABLE	=EDIT
 EDITED	=EDIT
 EDITING	=EDIT
-EDITINGS	=EDITING
+EDITINGS	=EDIT
 EDITION	the form in which a text (especially a printed book) is published
 EDITIONS	=EDITION
 EDITOR	a person responsible for the editorial aspects of publication
 EDITORIAL	an article giving opinions or perspectives
 EDITORS	=EDITOR
 EDITS	=EDIT
-EDS	a rapid automatic system to detect plastic explosives in passengers’ luggage using X-ray technology and computers
+EDS	=ED
+EDUCABLE	able to be taught
+EDUCABLES	=EDUCABLE
 EDUCATE	give an education to|create by training and teaching
 EDUCATED	possessing an education (especially having more than average knowledge)
 EDUCATES	=EDUCATE
@@ -294,6 +338,7 @@ EDUCED	=EDUCE
 EDUCES	=EDUCE
 EDUCING	=EDUCE
 EE	the branch of engineering science that studies the uses of electricity and the equipment for power generation and distribution and the control of machines and communication
+EEK	a squeal of fright
 EEL	a long fish shaped like a snake
 EELGRASS	submerged marine plant with very long narrow leaves found in abundance along North Atlantic coasts
 EELLIKE	resembling an eel in being long and thin and sinuous
@@ -308,8 +353,12 @@ EERIEST	=EERY
 EERILY	in an unnatural eery manner
 EERINESS	strangeness by virtue of being mysterious and inspiring fear
 EERY	inspiring a feeling of fear
+EF	the letter F
+EFF	the letter F
 EFFACE	remove completely from recognition or memory
 EFFACED	=EFFACE
+EFFACER	=EFFACE
+EFFACERS	=EFFACE
 EFFACES	=EFFACE
 EFFACING	=EFFACE
 EFFECT	a phenomenon that follows and is caused by some previous phenomenon|produce
@@ -322,24 +371,29 @@ EFFECTOR	one who brings about a result or event
 EFFECTORS	=EFFECTOR
 EFFECTS	=EFFECT
 EFFECTUAL	producing or capable of producing an intended result or having a striking effect
+EFFED	=EF
 EFFENDI	a former Turkish term of respect
 EFFENDIS	=EFFENDI
 EFFERENT	a nerve that conveys impulses toward or to muscles or glands
 EFFERENTS	=EFFERENT
 EFFETE	affected, overrefined, and effeminate
+EFFETELY	=EFFETE
 EFFICACY	capacity or power to produce a desired effect
 EFFICIENT	being effective without wasting time or effort or expense|able to accomplish a purpose
 EFFIGIES	=EFFIGY
 EFFIGY	a representation of a person (especially in the form of sculpture)
+EFFING	=EF
 EFFLUENCE	the process of flowing out
 EFFLUENT	water mixed with waste matter
 EFFLUENTS	=EFFLUENT
+EFFLUVIA	=EFFLUVIUM
 EFFLUVIUM	a foul-smelling outflow or vapor (especially a gaseous waste)
 EFFLUX	the process of flowing out
 EFFLUXES	=EFFLUX
 EFFORT	earnest and conscientious activity intended to do or accomplish something|use of physical or mental energy
 EFFORTFUL	requiring great physical effort
 EFFORTS	=EFFORT
+EFFS	=EFF
 EFFULGENT	radiating or as if radiating light
 EFFUSE	pour out
 EFFUSED	=EFFUSE
@@ -348,8 +402,11 @@ EFFUSING	=EFFUSE
 EFFUSION	an unrestrained expression of emotion
 EFFUSIONS	=EFFUSION
 EFFUSIVE	uttered with unrestrained enthusiasm
+EFS	=EF
 EFT	a newt in its terrestrial stage of development
 EFTS	=EFT
+EGAD	a mild cry of surprise, in old writing
+EGADS	=EGAD
 EGALITE	social and political equality
 EGALITES	=EGALITE
 EGALITIES	=EGALITY
@@ -372,6 +429,7 @@ EGGFRUITS	=EGGFRUIT
 EGGHEAD	an intellectual
 EGGHEADS	=EGGHEAD
 EGGING	=EGG
+EGGLESS	without egg
 EGGNOG	a punch made of sweetened milk or cream mixed with eggs and usually alcoholic liquor
 EGGNOGS	=EGGNOG
 EGGPLANT	egg-shaped vegetable having a shiny skin typically dark purple but occasionally white or yellow
@@ -390,6 +448,7 @@ EGOISMS	=EGOISM
 EGOIST	a conceited and self-centered person
 EGOISTIC	limited to or caring only about yourself and your own needs
 EGOISTS	=EGOIST
+EGOLESS	without ego
 EGOMANIA	an intense and irresistible love for yourself and concern for your own needs
 EGOMANIAC	an abnormally egotistical person
 EGOMANIAS	=EGOMANIA
@@ -410,6 +469,10 @@ EGRETS	=EGRET
 EGYPT	a republic in northeastern Africa known as the United Arab Republic until 1971
 EGYPTIAN	a native or inhabitant of Egypt
 EGYPTIANS	=EGYPTIAN
+EH	a sound that asks for something again
+EHED	=EH
+EHING	=EH
+EHS	=EH
 EIDER	duck of the northern hemisphere much valued for the fine soft down of the females
 EIDERDOWN	a soft quilt usually filled with the down of the eider
 EIDERS	=EIDER
@@ -420,6 +483,7 @@ EIGHTEEN	being one more than seventeen
 EIGHTEENS	=EIGHTEEN
 EIGHTFOLD	having eight units or components
 EIGHTH	coming next after the seventh and just before the ninth in position
+EIGHTHLY	=EIGHTH
 EIGHTHS	=EIGHTH
 EIGHTIES	=EIGHTY
 EIGHTIETH	position 80 in a countable series of things
@@ -434,6 +498,7 @@ EISEGESIS	personal interpretation of a text (especially of the Bible) using your
 EITHER	after a negative statement used as an intensive meaning something like ‘likewise’ or ‘also’
 EJACULATE	utter impulsively
 EJECT	put out or expel from a place
+EJECTABLE	=EJECT
 EJECTED	=EJECT
 EJECTING	=EJECT
 EJECTION	the act of expelling or projecting or ejecting
@@ -441,6 +506,11 @@ EJECTIONS	=EJECTION
 EJECTOR	a person who ousts or supplants someone else
 EJECTORS	=EJECTOR
 EJECTS	=EJECT
+EKE	make something last by using it sparingly
+EKED	=EKE
+EKES	=EKE
+EKING	=EKE
+EL	a railway raised above the street
 ELABORATE	marked by complexity and richness of detail|add details, as to an account or idea
 ELAN	a feeling of strong eagerness (usually in favor of a person or cause)
 ELAND	either of two large African antelopes of the genus Taurotragus having short spirally twisted horns in both sexes
@@ -462,6 +532,7 @@ ELASTINS	=ELASTIN
 ELASTOMER	any of various elastic materials that resemble rubber
 ELATE	fill with high spirits
 ELATED	=ELATE
+ELATEDLY	=ELATE
 ELATER	any of various widely distributed beetles
 ELATERID	any of various widely distributed beetles
 ELATERIDS	=ELATERID
@@ -473,9 +544,11 @@ ELATIONS	=ELATION
 ELBOW	hinge joint between the forearm and upper arm and the corresponding joint in the forelimb of a quadruped
 ELBOWED	=ELBOW
 ELBOWING	=ELBOW
+ELBOWROOM	space to move around in
 ELBOWS	=ELBOW
 ELD	a late time of life
 ELDER	a person who is older than you are
+ELDERCARE	care for old people
 ELDERLIES	=ELDERLY
 ELDERLY	advanced in years
 ELDERS	=ELDER
@@ -486,6 +559,7 @@ ELDORADOS	=ELDORADO
 ELDRITCH	suggesting the operation of supernatural influences
 ELDS	=ELD
 ELECT	select by a vote for an office or membership|choose
+ELECTABLE	=ELECT
 ELECTED	subject to popular election
 ELECTING	=ELECT
 ELECTION	a vote to select the winner of a position or political office
@@ -498,9 +572,12 @@ ELECTORS	=ELECTOR
 ELECTRIC	using or providing or producing or transmitting or operated by electricity
 ELECTRICS	=ELECTRIC
 ELECTRIFY	excite suddenly and intensely
+ELECTRO	a style of electronic music
 ELECTRODE	a conductor used to make electrical contact with some part of a circuit
+ELECTROED	=ELECTRO
 ELECTRON	an elementary particle with negative charge
 ELECTRONS	=ELECTRON
+ELECTROS	=ELECTRO
 ELECTRUM	an alloy of gold and silver
 ELECTRUMS	=ELECTRUM
 ELECTS	=ELECT
@@ -509,6 +586,7 @@ ELEGANCES	=ELEGANCE
 ELEGANT	refined and tasteful in appearance or behavior or style
 ELEGANTLY	with elegance
 ELEGIAC	resembling or characteristic of or appropriate to an elegy
+ELEGIACS	=ELEGIAC
 ELEGIES	=ELEGY
 ELEGISE	compose an elegy
 ELEGISED	=ELEGISE
@@ -538,6 +616,7 @@ ELEVATOR	lifting device consisting of a platform or cage that is raised and lowe
 ELEVATORS	=ELEVATOR
 ELEVEN	being one more than ten
 ELEVENS	=ELEVEN
+ELEVENSES	a mid-morning snack, in Britain
 ELEVENTH	coming next after the tenth and just before the twelfth in position
 ELEVENTHS	=ELEVENTH
 ELF	fairies that are somewhat mischievous
@@ -548,12 +627,15 @@ ELFS	=ELF
 ELICIT	call forth (emotions, feelings, and responses)
 ELICITED	=ELICIT
 ELICITING	=ELICIT
+ELICITOR	=ELICIT
+ELICITORS	=ELICIT
 ELICITS	=ELICIT
 ELIDE	leave or strike out
 ELIDED	=ELIDE
 ELIDES	=ELIDE
 ELIDING	=ELIDE
 ELIGIBLE	qualified for or allowed or worthy of being chosen
+ELIGIBLY	=ELIGIBLE
 ELIMINATE	terminate, end, or take out|do away with
 ELINT	intelligence derived from electromagnetic radiations from foreign sources
 ELINTS	=ELINT
@@ -571,7 +653,7 @@ ELK	large northern deer with enormous flattened antlers in the male
 ELKHOUND	breed of compact medium-sized dog with a heavy grey coat developed in Norway for hunting elk
 ELKHOUNDS	=ELKHOUND
 ELKS	=ELK
-ELL	an extension at the end and at right angles to the main building
+ELL	an old measure for cloth
 ELLIPSE	a closed plane curve resulting from the intersection of a circular cone and a plane cutting completely through it
 ELLIPSES	=ELLIPSE
 ELLIPSIS	omission or suppression of parts of words or sentences
@@ -601,29 +683,39 @@ ELOPS	type genus of the Elopidae: tenpounder
 ELOPSES	=ELOPS
 ELOQUENCE	powerful and effective language
 ELOQUENT	expressing yourself readily, clearly, effectively
+ELS	=EL
+ELSE	other than what was mentioned
 ELSEWHERE	in or to another place
+ELT	a young pig, in some dialects
+ELTS	=ELT
 ELUATE	a liquid solution that results from elution
 ELUATES	=ELUATE
 ELUCIDATE	make clear and (more) comprehensible
 ELUDE	escape, either physically or mentally
 ELUDED	=ELUDE
+ELUDER	=ELUDE
+ELUDERS	=ELUDE
 ELUDES	=ELUDE
 ELUDING	=ELUDE
 ELUSION	the act of avoiding capture (especially by cunning)
 ELUSIONS	=ELUSION
 ELUSIVE	difficult to describe
+ELUSIVELY	=ELUSIVE
 ELUTE	wash out with a solvent, as in chromatography
 ELUTED	=ELUTE
 ELUTES	=ELUTE
 ELUTING	=ELUTE
 ELUTION	the process of extracting one material from another by washing with a solvent to remove adsorbed material from an adsorbent
 ELUTIONS	=ELUTION
+ELUTOR	=ELUTE
+ELUTORS	=ELUTE
 ELVER	young eel
 ELVERS	=ELVER
 ELVES	=ELF
 ELVISH	usually good-naturedly mischievous
 ELYSIAN	relating to the Elysian Fields
 ELYTRON	either of the horny front wings in beetles and some other insects which cover and protect the functional hind wings
+EM	a printer’s measure, as wide as the letter M
 EMACIATE	cause to grow thin or weak
 EMACIATED	very thin especially from disease or hunger or cold
 EMACIATES	=EMACIATE
@@ -636,6 +728,8 @@ EMANATED	=EMANATE
 EMANATES	=EMANATE
 EMANATING	=EMANATE
 EMANATION	something that is emitted or radiated (as a gas or an odor or a light, etc.)
+EMANATOR	=EMANATE
+EMANATORS	=EMANATE
 EMBALM	preserve a dead body
 EMBALMED	=EMBALM
 EMBALMER	a mortician who treats corpses with preservatives
@@ -678,6 +772,8 @@ EMBLAZONS	=EMBLAZON
 EMBLEM	special design or visual object representing a quality, type, group, etc.
 EMBLEMS	=EMBLEM
 EMBODIED	=EMBODY
+EMBODIER	=EMBODY
+EMBODIERS	=EMBODY
 EMBODIES	=EMBODY
 EMBODY	represent in bodily form|represent, as of a character on stage
 EMBODYING	=EMBODY
@@ -690,6 +786,8 @@ EMBOLUS	an abnormal particle (e.g. an air bubble or part of a clot) circulating 
 EMBOLUSES	=EMBOLUS
 EMBOSS	raise in a relief
 EMBOSSED	=EMBOSS
+EMBOSSER	=EMBOSS
+EMBOSSERS	=EMBOSS
 EMBOSSES	=EMBOSS
 EMBOSSING	=EMBOSS
 EMBOWER	enclose in a bower
@@ -697,6 +795,9 @@ EMBOWERED	=EMBOWER
 EMBOWERS	=EMBOWER
 EMBRACE	include in scope|hold (someone) tightly in your arms, usually with fondness
 EMBRACED	=EMBRACE
+EMBRACEOR	=EMBRACE
+EMBRACER	=EMBRACE
+EMBRACERS	=EMBRACE
 EMBRACES	=EMBRACE
 EMBRACING	the act of clasping another person in the arms (as in greeting or affection)
 EMBRANGLE	make more complicated or confused through entanglements
@@ -706,6 +807,7 @@ EMBROCATE	administer an oil or ointment to
 EMBROIDER	decorate with needlework
 EMBROIL	force into some kind of situation, condition, or course of action
 EMBROILED	=EMBROIL
+EMBROILER	=EMBROIL
 EMBROILS	=EMBROIL
 EMBROWN	cause to darken
 EMBROWNED	=EMBROWN
@@ -719,8 +821,9 @@ EMCEE	a person who acts as host at formal occasions
 EMCEED	=EMCEE
 EMCEEING	=EMCEE
 EMCEES	=EMCEE
-EMEER	an independent ruler or chieftain (especially in Africa or Arabia)
-EMEERS	=EMEER
+EME	an uncle, in Scotland
+EMEER	=EME
+EMEERS	=EME
 EMEND	make improvements or corrections to
 EMENDED	=EMEND
 EMENDING	=EMEND
@@ -739,6 +842,7 @@ EMERITUS	honorably retired from assigned duties and retaining your title along w
 EMERSION	the reappearance of a celestial body after an eclipse
 EMERSIONS	=EMERSION
 EMERY	a hard grey-black mineral consisting of corundum and either hematite or magnetite
+EMES	=EME
 EMESIS	the reflex act of ejecting the contents of the stomach through the mouth
 EMETIC	a medicine that induces nausea and vomiting
 EMETICS	=EMETIC
@@ -746,6 +850,9 @@ EMF	the rate at which energy is drawn from a source that produces a flow of elec
 EMFS	=EMF
 EMIGRANT	someone who leaves one country to settle in another
 EMIGRANTS	=EMIGRANT
+EMIGRATE	leave one’s country of residence for a new one
+EMIGRATED	=EMIGRATE
+EMIGRATES	=EMIGRATE
 EMIGRE	someone who leaves one country to settle in another
 EMIGRES	=EMIGRE
 EMINENCE	high status importance owing to marked superiority
@@ -765,14 +872,18 @@ EMITTED	=EMIT
 EMITTER	the electrode in a transistor where electrons originate
 EMITTERS	=EMITTER
 EMITTING	=EMIT
-EMMER	hard red wheat grown especially in Russia and Germany
-EMMERS	=EMMER
+EMMER	=EM
+EMMERS	=EM
 EMMET	social insect living in organized colonies
 EMMETS	=EMMET
 EMMY	an annual award by the Academy of Television Arts and Sciences for outstanding achievements in television
 EMMYS	=EMMY
+EMO	a kind of emotional rock music
+EMOJI	a tiny picture used in messages
+EMOJIS	=EMOJI
 EMOLLIENT	toiletry consisting of any of various substances in the form of a thick liquid that have a soothing and moisturizing effect when applied to the skin
 EMOLUMENT	compensation received by virtue of holding an office or having employment
+EMOS	=EMO
 EMOTE	give expression or emotion to, in a stage or movie role
 EMOTED	=EMOTE
 EMOTES	=EMOTE
@@ -783,6 +894,7 @@ EMOTION	any strong feeling
 EMOTIONAL	determined or actuated by emotion rather than reason|of more than usual emotion
 EMOTIONS	=EMOTION
 EMOTIVE	characterized by emotion
+EMOTIVELY	=EMOTIVE
 EMPALE	pierce with a sharp stake or point
 EMPALED	=EMPALE
 EMPALES	=EMPALE
@@ -798,6 +910,7 @@ EMPATHY	understanding and entering into another’s feelings
 EMPENNAGE	the rear part of an aircraft
 EMPEROR	the male ruler of an empire
 EMPERORS	=EMPEROR
+EMPHASES	=EMPHASIS
 EMPHASIS	special importance or significance|intensity or forcefulness of expression
 EMPHASISE	give extra weight to (a communication)
 EMPHASIZE	to stress, single out as important
@@ -823,6 +936,7 @@ EMPLOYER	a person or firm that employs workers
 EMPLOYERS	=EMPLOYER
 EMPLOYING	=EMPLOY
 EMPLOYS	=EMPLOY
+EMPORIA	=EMPORIUM
 EMPORIUM	a large retail store organized into departments offering a variety of merchandise
 EMPORIUMS	=EMPORIUM
 EMPOWER	give or delegate power or authority to
@@ -830,14 +944,17 @@ EMPOWERED	=EMPOWER
 EMPOWERS	=EMPOWER
 EMPRESS	a woman emperor or the wife of an emperor
 EMPRESSES	=EMPRESS
+EMPTIABLE	=EMPTY
 EMPTIED	=EMPTY
 EMPTIER	=EMPTY
+EMPTIERS	=EMPTY
 EMPTIES	=EMPTY
 EMPTIEST	=EMPTY
+EMPTILY	=EMPTY
 EMPTINESS	the state of containing nothing
 EMPTY	holding or containing nothing|devoid of significance or force
 EMPTYING	=EMPTY
-EMPTYINGS	=EMPTYING
+EMPTYINGS	=EMPTY
 EMPURPLE	color purple
 EMPURPLED	=EMPURPLE
 EMPURPLES	=EMPURPLE
@@ -846,6 +963,7 @@ EMPYEMAS	=EMPYEMA
 EMPYREAL	of or relating to the sky or heavens
 EMPYREAN	the apparent surface of the imaginary sphere on which celestial bodies appear to be projected
 EMPYREANS	=EMPYREAN
+EMS	=EM
 EMU	any of various systems of units for measuring electricity and magnetism
 EMULATE	strive to equal or match, especially by imitating
 EMULATED	=EMULATE
@@ -860,22 +978,31 @@ EMULSIFY	cause to become an emulsion
 EMULSION	a colloid in which both phases are liquids
 EMULSIONS	=EMULSION
 EMUS	=EMU
+EN	a printer’s measure, half as wide as an em
 ENABLE	render capable or able for some task
 ENABLED	=ENABLE
+ENABLER	=ENABLE
+ENABLERS	=ENABLE
 ENABLES	=ENABLE
 ENABLING	providing legal power or sanction
 ENACT	order by virtue of superior authority|act out
+ENACTABLE	=ENACT
 ENACTED	=ENACT
 ENACTING	=ENACT
 ENACTMENT	the passing of a law by a legislative body
+ENACTOR	=ENACT
+ENACTORS	=ENACT
 ENACTS	=ENACT
 ENALAPRIL	an ACE inhibitor that blocks the formation of angiotensin in the kidney and so results in vasodilation
 ENALLAGE	a substitution of part of speech or gender or number or tense etc.
 ENALLAGES	=ENALLAGE
 ENAMEL	hard white substance covering the crown of a tooth
 ENAMELED	=ENAMEL
+ENAMELER	=ENAMEL
+ENAMELERS	=ENAMEL
 ENAMELING	=ENAMEL
 ENAMELLED	=ENAMEL
+ENAMELLER	=ENAMEL
 ENAMELS	=ENAMEL
 ENAMINE	an amine containing the double bond linkage -C=C-N-
 ENAMINES	=ENAMINE
@@ -919,6 +1046,8 @@ ENCLAVE	an enclosed territory that is culturally distinct from the foreign terri
 ENCLAVES	=ENCLAVE
 ENCLOSE	enclose or enfold completely with or as if with a covering
 ENCLOSED	=ENCLOSE
+ENCLOSER	=ENCLOSE
+ENCLOSERS	=ENCLOSE
 ENCLOSES	=ENCLOSE
 ENCLOSING	=ENCLOSE
 ENCLOSURE	a structure consisting of an area that has been enclosed for some purpose
@@ -927,6 +1056,8 @@ ENCLOTHED	=ENCLOTHE
 ENCLOTHES	=ENCLOTHE
 ENCODE	convert information into code
 ENCODED	=ENCODE
+ENCODER	a device that turns data into code
+ENCODERS	=ENCODER
 ENCODES	=ENCODE
 ENCODING	=ENCODE
 ENCOLURE	the mane of a horse
@@ -950,7 +1081,10 @@ ENCRYPTED	=ENCRYPT
 ENCRYPTS	=ENCRYPT
 ENCUMBER	restrict (someone or something) so as to make free movement difficult
 ENCUMBERS	=ENCUMBER
-ENCYSTED	enclosed in (or as if in) a cyst
+ENCYST	enclose in a sac
+ENCYSTED	=ENCYST
+ENCYSTING	=ENCYST
+ENCYSTS	=ENCYST
 END	have an end, in a temporal, spatial, or quantitative sense|either extremity of something that has length
 ENDAMEBA	any ameba of the genus Endamoeba
 ENDAMEBAS	=ENDAMEBA
@@ -970,7 +1104,9 @@ ENDEMICAL	of or relating to a disease constantly present to greater or lesser ex
 ENDEMICS	=ENDEMIC
 ENDEMISM	nativeness by virtue of originating or occurring naturally (as in a particular place)
 ENDEMISMS	=ENDEMISM
+ENDER	=END
 ENDERMIC	acting by absorption through the skin
+ENDERS	=END
 ENDGAME	the final stages of an extended process of negotiation
 ENDGAMES	=ENDGAME
 ENDING	the end of a word (a suffix or inflectional ending or final morpheme)
@@ -979,6 +1115,7 @@ ENDIVE	widely cultivated herb with leaves valued as salad green
 ENDIVES	=ENDIVE
 ENDLESS	tiresomely long|infinitely great in number
 ENDLESSLY	continuing forever without end
+ENDMOST	nearest the end
 ENDOBLAST	the inner germ layer that develops into the lining of the digestive and respiratory systems
 ENDOCARP	the hard inner layer of the pericarp of some fruits that contains the seed
 ENDOCARPS	=ENDOCARP
@@ -1002,6 +1139,8 @@ ENDORSER	someone who expresses strong approval
 ENDORSERS	=ENDORSER
 ENDORSES	=ENDORSE
 ENDORSING	=ENDORSE
+ENDORSOR	=ENDORSE
+ENDORSORS	=ENDORSE
 ENDOSCOPE	a long slender medical instrument for examining the interior of a bodily organ or performing minor surgery
 ENDOSCOPY	visual examination of the interior of a hollow body organ by use of an endoscope
 ENDOSPERM	nutritive tissue surrounding the embryo within seeds of flowering plants
@@ -1010,6 +1149,8 @@ ENDOSTEUM	vascular membrane that lines the inner surface of long bones
 ENDOTOXIN	a toxin that is confined inside the microorganisms and is released only when the microorganisms are broken down or die
 ENDOW	give qualities or abilities to
 ENDOWED	provided or supplied or equipped with (especially as by inheritance or nature)
+ENDOWER	=ENDOW
+ENDOWERS	=ENDOW
 ENDOWING	=ENDOW
 ENDOWMENT	natural abilities or qualities
 ENDOWS	=ENDOW
@@ -1027,11 +1168,15 @@ ENDURABLE	capable of being borne though unpleasant
 ENDURANCE	the power to withstand hardship or stress
 ENDURE	put up with something or somebody unpleasant|face and withstand with courage
 ENDURED	=ENDURE
+ENDURER	=ENDURE
+ENDURERS	=ENDURE
 ENDURES	=ENDURE
 ENDURING	lasting a long time
 ENDWAYS	on end or upright
 ENDWISE	on end or upright
 ENE	the compass point midway between northeast and east
+ENEMA	an injection of a liquid through the anus to stimulate evacuation
+ENEMAS	=ENEMA
 ENEMIES	=ENEMY
 ENEMY	an opposing military force|an armed adversary (especially a member of an opposing military force)
 ENERGETIC	possessing or exerting or displaying energy
@@ -1050,6 +1195,7 @@ ENERGY	a thermodynamic quantity equivalent to the capacity of a physical system 
 ENERVATE	weaken mentally or morally
 ENERVATED	=ENERVATE
 ENERVATES	=ENERVATE
+ENERVATOR	=ENERVATE
 ENES	=ENE
 ENFEEBLE	make weak
 ENFEEBLED	=ENFEEBLE
@@ -1070,8 +1216,12 @@ ENFORCER	one whose job it is to execute unpleasant tasks for a superior
 ENFORCERS	=ENFORCER
 ENFORCES	=ENFORCE
 ENFORCING	=ENFORCE
+ENG	a letter for the sound at the end of “sing”
 ENGAGE	carry out or participate in an activity|consume all of one’s attention or time
 ENGAGED	having ones attention or mind or energy engaged
+ENGAGEDLY	=ENGAGED
+ENGAGER	=ENGAGE
+ENGAGERS	=ENGAGE
 ENGAGES	=ENGAGE
 ENGAGING	=ENGAGE
 ENGENDER	call forth
@@ -1108,7 +1258,9 @@ ENGRAVES	=ENGRAVE
 ENGRAVING	=ENGRAVE
 ENGROSS	devote (oneself) fully to
 ENGROSSED	giving or marked by complete attention to
+ENGROSSER	=ENGROSS
 ENGROSSES	=ENGROSS
+ENGS	=ENG
 ENGULF	devote (oneself) fully to
 ENGULFED	=ENGULF
 ENGULFING	=ENGULF
@@ -1125,6 +1277,8 @@ ENIGMAS	=ENIGMA
 ENIGMATIC	not clear to the understanding
 ENJOIN	issue an injunction
 ENJOINED	=ENJOIN
+ENJOINER	=ENJOIN
+ENJOINERS	=ENJOIN
 ENJOINING	=ENJOIN
 ENJOINS	=ENJOIN
 ENJOY	derive or receive pleasure from|have benefit from
@@ -1154,6 +1308,8 @@ ENLIST	join the military|hire for work or assistance
 ENLISTED	=ENLIST
 ENLISTEE	any new member or supporter (as in the armed forces)
 ENLISTEES	=ENLISTEE
+ENLISTER	=ENLIST
+ENLISTERS	=ENLIST
 ENLISTING	=ENLIST
 ENLISTS	=ENLIST
 ENLIVEN	heighten or intensify
@@ -1206,11 +1362,14 @@ ENQUIRING	=ENQUIRE
 ENQUIRY	an instance of questioning
 ENRAGE	put into a rage
 ENRAGED	marked by extreme anger
+ENRAGEDLY	=ENRAGED
 ENRAGES	=ENRAGE
 ENRAGING	=ENRAGE
 ENRAPTURE	hold spellbound
 ENRICH	make better or improve in quality
 ENRICHED	=ENRICH
+ENRICHER	=ENRICH
+ENRICHERS	=ENRICH
 ENRICHES	=ENRICH
 ENRICHING	=ENRICH
 ENROBE	provide with a coating
@@ -1222,10 +1381,13 @@ ENROLL	register formally as a participant or member
 ENROLLED	=ENROL
 ENROLLEE	a person who enrolls in (or is enrolled in) a class or course of study
 ENROLLEES	=ENROLLEE
+ENROLLER	=ENROL
+ENROLLERS	=ENROL
 ENROLLING	=ENROL
 ENROLLS	=ENROLL
 ENROLMENT	the act of enrolling
 ENROLS	=ENROL
+ENS	=EN
 ENSCONCE	fix firmly
 ENSCONCED	=ENSCONCE
 ENSCONCES	=ENSCONCE
@@ -1267,10 +1429,14 @@ ENSUES	=ENSUE
 ENSUING	following immediately and as a result of what went before
 ENSURE	make certain of
 ENSURED	=ENSURE
+ENSURER	=ENSURE
+ENSURERS	=ENSURE
 ENSURES	=ENSURE
 ENSURING	=ENSURE
 ENTAIL	have as a logical consequence|impose, involve, or imply as a necessary accompaniment or result
 ENTAILED	=ENTAIL
+ENTAILER	=ENTAIL
+ENTAILERS	=ENTAIL
 ENTAILING	=ENTAIL
 ENTAILS	=ENTAIL
 ENTANGLE	entrap
@@ -1282,12 +1448,15 @@ ENTELLUS	langur of southern Asia
 ENTENTE	an informal alliance between countries
 ENTENTES	=ENTENTE
 ENTER	to come or go into|become a participant
+ENTERABLE	=ENTER
 ENTERAL	of or relating to the enteron
 ENTERED	=ENTER
+ENTERER	=ENTER
+ENTERERS	=ENTER
 ENTERIC	of or relating to the enteron
 ENTERICS	rod-shaped Gram-negative bacteria
 ENTERING	=ENTER
-ENTERINGS	=ENTERING
+ENTERINGS	=ENTER
 ENTERITIS	inflammation of the intestine (especially the small intestine)
 ENTERON	the alimentary canal (especially of an embryo or a coelenterate)
 ENTERONS	=ENTERON
@@ -1307,8 +1476,11 @@ ENTHUSES	=ENTHUSE
 ENTHUSING	=ENTHUSE
 ENTICE	provoke someone to do something through promises or persuasion
 ENTICED	=ENTICE
+ENTICER	=ENTICE
+ENTICERS	=ENTICE
 ENTICES	=ENTICE
 ENTICING	=ENTICE
+ENTICINGS	=ENTICE
 ENTIRE	constituting the full quantity or extent
 ENTIRELY	to a complete degree or to the full or entire extent
 ENTIRES	=ENTIRE
@@ -1348,7 +1520,7 @@ ENTREATED	=ENTREAT
 ENTREATS	=ENTREAT
 ENTREATY	earnest or urgent request
 ENTRECOTE	cut of meat taken from between the ribs
-ENTREE	the principal dish of a meal
+ENTREE	the main dish of a meal
 ENTREES	=ENTREE
 ENTREMETS	a dish that is served with, but is subordinate to, a main course
 ENTRENCH	fix firmly or securely
@@ -1373,9 +1545,11 @@ ENUCLEATE	remove the nucleus from (a cell)
 ENUMERATE	specify individually
 ENUNCIATE	speak, pronounce, or utter in a certain way
 ENURED	made tough by habitual exposure
+ENURESIS	inability to control the flow of urine and involuntary urination
 ENVELOP	enclose or enfold completely with or as if with a covering
 ENVELOPE	a flat (usually rectangular) container for a letter, thin package, etc.
 ENVELOPED	=ENVELOP
+ENVELOPER	=ENVELOP
 ENVELOPES	=ENVELOPE
 ENVELOPS	=ENVELOP
 ENVENOM	cause to be bitter or resentful
@@ -1384,6 +1558,8 @@ ENVENOMS	=ENVENOM
 ENVIABLE	causing envy
 ENVIABLY	in an enviable manner
 ENVIED	=ENVY
+ENVIER	=ENVY
+ENVIERS	=ENVY
 ENVIES	=ENVY
 ENVIOUS	showing extreme cupidity
 ENVIOUSLY	with jealousy
@@ -1401,6 +1577,7 @@ ENVOY	a diplomat having less authority than an ambassador
 ENVOYS	=ENVOY
 ENVY	feel envious towards
 ENVYING	=ENVY
+ENVYINGS	=ENVY
 ENWRAP	enclose or enfold completely with or as if with a covering
 ENWRAPPED	=ENWRAP
 ENWRAPS	=ENWRAP
@@ -1457,6 +1634,7 @@ EPICARP	outermost layer of the pericarp of fruits as the skin of a peach or grap
 EPICARPS	=EPICARP
 EPICENTER	the point on the Earth’s surface directly above the focus of an earthquake
 EPICENTRE	the point on the Earth’s surface directly above the focus of an earthquake
+EPICLIKE	like epic
 EPICS	=EPIC
 EPICURE	a person devoted to refined sensuous enjoyment (especially good food and drink)
 EPICUREAN	a person devoted to refined sensuous enjoyment (especially good food and drink)
@@ -1470,6 +1648,8 @@ EPIDEMICS	=EPIDEMIC
 EPIDERMAL	of or relating to a cuticle or cuticula
 EPIDERMIC	of or relating to a cuticle or cuticula
 EPIDERMIS	the outer layer of the skin covering the exterior body surface of vertebrates
+EPIDURAL	on or outside the dura mater
+EPIDURALS	=EPIDURAL
 EPIGON	an inferior imitator of some distinguished writer, artist, or musician
 EPIGONE	an inferior imitator of some distinguished writer, artist, or musician
 EPIGONES	=EPIGONE
@@ -1566,7 +1746,9 @@ EQUALIZES	=EQUALIZE
 EQUALLED	=EQUAL
 EQUALLING	=EQUAL
 EQUALLY	to the same degree (often followed by ‘as’)
+EQUALNESS	=EQUAL
 EQUALS	=EQUAL
+EQUATABLE	=EQUATE
 EQUATE	consider or describe as similar, equal, or analogous
 EQUATED	=EQUATE
 EQUATES	=EQUATE
@@ -1589,6 +1771,8 @@ EQUIPAGES	=EQUIPAGE
 EQUIPMENT	an instrumentality needed for an undertaking or to perform a service
 EQUIPOISE	equality of distribution
 EQUIPPED	provided or fitted out with what is necessary or useful or appropriate
+EQUIPPER	=EQUIP
+EQUIPPERS	=EQUIP
 EQUIPPING	the act of equiping with weapons in preparation for war
 EQUIPS	=EQUIP
 EQUISETUM	horsetails
@@ -1597,6 +1781,7 @@ EQUITABLY	in an equitable manner
 EQUITIES	=EQUITY
 EQUITY	the difference between the market value of a property and the claims held against it
 EQUIVOCAL	open to two or more interpretations
+ER	a sound made while thinking
 ERA	a period marked by distinctive character or reckoned from a fixed point or event
 ERADICATE	kill in large numbers
 ERAS	=ERA
@@ -1611,20 +1796,31 @@ ERASURE	a correction made by erasing
 ERASURES	=ERASURE
 ERBIUM	a trivalent metallic element of the rare earth group
 ERBIUMS	=ERBIUM
+ERE	before, in old writing
 ERECT	construct, build, or erect|upright in position or posture
+ERECTABLE	=ERECT
 ERECTED	=ERECT
 ERECTER	=ERECT
+ERECTERS	=ERECT
 ERECTILE	capable of being raised to an upright position
 ERECTING	=ERECT
+ERECTION	a structure that has been erected
+ERECTIONS	=ERECTION
 ERECTLY	in a straight-backed manner
 ERECTNESS	the property of being upright in posture
+ERECTOR	=ERECT
+ERECTORS	=ERECT
 ERECTS	=ERECT
+ERED	=ERE
+ERELONG	soon, in old writing
 EREMITE	a Christian recluse
 EREMITES	=EREMITE
 EREMITIC	of or relating to or befitting eremites or their practices of hermitic living
 EREMITISM	monasticism characterized by solitude in which the social dimension of life is sacrificed to the primacy of religious experience
+ERES	=ERE
 ERETHISM	an abnormally high degree of irritability or sensitivity to stimulation of an organ or body part
 ERETHISMS	=ERETHISM
+ERF	a plot of land, in South Africa
 ERG	a cgs unit of work or energy
 ERGO	(used as a sentence connector) therefore or consequently
 ERGODIC	positive recurrent aperiodic state of stochastic systems
@@ -1640,48 +1836,61 @@ ERICA	any plant of the genus Erica
 ERICAS	=ERICA
 ERIGERON	cosmopolitan genus of usually perennial herbs with flowers that resemble asters
 ERIGERONS	=ERIGERON
+ERING	=ERE
 ERINGO	any plant of the genus Eryngium
 ERINGOES	=ERINGO
 ERINGOS	=ERINGO
 ERISTIC	a person who disputes
 ERISTICAL	given to disputation for its own sake and often employing specious arguments
 ERISTICS	=ERISTIC
+ERK	a low-ranking airman, in old slang
+ERKS	=ERK
 ERLANG	a unit of traffic intensity in a telephone system
 ERLANGS	=ERLANG
+ERM	a sound made while thinking
 ERMINE	the expensive white fur of the ermine
 ERMINES	=ERMINE
 ERN	bulky greyish-brown eagle with a short wedge-shaped white tail
 ERNE	bulky greyish-brown eagle with a short wedge-shaped white tail
 ERNES	=ERNE
 ERNS	=ERN
+ERODABLE	=ERODE
 ERODE	become ground down or deteriorate
 ERODED	worn away as by water or ice or wind
 ERODES	=ERODE
+ERODIBLE	able to be worn away
 ERODING	=ERODE
 ERODIUM	geraniums of Europe and South America and Australia especially mountainous regions
 ERODIUMS	=ERODIUM
+EROGENOUS	sensitive to sexual stimulation
 EROS	the Greek god of love
 EROSE	having an irregularly notched or toothed margin as though gnawed
 EROSES	=EROS
 EROSION	the mechanical process of wearing or grinding something down
 EROSIONS	=EROSION
 EROSIVE	wearing away by friction
+EROTICA	creative activity of no literary or artistic value other than to stimulate sexual desire
+EROTICISM	a state of anticipation of sexuality
 ERR	to make a mistake or be incorrect
+ERRABLE	=ERR
 ERRANCIES	=ERRANCY
 ERRANCY	holding views that disagree with accepted doctrine
 ERRAND	a short trip that is taken in the performance of a necessary task or mission
 ERRANDS	=ERRAND
 ERRANT	straying from the right course or from accepted standards
+ERRATA	=ERRATUM
 ERRATIC	liable to sudden unpredictable change
-ERRATUM	a mistake in printed matter resulting from mechanical failures of some kind
-ERRED	=ERR
+ERRATUM	a mistake in print
+ERRED	=ER
 ERRHINE	causing nasal discharge
-ERRING	=ERR
+ERRING	=ER
+ERRINGS	=ERR
 ERRONEOUS	containing or characterized by error
 ERROR	a wrong action attributable to bad judgment or ignorance or inattention|inadvertent incorrectness
 ERRORLESS	free from error
 ERRORS	=ERROR
 ERRS	=ERR
+ERS	=ER
 ERSATZ	artificial and inferior
 ERSATZES	=ERSATZ
 ERSE	any of several related languages of the Celts in Ireland and Scotland
@@ -1712,7 +1921,7 @@ ERYTHEMAS	=ERYTHEMA
 ERYTHRINA	any of various shrubs or shrubby trees of the genus Erythrina having trifoliate leaves and racemes of scarlet to coral red flowers and black seeds
 ERYTHRITE	a reddish mineral consisting of hydrated cobalt arsenate in monoclinic crystalline form and used in coloring glass
 ERYTHROID	relating to erythrocytes
-ES	a radioactive transuranic element produced by bombarding plutonium with neutrons
+ES	the letter S
 ESCALADE	an act of scaling by the use of ladders (especially the walls of a fortification)
 ESCALADED	=ESCALADE
 ESCALADER	someone who gains access by the use of ladders
@@ -1723,12 +1932,18 @@ ESCALATES	=ESCALATE
 ESCALATOR	a clause in a contract that provides for an increase or a decrease in wages or prices or benefits etc. depending on certain conditions
 ESCALLOP	edible muscle of mollusks having fan-shaped shells
 ESCALLOPS	=ESCALLOP
+ESCALOPE	a thin slice of meat
+ESCALOPED	=ESCALOPE
+ESCALOPES	=ESCALOPE
+ESCAPABLE	=ESCAPE
 ESCAPADE	a wild and exciting undertaking (not necessarily lawful)
 ESCAPADES	=ESCAPADE
 ESCAPE	run away from confinement|fail to experience
 ESCAPED	having escaped, especially from confinement
 ESCAPEE	someone who escapes
 ESCAPEES	=ESCAPEE
+ESCAPER	=ESCAPE
+ESCAPERS	=ESCAPE
 ESCAPES	=ESCAPE
 ESCAPING	=ESCAPE
 ESCAPISM	an inclination to retreat from unpleasant realities through diversion or fantasy
@@ -1750,6 +1965,8 @@ ESCHEAT	a reversion to the state (as the ultimate owner of property) in the abse
 ESCHEATS	=ESCHEAT
 ESCHEW	avoid and stay away from deliberately
 ESCHEWED	=ESCHEW
+ESCHEWER	=ESCHEW
+ESCHEWERS	=ESCHEW
 ESCHEWING	=ESCHEW
 ESCHEWS	=ESCHEW
 ESCOLAR	large snake mackerel with rings like spectacles around its eyes
@@ -1762,6 +1979,9 @@ ESE	the compass point midway between east and southeast
 ESES	=ESE
 ESKER	a long winding ridge of post glacial gravel and other sediment
 ESKERS	=ESKER
+ESKIES	=ESKY
+ESKY	a box that keeps drinks cold, in Australia
+ESOPHAGI	=ESOPHAGUS
 ESOPHAGUS	the passage between the pharynx and the stomach
 ESOTERIC	confined to and understandable by only an enlightened inner circle
 ESOTERICA	secrets known only to an initiated minority
@@ -1780,6 +2000,8 @@ ESPOUSAL	archaic terms for a wedding or wedding feast
 ESPOUSALS	=ESPOUSAL
 ESPOUSE	choose and follow
 ESPOUSED	=ESPOUSE
+ESPOUSER	=ESPOUSE
+ESPOUSERS	=ESPOUSE
 ESPOUSES	=ESPOUSE
 ESPOUSING	=ESPOUSE
 ESPRESSO	strong black coffee brewed by forcing hot water under pressure through finely ground coffee beans
@@ -1790,7 +2012,7 @@ ESPY	catch sight of
 ESPYING	=ESPY
 ESQUIRE	an attendant and shield bearer to a knight
 ESQUIRES	=ESQUIRE
-ESS	=ES
+ESS	the letter S
 ESSAY	an analytic or interpretive literary composition
 ESSAYED	=ESSAY
 ESSAYER	one who tries
@@ -1802,6 +2024,7 @@ ESSAYS	=ESSAY
 ESSENCE	the choicest or most essential or most vital part of some idea or experience
 ESSENCES	=ESSENCE
 ESSENTIAL	absolutely necessary|basic and fundamental
+ESSES	=ESS
 ESSONITE	a garnet ranging in color from yellow to brown
 ESSONITES	=ESSONITE
 EST	standard time in the 5th time zone west of Greenwich, reckoned at the 75th meridian
@@ -1842,9 +2065,13 @@ ESTRANGED	caused to be unloved
 ESTRANGES	=ESTRANGE
 ESTRIOL	a naturally occurring estrogenic hormone
 ESTRIOLS	=ESTRIOL
+ESTROGEN	a general term for female steroid sex hormones that are secreted by the ovary and responsible for typical female sexual characteristics
+ESTROGENS	=ESTROGEN
 ESTRONE	a naturally occurring weak estrogenic hormone secreted by the mammalian ovary
 ESTRONES	=ESTRONE
 ESTROUS	(of lower mammals) showing or in a state of estrus
+ESTRUS	applies to nonhuman mammals: a state or period of heightened sexual arousal and activity
+ESTRUSES	=ESTRUS
 ESTS	=EST
 ESTUARIAL	of or relating to or found in estuaries
 ESTUARIES	=ESTUARY
@@ -1852,7 +2079,8 @@ ESTUARINE	of or relating to or found in estuaries
 ESTUARY	the wide part of a river where it nears the sea
 ESURIENCE	excessive desire to eat
 ESURIENT	extremely hungry
-ETA	the 7th letter of the Greek alphabet
+ET	ate, in some dialects
+ETA	a letter of the Greek alphabet
 ETAGERE	a piece of furniture with open shelves for displaying small ornaments
 ETAGERES	=ETAGERE
 ETAMIN	a soft cotton or worsted fabric with an open mesh
@@ -1868,7 +2096,7 @@ ETCHER	someone who etches
 ETCHERS	=ETCHER
 ETCHES	=ETCH
 ETCHING	=ETCH
-ETCHINGS	=ETCHING
+ETCHINGS	=ETCH
 ETERNAL	continuing forever or indefinitely
 ETERNALLY	for a limitless time
 ETERNISE	make famous forever
@@ -1878,6 +2106,7 @@ ETERNITY	time without end
 ETERNIZE	cause to continue indefinitely
 ETERNIZED	=ETERNIZE
 ETERNIZES	=ETERNIZE
+ETH	a letter once used in English for the sound “th”
 ETHANAL	a colorless volatile water-soluble liquid aldehyde used chiefly in the manufacture of acetic acid and perfumes and drugs
 ETHANALS	=ETHANAL
 ETHANE	a colorless odorless alkane gas used as fuel
@@ -1887,7 +2116,7 @@ ETHANOL	the intoxicating agent in fermented and distilled liquors
 ETHANOLS	=ETHANOL
 ETHENE	a flammable colorless gaseous alkene
 ETHENES	=ETHENE
-ETHER	the fifth and highest element after air and earth and fire and water
+ETHER	=ETH
 ETHEREAL	characterized by lightness and insubstantiality
 ETHERIFY	change into an ether
 ETHERISE	anesthetize with ether
@@ -1896,7 +2125,7 @@ ETHERISES	=ETHERISE
 ETHERIZE	anesthetize with ether
 ETHERIZED	=ETHERIZE
 ETHERIZES	=ETHERIZE
-ETHERS	=ETHER
+ETHERS	=ETH
 ETHIC	the principles of right and wrong that are accepted by an individual or a social group
 ETHICAL	of or relating to the philosophical study of ethics
 ETHICALLY	in an ethical manner
@@ -1921,6 +2150,7 @@ ETHNOSES	=ETHNOS
 ETHOLOGY	the branch of zoology that studies the behavior of animals in their natural habitats
 ETHOS	the distinctive spirit of a culture or an era
 ETHOSES	=ETHOS
+ETHS	=ETH
 ETHYL	the univalent hydrocarbon radical C2H5 derived from ethane by the removal of one hydrogen atom
 ETHYLENE	a flammable colorless gaseous alkene
 ETHYLENES	=ETHYLENE
@@ -1946,7 +2176,9 @@ EUCALYPT	a tree of the genus Eucalyptus
 EUCALYPTS	=EUCALYPT
 EUCARYOTE	an organism with cells characteristic of all life forms except primitive microorganisms such as bacteria
 EUCHRE	a card game similar to ecarte
+EUCHRED	=EUCHRE
 EUCHRES	=EUCHRE
+EUCHRING	=EUCHRE
 EUCLIDEAN	relating to geometry as developed by Euclid
 EUCLIDIAN	relating to geometry as developed by Euclid
 EUDAEMON	a benevolent spirit
@@ -1967,6 +2199,7 @@ EUKARYOTE	an organism with cells characteristic of all life forms except primiti
 EULOGIES	=EULOGY
 EULOGISE	praise formally and eloquently
 EULOGISED	=EULOGISE
+EULOGISER	=EULOGISE
 EULOGISES	=EULOGISE
 EULOGIST	an orator who delivers eulogies or panegyrics
 EULOGISTS	=EULOGIST
@@ -1974,10 +2207,12 @@ EULOGIUM	a formal expression of praise for someone who has died recently
 EULOGIUMS	=EULOGIUM
 EULOGIZE	praise formally and eloquently
 EULOGIZED	=EULOGIZE
+EULOGIZER	=EULOGIZE
 EULOGIZES	=EULOGIZE
 EULOGY	a formal expression of praise for someone who has died recently
 EUONYMUS	widely distributed chiefly evergreen shrubs or small trees or vines
 EUPHEMISE	refer to something with a euphemism
+EUPHEMISM	a mild word used in place of a harsh one
 EUPHEMIZE	refer to something with a euphemism
 EUPHONIC	of or relating to or characterized by euphony
 EUPHONIES	=EUPHONY
@@ -2007,6 +2242,7 @@ EUROS	=EURO
 EURYTHMY	the interpretation in harmonious bodily movements of the rhythm of musical compositions
 EUTECTIC	a mixture of substances having a minimum melting point
 EUTECTICS	=EUTECTIC
+EUTHANIZE	end a sick animal’s life gently
 EUTHENICS	the study of methods of improving human well-being and efficient functioning by improving environmental conditions
 EUTHERIAN	mammals having a placenta
 EUTROPHIC	of a lake or other body of water rich in nutrients and subject to eutrophication
@@ -2014,10 +2250,14 @@ EVACUANT	strongly laxative
 EVACUATE	move out of an unsafe location into safety
 EVACUATED	=EVACUATE
 EVACUATES	=EVACUATE
+EVACUATOR	=EVACUATE
 EVACUEE	a person who has been evacuated from a dangerous place
 EVACUEES	=EVACUEE
+EVADABLE	=EVADE
 EVADE	avoid or try to avoid fulfilling, answering, or performing (duties, questions, or issues)
 EVADED	=EVADE
+EVADER	=EVADE
+EVADERS	=EVADE
 EVADES	=EVADE
 EVADING	=EVADE
 EVALUATE	evaluate or estimate the nature, quality, ability, extent, or significance of
@@ -2036,22 +2276,29 @@ EVASIONS	=EVASION
 EVASIVE	deliberately vague or ambiguous
 EVASIVELY	with evasion
 EVE	the day before
+EVEN	in spite of|to a greater degree or extent
+EVENED	=EVEN
+EVENER	=EVEN
+EVENEST	=EVEN
 EVENFALL	the time of day immediately following sunset
 EVENFALLS	=EVENFALL
 EVENING	the latter part of the day
 EVENINGS	=EVENING
 EVENLY	in equal amounts or shares
 EVENNESS	the parity of even numbers (divisible by two)
+EVENS	=EVEN
 EVENSONG	the sixth of the seven canonical hours of the divine office
 EVENSONGS	=EVENSONG
 EVENT	something that happens at a given place and time
 EVENTFUL	full of events or incidents
 EVENTIDE	the latter part of the day
 EVENTIDES	=EVENTIDE
+EVENTLESS	without event
 EVENTS	=EVENT
 EVENTUAL	expected to follow in the indefinite future from causes already operating
 EVENTUATE	come out in the end
 EVER	at any time|at all times
+EVERGLADE	a large grassy swamp
 EVERGREEN	a plant having foliage that persists and remains green throughout the year
 EVERMORE	at any future time
 EVERSION	the position of being turned outward
@@ -2061,9 +2308,11 @@ EVERTED	=EVERT
 EVERTING	=EVERT
 EVERTS	=EVERT
 EVERY	each and all of the members of a group considered singly and without exception|each and all of a series of entities or intervals as specified
+EVERYBODY	all people
 EVERYDAY	found in the ordinary course of events
 EVERYMAN	the ordinary person
 EVERYMEN	=EVERYMAN
+EVERYONE	all people
 EVES	=EVE
 EVICT	expel or eject without recourse to legal process
 EVICTED	=EVICT
@@ -2096,35 +2345,50 @@ EVOCATION	imaginative re-creation
 EVOCATIVE	serving to bring to mind
 EVOKE	call forth (emotions, feelings, and responses)|evoke or provoke to appear or occur
 EVOKED	=EVOKE
+EVOKER	=EVOKE
+EVOKERS	=EVOKE
 EVOKES	=EVOKE
 EVOKING	=EVOKE
 EVOLUTION	a process in which something passes by degrees to a different stage
+EVOLVABLE	=EVOLVE
 EVOLVE	work out|undergo development or evolution
 EVOLVED	=EVOLVE
+EVOLVER	=EVOLVE
+EVOLVERS	=EVOLVE
 EVOLVES	=EVOLVE
 EVOLVING	=EVOLVE
+EW	a sound of disgust
 EWE	female sheep
-EWER	an open vessel with a handle and a spout for pouring
-EWERS	=EWER
+EWER	=EW
+EWERS	=EW
 EWES	=EWE
+EWEST	=EW
+EX	a former husband, wife or partner
 EXABYTE	a unit of information equal to 1000 petabytes or 10^18 bytes
 EXABYTES	=EXABYTE
 EXACT	marked by strict and particular and complete accordance with fact|characterized by perfect conformity to fact or truth
 EXACTA	a bet that you can pick the first and second finishers in the right order
+EXACTABLE	=EXACT
 EXACTAS	=EXACTA
 EXACTED	=EXACT
 EXACTER	=EXACT
+EXACTERS	=EXACT
 EXACTEST	=EXACT
 EXACTING	=EXACT
 EXACTION	act of demanding or levying by force or authority
 EXACTIONS	=EXACTION
 EXACTLY	indicating exactness or preciseness
 EXACTNESS	the quality of being exact
+EXACTOR	=EXACT
+EXACTORS	=EXACT
 EXACTS	=EXACT
 EXACUM	genus of tropical Asiatic and African plants: especially Persian violets
 EXACUMS	=EXACUM
 EXALT	praise, glorify, or honor
 EXALTED	of high moral or intellectual value
+EXALTEDLY	=EXALTED
+EXALTER	=EXALT
+EXALTERS	=EXALT
 EXALTING	=EXALT
 EXALTS	=EXALT
 EXAM	a set of questions or exercises evaluating skill or knowledge
@@ -2139,7 +2403,9 @@ EXAMINERS	=EXAMINER
 EXAMINES	=EXAMINE
 EXAMINING	=EXAMINE
 EXAMPLE	an item of information that is typical of a class or group|a representative form or pattern
+EXAMPLED	=EXAMPLE
 EXAMPLES	=EXAMPLE
+EXAMPLING	=EXAMPLE
 EXAMS	=EXAM
 EXANIMATE	deprived of life
 EXANTHEM	eruption on the skin occurring as a symptom of a disease
@@ -2154,6 +2420,8 @@ EXCAVATES	=EXCAVATE
 EXCAVATOR	a workman who excavates for foundations of buildings or for quarrying
 EXCEED	be greater in scope or size than some standard|be superior or better than some standard
 EXCEEDED	=EXCEED
+EXCEEDER	=EXCEED
+EXCEEDERS	=EXCEED
 EXCEEDING	=EXCEED
 EXCEEDS	=EXCEED
 EXCEL	distinguish oneself
@@ -2166,6 +2434,8 @@ EXCEPT	take exception to
 EXCEPTED	=EXCEPT
 EXCEPTING	=EXCEPT
 EXCEPTION	a deliberate act of omission|an instance that does not conform to a rule or generalization
+EXCEPTOR	=EXCEPT
+EXCEPTORS	=EXCEPT
 EXCEPTS	=EXCEPT
 EXCERPT	a passage selected from a larger work
 EXCERPTED	=EXCERPT
@@ -2178,6 +2448,7 @@ EXCHANGED	=EXCHANGE
 EXCHANGER	one whose business is to exchange the money of one country for that of another country
 EXCHANGES	=EXCHANGE
 EXCHEQUER	the funds of a government or institution or individual
+EXCISABLE	=EXCISE
 EXCISE	remove by erasing or crossing out or as if by drawing a line
 EXCISED	=EXCISE
 EXCISEMAN	someone who collects taxes for the government
@@ -2187,23 +2458,33 @@ EXCISING	=EXCISE
 EXCISION	the omission that is made when an editorial change shortens a written passage
 EXCISIONS	=EXCISION
 EXCITABLE	easily excited
+EXCITABLY	=EXCITABLE
 EXCITANT	a drug that temporarily quickens some vital process
 EXCITANTS	=EXCITANT
 EXCITE	arouse or elicit a feeling|act as a stimulant
 EXCITED	(of persons) excessively affected by emotion|in an aroused state
 EXCITEDLY	with excitement
+EXCITER	=EXCITE
+EXCITERS	=EXCITE
 EXCITES	=EXCITE
 EXCITING	creating or arousing excitement|stimulating interest and discussion
+EXCITOR	=EXCITE
+EXCITORS	=EXCITE
 EXCLAIM	utter aloud|state or announce
 EXCLAIMED	=EXCLAIM
+EXCLAIMER	=EXCLAIM
 EXCLAIMS	=EXCLAIM
 EXCLUDE	prevent from being included or considered or accepted|prevent from entering
 EXCLUDED	=EXCLUDE
+EXCLUDER	=EXCLUDE
+EXCLUDERS	=EXCLUDE
 EXCLUDES	=EXCLUDE
 EXCLUDING	=EXCLUDE
 EXCLUSION	the state of being excluded
 EXCLUSIVE	not divided or shared with others
 EXCORIATE	express strong disapproval of
+EXCREMENT	waste matter (as urine or sweat but especially feces) discharged from the body
+EXCRETA	waste matter (as urine or sweat but especially feces) discharged from the body
 EXCRETE	eliminate from the body
 EXCRETED	=EXCRETE
 EXCRETES	=EXCRETE
@@ -2216,11 +2497,15 @@ EXCURSIVE	tending to depart from the main point or cover a wide range of subject
 EXCURSUS	a message that departs from the main subject
 EXCUSABLE	capable of being overlooked
 EXCUSABLY	in an excusable manner or to an excusable degree
-EXCUSED	granted exemption
+EXCUSE	accept an excuse for
+EXCUSED	=EXCUSE
 EXCUSER	a person who pardons or forgives or excuses a fault or offense
 EXCUSERS	=EXCUSER
+EXCUSES	=EXCUSE
+EXCUSING	=EXCUSE
 EXEC	the chief executive department of the United States government
 EXECRABLE	of very poor quality or condition
+EXECRABLY	=EXECRABLE
 EXECRATE	find repugnant
 EXECRATED	=EXECRATE
 EXECRATES	=EXECRATE
@@ -2228,6 +2513,8 @@ EXECS	=EXEC
 EXECUTANT	a performer (usually of musical works)
 EXECUTE	kill as a means of socially sanctioned punishment
 EXECUTED	=EXECUTE
+EXECUTER	=EXECUTE
+EXECUTERS	=EXECUTE
 EXECUTES	=EXECUTE
 EXECUTING	=EXECUTE
 EXECUTION	putting a condemned person to death
@@ -2235,6 +2522,7 @@ EXECUTIVE	a person responsible for the administration of a business
 EXECUTOR	a person appointed by a testator to carry out the terms of the will
 EXECUTORS	=EXECUTOR
 EXECUTRIX	a woman executor
+EXED	=EX
 EXEGESIS	an explanation or critical interpretation (especially of the Bible)
 EXEGETE	a person skilled in exegesis (especially of religious texts)
 EXEGETES	=EXEGETE
@@ -2260,17 +2548,21 @@ EXERTING	=EXERT
 EXERTION	use of physical or mental energy
 EXERTIONS	=EXERTION
 EXERTS	=EXERT
+EXES	=EX
 EXEUNT	they leave the stage
 EXFOLIATE	spread by opening the leaves of
+EXHALABLE	=EXHALE
 EXHALE	expel air
 EXHALED	=EXHALE
 EXHALES	=EXHALE
 EXHALING	=EXHALE
 EXHAUST	wear out completely|use up (resources or materials)
 EXHAUSTED	drained of energy or effectiveness
+EXHAUSTER	=EXHAUST
 EXHAUSTS	=EXHAUST
 EXHIBIT	show an attribute, property, knowledge, or skill|to show, make visible or apparent
 EXHIBITED	=EXHIBIT
+EXHIBITER	=EXHIBIT
 EXHIBITOR	someone who organizes an exhibit for others to see
 EXHIBITS	=EXHIBIT
 EXHORT	spur on or encourage especially by cheers and shouts
@@ -2281,15 +2573,21 @@ EXHUME	dig up for reburial or for medical investigation
 EXHUMED	=EXHUME
 EXHUMES	=EXHUME
 EXHUMING	=EXHUME
+EXIGENCE	an urgent need
+EXIGENCES	=EXIGENCE
 EXIGENCY	a pressing or urgent situation
 EXIGENT	demanding attention
 EXIGUITY	the quality of being meager
 EXIGUOUS	extremely scanty
+EXILABLE	=EXILE
 EXILE	expel from a country
 EXILED	=EXILE
+EXILER	=EXILE
+EXILERS	=EXILE
 EXILES	=EXILE
 EXILIC	of or relating to a period of exile
 EXILING	=EXILE
+EXING	=EX
 EXIST	have an existence, be extant
 EXISTED	=EXIST
 EXISTENCE	the state or fact of existing
@@ -2299,6 +2597,7 @@ EXISTS	=EXIST
 EXIT	an opening that permits escape or release
 EXITED	=EXIT
 EXITING	=EXIT
+EXITLESS	without exit
 EXITS	=EXIT
 EXOCARP	outermost layer of the pericarp of fruits as the skin of a peach or grape
 EXOCARPS	=EXOCARP
@@ -2322,6 +2621,7 @@ EXOGENS	=EXOGEN
 EXON	sequence of a gene’s DNA that transcribes into protein structures
 EXONERATE	pronounce not guilty of criminal charges
 EXONS	=EXON
+EXOPLANET	a planet that circles another star
 EXORCISE	expel through adjuration or prayers
 EXORCISED	=EXORCISE
 EXORCISER	someone who practices exorcism
@@ -2339,7 +2639,9 @@ EXOSPHERE	the outermost atmospheric layer
 EXOSTOSIS	a benign outgrowth from a bone (usually covered with cartilage)
 EXOTERIC	suitable for the general public
 EXOTIC	being or from or characteristic of another place or part of the world
+EXOTICA	strange and unusual things
 EXOTICISM	the quality of being exotic
+EXOTICS	=EXOTIC
 EXOTISM	the quality of being exotic
 EXOTISMS	=EXOTISM
 EXOTOXIN	a toxin that is secreted by microorganisms into the surrounding medium
@@ -2347,7 +2649,11 @@ EXOTOXINS	=EXOTOXIN
 EXOTROPIA	strabismus in which one or both eyes are directed outward
 EXPAND	extend in one or more directions|become larger in size or volume or quantity
 EXPANDED	increased in extent or size or bulk or scope
+EXPANDER	=EXPAND
+EXPANDERS	=EXPAND
 EXPANDING	=EXPAND
+EXPANDOR	=EXPAND
+EXPANDORS	=EXPAND
 EXPANDS	=EXPAND
 EXPANSE	a wide scope
 EXPANSES	=EXPANSE
@@ -2360,14 +2666,20 @@ EXPATS	=EXPAT
 EXPECT	regard something as probable or likely|consider obligatory
 EXPECTANT	marked by eager anticipation
 EXPECTED	considered likely or probable to happen or arrive
+EXPECTER	=EXPECT
+EXPECTERS	=EXPECT
 EXPECTING	=EXPECT
 EXPECTS	=EXPECT
 EXPEDIENT	serving to promote your interest
 EXPEDITE	speed up the progress of
 EXPEDITED	=EXPEDITE
+EXPEDITER	=EXPEDITE
 EXPEDITES	=EXPEDITE
+EXPEDITOR	=EXPEDITE
 EXPEL	force to leave or move out
 EXPELLED	=EXPEL
+EXPELLER	=EXPEL
+EXPELLERS	=EXPEL
 EXPELLING	=EXPEL
 EXPELS	=EXPEL
 EXPEND	use up, consume fully
@@ -2391,19 +2703,29 @@ EXPIATED	=EXPIATE
 EXPIATES	=EXPIATE
 EXPIATING	=EXPIATE
 EXPIATION	compensation for a wrong
+EXPIATOR	=EXPIATE
+EXPIATORS	=EXPIATE
 EXPIATORY	having power to atone for or offered by way of expiation or propitiation
+EXPIRABLE	=EXPIRE
 EXPIRE	lose validity
 EXPIRED	=EXPIRE
+EXPIRER	=EXPIRE
+EXPIRERS	=EXPIRE
 EXPIRES	=EXPIRE
 EXPIRIES	=EXPIRY
 EXPIRING	=EXPIRE
 EXPIRY	a coming to an end of a contract period
 EXPLAIN	make plain and comprehensible
 EXPLAINED	=EXPLAIN
+EXPLAINER	=EXPLAIN
 EXPLAINS	=EXPLAIN
+EXPLETIVE	a word or phrase conveying no independent meaning but added to fill out a sentence or metrical line
 EXPLICATE	make plain and comprehensible
+EXPLICIT	in accordance with fact or the primary meaning of a term
 EXPLODE	cause to burst with a violent release of energy|burst outward, usually with noise
 EXPLODED	=EXPLODE
+EXPLODER	=EXPLODE
+EXPLODERS	=EXPLODE
 EXPLODES	=EXPLODE
 EXPLODING	=EXPLODE
 EXPLOIT	use or manipulate to one’s advantage|draw from
@@ -2428,8 +2750,11 @@ EXPORTERS	=EXPORTER
 EXPORTING	=EXPORT
 EXPORTS	=EXPORT
 EXPOS	=EXPO
+EXPOSABLE	=EXPOSE
 EXPOSE	expose or make accessible to some action or influence|make known to the public information that was previously known only to a few people or that was meant to be kept a secret
 EXPOSED	with no protection or shield
+EXPOSER	=EXPOSE
+EXPOSERS	=EXPOSE
 EXPOSES	=EXPOSE
 EXPOSING	=EXPOSE
 EXPOSIT	state
@@ -2450,6 +2775,8 @@ EXPRESSLY	with specific intentions
 EXPULSION	the act of forcing out someone or something
 EXPUNGE	remove by erasing or crossing out or as if by drawing a line
 EXPUNGED	=EXPUNGE
+EXPUNGER	=EXPUNGE
+EXPUNGERS	=EXPUNGE
 EXPUNGES	=EXPUNGE
 EXPUNGING	=EXPUNGE
 EXPURGATE	edit by omitting or modifying parts considered indelicate
@@ -2463,6 +2790,8 @@ EXTANT	still in existence
 EXTEMPORE	with little or no preparation or forethought
 EXTEND	extend in scope or range or area|stretch out over a distance, space, time, or scope
 EXTENDED	relatively long in duration
+EXTENDER	=EXTEND
+EXTENDERS	=EXTEND
 EXTENDING	=EXTEND
 EXTENDS	=EXTEND
 EXTENSILE	capable of being protruded or stretched or opened out
@@ -2480,6 +2809,7 @@ EXTERNAL	happening or arising or located outside or beyond some limits or especi
 EXTERNALS	=EXTERNAL
 EXTERNS	=EXTERN
 EXTINCT	no longer in existence
+EXTINCTS	=EXTINCT
 EXTIRPATE	destroy completely, as if down to the roots
 EXTOL	praise, glorify, or honor
 EXTOLLED	=EXTOL
@@ -2516,6 +2846,8 @@ EXTRINSIC	not forming an essential part of a thing or arising or originating fro
 EXTROVERT	a person concerned more with practical realities than with inner thoughts and feelings
 EXTRUDE	form or shape by forcing through an opening
 EXTRUDED	=EXTRUDE
+EXTRUDER	=EXTRUDE
+EXTRUDERS	=EXTRUDE
 EXTRUDES	=EXTRUDE
 EXTRUDING	=EXTRUDE
 EXTRUSION	something that bulges out or is protuberant or projects from its surroundings
@@ -2534,8 +2866,10 @@ EXULTANT	joyful and proud especially because of triumph or success
 EXULTED	=EXULT
 EXULTING	=EXULT
 EXULTS	=EXULT
+EXURB	an area beyond the suburbs
 EXURBIA	a residential area outside of a city and beyond suburbia
 EXURBIAS	=EXURBIA
+EXURBS	=EXURB
 EXUVIAE	cast-off skins or coverings of various organisms during ecdysis
 EXUVIAL	of or relating to the cast-off skins or cuticles of various animals
 EXUVIATE	cast off hair, skin, horn, or feathers
@@ -2545,6 +2879,7 @@ EYAS	an unfledged or nestling hawk
 EYASES	=EYAS
 EYASS	=EYAS
 EYE	the organ of sight
+EYEABLE	=EYE
 EYEBALL	the ball-shaped capsule containing the vertebrate eye
 EYEBALLED	=EYEBALL
 EYEBALLS	=EYEBALL
@@ -2574,9 +2909,12 @@ EYELIDS	=EYELID
 EYELIKE	suggesting an eye or eyes
 EYELINER	makeup applied to emphasize the shape of the eyes
 EYELINERS	=EYELINER
+EYEOPENER	a surprising thing that teaches you something
 EYEPATCH	a protective cloth covering for an injured eye
 EYEPIECE	combination of lenses at the viewing end of optical instruments
 EYEPIECES	=EYEPIECE
+EYER	=EYE
+EYERS	=EYE
 EYES	opinion or judgment
 EYESHADE	a brim that projects to the front to shade the eyes
 EYESHADES	=EYESHADE
@@ -2585,9 +2923,12 @@ EYESHOT	the range of the eye
 EYESHOTS	=EYESHOT
 EYESIGHT	normal use of the faculty of vision
 EYESIGHTS	=EYESIGHT
+EYESORE	something very ugly and offensive
+EYESORES	=EYESORE
 EYESPOT	an eyelike marking (as on the wings of some butterflies)
 EYESPOTS	=EYESPOT
 EYESTRAIN	a tiredness of the eyes caused by prolonged close work by a person with an uncorrected vision problem
+EYETEETH	=EYETOOTH
 EYETOOTH	one of the four pointed conical teeth located between the incisors and the premolars
 EYEWASH	lotion consisting of a solution used as a cleanser for the eyes
 EYEWASHES	=EYEWASH

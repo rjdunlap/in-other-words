@@ -8,6 +8,7 @@ CABALISMS	=CABALISM
 CABALIST	a member of a cabal
 CABALISTS	=CABALIST
 CABALLED	=CABAL
+CABALLERO	a Spanish gentleman
 CABALLING	=CABAL
 CABALS	=CABAL
 CABANA	a small tent used as a dressing room beside the sea or a swimming pool
@@ -23,6 +24,7 @@ CABBALAH	an esoteric or occult matter resembling the Kabbalah that is traditiona
 CABBALAHS	=CABBALAH
 CABBALAS	=CABBALA
 CABBED	=CAB
+CABBIE	a taxi driver
 CABBIES	=CABBY
 CABBING	=CAB
 CABBY	someone who drives a taxi for a living
@@ -39,10 +41,14 @@ CABINETS	=CABINET
 CABINING	=CABIN
 CABINS	=CABIN
 CABLE	a telegram sent abroad
+CABLECAST	a broadcast by cable television
 CABLED	=CABLE
 CABLEGRAM	a telegram sent abroad
+CABLER	=CABLE
+CABLERS	=CABLE
 CABLES	=CABLE
 CABLING	=CABLE
+CABLINGS	=CABLE
 CABMAN	someone who drives a taxi for a living
 CABMEN	=CABMAN
 CABOCHON	a highly polished gem that is cut convexly but without facets
@@ -66,6 +72,8 @@ CACHALOTS	=CACHALOT
 CACHE	a hidden storage space (for money or provisions or weapons)
 CACHECTIC	relating to or having the symptoms of cachexia
 CACHED	=CACHE
+CACHEPOT	an ornamental pot for a plant
+CACHEPOTS	=CACHEPOT
 CACHES	=CACHE
 CACHET	an indication of approved or superior status
 CACHETS	=CACHET
@@ -108,6 +116,8 @@ CADAVERS	=CADAVER
 CADDIE	an attendant who carries the golf clubs for a player
 CADDIED	=CADDY
 CADDIES	=CADDY
+CADDISH	offensively discourteous
+CADDISHLY	=CADDISH
 CADDY	a can for storing tea
 CADDYING	=CADDY
 CADENCE	the accent in a metrical foot of verse
@@ -133,7 +143,8 @@ CADRE	a small unit serving as part of or as the nucleus of a larger political mo
 CADRES	=CADRE
 CADS	=CAD
 CADUCEAN	of or relating to a caduceus
-CADUCEUS	an insignia used by the medical profession
+CADUCEI	=CADUCEUS
+CADUCEUS	a staff with two snakes round it
 CADUCOUS	shed at an early stage of development
 CAECAL	of or like a cecum
 CAECILIAN	any of the small slender limbless burrowing wormlike amphibians of the order Gymnophiona
@@ -151,6 +162,7 @@ CAESURAS	=CAESURA
 CAFE	a small restaurant where drinks and snacks are sold
 CAFES	=CAFE
 CAFETERIA	a restaurant where you serve yourself and pay a cashier
+CAFETIERE	a coffee pot with a plunger
 CAFF	informal British term for a cafe
 CAFFEIN	a bitter alkaloid found in coffee and tea that is responsible for their stimulating effects
 CAFFEINE	a bitter alkaloid found in coffee and tea that is responsible for their stimulating effects
@@ -162,13 +174,16 @@ CAFTAN	a woman’s dress style that imitates the caftan cloaks worn by men in th
 CAFTANS	=CAFTAN
 CAGE	an enclosure made or wire or metal bars in which birds or animals can be kept
 CAGED	=CAGE
+CAGELIKE	like cage
 CAGER	an athlete who plays basketball
 CAGERS	=CAGER
 CAGES	=CAGE
 CAGEY	showing self-interest and shrewdness in dealing with others
+CAGEYNESS	=CAGEY
 CAGIER	=CAGY
 CAGIEST	=CAGY
 CAGILY	in a cagey manner
+CAGINESS	=CAGY
 CAGING	=CAGE
 CAGOULE	lightweight parka
 CAGOULES	=CAGOULE
@@ -189,6 +204,8 @@ CAITIFF	a cowardly and despicable person
 CAITIFFS	=CAITIFF
 CAJOLE	influence or urge by gentle urging, caressing, or flattering
 CAJOLED	=CAJOLE
+CAJOLER	=CAJOLE
+CAJOLERS	=CAJOLE
 CAJOLERY	flattery intended to persuade
 CAJOLES	=CAJOLE
 CAJOLING	=CAJOLE
@@ -200,6 +217,7 @@ CAKEWALK	a strutting dance based on a march
 CAKEWALKS	=CAKEWALK
 CAKING	=CAKE
 CALABASH	round gourd of the calabash tree
+CALABOOSE	a jail
 CALADIUM	any plant of the genus Caladium cultivated for their ornamental foliage variously patterned in white or pink or red
 CALADIUMS	=CALADIUM
 CALAMARI	squid prepared as food
@@ -236,6 +254,7 @@ CALCITIC	of or relating to or containing calcite
 CALCIUM	a white metallic element that burns with a brilliant light
 CALCIUMS	=CALCIUM
 CALCULATE	make a mathematical calculation or computation|judge to be probable
+CALCULI	=CALCULUS
 CALCULOUS	relating to or caused by or having a calculus or calculi
 CALCULUS	a hard lump produced by the concretion of mineral salts
 CALDERA	a large crater caused by the violent explosion of a volcano that collapses into a depression
@@ -251,6 +270,8 @@ CALENDERS	=CALENDER
 CALENDRIC	relating to or characteristic of or used in a calendar or time measurement
 CALENDULA	any of numerous chiefly annual herbs of the genus Calendula widely cultivated for their yellow or orange flowers
 CALF	young of domestic cattle
+CALFLESS	without calf
+CALFLIKE	like calf
 CALFS	=CALF
 CALFSKIN	fine leather from the skin of a calf
 CALFSKINS	=CALFSKIN
@@ -292,7 +313,7 @@ CALLED	=CALL
 CALLER	a social or business visitor
 CALLERS	=CALLER
 CALLING	=CALL
-CALLINGS	=CALLING
+CALLINGS	=CALL
 CALLIOPE	a musical instrument consisting of a series of steam whistles played from a keyboard
 CALLIOPES	=CALLIOPE
 CALLIPER	an instrument for measuring the distance between two points (often used in the plural)
@@ -317,7 +338,7 @@ CALMED	=CALM
 CALMER	=CALM
 CALMEST	=CALM
 CALMING	=CALM
-CALMINGS	=CALMING
+CALMINGS	=CALM
 CALMLY	with self-possession (especially in times of stress)
 CALMNESS	steadiness of mind under stress
 CALMS	=CALM
@@ -378,7 +399,7 @@ CAMASES	=CAMAS
 CAMASH	any of several plants of the genus Camassia
 CAMASHES	=CAMASH
 CAMASS	=CAMAS
-CAMASSES	=CAMASS
+CAMASSES	=CAMAS
 CAMBER	a slight convexity (as of the surface of a road)
 CAMBERED	=CAMBER
 CAMBERING	=CAMBER
@@ -487,8 +508,11 @@ CANCAN	a high-kicking dance of French origin performed by a female chorus line
 CANCANS	=CANCAN
 CANCEL	postpone indefinitely or annul something that was scheduled
 CANCELED	=CANCEL
+CANCELER	=CANCEL
+CANCELERS	=CANCEL
 CANCELING	=CANCEL
 CANCELLED	=CANCEL
+CANCELLER	=CANCEL
 CANCELS	=CANCEL
 CANCER	any malignant growth or tumor caused by abnormal and uncontrolled cell division
 CANCEROUS	relating to or affected with cancer
@@ -510,8 +534,11 @@ CANDIED	=CANDY
 CANDIES	=CANDY
 CANDLE	stick of wax with a wick in the middle
 CANDLED	=CANDLE
+CANDLELIT	lit by candles
 CANDLENUT	large tree native to southeastern Asia
 CANDLEPIN	a bowling pin that is thin by comparison with a tenpin
+CANDLER	=CANDLE
+CANDLERS	=CANDLE
 CANDLES	=CANDLE
 CANDLING	=CANDLE
 CANDOR	ability to make judgments free from discrimination or dishonesty
@@ -526,6 +553,8 @@ CANEBRAKE	a dense growth of cane (especially giant cane)
 CANED	=CAN
 CANELLA	highly aromatic inner bark of the Canella winterana used as a condiment and a tonic
 CANELLAS	=CANELLA
+CANER	=CAN
+CANERS	=CAN
 CANES	=CANE
 CANESCENT	of greyish white
 CANFIELD	a form of solitaire that involves gambling
@@ -566,6 +595,7 @@ CANNIEST	=CANNY
 CANNIKIN	a wooden bucket
 CANNIKINS	=CANNIKIN
 CANNILY	with foresight
+CANNINESS	=CANNY
 CANNING	=CAN
 CANNISTER	metal container for storing dry foods such as tea or flour
 CANNOLI	crisp pastry tubes with a sweet, creamy filling
@@ -576,6 +606,7 @@ CANNONED	=CANNON
 CANNONEER	a serviceman in the artillery
 CANNONING	=CANNON
 CANNONS	=CANNON
+CANNOT	be unable to
 CANNULA	a small flexible tube inserted into a body cavity for draining off fluid or introducing medication
 CANNULAR	constituting a tube
 CANNULAS	=CANNULA
@@ -599,6 +630,7 @@ CANONIST	pertaining to or characteristic of a body of rules and principles accep
 CANONISTS	=CANONIST
 CANONIZE	declare (a dead person) to be a saint
 CANONIZED	accorded sacrosanct or authoritative standing
+CANONIZER	=CANONIZE
 CANONIZES	=CANONIZE
 CANONS	=CANON
 CANOODLE	fondle or pet affectionately
@@ -611,6 +643,7 @@ CANOPY	the transparent covering of an aircraft cockpit
 CANOPYING	=CANOPY
 CANOROUS	richly melodious
 CANS	=CAN
+CANST	can, in old writing
 CANT	stock phrases that have become nonsense through endless repetition
 CANTABILE	smooth and flowing
 CANTALA	hard fiber used in making coarse twine
@@ -630,6 +663,8 @@ CANTICLE	a hymn derived from the Bible
 CANTICLES	=CANTICLE
 CANTIER	=CANTY
 CANTIEST	=CANTY
+CANTINA	a bar, in Mexico
+CANTINAS	=CANTINA
 CANTING	=CANT
 CANTLE	the back of a saddle seat
 CANTLES	=CANTLE
@@ -656,6 +691,7 @@ CANVASSED	=CANVAS
 CANVASSER	a petitioner who solicits contributions or trade or votes
 CANVASSES	=CANVASS
 CANYON	a ravine formed by a river in an area with little rainfall
+CANYONING	=CANYON
 CANYONS	=CANYON
 CAP	a tight-fitting headdress|lie at the top of
 CAPABLE	having capacity or ability|possibly accepting or permitting
@@ -674,6 +710,8 @@ CAPELIN	very small northern fish
 CAPELINS	=CAPELIN
 CAPER	jump about playfully
 CAPERED	=CAPER
+CAPERER	=CAPER
+CAPERERS	=CAPER
 CAPERING	=CAPER
 CAPERS	=CAPER
 CAPES	=CAPE
@@ -682,6 +720,7 @@ CAPFULS	=CAPFUL
 CAPILLARY	a tube of small internal diameter
 CAPING	=CAP
 CAPITAL	assets available for use in the production of further assets|wealth in the form of money or property owned by a person or business and human resources of economic value
+CAPITALLY	=CAPITAL
 CAPITALS	=CAPITAL
 CAPITATE	the wrist bone with a rounded head shape that articulates with the 3rd metacarpus
 CAPITOL	a building occupied by a state legislature
@@ -690,6 +729,9 @@ CAPITULAR	of or pertaining to an ecclesiastical chapter
 CAPITULUM	a dense cluster of flowers or foliage
 CAPIZ	marine bivalve common in Philippine coastal waters characterized by a large thin flat translucent shell
 CAPIZES	=CAPIZ
+CAPLESS	without cap
+CAPLET	a smooth oval pill
+CAPLETS	=CAPLET
 CAPLIN	very small northern fish
 CAPLINS	=CAPLIN
 CAPO	the head of a branch of an organized crime syndicate
@@ -705,7 +747,10 @@ CAPOS	=CAPO
 CAPOTE	a long overcoat with a hood that can be pulled over the head
 CAPOTES	=CAPOTE
 CAPPED	=CAP
+CAPPER	=CAP
+CAPPERS	=CAP
 CAPPING	=CAP
+CAPPINGS	=CAP
 CAPRI	an island (part of Campania) in the Bay of Naples in southern Italy
 CAPRICCIO	an instrumental composition that doesn’t adhere to rules for any specific musical form and is played with improvisation
 CAPRICE	a sudden desire
@@ -798,6 +843,8 @@ CARATS	=CARAT
 CARAVAN	a procession (of wagons or mules or camels) traveling together in single file
 CARAVANED	=CARAVAN
 CARAVANS	=CARAVAN
+CARAVEL	a small fast sailing ship of long ago
+CARAVELS	=CARAVEL
 CARAWAY	a Eurasian plant with small white flowers yielding caraway seed
 CARAWAYS	=CARAWAY
 CARBAMATE	a salt (or ester) of carbamic acid
@@ -806,6 +853,8 @@ CARBIDES	=CARBIDE
 CARBINE	light automatic rifle
 CARBINEER	a soldier (historically a mounted soldier) who is armed with a carbine
 CARBINES	=CARBINE
+CARBOLIC	a kind of strong disinfectant
+CARBOLICS	=CARBOLIC
 CARBON	an abundant nonmetallic tetravalent element occurring in three allotropic forms: amorphous carbon and graphite and diamond
 CARBONADO	an inferior dark diamond used in industry for drilling and polishing
 CARBONARA	sauce for pasta
@@ -821,6 +870,7 @@ CARBOXYL	the univalent radical -COOH
 CARBOXYLS	=CARBOXYL
 CARBOY	a large bottle for holding corrosive liquids
 CARBOYS	=CARBOY
+CARBS	starchy or sugary foods
 CARBUNCLE	deep-red cabochon garnet cut without facets
 CARBURET	combine with carbon
 CARBURETS	=CARBURET
@@ -846,9 +896,13 @@ CARDBOARD	a stiff moderately thick paper
 CARDCASE	a small case for carrying business cards
 CARDCASES	=CARDCASE
 CARDED	=CARD
+CARDER	=CARD
+CARDERS	=CARD
 CARDIA	the opening into the stomach and that part of the stomach connected to the esophagus
 CARDIAC	of or relating to the heart
 CARDIAS	=CARDIA
+CARDIE	a cardigan
+CARDIES	=CARDIE
 CARDIGAN	knitted jacket that is fastened up the front with buttons or a zipper
 CARDIGANS	=CARDIGAN
 CARDINAL	serving as an essential component
@@ -869,10 +923,14 @@ CARE	feel concern or interest|the work of providing treatment for or attending t
 CARED	=CARE
 CAREEN	walk as if unable to control one’s movements
 CAREENED	=CAREEN
+CAREENER	=CAREEN
+CAREENERS	=CAREEN
 CAREENING	=CAREEN
 CAREENS	=CAREEN
 CAREER	the particular occupation for which you are trained|the general progression of your working or professional life
 CAREERED	=CAREER
+CAREERER	=CAREER
+CAREERERS	=CAREER
 CAREERING	=CAREER
 CAREERISM	the practice of advancing your career at the expense of your personal integrity
 CAREERIST	a professional who is intent on furthering his or her career by any possible means and often at the expense of their own integrity
@@ -882,9 +940,13 @@ CAREFUL	exercising caution or showing care or attention
 CAREFULLY	taking care or paying attention|as if with kid gloves
 CAREGIVER	a person who helps in identifying or preventing or treating illness or disability
 CARELESS	marked by lack of attention or consideration or forethought or thoroughness
+CARER	=CARE
+CARERS	=CARE
 CARES	=CARE
 CARESS	touch or stroke lightly in a loving or endearing manner
 CARESSED	=CARESS
+CARESSER	=CARESS
+CARESSERS	=CARESS
 CARESSES	=CARESS
 CARESSING	=CARESS
 CARET	a mark used by an author or editor to indicate where something is to be inserted into a text
@@ -916,17 +978,19 @@ CARINAS	=CARINA
 CARINATE	birds having keeled breastbones for attachment of flight muscles
 CARINATED	having a ridge or shaped like a ridge or suggesting the keel of a ship
 CARING	=CARE
-CARINGS	=CARING
+CARINGS	=CARE
 CARIOCA	music composed for dancing the carioca
 CARIOCAS	=CARIOCA
 CARIOUS	(of teeth) affected with cavities or decay
 CARJACK	take someone’s car from him by force, usually with the intention of stealing it
 CARJACKED	=CARJACK
+CARJACKER	a person who steals a car from its driver
 CARJACKS	=CARJACK
 CARK	disturb in mind or make uneasy or cause to be worried or alarmed
 CARKED	=CARK
 CARKING	=CARK
 CARKS	=CARK
+CARLESS	without car
 CARLOAD	a gathering of passengers sufficient to fill an automobile
 CARLOADS	=CARLOAD
 CARMAKER	a business engaged in the manufacture of automobiles
@@ -939,12 +1003,17 @@ CARNAGE	the savage and excessive killing of many people
 CARNAGES	=CARNAGE
 CARNAL	marked by the appetites and passions of the body
 CARNALISE	debase through carnal gratification
+CARNALITY	feeling morbid sexual desire or a propensity to lewdness
 CARNALIZE	represent materialistically, as in a painting or a sculpture
 CARNALLY	in a carnal manner
 CARNATION	Eurasian plant with pink to purple-red spice-scented usually double flowers
 CARNAUBA	hard yellowish to brownish wax from leaves of the carnauba palm used especially in floor waxes and polishes
 CARNAUBAS	=CARNAUBA
 CARNELIAN	a translucent red or orange variety of chalcedony
+CARNIED	=CARNY
+CARNIER	=CARNY
+CARNIES	=CARNY
+CARNIEST	=CARNY
 CARNIFIED	=CARNIFY
 CARNIFIES	=CARNIFY
 CARNIFY	become muscular or fleshy
@@ -954,6 +1023,8 @@ CARNIVORA	cats
 CARNIVORE	a terrestrial or aquatic flesh-eating mammal
 CARNOSAUR	large carnivorous bipedal dinosaur having huge claws
 CARNOTITE	a yellow radioactive mineral
+CARNY	a person who works at a carnival
+CARNYING	=CARNY
 CAROB	long pod containing small beans and sweetish edible pulp
 CAROBS	=CAROB
 CAROCHE	a luxurious carriage suitable for nobility in the 16th and 17th century
@@ -963,7 +1034,7 @@ CAROLED	=CAROL
 CAROLER	a singer of carols
 CAROLERS	=CAROLER
 CAROLING	=CAROL
-CAROLINGS	=CAROLING
+CAROLINGS	=CAROL
 CAROLLED	=CAROL
 CAROLLER	a singer of carols
 CAROLLERS	=CAROLLER
@@ -978,6 +1049,7 @@ CAROMS	=CAROM
 CAROTENE	an orange isomer of an unsaturated hydrocarbon found in many plants
 CAROTENES	=CAROTENE
 CAROTID	of or relating to either of the two major arteries supplying blood to the head and neck
+CAROTIDS	=CAROTID
 CAROTIN	an orange isomer of an unsaturated hydrocarbon found in many plants
 CAROTINS	=CAROTIN
 CAROUSAL	revelry in drinking
@@ -1007,6 +1079,10 @@ CARPETING	=CARPET
 CARPETS	=CARPET
 CARPING	persistent petty and unjustified criticism
 CARPINGS	=CARPING
+CARPOOL	share car journeys
+CARPOOLED	=CARPOOL
+CARPOOLER	=CARPOOL
+CARPOOLS	=CARPOOL
 CARPORT	garage for one or two cars consisting of a flat roof supported on poles
 CARPORTS	=CARPORT
 CARPS	=CARP
@@ -1039,9 +1115,13 @@ CARRYALLS	=CARRYALL
 CARRYCOT	box-shaped baby bed with handles (for a baby to sleep in while being carried)
 CARRYCOTS	=CARRYCOT
 CARRYING	=CARRY
+CARRYOUT	food to eat somewhere else
+CARRYOUTS	=CARRYOUT
+CARRYOVER	something left from before
 CARS	=CAR
 CARSICK	experiencing motion sickness
 CART	a heavy open wagon usually having two wheels and drawn by an animal
+CARTABLE	=CART
 CARTAGE	the work of taking something away in a cart or truck and disposing of it
 CARTAGES	=CARTAGE
 CARTE	a list of dishes available at a restaurant
@@ -1075,7 +1155,9 @@ CARVE	form by carving|engrave or cut by chipping away at a surface
 CARVED	made for or formed by carving (‘carven’ is archaic or literary)
 CARVEN	made for or formed by carving (‘carven’ is archaic or literary)
 CARVER	makes decorative wooden panels
+CARVERIES	=CARVERY
 CARVERS	=CARVER
+CARVERY	a restaurant that serves roast meat
 CARVES	=CARVE
 CARVING	a sculpture created by removing material in order to create a desired shape
 CARVINGS	=CARVING
@@ -1106,6 +1188,8 @@ CASEBOOKS	=CASEBOOK
 CASED	=CASE
 CASEIN	a milk protein used in making e.g. plastics and adhesives
 CASEINS	=CASEIN
+CASELOAD	the cases a doctor or social worker has
+CASELOADS	=CASELOAD
 CASEMENT	a window sash that is hinged (usually on one side)
 CASEMENTS	=CASEMENT
 CASEOUS	of damaged or necrotic tissue
@@ -1118,6 +1202,10 @@ CASEWORM	insect larva that constructs a protective case around its body
 CASEWORMS	=CASEWORM
 CASH	money in the form of bills or coins
 CASHABLE	able to be converted into ready money or the equivalent
+CASHBACK	money returned to a buyer
+CASHBACKS	=CASHBACK
+CASHBOOK	a record of money in and out
+CASHBOOKS	=CASHBOOK
 CASHBOX	a strongbox for holding cash
 CASHBOXES	=CASHBOX
 CASHED	=CASH
@@ -1128,10 +1216,11 @@ CASHIER	an employee of a bank who receives and pays out money
 CASHIERED	=CASHIER
 CASHIERS	=CASHIER
 CASHING	=CASH
+CASHLESS	without cash
 CASHMERE	a soft fabric made from the wool of the Cashmere goat
 CASHMERES	=CASHMERE
 CASING	=CASE
-CASINGS	=CASING
+CASINGS	=CASE
 CASINO	a public building for gambling and entertainment
 CASINOS	=CASINO
 CASK	the quantity a cask will hold
@@ -1159,6 +1248,8 @@ CASSOCKED	dressed in a cassock
 CASSOCKS	=CASSOCK
 CASSOWARY	large black flightless bird of Australia and New Guinea having a horny head crest
 CAST	put or send forth|the actors in a play
+CASTABLE	=CAST
+CASTANET	one of a pair of wooden clickers used in dancing
 CASTANETS	a percussion instrument consisting of a pair of hollow pieces of wood or bone that are made to click together in rhythm with the dance
 CASTAWAY	a person who is rejected (from society or home)
 CASTAWAYS	=CASTAWAY
@@ -1170,11 +1261,13 @@ CASTERS	=CASTER
 CASTES	=CASTE
 CASTIGATE	censure severely
 CASTING	=CAST
-CASTINGS	=CASTING
+CASTINGS	=CAST
 CASTLE	a large and stately mansion
 CASTLED	=CASTLE
 CASTLES	=CASTLE
 CASTLING	=CASTLE
+CASTOFF	something thrown away or handed on
+CASTOFFS	=CASTOFF
 CASTOR	a shaker with a perforated top for sprinkling powdered sugar
 CASTORS	=CASTOR
 CASTRATE	a man who has been castrated and is incapable of reproduction
@@ -1185,6 +1278,7 @@ CASTRATOS	=CASTRATO
 CASTS	=CAST
 CASUAL	marked by blithe unconcern
 CASUALLY	not methodically or according to plan
+CASUALS	=CASUAL
 CASUALTY	someone injured or killed or captured or missing in a military engagement
 CASUARINA	any of various trees and shrubs of the genus Casuarina having jointed stems and whorls of scalelike leaves
 CASUIST	someone whose reasoning is subtle and often specious
@@ -1244,6 +1338,7 @@ CATCALL	a cry expressing disapproval
 CATCALLED	=CATCALL
 CATCALLS	=CATCALL
 CATCH	discover or come upon accidentally, suddenly, or unexpectedly|perceive with the senses quickly, suddenly, or momentarily
+CATCHABLE	=CATCH
 CATCHALL	an enclosure or receptacle for odds and ends
 CATCHALLS	=CATCHALL
 CATCHED	=CATCH
@@ -1282,7 +1377,7 @@ CATERED	=CATER
 CATERER	someone who provides food and service (as for a party)
 CATERERS	=CATERER
 CATERING	=CATER
-CATERINGS	=CATERING
+CATERINGS	=CATER
 CATERS	=CATER
 CATERWAUL	the yowling sound made by a cat in heat
 CATFISH	flesh of scaleless food fish of the southern United States
@@ -1308,12 +1403,15 @@ CATHODES	=CATHODE
 CATHODIC	of or at or pertaining to a cathode
 CATHOLIC	free from provincial prejudices or attachments
 CATHOLICS	=CATHOLIC
+CATHOUSE	a place of prostitution
+CATHOUSES	=CATHOUSE
 CATION	a positively charged ion
 CATIONIC	of or relating to cations
 CATIONS	=CATION
 CATKIN	a cylindrical spikelike inflorescence
 CATKINATE	resembling a catkin
 CATKINS	=CATKIN
+CATLIKE	like cat
 CATLING	a long double-edged knife used for amputations
 CATLINGS	=CATLING
 CATMINT	hairy aromatic perennial herb having whorls of small white purple-spotted flowers in a terminal spike
@@ -1325,6 +1423,8 @@ CATNIP	hairy aromatic perennial herb having whorls of small white purple-spotted
 CATNIPS	=CATNIP
 CATOPTRIC	of or relating to catoptrics
 CATS	=CAT
+CATSUIT	a tight garment from neck to feet
+CATSUITS	=CATSUIT
 CATSUP	thick spicy sauce made from tomatoes
 CATSUPS	=CATSUP
 CATTAIL	tall erect herbs with sword-shaped leaves
@@ -1333,10 +1433,13 @@ CATTALO	hardy breed of cattle resulting from crossing domestic cattle with the A
 CATTALOES	=CATTALO
 CATTALOS	=CATTALO
 CATTED	=CAT
+CATTERIES	=CATTERY
+CATTERY	a place that looks after cats
 CATTIE	any of various units of weight used in southeastern Asia
 CATTIER	=CATTY
 CATTIES	=CATTY
 CATTIEST	=CATTY
+CATTILY	=CATTY
 CATTINESS	malevolence by virtue of being malicious or spiteful or nasty
 CATTING	=CAT
 CATTISH	marked by or arising from malice
@@ -1368,11 +1471,14 @@ CAULDRONS	=CAULDRON
 CAULINE	(of plants) producing a well-developed stem above ground
 CAULK	a waterproof filler and sealant that is used in building and repair to make watertight
 CAULKED	=CAULK
+CAULKER	=CAULK
+CAULKERS	=CAULK
 CAULKING	=CAULK
-CAULKINGS	=CAULKING
+CAULKINGS	=CAULK
 CAULKS	=CAULK
 CAULS	=CAUL
 CAUSA	a comprehensive term for any proceeding in a court of law whereby an individual seeks a legal remedy
+CAUSABLE	=CAUSE
 CAUSAL	involving or constituting a cause
 CAUSALGIA	a burning pain in a limb along the course of a peripheral nerve
 CAUSALITY	the relation between causes and effects
@@ -1382,8 +1488,10 @@ CAUSATIVE	producing an effect
 CAUSE	give rise to|cause to do
 CAUSED	=CAUSE
 CAUSELESS	having no justifying cause or reason
+CAUSER	=CAUSE
 CAUSERIE	light informal conversation for social occasions
 CAUSERIES	=CAUSERIE
+CAUSERS	=CAUSE
 CAUSES	=CAUSE
 CAUSEWAY	a road that is raised above water or marshland or sand
 CAUSEWAYS	=CAUSEWAY
@@ -1397,6 +1505,7 @@ CAUTERIZE	burn, sear, or freeze (tissue) using a hot iron or electric current or
 CAUTERY	an instrument or substance used to destroy tissue for medical reasons by burning it with a hot iron or an electric current or a caustic or by freezing it
 CAUTION	warn strongly|the trait of being cautious
 CAUTIONED	=CAUTION
+CAUTIONER	=CAUTION
 CAUTIONS	=CAUTION
 CAUTIOUS	showing careful forethought
 CAVALCADE	a procession of people traveling on horseback
@@ -1410,14 +1519,17 @@ CAVE	a geological formation consisting of an underground enclosure with access f
 CAVEAT	a warning against certain acts
 CAVEATS	=CAVEAT
 CAVED	=CAVE
+CAVELIKE	like cave
 CAVEMAN	someone who lives in a cave
 CAVEMEN	=CAVEMAN
 CAVENDISH	British chemist and physicist who established that water is a compound of hydrogen and oxygen and who calculated the density of the earth
+CAVER	a person who explores caves
 CAVERN	any large dark enclosed space
 CAVERNED	=CAVERN
 CAVERNING	=CAVERN
 CAVERNOUS	being or suggesting a cavern
 CAVERNS	=CAVERN
+CAVERS	=CAVER
 CAVES	=CAVE
 CAVETTO	a concave molding shaped like a quarter circle in cross section
 CAVETTOS	=CAVETTO
@@ -1431,6 +1543,7 @@ CAVILED	=CAVIL
 CAVILER	a disputant who quibbles
 CAVILERS	=CAVILER
 CAVILING	=CAVIL
+CAVILINGS	=CAVIL
 CAVILLED	=CAVIL
 CAVILLER	a disputant who quibbles
 CAVILLERS	=CAVILLER
@@ -1442,12 +1555,15 @@ CAVITIES	=CAVITY
 CAVITY	a sizeable hole (usually in the ground)
 CAVORT	play boisterously
 CAVORTED	=CAVORT
+CAVORTER	=CAVORT
+CAVORTERS	=CAVORT
 CAVORTING	=CAVORT
 CAVORTS	=CAVORT
 CAVY	short-tailed rough-haired South American rodent
 CAW	utter a cry, characteristic of crows, rooks, or ravens
 CAWED	=CAW
 CAWING	=CAW
+CAWINGS	=CAW
 CAWS	=CAW
 CAY	a coral reef off the southern coast of Florida
 CAYENNE	plant bearing very hot and finely tapering long peppers
@@ -1465,6 +1581,7 @@ CEASEFIRE	an agreement to stop fighting for a time
 CEASELESS	uninterrupted in time and indefinitely long continuing
 CEASES	=CEASE
 CEASING	=CEASE
+CEASINGS	=CEASE
 CECAL	of or like a cecum
 CECITIES	=CECITY
 CECITY	the state of being blind or lacking sight
@@ -1478,12 +1595,16 @@ CEDARS	=CEDAR
 CEDARWOOD	durable aromatic wood of any of numerous cedar trees
 CEDE	give over
 CEDED	=CEDE
+CEDER	=CEDE
+CEDERS	=CEDE
 CEDES	=CEDE
 CEDI	the basic unit of money in Ghana
 CEDILLA	a diacritical mark (,) placed below the letter c to indicate that it is pronounced as an s
 CEDILLAS	=CEDILLA
 CEDING	=CEDE
 CEDIS	=CEDI
+CEE	the letter C
+CEES	=CEE
 CEIBA	tropical American trees with palmately compound leaves and showy bell-shaped flowers
 CEIBAS	=CEIBA
 CEILIDH	an informal social gathering at which there is Scottish or Irish folk music and singing and folk dancing and story telling
@@ -1491,10 +1612,13 @@ CEILIDHS	=CEILIDH
 CEILING	the overhead upper surface of a covered space|altitude of the lowest layer of clouds
 CEILINGED	provided with a ceiling especially the overhead interior surface
 CEILINGS	=CEILING
+CEL	a clear sheet painted for a cartoon film
 CELANDINE	North American annual plant with usually yellow or orange flowers
+CELEB	a famous person
 CELEBRANT	a person who is celebrating
 CELEBRATE	behave as expected during of holidays or rites|have a celebration
 CELEBRITY	a widely known person
+CELEBS	=CELEB
 CELECOXIB	a Cox-2 inhibitor that relieves pain and inflammation without harming the digestive tract
 CELERIAC	grown for its thickened edible aromatic root
 CELERIACS	=CELERIAC
@@ -1516,6 +1640,8 @@ CELLARET	sideboard with compartments for holding bottles
 CELLARETS	=CELLARET
 CELLARS	=CELLAR
 CELLBLOCK	a division of a prison (usually consisting of several cells)
+CELLED	=CEL
+CELLING	=CEL
 CELLIST	someone who plays a violoncello
 CELLISTS	=CELLIST
 CELLMATE	a person who shares a prison cell
@@ -1525,6 +1651,7 @@ CELLOS	=CELLO
 CELLPHONE	a hand-held mobile radiotelephone for use in an area divided into small sections, each with its own short-range transmitter/receiver
 CELLS	=CELL
 CELLULAR	relating to cells
+CELLULARS	=CELLULAR
 CELLULITE	lumpy deposits of body fat especially on women’s thighs etc.
 CELLULOID	highly flammable substance made from cellulose nitrate and camphor
 CELLULOSE	a polysaccharide that is the chief constituent of all plant tissues and fibers
@@ -1532,6 +1659,7 @@ CELOM	a cavity in the mesoderm of an embryo that gives rise in humans to the ple
 CELOMS	=CELOM
 CELOSIA	annual or perennial herbs or vines of tropical and subtropical America and Asia and Africa
 CELOSIAS	=CELOSIA
+CELS	=CEL
 CELSIUS	Swedish astronomer who devised the centigrade thermometer (1701-1744)
 CELT	a member of a European people who once occupied Britain and Spain and Gaul prior to Roman times
 CELTS	=CELT
@@ -1539,6 +1667,8 @@ CEMBALO	a clavier with strings that are plucked by plectra mounted on pivots
 CEMBALOS	=CEMBALO
 CEMENT	concrete pavement is sometimes referred to as cement
 CEMENTED	=CEMENT
+CEMENTER	=CEMENT
+CEMENTERS	=CEMENT
 CEMENTING	=CEMENT
 CEMENTITE	a chemical compound that is a constituent of steel and cast iron
 CEMENTS	=CEMENT
@@ -1564,6 +1694,8 @@ CENSORING	=CENSOR
 CENSORS	=CENSOR
 CENSURE	harsh criticism or disapproval
 CENSURED	=CENSURE
+CENSURER	=CENSURE
+CENSURERS	=CENSURE
 CENSURES	=CENSURE
 CENSURING	=CENSURE
 CENSUS	a periodic count of the population
@@ -1589,6 +1721,7 @@ CENTERING	the concentration of attention or energy on something
 CENTERS	=CENTER
 CENTESIMO	a fractional monetary unit of several countries: Panama and Italy and Uruguay and Chile
 CENTESIS	the act of puncturing a body cavity or organ with a hollow needle in order to draw out fluid
+CENTIGRAM	a hundredth of a gram
 CENTILE	any of the 99 numbered points that divide an ordered set of scores into 100 parts each of which contains one-hundredth of the total
 CENTILES	=CENTILE
 CENTIME	a fractional monetary unit of several countries: France and Algeria and Belgium and Burkina Faso and Burundi and Cameroon and Chad and the Congo and Gabon and Haiti and the Ivory Coast and Luxembourg and Mali and Morocco and Niger and Rwanda and Senegal and Switzerland and Togo
@@ -1622,7 +1755,9 @@ CENTS	=CENT
 CENTURIES	=CENTURY
 CENTURION	the leader of 100 soldiers
 CENTURY	a period of 100 years
+CEP	a tasty brown mushroom
 CEPHALIC	of or relating to the head
+CEPS	=CEP
 CERAMIC	of or relating to or made from a ceramic
 CERAMICS	=CERAMIC
 CERAMIST	a craftsman who shapes pottery on a potter’s wheel and bakes them it a kiln
@@ -1643,6 +1778,7 @@ CERCISES	=CERCIS
 CERE	the fleshy, waxy covering at the base of the upper beak of some birds
 CEREAL	grass whose starchy grains are used as food: wheat
 CEREALS	=CEREAL
+CEREBRA	=CEREBRUM
 CEREBRAL	involving intelligence rather than emotions or instinct
 CEREBRATE	use or exercise the mind or one’s power of reason in order to make inferences, decisions, or arrive at a solution or judgments
 CEREBRUM	anterior portion of the brain consisting of two hemispheres
@@ -1673,6 +1809,7 @@ CERTAINER	=CERTAIN
 CERTAINLY	definitely or positively (‘sure’ is sometimes used informally for ‘surely’)
 CERTAINTY	the state of being certain
 CERTIFIED	endorsed authoritatively as having met certain requirements
+CERTIFIER	=CERTIFY
 CERTIFIES	=CERTIFY
 CERTIFY	provide evidence for|guarantee payment on
 CERTITUDE	total certainty or greater certainty than circumstances warrant
@@ -1713,6 +1850,8 @@ CETERACH	small genus of Old World ferns
 CETERACHS	=CETERACH
 CETRIMIDE	a cationic detergent that is a powerful disinfectant
 CEYLONITE	a dark-colored spinel containing iron
+CH	I, in very old dialect
+CHA	tea
 CHABAZITE	a group of minerals of the zeolite family consisting of a hydrous silicate of calcium and aluminum
 CHABLIS	a town in north central France noted for white Burgundy wines
 CHACHKA	an attractive, unconventional woman
@@ -1732,6 +1871,8 @@ CHAETAL	of or relating to chaetae (setae or bristles)
 CHAETODON	any fish of the genus Chaetodon
 CHAFE	become or make sore by or as if by rubbing
 CHAFED	=CHAFE
+CHAFER	=CHAFE
+CHAFERS	=CHAFE
 CHAFES	=CHAFE
 CHAFF	be silly or tease one another
 CHAFFED	=CHAFF
@@ -1742,15 +1883,18 @@ CHAFFIER	=CHAFFY
 CHAFFIEST	=CHAFFY
 CHAFFINCH	small European finch with a cheerful song
 CHAFFING	=CHAFF
+CHAFFINGS	=CHAFF
 CHAFFS	=CHAFF
 CHAFFY	abounding in or covered with or resembling or consisting of chaff
 CHAFING	=CHAFE
 CHAGRIN	strong feelings of embarrassment
 CHAGRINED	=CHAGRIN
 CHAGRINS	=CHAGRIN
+CHAI	spiced milky tea
 CHAIN	a series of things depending on each other as if linked together|a series of linked atoms (generally in an organic molecule)
 CHAINED	=CHAIN
 CHAINING	=CHAIN
+CHAINLESS	without chain
 CHAINS	=CHAIN
 CHAINSAW	portable power saw
 CHAINSAWS	=CHAINSAW
@@ -1762,8 +1906,11 @@ CHAIRMAN	the officer who presides at the meetings of an organization
 CHAIRMANS	=CHAIRMAN
 CHAIRMEN	=CHAIRMAN
 CHAIRS	=CHAIR
+CHAIS	=CHAI
 CHAISE	a long chair
 CHAISES	=CHAISE
+CHAKRA	a centre of energy in the body, in yoga
+CHAKRAS	=CHAKRA
 CHALAZA	basal part of a plant ovule opposite the micropyle
 CHALAZAS	=CHALAZA
 CHALAZION	a small sebaceous cyst of the eyelid resulting when a Meibomian gland is blocked
@@ -1792,6 +1939,7 @@ CHALLISES	=CHALLIS
 CHALYBITE	iron ore in the form of ferrous carbonate
 CHAMBER	a natural or artificial enclosed space
 CHAMBERED	having compartmental chambers
+CHAMBERER	=CHAMBER
 CHAMBERS	=CHAMBER
 CHAMBRAY	a lightweight fabric woven with white threads across a colored warp
 CHAMBRAYS	=CHAMBRAY
@@ -1810,6 +1958,7 @@ CHAMP	someone who has won first place in a competition
 CHAMPAGNE	a white sparkling wine either produced in Champagne or resembling that produced there
 CHAMPAIGN	extensive tract of level open land
 CHAMPED	=CHAMP
+CHAMPERS	champagne, in Britain
 CHAMPERTY	an unethical agreement between an attorney and client that the attorney would sue and pay the costs of the client’s suit in return for a portion of the damages awarded
 CHAMPING	=CHAMP
 CHAMPION	someone who has won first place in a competition
@@ -1822,6 +1971,7 @@ CHANCEFUL	of uncertain outcome
 CHANCEL	area around the altar of a church for the clergy and choir
 CHANCELS	=CHANCEL
 CHANCER	=CHANCE
+CHANCERS	=CHANCE
 CHANCERY	a court with jurisdiction in equity
 CHANCES	=CHANCE
 CHANCIER	=CHANCY
@@ -1849,18 +1999,25 @@ CHANGING	marked by continuous change or effective action
 CHANGS	=CHANG
 CHANNEL	a path over which electrical signals can pass
 CHANNELED	=CHANNEL
+CHANNELER	=CHANNEL
 CHANNELS	=CHANNEL
 CHANOYU	an ancient ritual for preparing and serving and drinking tea
 CHANOYUS	=CHANOYU
+CHANSON	a French song
+CHANSONS	=CHANSON
 CHANT	recite with musical intonation
+CHANTABLE	=CHANT
 CHANTED	sung or uttered rhythmically in a monotone
 CHANTER	reed pipe with finger holes on which the melody is played
 CHANTERS	=CHANTER
+CHANTEUSE	a woman who sings in nightclubs
 CHANTEY	a rhythmical work song originally sung by sailors
 CHANTEYS	=CHANTEY
 CHANTIES	=CHANTY
 CHANTING	=CHANT
-CHANTINGS	=CHANTING
+CHANTINGS	=CHANT
+CHANTOR	=CHANT
+CHANTORS	=CHANT
 CHANTRIES	=CHANTRY
 CHANTRY	an endowment for the singing of Masses
 CHANTS	=CHANT
@@ -1874,6 +2031,8 @@ CHAPATI	flat pancake-like bread cooked on a griddle
 CHAPATIS	=CHAPATI
 CHAPATTI	flat pancake-like bread cooked on a griddle
 CHAPATTIS	=CHAPATTI
+CHAPBOOK	a small book of poems or stories
+CHAPBOOKS	=CHAPBOOK
 CHAPEAU	headdress that protects the head from bad weather
 CHAPEAUS	=CHAPEAU
 CHAPEL	a place of worship that has its own altar
@@ -1885,13 +2044,19 @@ CHAPITER	the upper part of a column that supports the entablature
 CHAPITERS	=CHAPITER
 CHAPLAIN	a clergyman ministering to some institution
 CHAPLAINS	=CHAPLAIN
+CHAPLESS	without chap
 CHAPLET	flower arrangement consisting of a circular band of foliage or flowers for ornamental purposes
 CHAPLETED	provided with a chaplet
 CHAPLETS	=CHAPLET
 CHAPMAN	archaic term for an itinerant peddler
 CHAPMEN	=CHAPMAN
 CHAPPED	=CHAP
+CHAPPIE	a man or boy
+CHAPPIER	=CHAPPIE
+CHAPPIES	=CHAPPIE
+CHAPPIEST	=CHAPPIE
 CHAPPING	=CHAP
+CHAPPY	=CHAP
 CHAPS	=CHAP
 CHAPTER	a subdivision of a written work
 CHAPTERS	=CHAPTER
@@ -1906,6 +2071,7 @@ CHARACTER	an imaginary person represented in a work of fiction (play or film or 
 CHARADE	a word acted out in an episode of the game of charades
 CHARADES	=CHARADE
 CHARAS	=CHARA
+CHARBROIL	grill over charcoal
 CHARCOAL	a carbonaceous material obtained by heating wood or other organic matter in the absence of air
 CHARCOALS	=CHARCOAL
 CHARD	beet lacking swollen root
@@ -1930,7 +2096,11 @@ CHARISMAS	=CHARISMA
 CHARITIES	=CHARITY
 CHARITY	a foundation created to promote the public good
 CHARIVARI	a noisy mock serenade (made by banging pans and kettles) to a newly married couple
+CHARLADY	a woman who cleans houses, in Britain
 CHARLATAN	a flamboyant deceiver
+CHARLIE	a silly person|the letter C, over the radio
+CHARLIER	=CHARLIE
+CHARLIES	=CHARLIE
 CHARLOCK	weedy Eurasian plant often a pest in grain fields
 CHARLOCKS	=CHARLOCK
 CHARLOTTE	a mold lined with cake or crumbs and filled with fruit or whipped cream or custard
@@ -1939,6 +2109,7 @@ CHARMED	=CHARM
 CHARMER	someone with an assured and ingratiating manner
 CHARMERS	=CHARMER
 CHARMING	pleasing or delighting
+CHARMLESS	without charm
 CHARMS	=CHARM
 CHARNEL	a vault or building where corpses or bones are deposited
 CHARNELS	=CHARNEL
@@ -1948,9 +2119,11 @@ CHARRING	=CHAR
 CHARRS	=CHARR
 CHARS	=CHAR
 CHART	a visual display of information|make a chart of
+CHARTABLE	=CHART
 CHARTED	=CHART
 CHARTER	a document incorporating an institution and specifying its rights
 CHARTERED	=CHARTER
+CHARTERER	=CHARTER
 CHARTERS	=CHARTER
 CHARTING	=CHART
 CHARTISM	the principles of a body of 19th century English reformers who advocated better social and economic conditions for working people
@@ -1962,12 +2135,15 @@ CHARTS	=CHART
 CHARWOMAN	a human female employed to do housework
 CHARWOMEN	=CHARWOMAN
 CHARY	characterized by great caution and wariness
+CHAS	=CHA
 CHASE	go after with the intent to catch|the act of pursuing in an effort to overtake or capture
+CHASEABLE	=CHASE
 CHASED	=CHASE
 CHASER	a person who is pursuing and trying to overtake or capture
 CHASERS	=CHASER
 CHASES	=CHASE
 CHASING	=CHASE
+CHASINGS	=CHASE
 CHASM	a deep opening in the earth’s surface
 CHASMS	=CHASM
 CHASSE	quick gliding steps with one foot always leading
@@ -1976,18 +2152,26 @@ CHASSEED	=CHASSE
 CHASSEING	=CHASSE
 CHASSES	=CHASSE
 CHASSIS	alternative names for the body of a human being
+CHASTE	pure and simple in design or style
 CHASTELY	in a chaste and virtuous manner
 CHASTEN	censure severely
 CHASTENED	=CHASTEN
 CHASTENS	=CHASTEN
+CHASTER	=CHASTE
+CHASTEST	=CHASTE
 CHASTISE	censure severely
 CHASTISED	=CHASTISE
+CHASTISER	=CHASTISE
 CHASTISES	=CHASTISE
+CHASTITY	abstaining from sexual relations (as because of religious vows)
 CHASUBLE	a long sleeveless vestment worn by a priest when celebrating Mass
 CHASUBLES	=CHASUBLE
 CHAT	talk socially without exchanging too much information
 CHATEAU	an impressive country house (or castle) in France
 CHATEAUS	=CHATEAU
+CHATEAUX	=CHATEAU
+CHATLINE	a phone line for talking to strangers
+CHATLINES	=CHATLINE
 CHATOYANT	varying in color when seen in different lights or from different angles
 CHATROOM	a site on the internet where a number of users can communicate in real time
 CHATROOMS	=CHATROOM
@@ -2010,6 +2194,7 @@ CHAWBACON	a person who is not very intelligent or interested in culture
 CHAWED	=CHAW
 CHAWING	=CHAW
 CHAWS	=CHAW
+CHE	I, in very old dialect
 CHEAP	relatively low in price or charging low prices
 CHEAPEN	lower the grade of something
 CHEAPENED	=CHEAPEN
@@ -2019,20 +2204,26 @@ CHEAPEST	=CHEAP
 CHEAPJACK	a peddler of inferior goods
 CHEAPLY	in a stingy manner
 CHEAPNESS	a price below the standard price
+CHEAPO	cheap and poorly made
+CHEAPOS	=CHEAPO
 CHEAT	deprive somebody of something by deceit
+CHEATABLE	=CHEAT
 CHEATED	=CHEAT
 CHEATER	someone who leads you to believe something that is not true
 CHEATERS	=CHEATER
 CHEATING	=CHEAT
-CHEATINGS	=CHEATING
+CHEATINGS	=CHEAT
 CHEATS	=CHEAT
 CHECK	examine so as to determine accuracy, quality, or condition|a written order directing a bank to pay money
+CHECKABLE	=CHECK
 CHECKBOOK	a book issued to holders of checking accounts
+CHECKBOX	a small square to tick
 CHECKED	=CHECK
 CHECKER	an attendant who checks coats or baggage
 CHECKERED	=CHECKER
 CHECKERS	=CHECKER
 CHECKING	=CHECK
+CHECKLESS	without check
 CHECKLIST	a list of items (names or tasks etc.) to be checked or consulted
 CHECKMATE	complete victory
 CHECKOUT	the act of inspecting or verifying
@@ -2044,14 +2235,20 @@ CHECKROWS	=CHECKROW
 CHECKS	=CHECK
 CHECKSUM	a digit representing the sum of the digits in an instance of digital data
 CHECKSUMS	=CHECKSUM
+CHECKUP	a thorough physical examination
+CHECKUPS	=CHECKUP
 CHEDDAR	hard smooth-textured cheese
 CHEDDARS	=CHEDDAR
 CHEEK	either side of the face below the eyes
 CHEEKBONE	the arch of bone beneath the eye that forms the prominence of the cheek
 CHEEKED	=CHEEK
+CHEEKIER	=CHEEKY
+CHEEKIEST	=CHEEKY
 CHEEKILY	in a brash cheeky manner
 CHEEKING	=CHEEK
+CHEEKLESS	without cheek
 CHEEKS	=CHEEK
+CHEEKY	offensively bold
 CHEEP	the short weak cry of a young bird
 CHEEPED	=CHEEP
 CHEEPING	=CHEEP
@@ -2107,17 +2304,22 @@ CHEMISORB	take up a substance by chemisorption
 CHEMIST	a scientist who specializes in chemistry
 CHEMISTRY	the science of matter
 CHEMISTS	=CHEMIST
+CHEMO	treatment with chemicals for cancer
+CHEMOS	=CHEMO
 CHENILLE	a soft tufted cord used in embroidery
 CHENILLES	=CHENILLE
 CHEQUE	a written order directing a bank to pay money
+CHEQUED	=CHEQUE
 CHEQUER	one of the flat round pieces used in playing the game of checkers
 CHEQUERED	=CHEQUER
 CHEQUERS	=CHEQUER
 CHEQUES	=CHEQUE
 CHEQUING	=CHEQUE
+CHER	=CHE
 CHERIMOYA	small tropical American tree bearing round or oblong fruit
 CHERISH	be fond of
 CHERISHED	characterized by feeling or showing fond affection for
+CHERISHER	=CHERISH
 CHERISHES	=CHERISH
 CHEROOT	a cigar with both ends cut flat
 CHEROOTS	=CHEROOT
@@ -2134,6 +2336,7 @@ CHERTS	=CHERT
 CHERTY	resembling or containing chert
 CHERUB	a sweet innocent baby
 CHERUBIC	having a sweet nature befitting an angel or cherub
+CHERUBIM	=CHERUB
 CHERUBS	=CHERUB
 CHERVIL	aromatic annual Old World herb cultivated for its finely divided and often curly leaves for use especially in soups and salads
 CHERVILS	=CHERVIL
@@ -2142,6 +2345,9 @@ CHESSES	=CHESS
 CHESSMAN	any of 16 white and 16 black pieces used in playing the game of chess
 CHESSMEN	=CHESSMAN
 CHEST	the part of the human torso between the neck and the diaphragm or the corresponding part in other vertebrates
+CHESTED	=CHEST
+CHESTFUL	as much as a chest can hold
+CHESTFULS	=CHESTFUL
 CHESTIER	=CHESTY
 CHESTIEST	=CHESTY
 CHESTNUT	a glossy brown nut, often roasted
@@ -2170,14 +2376,17 @@ CHEWER	someone who chews (especially someone who chews tobacco)
 CHEWERS	=CHEWER
 CHEWIER	=CHEWY
 CHEWIEST	=CHEWY
+CHEWINESS	=CHEWY
 CHEWING	=CHEW
 CHEWINK	common towhee of eastern North America
 CHEWINKS	=CHEWINK
 CHEWS	=CHEW
 CHEWY	requiring much chewing
 CHI	the circulating life energy that in Chinese philosophy is thought to be inherent in all things
+CHIA	a plant with tiny seeds that are eaten
 CHIANTI	dry red Italian table wine from the Chianti region of Tuscany
 CHIANTIS	=CHIANTI
+CHIAS	=CHIA
 CHIASM	an intersection or crossing of two tracts in the form of the letter X
 CHIASMA	an intersection or crossing of two tracts in the form of the letter X
 CHIASMAL	of or relating to a chiasm
@@ -2204,6 +2413,7 @@ CHICHIS	=CHICHI
 CHICK	young bird especially of domestic fowl
 CHICKADEE	any of various small grey-and-black songbirds of North America
 CHICKEN	the flesh of a chicken used for food|a domestic fowl bred for flesh or eggs
+CHICKENED	=CHICKEN
 CHICKENS	=CHICKEN
 CHICKPEA	the seed of the chickpea plant
 CHICKPEAS	=CHICKPEA
@@ -2211,6 +2421,7 @@ CHICKS	=CHICK
 CHICKWEED	any of various plants of the genus Stellaria
 CHICLE	gum-like substance from the sapodilla
 CHICLES	=CHICLE
+CHICLY	=CHIC
 CHICNESS	elegance by virtue of being fashionable
 CHICO	United States comedian
 CHICORIES	=CHICORY
@@ -2219,12 +2430,17 @@ CHICOS	=CHICO
 CHICS	=CHIC
 CHIDE	censure severely or angrily
 CHIDED	=CHIDE
+CHIDER	=CHIDE
+CHIDERS	=CHIDE
 CHIDES	=CHIDE
 CHIDING	=CHIDE
-CHIDINGS	=CHIDING
+CHIDINGS	=CHIDE
 CHIEF	most important element|a person who is in charge
+CHIEFDOM	a land ruled by a chief
+CHIEFDOMS	=CHIEFDOM
 CHIEFER	=CHIEF
 CHIEFEST	=CHIEF
+CHIEFLESS	without chief
 CHIEFLY	for the most part
 CHIEFS	=CHIEF
 CHIEFTAIN	the leader of a group of people
@@ -2254,7 +2470,7 @@ CHILDREN	=CHILD
 CHILDS	=CHILD
 CHILE	very hot and finely tapering pepper of special pungency
 CHILES	=CHILE
-CHILI	ground beef and chili peppers or chili powder often with tomatoes and kidney beans
+CHILI	a hot pepper
 CHILIAD	the cardinal number that is the product of 10 and 100
 CHILIADS	=CHILIAD
 CHILIASM	belief in the Christian doctrine of the millennium mentioned in the Book of Revelations
@@ -2270,6 +2486,7 @@ CHILLI	very hot and finely tapering pepper of special pungency
 CHILLIER	=CHILLY
 CHILLIES	=CHILLY
 CHILLIEST	=CHILLY
+CHILLILY	=CHILLY
 CHILLING	provoking fear terror
 CHILLINGS	=CHILLING
 CHILLIS	=CHILLI
@@ -2279,9 +2496,11 @@ CHIMAERA	a grotesque product of the imagination
 CHIMAERAS	=CHIMAERA
 CHIME	a percussion instrument consisting of a set of tuned bells that are struck with a hammer
 CHIMED	=CHIME
+CHIMER	=CHIME
 CHIMERA	a grotesque product of the imagination
 CHIMERAS	=CHIMERA
 CHIMERIC	being or relating to or like a chimera
+CHIMERS	=CHIME
 CHIMES	=CHIME
 CHIMING	=CHIME
 CHIMNEY	a vertical flue that provides a path through which smoke from a fire is carried away through the wall or roof of a building
@@ -2302,8 +2521,11 @@ CHINED	=CHIN
 CHINES	=CHINE
 CHINESE	of or pertaining to China or its peoples or cultures
 CHINING	=CHIN
+CHINK	a narrow gap or crack|the sound of glasses touching
 CHINKAPIN	small nut of either of two small chestnut trees of the southern United States
 CHINKED	having narrow opening filled
+CHINKING	=CHINK
+CHINKS	=CHINK
 CHINLESS	having a receding chin
 CHINNED	=CHIN
 CHINNING	=CHIN
@@ -2312,10 +2534,13 @@ CHINOOK	a warm dry wind blowing down the eastern slopes of the Rockies
 CHINOOKS	=CHINOOK
 CHINOS	=CHINO
 CHINS	=CHIN
+CHINSTRAP	a strap under the chin
 CHINTZ	a brightly printed and glazed cotton fabric
 CHINTZES	=CHINTZ
 CHINTZIER	=CHINTZY
 CHINTZY	of very poor quality
+CHINWAG	a friendly chat
+CHINWAGS	=CHINWAG
 CHIP	a small fragment of something broken off from the whole
 CHIPBOARD	a cheap hard material made from wood chips that are pressed together and bound with synthetic resin
 CHIPMUNK	a burrowing ground squirrel of western America and Asia
@@ -2323,10 +2548,17 @@ CHIPMUNKS	=CHIPMUNK
 CHIPOLATA	a small thin sausage
 CHIPOTLE	a ripe jalapeno that has been dried for use in cooking
 CHIPOTLES	=CHIPOTLE
+CHIPPABLE	=CHIP
 CHIPPED	=CHIP
 CHIPPER	having a cheerful, lively, and self-confident air
+CHIPPERS	=CHIPPER
+CHIPPIE	a fish and chip shop, in Britain
+CHIPPIER	=CHIPPIE
+CHIPPIES	=CHIPPIE
+CHIPPIEST	=CHIPPIE
 CHIPPING	=CHIP
-CHIPPINGS	=CHIPPING
+CHIPPINGS	=CHIP
+CHIPPY	=CHIP
 CHIPS	=CHIP
 CHIRK	make a shrill creaking, squeaking, or noise, as of a door, mouse, or bird
 CHIRKED	=CHIRK
@@ -2336,6 +2568,8 @@ CHIROLOGY	telling fortunes by lines on the palm of the hand
 CHIROPODY	the branch of medicine concerned with the feet
 CHIRP	make high-pitched sounds
 CHIRPED	=CHIRP
+CHIRPER	=CHIRP
+CHIRPERS	=CHIRP
 CHIRPIER	=CHIRPY
 CHIRPIEST	=CHIRPY
 CHIRPILY	in a cheerfully buoyant manner
@@ -2386,6 +2620,7 @@ CHIVVY	annoy continually or chronically
 CHIVVYING	=CHIVVY
 CHIVY	annoy continually or chronically
 CHIVYING	=CHIVY
+CHLAMYDIA	coccoid rickettsia infesting birds and mammals
 CHLAMYS	collective term for the outer parts of a flower consisting of the calyx and corolla and enclosing the stamens and pistils
 CHLAMYSES	=CHLAMYS
 CHLOASMA	a tan discoloration of a woman’s face that is associated with pregnancy or with the use of oral contraceptives
@@ -2408,10 +2643,12 @@ CHOCKFUL	packed full to capacity
 CHOCKING	=CHOCK
 CHOCKS	=CHOCK
 CHOCOLATE	a beverage made from cocoa powder and milk and sugar
+CHOCOLATY	=CHOCOLATE
 CHOCS	=CHOC
 CHOCTAW	a member of the Muskhogean people formerly living in Alabama
 CHOCTAWS	=CHOCTAW
 CHOICE	the person or thing chosen or selected|the act of choosing or selecting
+CHOICELY	=CHOICE
 CHOICER	=CHOICE
 CHOICES	=CHOICE
 CHOICEST	=CHOICE
@@ -2420,8 +2657,10 @@ CHOIRBOY	a boy who sings in a choir
 CHOIRBOYS	=CHOIRBOY
 CHOIRED	=CHOIR
 CHOIRING	=CHOIR
+CHOIRLIKE	like choir
 CHOIRS	=CHOIR
 CHOKE	breathe with great difficulty, as when experiencing a strong emotion
+CHOKEABLE	=CHOKE
 CHOKED	stopped up
 CHOKEDAMP	the atmosphere in a mine following an explosion
 CHOKEHOLD	complete power over a person or situation
@@ -2445,6 +2684,8 @@ CHOLINE	a B-complex vitamin that is a constituent of lecithin
 CHOLINES	=CHOLINE
 CHOLLA	arborescent cacti having very spiny cylindrical stem segments
 CHOLLAS	=CHOLLA
+CHOLO	a young Mexican American man
+CHOLOS	=CHOLO
 CHOMP	the act of gripping or chewing off with the teeth and jaws
 CHOMPED	=CHOMP
 CHOMPING	=CHOMP
@@ -2457,6 +2698,10 @@ CHONDRITE	a rock of meteoric origin containing chondrules
 CHONDROMA	a common benign tumor of cartilage cells
 CHONDRULE	small granule (of e.g. chrysolite) found in some meteoric rocks
 CHONDRUS	a genus of protoctist
+CHOOK	a chicken, in Australia
+CHOOKED	=CHOOK
+CHOOKING	=CHOOK
+CHOOKS	=CHOOK
 CHOOSE	pick out, select, or choose from a number of alternatives|select as an alternative over another
 CHOOSER	a person who chooses or selects out
 CHOOSERS	=CHOOSER
@@ -2474,10 +2719,13 @@ CHOPINES	=CHOPINE
 CHOPINS	=CHOPIN
 CHOPPED	=CHOP
 CHOPPER	a grounder that bounces high in the air
+CHOPPERED	=CHOPPER
 CHOPPERS	=CHOPPER
 CHOPPIER	=CHOPPY
 CHOPPIEST	=CHOPPY
+CHOPPILY	=CHOPPY
 CHOPPING	=CHOP
+CHOPPINGS	=CHOP
 CHOPPY	marked by abrupt transitions
 CHOPS	=CHOP
 CHOPSTICK	one of a pair of slender sticks used as Asian tableware to eat food with
@@ -2512,6 +2760,8 @@ CHOROID	a highly vascular membrane in the eye between the retina and the sclera
 CHOROIDS	=CHOROID
 CHORTLE	laugh quietly or with restraint
 CHORTLED	=CHORTLE
+CHORTLER	=CHORTLE
+CHORTLERS	=CHORTLE
 CHORTLES	=CHORTLE
 CHORTLING	=CHORTLE
 CHORUS	any utterance produced simultaneously by a group
@@ -2533,6 +2783,8 @@ CHOWCHOW	chopped pickles in mustard sauce
 CHOWCHOWS	=CHOWCHOW
 CHOWDER	a thick soup or stew made with milk and bacon and onions and potatoes
 CHOWDERS	=CHOWDER
+CHOWED	=CHOW
+CHOWING	=CHOW
 CHOWS	=CHOW
 CHRISM	a consecrated ointment consisting of a mixture of oil and balsam
 CHRISMS	=CHRISM
@@ -2572,10 +2824,14 @@ CHUBBY	sufficiently fat so as to have a pleasing fullness of figure
 CHUBS	=CHUB
 CHUCK	throw carelessly
 CHUCKED	=CHUCK
+CHUCKER	=CHUCK
+CHUCKERS	=CHUCK
 CHUCKHOLE	a pit or hole produced by wear or weathering (especially in a road surface)
 CHUCKING	=CHUCK
 CHUCKLE	laugh quietly or with restraint
 CHUCKLED	=CHUCKLE
+CHUCKLER	=CHUCKLE
+CHUCKLERS	=CHUCKLE
 CHUCKLES	=CHUCKLE
 CHUCKLING	=CHUCKLE
 CHUCKS	=CHUCK
@@ -2585,10 +2841,13 @@ CHUFA	European sedge having small edible nutlike tubers
 CHUFAS	=CHUFA
 CHUFF	blow hard and loudly
 CHUFFED	=CHUFF
+CHUFFER	=CHUFF
 CHUFFING	=CHUFF
 CHUFFS	=CHUFF
 CHUG	make a dull, explosive sound
 CHUGGED	=CHUG
+CHUGGER	=CHUG
+CHUGGERS	=CHUG
 CHUGGING	=CHUG
 CHUGS	=CHUG
 CHUKKA	one of six divisions into which a polo match is divided
@@ -2596,22 +2855,32 @@ CHUKKAS	=CHUKKA
 CHUKKER	one of six divisions into which a polo match is divided
 CHUKKERS	=CHUKKER
 CHUM	a close friend who accompanies his buddies in their activities
+CHUMMED	=CHUM
 CHUMMIER	=CHUMMY
 CHUMMIEST	=CHUMMY
+CHUMMILY	=CHUMMY
+CHUMMING	=CHUM
 CHUMMY	(used colloquially) having the relationship of friends or pals
 CHUMP	a person who is gullible and easy to take advantage of
 CHUMPS	=CHUMP
 CHUMS	=CHUM
+CHUNDER	be sick, in slang
+CHUNDERED	=CHUNDER
+CHUNDERS	=CHUNDER
 CHUNK	a compact mass
 CHUNKED	=CHUNK
 CHUNKIER	=CHUNKY
 CHUNKIEST	=CHUNKY
+CHUNKILY	=CHUNKY
 CHUNKING	=CHUNK
-CHUNKINGS	=CHUNKING
+CHUNKINGS	=CHUNK
 CHUNKS	=CHUNK
 CHUNKY	like or containing small sticky lumps
 CHUNNEL	the railroad tunnel between France and England under the English Channel
 CHUNNELS	=CHUNNEL
+CHUNTER	mutter on and on
+CHUNTERED	=CHUNTER
+CHUNTERS	=CHUNTER
 CHURCH	one of the groups of Christians who have their own beliefs and forms of worship|a place for public (especially Christian) worship
 CHURCHED	=CHURCH
 CHURCHES	=CHURCH
@@ -2625,7 +2894,10 @@ CHURLISH	rude and boorish
 CHURLS	=CHURL
 CHURN	stir (cream) vigorously in order to make butter
 CHURNED	=CHURN
+CHURNER	=CHURN
+CHURNERS	=CHURN
 CHURNING	moving with or producing or produced by vigorous agitation
+CHURNINGS	=CHURN
 CHURNS	=CHURN
 CHURR	make a vibrant sound, as of some birds
 CHURRED	=CHURR
@@ -2649,7 +2921,10 @@ CHYMES	=CHYME
 CHYMOSIN	an enzyme that occurs in gastric juice
 CHYMOSINS	=CHYMOSIN
 CI	being one more than one hundred
+CIABATTA	a flat Italian bread
+CIABATTAS	=CIABATTA
 CIAO	an acknowledgment that can be used to say hello or goodbye
+CIAOS	=CIAO
 CICADA	stout-bodied insect with large membranous wings
 CICADAS	=CICADA
 CICALA	stout-bodied insect with large membranous wings
@@ -2671,14 +2946,18 @@ CID	the United States Army’s principal law enforcement agency responsible for 
 CIDER	a beverage made from juice pressed from apples
 CIDERS	=CIDER
 CIDS	=CID
+CIG	a cigarette
 CIGAR	a roll of tobacco for smoking
 CIGARET	finely ground tobacco wrapped in paper
 CIGARETS	=CIGARET
 CIGARETTE	finely ground tobacco wrapped in paper
 CIGARILLO	small cigar or cigarette wrapped in tobacco instead of paper
+CIGARLIKE	like cigar
 CIGARS	=CIGAR
+CIGS	=CIG
 CILANTRO	Old World herb with aromatic leaves and seed resembling parsley
 CILANTROS	=CILANTRO
+CILIA	=CILIUM
 CILIARY	relating to the ciliary body and associated structures of the eye
 CILIATE	a protozoan with a microscopic appendage extending from the surface of the cell
 CILIATED	having a margin or fringe of hairlike projections
@@ -2695,12 +2974,16 @@ CINCHONAS	=CINCHONA
 CINCTURE	a band of material around the waist that strengthens a skirt or trousers
 CINCTURES	=CINCTURE
 CINDER	a fragment of incombustible matter left after a wood or coal or charcoal fire
+CINDERED	=CINDER
+CINDERING	=CINDER
 CINDERS	=CINDER
+CINE	to do with films
 CINEMA	a medium that disseminates moving pictures
 CINEMAS	=CINEMA
 CINEMATIC	of or pertaining to or characteristic of the cinema
 CINERARIA	herb of Canary Islands widely cultivated for its blue or purple or red or variegated daisylike flowers
 CINERARY	containing or used for ashes of the cremated dead
+CINES	=CINE
 CINGULUM	an encircling structure (as the ridge around the base of a tooth)
 CINNABAR	a heavy reddish mineral consisting of mercuric sulfide
 CINNABARS	=CINNABAR
@@ -2710,20 +2993,27 @@ CINQUE	the cardinal number that is the sum of four and one
 CINQUES	=CINQUE
 CIPHER	a message written in a secret code
 CIPHERED	=CIPHER
+CIPHERER	=CIPHER
+CIPHERERS	=CIPHER
 CIPHERING	=CIPHER
 CIPHERS	=CIPHER
+CIRCA	at about that date
 CIRCADIAN	of or relating to biological processes occurring at 24-hour intervals
 CIRCINATE	shaped like a ring
 CIRCLE	ellipse in which the two axes are of equal length|an unofficial association of people or groups
 CIRCLED	=CIRCLE
+CIRCLER	=CIRCLE
+CIRCLERS	=CIRCLE
 CIRCLES	=CIRCLE
 CIRCLET	a small circle
 CIRCLETS	=CIRCLET
 CIRCLING	=CIRCLE
+CIRCLINGS	=CIRCLE
 CIRCUIT	an electrical device that provides a path for electrical current to flow|a journey or route all the way around a particular place or area
 CIRCUITED	=CIRCUIT
 CIRCUITRY	electronic equipment consisting of a system of circuits
 CIRCUITS	=CIRCUIT
+CIRCUITY	=CIRCUIT
 CIRCULAR	having the shape or form of a circle
 CIRCULARS	=CIRCULAR
 CIRCULATE	become widely known and passed on
@@ -2732,6 +3022,7 @@ CIRCUSES	=CIRCUS
 CIRQUE	a steep-walled semicircular basin in a mountain
 CIRQUES	=CIRQUE
 CIRRHOSIS	a chronic disease interfering with the normal functioning of the liver
+CIRRI	=CIRRUS
 CIRRIPED	marine crustaceans with feathery food-catching appendages
 CIRRIPEDE	marine crustaceans with feathery food-catching appendages
 CIRRIPEDS	=CIRRIPED
@@ -2752,12 +3043,16 @@ CISTRON	a segment of DNA that is involved in producing a polypeptide chain
 CISTRONS	=CISTRON
 CISTUS	small to medium-sized evergreen shrubs of southern Europe and North Africa
 CISTUSES	=CISTUS
+CITABLE	=CITE
 CITADEL	a stronghold into which people could go for shelter during a battle
 CITADELS	=CITADEL
 CITATION	an official award (as for bravery or service) usually given as formal public statement
 CITATIONS	=CITATION
 CITE	make reference to|commend
+CITEABLE	=CITE
 CITED	=CITE
+CITER	=CITE
+CITERS	=CITE
 CITES	=CITE
 CITHER	a musical stringed instrument with strings stretched over a flat sounding board
 CITHERN	a 16th century musical instrument resembling a guitar with a pear-shaped soundbox and wire strings
@@ -2813,6 +3108,7 @@ CIVILIZE	teach or refine to be discriminative in taste or judgment
 CIVILIZED	having a high state of culture and development both social and technological
 CIVILIZES	=CIVILIZE
 CIVILLY	in a civil manner
+CIVILNESS	=CIVIL
 CIVVIES	civilian garb as opposed to a military uniform
 CLABBER	raw milk that has soured and thickened
 CLABBERED	=CLABBER
@@ -2831,17 +3127,23 @@ CLADODE	a flattened stem resembling and functioning as a leaf
 CLADODES	=CLADODE
 CLADOGRAM	a tree diagram used to illustrate phylogenetic relationships
 CLAIM	assert or affirm strongly|an assertion of a right (as to money or property)
+CLAIMABLE	=CLAIM
 CLAIMANT	someone who claims a benefit or right or title
 CLAIMANTS	=CLAIMANT
 CLAIMED	=CLAIM
+CLAIMER	=CLAIM
+CLAIMERS	=CLAIM
 CLAIMING	=CLAIM
 CLAIMS	=CLAIM
 CLAM	burrowing marine mollusk living on sand or mud
+CLAMANT	conspicuously and offensively loud
 CLAMBAKE	a cookout at the seashore where clams and fish and other foods are cooked--usually on heated stones covered with seaweed
 CLAMBAKES	=CLAMBAKE
 CLAMBER	climb awkwardly, as if by scrambling
 CLAMBERED	=CLAMBER
+CLAMBERER	=CLAMBER
 CLAMBERS	=CLAMBER
+CLAMLIKE	like clam
 CLAMMED	=CLAM
 CLAMMIER	=CLAMMY
 CLAMMIEST	=CLAMMY
@@ -2850,7 +3152,10 @@ CLAMMING	=CLAM
 CLAMMY	unpleasantly cool and humid
 CLAMOR	a loud harsh or strident noise|make loud demands
 CLAMORED	=CLAMOR
+CLAMORER	=CLAMOR
+CLAMORERS	=CLAMOR
 CLAMORING	loud and persistent outcry from many people
+CLAMOROUS	conspicuously and offensively loud
 CLAMORS	=CLAMOR
 CLAMOUR	loud and persistent outcry from many people
 CLAMOURED	=CLAMOUR
@@ -2858,6 +3163,8 @@ CLAMOURS	=CLAMOUR
 CLAMP	fasten or fix with a clamp
 CLAMPDOWN	sudden restriction on an activity
 CLAMPED	=CLAMP
+CLAMPER	=CLAMP
+CLAMPERS	=CLAMP
 CLAMPING	=CLAMP
 CLAMPS	=CLAMP
 CLAMS	=CLAM
@@ -2868,6 +3175,7 @@ CLANGED	=CLANG
 CLANGER	a conspicuous mistake whose effects seem to reverberate
 CLANGERS	=CLANGER
 CLANGING	having a loud resonant metallic sound
+CLANGINGS	=CLANG
 CLANGOR	a loud resonant repeating noise
 CLANGORED	=CLANGOR
 CLANGORS	=CLANGOR
@@ -2877,6 +3185,7 @@ CLANGS	=CLANG
 CLANK	make a clank
 CLANKED	=CLANK
 CLANKING	having a hard nonresonant metallic sound
+CLANKINGS	=CLANK
 CLANKS	=CLANK
 CLANNISH	characteristic of a clan especially in being unified
 CLANS	=CLAN
@@ -2902,6 +3211,7 @@ CLARETING	=CLARET
 CLARETS	=CLARET
 CLARIES	=CLARY
 CLARIFIED	=CLARIFY
+CLARIFIER	=CLARIFY
 CLARIFIES	=CLARIFY
 CLARIFY	make clear and (more) comprehensible
 CLARINET	a single-reed instrument with a straight tube
@@ -2917,14 +3227,23 @@ CLAROS	=CLARO
 CLARY	aromatic herb of southern Europe
 CLASH	a loud resonant repeating noise
 CLASHED	=CLASH
+CLASHER	=CLASH
+CLASHERS	=CLASH
 CLASHES	=CLASH
 CLASHING	=CLASH
+CLASHINGS	=CLASH
 CLASP	hold firmly and tightly
 CLASPED	=CLASP
+CLASPER	=CLASP
+CLASPERS	=CLASP
 CLASPING	=CLASP
+CLASPINGS	=CLASP
 CLASPS	=CLASP
 CLASS	a collection of things sharing a common attribute|a body of students who are taught together
+CLASSABLE	=CLASS
 CLASSED	=CLASS
+CLASSER	=CLASS
+CLASSERS	=CLASS
 CLASSES	=CLASS
 CLASSIC	a creation of the highest excellence
 CLASSICAL	of or relating to the first significant period of a civilization, culture, area of study, etc.
@@ -2933,6 +3252,7 @@ CLASSIER	=CLASSY
 CLASSIEST	=CLASSY
 CLASSIFY	arrange or order by classes or categories
 CLASSING	=CLASS
+CLASSINGS	=CLASS
 CLASSLESS	favoring social equality
 CLASSMATE	an acquaintance that you go to school with
 CLASSROOM	a room in a school where lessons take place
@@ -2944,6 +3264,7 @@ CLASTS	=CLAST
 CLATHRATE	having a latticelike structure pierced with holes or windows
 CLATTER	make a rattling sound|a rattling noise (often produced by rapid movement)
 CLATTERED	=CLATTER
+CLATTERER	=CLATTER
 CLATTERS	=CLATTER
 CLATTERY	a rattling sound as of hard things striking together
 CLAUSAL	of or relating to or functioning as a clause
@@ -2963,13 +3284,19 @@ CLAW	sharp curved horny process on the toe of a bird or some mammals or reptiles
 CLAWBACK	finding a way to take money back from people that they were given in another way
 CLAWBACKS	=CLAWBACK
 CLAWED	=CLAW
+CLAWER	=CLAW
+CLAWERS	=CLAW
 CLAWING	=CLAW
+CLAWLESS	without claw
 CLAWLIKE	resembling a claw
 CLAWS	=CLAW
 CLAXON	a kind of loud horn formerly used on motor vehicles
 CLAXONS	=CLAXON
 CLAY	a very fine-grained soil that is plastic when moist but hard when fired
 CLAYEY	resembling or containing clay
+CLAYIER	=CLAY
+CLAYIEST	=CLAY
+CLAYLIKE	like clay
 CLAYMORE	a large double-edged broadsword
 CLAYMORES	=CLAYMORE
 CLAYS	=CLAY
@@ -2998,9 +3325,11 @@ CLEANSING	the act of making something clean
 CLEANUP	a very large profit
 CLEANUPS	=CLEANUP
 CLEAR	readily apparent to the mind|rid of obstructions
+CLEARABLE	=CLEAR
 CLEARANCE	the distance by which one thing clears another
 CLEARED	rid of objects or obstructions such as e.g. trees and brush
 CLEARER	=CLEAR
+CLEARERS	=CLEAR
 CLEAREST	=CLEAR
 CLEARING	a tract of land with few or no trees in the middle of a wooded area
 CLEARINGS	=CLEARING
@@ -3023,6 +3352,7 @@ CLEAVER	a butcher’s knife having a large square blade
 CLEAVERS	=CLEAVER
 CLEAVES	=CLEAVE
 CLEAVING	=CLEAVE
+CLEAVINGS	=CLEAVE
 CLEF	a musical notation written on a staff indicating the pitch of the notes following it
 CLEFS	=CLEF
 CLEFT	a split or indentation in something (as the palate or chin)
@@ -3032,8 +3362,11 @@ CLEGS	=CLEG
 CLEMATIS	any of various ornamental climbing plants of the genus Clematis usually having showy flowers
 CLEMENCY	good weather with comfortable temperatures
 CLEMENT	(of weather or climate) physically mild
+CLEMENTLY	=CLEMENT
 CLENCH	hold in a tight grasp
 CLENCHED	=CLENCH
+CLENCHER	=CLENCH
+CLENCHERS	=CLENCH
 CLENCHES	=CLENCH
 CLENCHING	=CLENCH
 CLEOME	any of various often strong-smelling plants of the genus Cleome having showy spider-shaped flowers
@@ -3056,6 +3389,7 @@ CLERISY	an educated and intellectual elite
 CLERK	an employee who performs clerical work (e.g., keeps records or accounts)
 CLERKED	=CLERK
 CLERKING	the activity of recording business transactions
+CLERKLIKE	like clerk
 CLERKS	=CLERK
 CLERKSHIP	the job of clerk
 CLEVER	showing self-interest and shrewdness in dealing with others
@@ -3073,15 +3407,23 @@ CLICHE	a trite or obvious remark
 CLICHED	repeated regularly without thought or originality
 CLICHES	=CLICHE
 CLICK	move or strike with a noise
+CLICKABLE	=CLICK
 CLICKED	=CLICK
+CLICKER	=CLICK
+CLICKERS	=CLICK
 CLICKING	=CLICK
+CLICKINGS	=CLICK
+CLICKLESS	without click
 CLICKS	=CLICK
 CLIENT	a person who seeks the advice of a lawyer
 CLIENTAGE	relation of a client to a patron
 CLIENTELE	customers collectively
 CLIENTS	=CLIENT
 CLIFF	a steep high face of rock
+CLIFFLIKE	like cliff
 CLIFFS	=CLIFF
+CLIFFTOP	the top of a cliff
+CLIFFTOPS	=CLIFFTOP
 CLIMACTIC	consisting of or causing a climax
 CLIMATE	the weather in some location averaged over some long period of time|the prevailing psychological state
 CLIMATES	=CLIMATE
@@ -3096,7 +3438,7 @@ CLIMBED	=CLIMB
 CLIMBER	a vine or climbing plant that readily grows up a support or over other plants
 CLIMBERS	=CLIMBER
 CLIMBING	=CLIMB
-CLIMBINGS	=CLIMBING
+CLIMBINGS	=CLIMB
 CLIMBS	=CLIMB
 CLIME	the weather in some location averaged over some long period of time
 CLIMES	=CLIME
@@ -3110,10 +3452,15 @@ CLINE	American geneticist who succeeded in transferring a functioning gene from 
 CLINES	=CLINE
 CLING	come or be in close contact with|to remain emotionally or intellectually attached
 CLINGED	=CLING
+CLINGER	=CLING
+CLINGERS	=CLING
 CLINGFILM	a thin plastic film made of saran (trade name Saran Wrap) that sticks to itself
 CLINGFISH	very small flattened marine fish with a sucking disc on the abdomen for clinging to rocks etc.
+CLINGIER	=CLING
+CLINGIEST	=CLING
 CLINGING	=CLING
 CLINGS	=CLING
+CLINGY	=CLING
 CLINIC	a medical establishment run by a group of medical specialists
 CLINICAL	relating to a clinic or conducted in or as if in a clinic and depending on direct observation of patients
 CLINICIAN	a practitioner who does clinical work instead of laboratory experiments
@@ -3131,14 +3478,16 @@ CLIP	a metal frame or container holding cartridges
 CLIPBOARD	a small writing board with a clip at the top for holding papers
 CLIPED	=CLIP
 CLIPING	=CLIP
+CLIPPABLE	=CLIP
 CLIPPED	=CLIP
 CLIPPER	a nonlinear electronic circuit whose output is limited in amplitude
 CLIPPERS	=CLIPPER
 CLIPPING	=CLIP
-CLIPPINGS	=CLIPPING
+CLIPPINGS	=CLIP
 CLIPS	=CLIP
 CLIQUE	an exclusive circle of people with a common purpose
 CLIQUES	=CLIQUE
+CLIQUEY	=CLIQUE
 CLIQUISH	befitting or characteristic of those who incline to social exclusiveness and who rebuff the advances of people considered inferior
 CLITORAL	of or relating to the clitoris
 CLITORIC	of or relating to the clitoris
@@ -3146,6 +3495,8 @@ CLITTER	make a shrill creaking noise by rubbing together special bodily structur
 CLITTERED	=CLITTER
 CLITTERS	=CLITTER
 CLIVERS	annual having the stem beset with curved prickles
+CLOACA	a waste pipe that carries away sewage or surface water
+CLOACAS	=CLOACA
 CLOAK	a loose outer garment with no sleeves
 CLOAKED	=CLOAK
 CLOAKING	=CLOAK
@@ -3160,8 +3511,11 @@ CLOCHE	a low transparent cover put over young plants to protect them from cold
 CLOCHES	=CLOCHE
 CLOCK	a timepiece that shows the time of day
 CLOCKED	=CLOCK
+CLOCKER	=CLOCK
+CLOCKERS	=CLOCK
 CLOCKING	the time taken to traverse a measured course
 CLOCKINGS	=CLOCKING
+CLOCKLIKE	like clock
 CLOCKS	=CLOCK
 CLOCKWISE	in the same direction as the rotating hands of a clock
 CLOCKWORK	any mechanism of geared wheels that is driven by a coiled spring
@@ -3170,9 +3524,12 @@ CLODDISH	heavy and dull and stupid
 CLODS	=CLOD
 CLOG	become or cause to become obstructed
 CLOGGED	thickened or coalesced in soft thick lumps (such as clogs or clots)
+CLOGGER	=CLOG
+CLOGGERS	=CLOG
 CLOGGIER	=CLOGGY
 CLOGGIEST	=CLOGGY
 CLOGGING	preventing movement
+CLOGGINGS	=CLOG
 CLOGGY	(used of soil) compact and fine-grained
 CLOGS	=CLOG
 CLOISONNE	enamelware in which colored areas are separated by thin metal strips
@@ -3191,7 +3548,11 @@ CLONES	=CLONE
 CLONIC	of or relating to abnormal neuromuscular activity characterized by rapidly alternating muscle contraction and relaxation
 CLONIDINE	an antihypertensive that can be administered orally or via transdermal patches
 CLONING	=CLONE
-CLONINGS	=CLONING
+CLONINGS	=CLONE
+CLONK	make a dull hollow sound
+CLONKED	=CLONK
+CLONKING	=CLONK
+CLONKS	=CLONK
 CLONS	=CLON
 CLONUS	convulsion characterized by alternating contractions and relaxations
 CLONUSES	=CLONUS
@@ -3199,7 +3560,9 @@ CLOP	the sound of a horse’s hoofs hitting on a hard surface
 CLOPPED	=CLOP
 CLOPPING	=CLOP
 CLOPS	=CLOP
+CLOSABLE	=CLOSE
 CLOSE	at or within a short distance in space or time or having elements near each other|move so that an opening or passage is obstructed
+CLOSEABLE	=CLOSE
 CLOSED	not open or affording passage or access|of an interval that contains both its endpoints
 CLOSEDOWN	termination of operations
 CLOSELY	in a close relation or position in time or space
@@ -3233,11 +3596,14 @@ CLOTHIER	a merchant who sells men’s clothing
 CLOTHIERS	=CLOTHIER
 CLOTHING	a covering designed to be worn on a person’s body
 CLOTHINGS	=CLOTHING
+CLOTHLIKE	like cloth
 CLOTHS	=CLOTH
 CLOTS	=CLOT
 CLOTTED	thickened or coalesced in soft thick lumps (such as clogs or clots)
+CLOTTER	=CLOT
+CLOTTERS	=CLOT
 CLOTTING	=CLOT
-CLOTTINGS	=CLOTTING
+CLOTTINGS	=CLOT
 CLOTURE	a rule for limiting or ending debate in a deliberative body
 CLOTURED	=CLOTURE
 CLOTURES	=CLOTURE
@@ -3246,8 +3612,9 @@ CLOUD	any collection of particles (e.g., smoke or dust) or gases that is visible
 CLOUDED	made troubled or apprehensive or distressed in appearance
 CLOUDIER	=CLOUDY
 CLOUDIEST	=CLOUDY
+CLOUDILY	=CLOUDY
 CLOUDING	=CLOUD
-CLOUDINGS	=CLOUDING
+CLOUDINGS	=CLOUD
 CLOUDLESS	free from clouds
 CLOUDLIKE	resembling a cloud
 CLOUDS	=CLOUD
@@ -3281,23 +3648,31 @@ CLUB	a team of professional baseball players who play and travel together|a form
 CLUBABLE	inclined to club together
 CLUBBABLE	inclined to club together
 CLUBBED	=CLUB
+CLUBBER	a person who goes to nightclubs
+CLUBBERS	=CLUBBER
 CLUBBIER	=CLUBBY
 CLUBBIEST	=CLUBBY
 CLUBBING	=CLUB
-CLUBBINGS	=CLUBBING
+CLUBBINGS	=CLUB
 CLUBBISH	effusively sociable
 CLUBBY	effusively sociable
+CLUBFEET	=CLUBFOOT
 CLUBFOOT	congenital deformity of the foot usually marked by a curled shape or twisted position of the ankle and heel and toes
 CLUBHEAD	the head of the club which strikes the ball
 CLUBHEADS	=CLUBHEAD
 CLUBHOUSE	a building that is occupied by a social club
+CLUBLAND	an area full of nightclubs
+CLUBLANDS	=CLUBLAND
 CLUBROOM	a room used for the activities of a club
 CLUBROOMS	=CLUBROOM
 CLUBS	=CLUB
 CLUCK	make a clucking sounds, characteristic of hens
 CLUCKED	=CLUCK
+CLUCKIER	=CLUCKY
+CLUCKIEST	=CLUCKY
 CLUCKING	=CLUCK
 CLUCKS	=CLUCK
+CLUCKY	like a broody hen
 CLUE	a slight indication
 CLUED	=CLUE
 CLUEING	=CLUE
@@ -3308,8 +3683,12 @@ CLUMBER	a thickset spaniel with longish silky hair
 CLUMBERS	=CLUMBER
 CLUMP	a grouping of a number of similar things
 CLUMPED	=CLUMP
+CLUMPIER	=CLUMP
+CLUMPIEST	=CLUMP
 CLUMPING	=CLUMP
+CLUMPLIKE	like clump
 CLUMPS	=CLUMP
+CLUMPY	=CLUMP
 CLUMSIER	=CLUMSY
 CLUMSIEST	=CLUMSY
 CLUMSILY	in a clumsy manner
@@ -3319,6 +3698,8 @@ CLUNCHES	=CLUNCH
 CLUNG	=CLING
 CLUNK	a heavy dull sound (as made by impact of heavy objects)
 CLUNKED	=CLUNK
+CLUNKER	an old worn-out car
+CLUNKERS	=CLUNKER
 CLUNKIER	=CLUNKY
 CLUNKIEST	=CLUNKY
 CLUNKING	=CLUNK
@@ -3340,15 +3721,19 @@ CLUTTERED	filled or scattered with a disorderly accumulation of objects or rubbi
 CLUTTERS	=CLUTTER
 CLYPEUS	a shield-like plate on the front of an insect’s head
 CNIDARIAN	radially symmetrical animals having saclike bodies with only one opening and tentacles with stinging structures
-CO	an odorless very poisonous gas that is a product of incomplete combustion of carbon
 COACH	someone in charge of training an athlete or a team
+COACHABLE	=COACH
 COACHED	=COACH
+COACHER	=COACH
+COACHERS	=COACH
 COACHES	=COACH
 COACHING	the job of a professional coach
 COACHINGS	=COACHING
+COACHLOAD	as many people as a coach can carry
 COACHMAN	a man who drives a coach (or carriage)
 COACHMEN	=COACHMAN
 COACHWHIP	desert shrub of southwestern United States and Mexico having slender naked spiny branches that after the rainy season put forth foliage and clusters of red flowers
+COACHWORK	the painted body of a car
 COACT	act together, as of organisms
 COACTED	=COACT
 COACTING	=COACT
@@ -3375,8 +3760,12 @@ COALHOLE	a bin for holding coal
 COALHOLES	=COALHOLE
 COALING	=COAL
 COALITION	an organization of people (or countries) involved in a pact or treaty
+COALLESS	without coal
 COALMAN	someone who delivers coal
 COALMEN	=COALMAN
+COALMINE	a place where coal is dug up
+COALMINER	=COALMINE
+COALMINES	=COALMINE
 COALPIT	a mine where coal is dug from the ground
 COALPITS	=COALPIT
 COALS	=COAL
@@ -3396,10 +3785,12 @@ COARSER	=COARSE
 COARSEST	=COARSE
 COAST	the shore of a sea or ocean
 COASTAL	of or relating to a coast
+COASTALLY	=COASTAL
 COASTED	=COAST
 COASTER	a small mat for a drink|a train ride with steep drops
 COASTERS	=COASTER
 COASTING	=COAST
+COASTINGS	=COAST
 COASTLAND	land in a coastal area
 COASTLINE	the outline of a coast
 COASTS	=COAST
@@ -3410,10 +3801,13 @@ COATDRESS	a dress that is tailored like a coat and buttons up the front
 COATED	having a coating
 COATEE	a short close-fitting coat
 COATEES	=COATEE
+COATER	=COAT
+COATERS	=COAT
 COATI	omnivorous mammal of Central America and South America
 COATING	a thin layer covering something
 COATINGS	=COATING
 COATIS	=COATI
+COATLESS	without coat
 COATRACK	a rack with hooks for temporarily holding coats and hats
 COATRACKS	=COATRACK
 COATROOM	a room where coats and other articles can be left temporarily
@@ -3430,6 +3824,7 @@ COAXER	someone who tries to persuade by blandishment and coaxing
 COAXERS	=COAXER
 COAXES	=COAX
 COAXIAL	having a common axis
+COAXIALLY	=COAXIAL
 COAXING	pleasingly persuasive or intended to persuade
 COAXINGLY	in a cajoling manner
 COB	nut of any of several trees of the genus Corylus
@@ -3438,6 +3833,8 @@ COBALT	a hard ferromagnetic silver-white bivalent or trivalent metallic element
 COBALTITE	a rare silvery-white mineral
 COBALTS	=COBALT
 COBBER	Australian term for a pal
+COBBERED	=COBBER
+COBBERING	=COBBER
 COBBERS	=COBBER
 COBBLE	rectangular paving stone with curved top
 COBBLED	=COBBLE
@@ -3445,7 +3842,7 @@ COBBLER	a person who mends shoes|a baked fruit dessert
 COBBLERS	=COBBLER
 COBBLES	=COBBLE
 COBBLING	=COBBLE
-COBBLINGS	=COBBLING
+COBBLINGS	=COBBLE
 COBIA	large dark-striped tropical food and game fish related to remoras
 COBIAS	=COBIA
 COBNUT	small nut-bearing tree much grown in Europe
@@ -3469,6 +3866,7 @@ COCCAL	of or pertaining to or resembling a coccus
 COCCI	any spherical or nearly spherical bacteria
 COCCIDIA	an order in the subclass Telosporidia
 COCCIDIUM	parasitic on the digestive epithelium of vertebrates and higher invertebrates
+COCCIS	=COCCI
 COCCOID	spherical
 COCCUS	any spherical or nearly spherical bacteria
 COCCYGEAL	of or relating to or near the coccyx
@@ -3478,6 +3876,7 @@ COCHIN	Asian breed of large fowl with dense plumage and feathered legs
 COCHINEAL	a red dyestuff consisting of dried bodies of female cochineal insects
 COCHINS	=COCHIN
 COCHLEA	the snail-shaped tube where sound vibrations are converted into nerve impulses by the organ of Corti
+COCHLEAE	=COCHLEA
 COCHLEAR	of or relating to the cochlea of the ear
 COCHLEAS	=COCHLEA
 COCKADE	an ornament (such as a knot of ribbon or a rosette) usually worn on the hat
@@ -3500,6 +3899,8 @@ COCKFIGHT	a match in a cockpit between two fighting cocks heeled with metal gaff
 COCKHORSE	anything used as a toy horse (such as a rocking horse or one knee of an adult)
 COCKIER	=COCKY
 COCKIEST	=COCKY
+COCKILY	=COCKY
+COCKINESS	offensive boldness and assertiveness
 COCKLE	common edible European bivalve
 COCKLEBUR	any coarse weed of the genus Xanthium having spiny burrs
 COCKLED	=COCKLE
@@ -3542,6 +3943,7 @@ COCOZELLE	squash plant having dark green fruit with skin mottled with light gree
 COCUSWOOD	wood of the granadilla tree used for making musical instruments especially clarinets
 COD	the vessel that contains the seeds of a plant (not the seeds themselves)
 CODA	the closing section of a musical composition
+CODABLE	=CODE
 CODAS	=CODA
 CODDED	=COD
 CODDER	=COD
@@ -3556,24 +3958,28 @@ CODE	a set of rules or principles or laws (especially written ones)
 CODED	=CODE
 CODEINE	derivative of opium
 CODEINES	=CODEINE
+CODELESS	without code
 CODENAME	a secret name for a person or plan
 CODENAMES	=CODENAME
 CODER	=COD
-CODERS	=CODER
+CODERS	=COD
 CODES	=CODE
 CODEX	an official list of chemicals or medicines etc.
 CODFISH	lean white flesh of important North Atlantic food fish
 CODFISHES	=CODFISH
 CODGER	used affectionately to refer to an eccentric but amusing old man
 CODGERS	=CODGER
+CODICES	=CODEX
 CODICIL	a supplement to a will
 CODICILS	=CODICIL
 CODIFIED	=CODIFY
+CODIFIER	=CODIFY
+CODIFIERS	=CODIFY
 CODIFIES	=CODIFY
 CODIFY	organize into a code or system, such as a body of law
 CODIFYING	=CODIFY
 CODING	=CODE
-CODINGS	=CODING
+CODINGS	=CODE
 CODLING	young codfish
 CODLINGS	=CODLING
 CODON	a specific sequence of three adjacent nucleotides on a strand of DNA or RNA that specifies the genetic code information for synthesizing a particular amino acid
@@ -3581,6 +3987,8 @@ CODONS	=CODON
 CODPIECE	a flap for the crotch of men’s tight-fitting breeches
 CODPIECES	=CODPIECE
 CODS	=COD
+COED	for both boys and girls
+COEDS	=COED
 COELIAC	of or in or belonging to the cavity of the abdomen
 COELOM	a cavity in the mesoderm of an embryo that gives rise in humans to the pleural cavity and pericardial cavity and peritoneal cavity
 COELOMS	=COELOM
@@ -3589,14 +3997,19 @@ COENOBITE	a member of a religious order living in common
 COENZYME	a small molecule essential for the activity of some enzymes
 COENZYMES	=COENZYME
 COEQUAL	having the same standing before the law
+COEQUALLY	=COEQUAL
+COEQUALS	=COEQUAL
 COERCE	to cause to do through pressure or necessity, by physical, moral or intellectual means
 COERCED	=COERCE
+COERCER	=COERCE
+COERCERS	=COERCE
 COERCES	=COERCE
 COERCING	=COERCE
 COERCION	the act of compelling by force of authority
 COERCIONS	=COERCION
 COERCIVE	serving or intended to coerce
 COEVAL	a person of nearly the same age as another
+COEVALLY	=COEVAL
 COEVALS	=COEVAL
 COEXIST	coexist peacefully, as of nations
 COEXISTED	=COEXIST
@@ -3618,6 +4031,7 @@ COG	a subordinate who performs an important but routine function
 COGENCIES	=COGENCY
 COGENCY	persuasive relevance
 COGENT	powerfully persuasive
+COGENTLY	=COGENT
 COGGED	=COG
 COGGING	=COG
 COGGLE	walk unsteadily
@@ -3628,11 +4042,13 @@ COGITABLE	capable of being thought about
 COGITATE	consider carefully and deeply
 COGITATED	=COGITATE
 COGITATES	=COGITATE
+COGITATOR	=COGITATE
 COGITO	“I think”, in Latin
 COGITOS	=COGITO
 COGNAC	high quality grape brandy distilled in the Cognac district of France
 COGNACS	=COGNAC
 COGNATE	related in nature
+COGNATELY	=COGNATE
 COGNATES	=COGNATE
 COGNATION	line of descent traced through the maternal side of the family
 COGNISANT	having or showing knowledge or understanding or realization or perception
@@ -3655,11 +4071,15 @@ COGWHEELS	=COGWHEEL
 COHABIT	share living quarters
 COHABITED	=COHABIT
 COHABITS	=COHABIT
+COHEIR	a person who shares in what is left to them
+COHEIRS	=COHEIR
 COHERE	come or be in close contact with
 COHERED	=COHERE
 COHERENCE	the state of cohering or sticking together
 COHERENCY	the state of cohering or sticking together
 COHERENT	marked by an orderly, logical, and aesthetically consistent relation of parts
+COHERER	=COHERE
+COHERERS	=COHERE
 COHERES	=COHERE
 COHERING	=COHERE
 COHESION	the state of cohering or sticking together
@@ -3695,9 +4115,12 @@ COIGNES	=COIGNE
 COIGNS	=COIGN
 COIL	to wind or move in a spiral course
 COILED	=COIL
+COILER	=COIL
+COILERS	=COIL
 COILING	=COIL
 COILS	=COIL
 COIN	a flat metal piece (usually a disc) used as money|make up
+COINABLE	=COIN
 COINAGE	coins collectively
 COINAGES	=COINAGE
 COINCIDE	go with, fall together|happen simultaneously
@@ -3707,12 +4130,16 @@ COINED	=COIN
 COINER	a maker of counterfeit coins
 COINERS	=COINER
 COINING	=COIN
+COININGS	=COIN
 COINS	=COIN
 COINSURE	take out coinsurance
 COINSURED	=COINSURE
 COINSURES	=COINSURE
 COIR	stiff coarse fiber from the outer husk of a coconut
 COIRS	=COIR
+COITAL	of or relating to coitus or copulation
+COITUS	sexual activity between individuals, especially the insertion of a man’s penis into a woman’s vagina until orgasm and ejaculation occur
+COITUSES	=COITUS
 COKE	carbon fuel produced by distillation of coal
 COKED	=COKE
 COKES	=COKE
@@ -3739,6 +4166,8 @@ COLEUS	any of various Old World tropical plants of the genus Coleus having multi
 COLEUSES	=COLEUS
 COLEWORT	a hardy cabbage with coarse curly leaves that do not form a head
 COLEWORTS	=COLEWORT
+COLEY	a sea fish like cod
+COLEYS	=COLEY
 COLIC	acute abdominal pain (especially in infants)
 COLICKIER	=COLICKY
 COLICKY	suffering from excessive gas in the alimentary canal
@@ -3767,6 +4196,8 @@ COLLATED	=COLLATE
 COLLATES	=COLLATE
 COLLATING	=COLLATE
 COLLATION	a light informal meal
+COLLATOR	=COLLATE
+COLLATORS	=COLLATE
 COLLEAGUE	an associate that one works with
 COLLECT	get or gather together|call for and obtain payment of
 COLLECTED	=COLLECT
@@ -3824,6 +4255,7 @@ COLOGNE	a perfumed liquid made of essential oils and alcohol
 COLOGNES	=COLOGNE
 COLON	the basic unit of money in El Salvador
 COLONEL	a commissioned military officer in the United States Army or Air Force or Marines who ranks above a lieutenant colonel and below a brigadier general
+COLONELCY	the rank of colonel
 COLONELS	=COLONEL
 COLONIAL	of or relating to or characteristic of or inhabiting a colony
 COLONIALS	=COLONIAL
@@ -3847,14 +4279,19 @@ COLOPHON	a publisher’s emblem printed in a book (usually on the title page)
 COLOPHONS	=COLOPHON
 COLOPHONY	translucent brittle substance produced from pine oleoresin
 COLOR	a visual attribute of things that results from the light they emit or transmit or reflect|add color to
+COLORABLE	=COLOR
 COLORADO	a state in west central United States in the Rocky Mountains
+COLORANT	something that gives color
+COLORANTS	=COLORANT
 COLORCAST	a television program that is broadcast in color
 COLORED	having color or a certain color|having skin rich in melanin pigments
+COLOREDS	=COLORED
 COLORER	=COLOR
+COLORERS	=COLOR
 COLORFAST	having color that is resistant to fading or running
 COLORFUL	having much or varied color|striking in variety and interest
 COLORING	=COLOR
-COLORINGS	=COLORING
+COLORINGS	=COLOR
 COLORISE	add color to
 COLORISED	=COLORISE
 COLORISES	=COLORISE
@@ -3865,18 +4302,26 @@ COLORIZED	=COLORIZE
 COLORIZES	=COLORIZE
 COLORLESS	lacking in variety and interest
 COLORS	a flag that shows its nationality
+COLORWAY	one of the colors a design comes in
+COLORWAYS	=COLORWAY
 COLOSSAL	so great in size or force or extent as to elicit awe
 COLOSSEUM	a large amphitheater in Rome whose construction was begun by Vespasian about AD 75 or 80
+COLOSSI	=COLOSSUS
 COLOSSUS	someone or something that is abnormally large and powerful
+COLOSTOMY	a surgical operation that creates an opening from the colon to the surface of the body to function as an anus
 COLOSTRUM	milky fluid secreted for the first day or two after parturition
 COLOUR	having or capable of producing colors
+COLOURANT	something that gives color
 COLOURED	=COLOUR
+COLOUREDS	=COLOUR
 COLOURER	=COLOUR
 COLOURFUL	striking in variety and interest
 COLOURING	=COLOUR
 COLOURISE	add color to
+COLOURIST	an artist who uses color well
 COLOURIZE	add color to
 COLOURS	=COLOUR
+COLOURWAY	one of the colors a design comes in
 COLS	=COL
 COLT	a young male horse under the age of four
 COLTAN	a valuable black mineral combining niobite and tantalite
@@ -3915,6 +4360,8 @@ COMB	a flat device with narrow pointed teeth on one edge
 COMBAT	an engagement fought between two military forces|battle or contend against in or as if in a battle
 COMBATANT	engaging in or ready for combat
 COMBATED	=COMBAT
+COMBATER	=COMBAT
+COMBATERS	=COMBAT
 COMBATING	=COMBAT
 COMBATIVE	inclined or showing an inclination to dispute or disagree, even to engage in law suits
 COMBATS	=COMBAT
@@ -3924,10 +4371,14 @@ COMBER	a person who separates and straightens the fibers of cotton or wool
 COMBERS	=COMBER
 COMBINE	have or possess in combination|put or add together
 COMBINED	made or joined or united into one
+COMBINER	=COMBINE
+COMBINERS	=COMBINE
 COMBINES	=COMBINE
 COMBING	=COMB
-COMBINGS	=COMBING
+COMBINGS	=COMB
 COMBINING	=COMBINE
+COMBLESS	without comb
+COMBLIKE	like comb
 COMBO	a small band of jazz musicians
 COMBOS	=COMBO
 COMBRETUM	any of numerous shrubs or small trees of the genus Combretum having spikes of small flowers
@@ -3940,6 +4391,7 @@ COMEBACK	a quick reply to a question or remark (especially a witty or critical o
 COMEBACKS	=COMEBACK
 COMEDIAN	a professional performer who tells jokes and performs comical acts
 COMEDIANS	=COMEDIAN
+COMEDIC	to do with comedy
 COMEDIES	=COMEDY
 COMEDO	a black-tipped plug clogging a pore of the skin
 COMEDOS	=COMEDO
@@ -3985,13 +4437,17 @@ COMMANDS	=COMMAND
 COMMAS	=COMMA
 COMMENCE	take the first step or steps in carrying out an action|set in motion, cause to start
 COMMENCED	=COMMENCE
+COMMENCER	=COMMENCE
 COMMENCES	=COMMENCE
 COMMEND	express approval of
 COMMENDED	=COMMEND
+COMMENDER	=COMMEND
 COMMENDS	=COMMEND
 COMMENSAL	either of two different animal or plant species living in close association but not interdependent
 COMMENT	a statement that expresses a personal opinion or belief or adds information|make or write a comment on
 COMMENTED	=COMMENT
+COMMENTER	=COMMENT
+COMMENTOR	=COMMENT
 COMMENTS	=COMMENT
 COMMERCE	transactions having the objective of supplying commodities
 COMMERCES	=COMMERCE
@@ -4006,10 +4462,13 @@ COMMITS	=COMMIT
 COMMITTAL	the official act of consigning a person to confinement (as in a prison or mental hospital)
 COMMITTED	bound or obligated, as under a pledge to a particular cause, action, or attitude
 COMMITTEE	a special group delegated to consider some matter
+COMMITTER	=COMMIT
 COMMIX	to bring or combine together or with something else
 COMMIXED	=COMMIX
 COMMIXES	=COMMIX
 COMMIXING	=COMMIX
+COMMODE	a tall elegant chest of drawers
+COMMODES	=COMMODE
 COMMODITY	articles of commerce
 COMMODORE	a commissioned naval officer who ranks above a captain and below a rear admiral
 COMMON	belonging to or participated in by a community as a whole|having no special distinction or quality
@@ -4027,6 +4486,8 @@ COMMOVING	=COMMOVE
 COMMUNAL	for or by a group rather than individuals
 COMMUNE	the smallest administrative district of several European countries
 COMMUNED	=COMMUNE
+COMMUNER	=COMMUNE
+COMMUNERS	=COMMUNE
 COMMUNES	=COMMUNE
 COMMUNING	=COMMUNE
 COMMUNION	sharing thoughts and feelings
@@ -4048,6 +4509,7 @@ COMPACT	closely and firmly united or packed together
 COMPACTED	=COMPACT
 COMPACTER	=COMPACT
 COMPACTLY	in a compact manner or state
+COMPACTOR	a machine that crushes trash
 COMPACTS	=COMPACT
 COMPANIED	=COMPANY
 COMPANIES	=COMPANY
@@ -4055,6 +4517,8 @@ COMPANION	a friend who is frequently in the company of another|a traveler who ac
 COMPANY	an institution created to conduct business|small military unit
 COMPARE	examine and note the similarities or differences of|be comparable
 COMPARED	=COMPARE
+COMPARER	=COMPARE
+COMPARERS	=COMPARE
 COMPARES	=COMPARE
 COMPARING	=COMPARE
 COMPART	lay out in parts according to a plan
@@ -4063,10 +4527,12 @@ COMPARTS	=COMPART
 COMPASS	navigational instrument for finding directions
 COMPASSED	=COMPASS
 COMPASSES	=COMPASS
+COMPED	=COMP
 COMPEER	a person who is of equal standing with another in a group
 COMPEERS	=COMPEER
 COMPEL	force somebody to do something
 COMPELLED	=COMPEL
+COMPELLER	=COMPEL
 COMPELS	=COMPEL
 COMPERE	British term for someone who introduces television acts or cabarets etc
 COMPERED	=COMPERE
@@ -4083,6 +4549,7 @@ COMPILER	a person who compiles information (as for reference purposes)
 COMPILERS	=COMPILER
 COMPILES	=COMPILE
 COMPILING	the act of compiling (as into a single book or file or list)
+COMPING	=COMP
 COMPLAIN	express complaints, discontent, displeasure, or unhappiness
 COMPLAINS	=COMPLAIN
 COMPLAINT	an often persistent bodily disorder or disease
@@ -4097,7 +4564,10 @@ COMPLEXER	=COMPLEX
 COMPLEXES	=COMPLEX
 COMPLEXLY	in a complex manner
 COMPLIANT	inclined to comply
+COMPLICIT	helping in something wrong
 COMPLIED	=COMPLY
+COMPLIER	=COMPLY
+COMPLIERS	=COMPLY
 COMPLIES	=COMPLY
 COMPLIN	last of the seven canonical hours just before retiring
 COMPLINE	last of the seven canonical hours just before retiring
@@ -4149,9 +4619,12 @@ CONCAVELY	in a concave way
 CONCAVITY	a shape that curves or bends inward
 CONCEAL	prevent from being seen or discovered
 CONCEALED	not accessible to view
+CONCEALER	=CONCEAL
 CONCEALS	=CONCEAL
 CONCEDE	admit (to a wrongdoing)|be willing to concede
 CONCEDED	=CONCEDE
+CONCEDER	=CONCEDE
+CONCEDERS	=CONCEDE
 CONCEDES	=CONCEDE
 CONCEDING	=CONCEDE
 CONCEIT	feelings of excessive pride
@@ -4189,9 +4662,12 @@ CONCLAVE	a confidential or secret meeting
 CONCLAVES	=CONCLAVE
 CONCLUDE	decide by reasoning|bring to a close
 CONCLUDED	=CONCLUDE
+CONCLUDER	=CONCLUDE
 CONCLUDES	=CONCLUDE
 CONCOCT	make a concoction (of) by mixing
 CONCOCTED	=CONCOCT
+CONCOCTER	=CONCOCT
+CONCOCTOR	=CONCOCT
 CONCOCTS	=CONCOCT
 CONCORD	go together
 CONCORDAT	a signed written agreement between two or more parties (nations) to perform some action
@@ -4210,6 +4686,8 @@ CONCUSSED	=CONCUSS
 CONCUSSES	=CONCUSS
 CONDEMN	express strong disapproval of
 CONDEMNED	=CONDEMN
+CONDEMNER	=CONDEMN
+CONDEMNOR	=CONDEMN
 CONDEMNS	=CONDEMN
 CONDENSE	undergo condensation
 CONDENSED	=CONDENSE
@@ -4225,8 +4703,12 @@ CONDOLED	=CONDOLE
 CONDOLENT	expressing sympathy with a person who experienced the death of a loved one
 CONDOLES	=CONDOLE
 CONDOLING	=CONDOLE
+CONDOM	contraceptive device consisting of a sheath of thin rubber or latex that is worn over the penis during intercourse
+CONDOMS	=CONDOM
 CONDONE	excuse, overlook, or make allowances for
 CONDONED	=CONDONE
+CONDONER	=CONDONE
+CONDONERS	=CONDONE
 CONDONES	=CONDONE
 CONDONING	=CONDONE
 CONDOR	the largest flying birds in the western hemisphere
@@ -4277,15 +4759,21 @@ CONFIDANT	someone to whom private matters are confided
 CONFIDE	reveal in private
 CONFIDED	=CONFIDE
 CONFIDENT	having or marked by confidence or assurance
+CONFIDER	=CONFIDE
+CONFIDERS	=CONFIDE
 CONFIDES	=CONFIDE
 CONFIDING	willing to entrust personal matters
 CONFIGURE	set up for a particular purpose
 CONFINE	place limits on (extent or amount or access)|prevent from leaving or from being removed
 CONFINED	=CONFINE
+CONFINER	=CONFINE
+CONFINERS	=CONFINE
 CONFINES	a bounded scope
 CONFINING	restricting the scope or freedom of action
 CONFIRM	establish or strengthen as with new evidence or facts|strengthen or make more firm
 CONFIRMED	of persons
+CONFIRMER	=CONFIRM
+CONFIRMOR	=CONFIRM
 CONFIRMS	=CONFIRM
 CONFIT	a piece of meat (especially a duck) cooked slowly in its own fat
 CONFITS	=CONFIT
@@ -4300,6 +4788,7 @@ CONFLUX	a flowing together
 CONFLUXES	=CONFLUX
 CONFORM	be similar, be in line with
 CONFORMED	=CONFORM
+CONFORMER	=CONFORM
 CONFORMS	=CONFORM
 CONFOUND	be confusing or perplexing to
 CONFOUNDS	=CONFOUND
@@ -4325,6 +4814,7 @@ CONGAS	=CONGA
 CONGE	a concave molding
 CONGEAL	become gelatinous
 CONGEALED	=CONGEAL
+CONGEALER	=CONGEAL
 CONGEALS	=CONGEAL
 CONGED	=CONGE
 CONGEE	a Chinese rice gruel eaten for breakfast
@@ -4351,6 +4841,7 @@ CONGOES	=CONGO
 CONGOS	=CONGO
 CONGOU	black tea grown in China
 CONGOUS	=CONGOU
+CONGRATS	congratulations, for short
 CONGRESS	a meeting of elected or appointed representatives
 CONGRUENT	corresponding in character or kind
 CONGRUITY	the quality of agreeing
@@ -4370,11 +4861,13 @@ CONIUM	small genus of highly toxic biennials: hemlock
 CONIUMS	=CONIUM
 CONJOIN	make contact or come together
 CONJOINED	consisting of two or more associated entities
+CONJOINER	=CONJOIN
 CONJOINS	=CONJOIN
 CONJOINT	consisting of two or more associated entities
 CONJUGAL	of or relating to marriage or to the relationship between a wife and husband
 CONJUGATE	a mixture of two partially miscible liquids A and B produces two conjugate solutions: one of A in B and another of B in A
 CONJUNCT	progressing melodically by intervals of a second
+CONJUNCTS	=CONJUNCT
 CONJURE	summon into action or bring into existence, often as if by magic
 CONJURED	=CONJURE
 CONJURER	someone who performs magic tricks to amuse an audience
@@ -4391,6 +4884,7 @@ CONKER	the inedible nutlike seed of the horse chestnut
 CONKERS	=CONKER
 CONKING	=CONK
 CONKS	=CONK
+CONMAN	a man who tricks people out of money
 CONN	conduct or direct the steering of a ship or plane
 CONNATE	of similar parts or organs
 CONNECT	connect, fasten, or put together two or more pieces|make a logical or causal connection
@@ -4399,10 +4893,15 @@ CONNECTER	an instrumentality that connects
 CONNECTOR	an instrumentality that connects
 CONNECTS	=CONNECT
 CONNED	=CON
+CONNER	=CON
+CONNERS	=CON
 CONNEXION	a connecting shape
 CONNING	=CON
+CONNINGS	=CON
 CONNIVE	encourage or assent to illegally or criminally
 CONNIVED	=CONNIVE
+CONNIVER	a person who plots in secret
+CONNIVERS	=CONNIVER
 CONNIVES	=CONNIVE
 CONNIVING	=CONNIVE
 CONNOTE	express or state indirectly
@@ -4417,6 +4916,7 @@ CONOID	a shape whose base is a circle and whose sides taper up to a point
 CONOIDS	=CONOID
 CONQUER	bring under control by force or authority
 CONQUERED	=CONQUER
+CONQUERER	=CONQUER
 CONQUEROR	someone who is victorious by force of arms
 CONQUERS	=CONQUER
 CONQUEST	the act of conquering
@@ -4427,6 +4927,7 @@ CONSCRIPT	enroll into service compulsorily
 CONSENSUS	agreement in the judgment or opinion reached by a group as a whole
 CONSENT	permission to do something|give an affirmative reply to
 CONSENTED	=CONSENT
+CONSENTER	=CONSENT
 CONSENTS	=CONSENT
 CONSERVE	fruit preserved by cooking with sugar
 CONSERVED	=CONSERVE
@@ -4444,6 +4945,8 @@ CONSISTED	=CONSIST
 CONSISTS	=CONSIST
 CONSOLE	give moral or emotional strength to
 CONSOLED	=CONSOLE
+CONSOLER	=CONSOLE
+CONSOLERS	=CONSOLE
 CONSOLES	=CONSOLE
 CONSOLING	affording comfort or solace
 CONSOMME	clear soup usually of beef or veal or chicken
@@ -4451,9 +4954,13 @@ CONSOMMES	=CONSOMME
 CONSONANT	a speech sound that is not a vowel
 CONSORT	keep company with
 CONSORTED	=CONSORT
+CONSORTER	=CONSORT
+CONSORTIA	=CONSORTIUM
+CONSORTIUM	an association of companies for some definite purpose
 CONSORTS	=CONSORT
 CONSPIRE	engage in plotting or enter into a conspiracy, swear together
 CONSPIRED	=CONSPIRE
+CONSPIRER	=CONSPIRE
 CONSPIRES	=CONSPIRE
 CONSTABLE	a lawman with less authority and jurisdiction than a sheriff
 CONSTANCY	the quality of being enduring and free from change or variation
@@ -4465,6 +4972,7 @@ CONSTRUAL	an interpretation of the meaning of something
 CONSTRUCT	make by combining materials and parts|put together out of artificial or natural components or parts
 CONSTRUE	make sense of
 CONSTRUED	=CONSTRUE
+CONSTRUER	=CONSTRUE
 CONSTRUES	=CONSTRUE
 CONSUL	a diplomat appointed by a government to protect its commercial interests and help its citizens in a foreign country
 CONSULAR	having to do with a consul or his office or duties
@@ -4472,6 +4980,8 @@ CONSULATE	diplomatic building that serves as the residence or workplace of a con
 CONSULS	=CONSUL
 CONSULT	get or ask advice from|seek information from
 CONSULTED	=CONSULT
+CONSULTER	=CONSULT
+CONSULTOR	=CONSULT
 CONSULTS	=CONSULT
 CONSUME	eat up completely, as with great appetite|serve oneself to, or consume regularly
 CONSUMED	=CONSUME
@@ -4481,6 +4991,7 @@ CONSUMES	=CONSUME
 CONSUMING	=CONSUME
 CONTACT	close interaction|be in or establish communication with
 CONTACTED	=CONTACT
+CONTACTOR	=CONTACT
 CONTACTS	=CONTACT
 CONTADINO	an Italian farmer
 CONTAGION	any disease easily transmitted by contact
@@ -4499,6 +5010,7 @@ CONTENDER	the contestant you hope to defeat
 CONTENDS	=CONTEND
 CONTENT	everything that is included in a collection and that is held or included in something|what a communication that is about something is about
 CONTENTED	satisfied or showing satisfaction with things as they are
+CONTENTLY	=CONTENT
 CONTENTS	=CONTENT
 CONTEST	an occasion on which a winner is selected from among two or more contestants|to make the subject of dispute, contention, or litigation
 CONTESTED	=CONTEST
@@ -4510,6 +5022,7 @@ CONTINENT	one of the large landmasses of the earth
 CONTINUAL	recurring regularly or frequently in a prolonged and closely spaced series
 CONTINUE	continue a certain state, condition, or activity|continue talking
 CONTINUED	without stop or interruption
+CONTINUER	=CONTINUE
 CONTINUES	=CONTINUE
 CONTINUO	a bass part written out in full and accompanied by numbers to indicate the chords to be played
 CONTINUOS	=CONTINUO
@@ -4558,6 +5071,8 @@ CONVENER	the member of a group whose duty it is to convene meetings
 CONVENERS	=CONVENER
 CONVENES	=CONVENE
 CONVENING	=CONVENE
+CONVENOR	=CONVENE
+CONVENORS	=CONVENE
 CONVENT	a religious residence especially for nuns
 CONVENTS	=CONVENT
 CONVERGE	be adjacent or come together
@@ -4588,6 +5103,7 @@ CONVICTED	=CONVICT
 CONVICTS	=CONVICT
 CONVINCE	make (someone) agree, understand, or realize the truth or validity of something
 CONVINCED	persuaded of|having a strong belief or conviction
+CONVINCER	=CONVINCE
 CONVINCES	=CONVINCE
 CONVIVIAL	occupied with or fond of the pleasures of good company
 CONVOKE	call together
@@ -4608,8 +5124,13 @@ CONVULSES	=CONVULSE
 CONY	any of several small ungulate mammals of Africa and Asia with rodent-like incisors and feet with hooflike toes
 COO	the sound made by a pigeon
 COOED	=COO
+COOEE	a long call used to find people, in Australia
+COOEED	=COOEE
+COOEEING	=COOEE
+COOEES	=COOEE
 COOING	=COO
 COOK	prepare a hot meal|prepare for eating by applying heat
+COOKABLE	=COOK
 COOKBOOK	a book of recipes and cooking directions
 COOKBOOKS	=COOKBOOK
 COOKED	=COOK
@@ -4622,6 +5143,7 @@ COOKIE	any of various small flat sweet cakes (‘biscuit’ is the British term)
 COOKIES	=COOKY
 COOKING	the act of preparing something (as food) by the application of heat
 COOKINGS	=COOKING
+COOKLESS	without cook
 COOKOUT	an informal meal cooked and eaten outdoors
 COOKOUTS	=COOKOUT
 COOKS	=COOK
@@ -4630,12 +5152,16 @@ COOKWARE	a kitchen utensil made of material that does not melt easily
 COOKWARES	=COOKWARE
 COOKY	the cook on a ranch or at a camp
 COOL	neither warm nor very cold|make cool or cooler
+COOLABAH	an Australian gum tree
+COOLABAHS	=COOLABAH
 COOLANT	a fluid agent (gas or liquid) that produces cooling
 COOLANTS	=COOLANT
 COOLED	=COOL
 COOLER	a refrigerator for cooling liquids
 COOLERS	=COOLER
 COOLEST	=COOL
+COOLIBAH	an Australian gum tree
+COOLIBAHS	=COOLIBAH
 COOLING	the process of becoming cooler
 COOLINGS	=COOLING
 COOLLY	in a composed and unconcerned manner
@@ -4649,11 +5175,14 @@ COONSKINS	=COONSKIN
 COONTIE	small tough woody zamia of Florida and West Indies and Cuba
 COONTIES	=COONTIE
 COOP	a farm building for housing poultry
+COOPED	=COOP
 COOPER	make barrels and casks
+COOPERAGE	the work of making barrels
 COOPERATE	work together on a common enterprise of project
 COOPERED	=COOPER
 COOPERING	=COOPER
 COOPERS	=COOPER
+COOPING	=COOP
 COOPS	=COOP
 COOS	=COO
 COOT	slate-black slow-flying birds somewhat resembling ducks
@@ -4670,12 +5199,16 @@ COPAL	a brittle aromatic resin used in varnishes
 COPALS	=COPAL
 COPARTNER	a joint partner (as in a business enterprise)
 COPASETIC	completely satisfactory
+COPAY	the part of a medical bill a patient pays
+COPAYS	=COPAY
 COPE	succeed in doing, achieving, or producing with the limited or inadequate means available
 COPECK	100 kopecks equal 1 ruble in Russia
 COPECKS	=COPECK
 COPED	=COPE
 COPEPOD	minute marine or freshwater crustaceans usually having six pairs of limbs on the thorax
 COPEPODS	=COPEPOD
+COPER	=COPE
+COPERS	=COPE
 COPES	=COPE
 COPESETIC	completely satisfactory
 COPESTONE	a final touch
@@ -4707,10 +5240,16 @@ COPRAS	=COPRA
 COPS	=COP
 COPSE	a dense growth of bushes
 COPSES	=COPSE
+COPTER	a helicopter
+COPTERS	=COPTER
 COPULA	an equating verb that links the subject with the complement of a sentence
 COPULAR	of or relating to a copula
 COPULAS	=COPULA
+COPULATE	engage in sexual intercourse
+COPULATED	=COPULATE
+COPULATES	=COPULATE
 COPY	a reproduction of a written record (e.g. of a legal or school record)|a thing made to be similar or identical to another thing
+COPYABLE	=COPY
 COPYBOOK	a book containing models of good penmanship
 COPYBOOKS	=COPYBOOK
 COPYCAT	someone who copies the words or behavior of another
@@ -4726,10 +5265,14 @@ COPYREAD	edit and correct (written or printed material)
 COPYREADS	=COPYREAD
 COPYRIGHT	a document granting exclusive right to publish and sell literary or musical or artistic work
 COQUET	talk or behave amorously, without serious intentions
+COQUETRY	playful behavior intended to arouse sexual interest
 COQUETS	=COQUET
+COQUETTE	talk or behave amorously, without serious intentions
 COQUETTED	=COQUET
+COQUETTES	=COQUETTE
 COQUILLE	seafood served in a scallop shell
 COQUILLES	=COQUILLE
+COR	a cry of surprise, in Britain
 CORACLE	a small rounded boat made of hides stretched over a wicker frame
 CORACLES	=CORACLE
 CORAL	tiny sea animals whose skeletons build up into reefs
@@ -4758,9 +5301,12 @@ CORDING	=CORD
 CORDITE	explosive powder dissolved in acetone and dried and extruded in brown cords
 CORDITES	=CORDITE
 CORDLESS	not having a cord
+CORDLIKE	like cord
 CORDOBA	the basic unit of money in Nicaragua
 CORDOBAS	=CORDOBA
 CORDON	a series of sentinels or of military posts enclosing or guarding some place or thing
+CORDONED	=CORDON
+CORDONING	=CORDON
 CORDONS	=CORDON
 CORDOVAN	a fine leather originally made in Cordoba, Spain
 CORDOVANS	=CORDOVAN
@@ -4772,9 +5318,10 @@ CORDWOODS	=CORDWOOD
 CORDYLINE	Asiatic and Pacific trees or shrubs
 CORE	a small group of indispensable persons or things|the center of an object
 CORED	=CORE
+CORELESS	without core
 COREOPSIS	any of numerous plants of the genus Coreopsis having a profusion of showy usually yellow daisylike flowers over long periods
-CORER	a device for removing the core from apples
-CORERS	=CORER
+CORER	=COR
+CORERS	=COR
 CORES	=CORE
 CORGI	either of two Welsh breeds of long-bodied short-legged dogs with erect ears and a fox-like head
 CORGIS	=CORGI
@@ -4792,6 +5339,7 @@ CORKERS	=CORKER
 CORKIER	=CORKY
 CORKIEST	=CORKY
 CORKING	=CORK
+CORKLIKE	like cork
 CORKS	=CORK
 CORKSCREW	a bottle opener that pulls corks
 CORKWOOD	very small deciduous dioecious tree or shrub of damp habitats in southeastern United States having extremely light wood
@@ -4802,6 +5350,8 @@ CORMORANT	large voracious dark-colored long-necked seabird with a distensible po
 CORMOUS	having or producing corms
 CORMS	=CORM
 CORN	tall annual cereal grass bearing kernels on large ears: widely cultivated in America in many varieties
+CORNBALL	old-fashioned and silly
+CORNBALLS	=CORNBALL
 CORNBREAD	bread made primarily of cornmeal
 CORNCOB	the hard cylindrical core that bears the kernels of an ear of corn
 CORNCOBS	=CORNCOB
@@ -4833,16 +5383,21 @@ CORNICES	=CORNICE
 CORNICING	=CORNICE
 CORNIER	=CORNY
 CORNIEST	=CORNY
+CORNILY	=CORNY
+CORNINESS	=CORNY
 CORNING	=CORN
 CORNMEAL	coarsely ground corn
 CORNMEALS	=CORNMEAL
 CORNPONE	cornbread often made without milk or eggs and baked or fried (southern)
 CORNPONES	=CORNPONE
+CORNROW	a flat braid close to the head
+CORNROWED	=CORNROW
+CORNROWS	=CORNROW
 CORNS	=CORN
 CORNSTALK	the stalk of a corn plant
 CORNU	any structure that resembles a horn in shape
 CORNUS	=CORNU
-CORNUSES	=CORNUS
+CORNUSES	=CORNU
 CORNY	dull and tiresome but with pretensions of significance or originality
 COROLLA	the whorl of petals of a flower that collectively form an inner floral envelope or layer of the perianth
 COROLLARY	a practical consequence that follows naturally
@@ -4864,6 +5419,7 @@ CORONETED	belonging to the peerage
 CORONETS	=CORONET
 COROZO	any of several tropical American palms bearing corozo nuts
 COROZOS	=COROZO
+CORPORA	=CORPUS
 CORPORAL	a noncommissioned officer in the Army or Air Force or Marines
 CORPORALS	=CORPORAL
 CORPORATE	of or belonging to a corporation
@@ -4872,6 +5428,8 @@ CORPOSANT	an electrical discharge accompanied by ionization of surrounding atmos
 CORPS	an army unit usually consisting of two or more divisions and their support
 CORPSE	the dead body of a human being
 CORPSES	=CORPSE
+CORPSMAN	a soldier trained to give first aid
+CORPSMEN	=CORPSMAN
 CORPULENT	excessively fat
 CORPUS	capital as contrasted with the income derived from it
 CORPUSCLE	a tiny piece of anything
@@ -4888,6 +5446,7 @@ CORRECT	make right or correct|free from error
 CORRECTED	=CORRECT
 CORRECTER	=CORRECT
 CORRECTLY	in an accurate manner
+CORRECTOR	=CORRECT
 CORRECTS	=CORRECT
 CORRELATE	to bear a reciprocal or mutual relation
 CORRIDA	a Spanish or Portuguese or Latin American spectacle
@@ -4898,6 +5457,8 @@ CORRIE	a steep-walled semicircular basin in a mountain
 CORRIES	=CORRIE
 CORRODE	cause to deteriorate due to the action of water, air, or an acid
 CORRODED	=CORRODE
+CORRODER	=CORRODE
+CORRODERS	=CORRODE
 CORRODES	=CORRODE
 CORRODING	=CORRODE
 CORROSION	a state of deterioration in metals caused by oxidation or chemical action
@@ -4907,7 +5468,9 @@ CORRUPT	lacking in integrity
 CORRUPTED	=CORRUPT
 CORRUPTER	=CORRUPT
 CORRUPTLY	in a corrupt manner
+CORRUPTOR	=CORRUPT
 CORRUPTS	=CORRUPT
+CORS	=COR
 CORSAGE	an arrangement of flowers that is usually given as a present
 CORSAGES	=CORSAGE
 CORSAIR	a pirate along the Barbary Coast
@@ -4927,6 +5490,7 @@ CORTEGES	=CORTEGE
 CORTEX	the layer of unmyelinated neurons (the grey matter) forming the cortex of the cerebrum
 CORTEXES	=CORTEX
 CORTICAL	of or relating to a cortex
+CORTICES	=CORTEX
 CORTICOID	a steroid hormone produced by the adrenal cortex or synthesized
 CORTINA	a cobwebby partial veil consisting of silky fibrils
 CORTINAS	=CORTINA
@@ -4952,11 +5516,12 @@ CORYMBOSE	resembling a corymb
 CORYMBS	=CORYMB
 CORYZA	an inflammation of the mucous membrane lining the nose
 CORYZAS	=CORYZA
-COS	=CO
+COS	a crisp kind of lettuce
 COSEC	ratio of the hypotenuse to the opposite side of a right-angled triangle
 COSECANT	ratio of the hypotenuse to the opposite side of a right-angled triangle
 COSECANTS	=COSECANT
 COSECS	=COSEC
+COSED	=COS
 COSEISMAL	being where earthquake waves arrive simultaneously
 COSEISMIC	being where earthquake waves arrive simultaneously
 COSES	=COS
@@ -4979,6 +5544,7 @@ COSILY	in a cozy manner
 COSINE	ratio of the adjacent side to the hypotenuse of a right-angled triangle
 COSINES	=COSINE
 COSINESS	a state of warm snug comfort
+COSING	=COS
 COSMEA	any of various mostly Mexican herbs of the genus Cosmos having radiate heads of variously colored flowers and pinnate leaves
 COSMEAS	=COSMEA
 COSMETIC	a toiletry designed to beautify the body
@@ -4993,23 +5559,32 @@ COSMONAUT	a person trained to travel in a spacecraft
 COSMOS	everything that exists anywhere
 COSMOSES	=COSMOS
 COSMOTRON	a large proton synchrotron
+COSPLAY	dress up as a character
 COSPONSOR	sponsor together with another sponsor
 COSS	=COS
 COSSACK	a member of a Slavic people living in southern European Russia and Ukraine and adjacent parts of Asia and noted for their horsemanship and military skill
 COSSACKS	=COSSACK
-COSSES	=COSS
+COSSES	=COS
 COSSET	treat with excessive indulgence
 COSSETED	=COSSET
 COSSETING	=COSSET
 COSSETS	=COSSET
+COSSETTED	=COSSET
+COSSIE	a swimsuit, in Australia
+COSSIES	=COSSIE
 COST	the total spent for goods or services including money and time and labor|be priced at
 COSTA	a riblike part of a plant or animal
 COSTAL	of or relating to or near a rib
 COSTALGIA	pain in the chest caused by inflammation of the muscles between the ribs
+COSTAR	a performer who shares the main role
+COSTARRED	=COSTAR
+COSTARS	=COSTAR
 COSTATE	(of the surface) having a rough, riblike texture
 COSTED	=COST
+COSTER	=COST
+COSTERS	=COST
 COSTING	=COST
-COSTINGS	=COSTING
+COSTINGS	=COST
 COSTLESS	costing nothing
 COSTLIER	=COSTLY
 COSTLIEST	=COSTLY
@@ -5042,6 +5617,7 @@ COTTAGE	a small house with a single story
 COTTAGER	someone who lives in a cottage
 COTTAGERS	=COTTAGER
 COTTAGES	=COTTAGE
+COTTAGING	=COTTAGE
 COTTAR	a peasant farmer in the Scottish Highlands
 COTTARS	=COTTAR
 COTTER	a peasant farmer in the Scottish Highlands
@@ -5063,16 +5639,25 @@ COUCALS	=COUCAL
 COUCH	an upholstered seat for more than one person
 COUCHANT	lying on the stomach with head raised with legs pointed forward
 COUCHED	=COUCH
+COUCHER	=COUCH
+COUCHERS	=COUCH
 COUCHES	=COUCH
 COUCHETTE	a compartment on a European passenger train
 COUCHING	=COUCH
+COUCHINGS	=COUCH
 COUGAR	large American feline resembling a lion
 COUGARS	=COUGAR
 COUGH	exhale abruptly, as when one has a chest cold or congestion
 COUGHED	=COUGH
+COUGHER	=COUGH
+COUGHERS	=COUGH
 COUGHING	=COUGH
-COUGHINGS	=COUGHING
+COUGHINGS	=COUGH
 COUGHS	=COUGH
+COULD	was able to|might
+COULDEST	=COULD
+COULIS	a thin fruit sauce
+COULISES	=COULIS
 COULISSE	a flat situated in the wings
 COULISSES	=COULISSE
 COULOMB	a unit of electrical charge equal to the amount of charge transferred by a current of 1 ampere in 1 second
@@ -5081,6 +5666,7 @@ COULTER	a sharp steel wedge that precedes the plow and cuts vertically through t
 COULTERS	=COULTER
 COUMARONE	a colorless oily compound extracted from coal tar and used in manufacturing synthetic resins
 COUNCIL	a body serving in an administrative capacity
+COUNCILOR	a member of a council
 COUNCILS	=COUNCIL
 COUNSEL	a lawyer who pleads cases in court|give advice to
 COUNSELED	=COUNSEL
@@ -5088,6 +5674,7 @@ COUNSELOR	someone who gives advice about problems
 COUNSELS	=COUNSEL
 COUNT	determine the number or amount of|have weight
 COUNTABLE	that can be counted
+COUNTABLY	=COUNTABLE
 COUNTDOWN	counting backward from an arbitrary number to indicate the time remaining before some event
 COUNTED	=COUNT
 COUNTER	table consisting of a horizontal surface over which business is transacted
@@ -5123,6 +5710,7 @@ COURANTES	=COURANTE
 COURBARIL	West Indian locust tree having pinnate leaves and panicles of large white or purplish flowers
 COURGETTE	marrow squash plant whose fruit are eaten when small
 COURIER	a person who carries a message
+COURIERED	=COURIER
 COURIERS	=COURIER
 COURLAN	wading bird of South America and Central America
 COURLANS	=COURLAN
@@ -5132,21 +5720,25 @@ COURSER	a huntsman who hunts small animals with fast dogs that use sight rather 
 COURSERS	=COURSER
 COURSES	=COURSE
 COURSING	=COURSE
-COURSINGS	=COURSING
+COURSINGS	=COURSE
 COURT	an assembly (including one or more judges) to conduct judicial business
 COURTED	=COURT
 COURTEOUS	exhibiting courtesy and politeness
+COURTER	=COURT
+COURTERS	=COURT
 COURTESAN	a woman who cohabits with an important man
 COURTESY	a courteous or respectful or considerate act
 COURTIER	an attendant at the court of a sovereign
 COURTIERS	=COURTIER
 COURTING	=COURT
-COURTINGS	=COURTING
+COURTINGS	=COURT
 COURTLIER	=COURTLY
+COURTLIKE	like court
 COURTLY	refined or imposing in manner or appearance
 COURTROOM	a room in which a lawcourt sits
 COURTS	=COURT
 COURTSHIP	a man’s courting of a woman
+COURTSIDE	beside a basketball or tennis court
 COURTYARD	an area wholly or partly surrounded by walls or buildings
 COUSCOUS	a spicy dish that originated in northern Africa
 COUSIN	the child of your aunt or uncle
@@ -5175,13 +5767,17 @@ COVENANT	a signed written agreement between two or more parties (nations) to per
 COVENANTS	=COVENANT
 COVENS	=COVEN
 COVER	provide with a covering or cause to be covered|form a cover over
+COVERABLE	=COVER
 COVERAGE	the total amount and type of insurance carried
 COVERAGES	=COVERAGE
 COVERALL	a loose-fitting protective garment that is worn over other clothing
 COVERALLS	=COVERALL
 COVERED	overlaid or spread or topped with or enclosed within something
+COVERER	=COVER
+COVERERS	=COVER
 COVERING	=COVER
-COVERINGS	=COVERING
+COVERINGS	=COVER
+COVERLESS	without cover
 COVERLET	a decorative bedspread (usually quilted)
 COVERLETS	=COVERLET
 COVERS	=COVER
@@ -5190,7 +5786,10 @@ COVERTLY	in a covert manner
 COVERTS	=COVERT
 COVES	=COVE
 COVET	wish, long, or crave for (something, especially the property of another person)
+COVETABLE	=COVET
 COVETED	=COVET
+COVETER	=COVET
+COVETERS	=COVET
 COVETING	=COVET
 COVETOUS	showing extreme cupidity
 COVETS	=COVET
@@ -5241,6 +5840,10 @@ COWLINGS	=COWLING
 COWLS	=COWL
 COWMAN	a hired hand who tends cattle and performs other duties on horseback
 COWMEN	=COWMAN
+COWORKER	a person who works with another
+COWORKERS	=COWORKER
+COWPAT	a flat round lump of cow dung
+COWPATS	=COWPAT
 COWPEA	fruit or seed of the cowpea plant
 COWPEAS	=COWPEA
 COWPOKE	a hired hand who tends cattle and performs other duties on horseback
@@ -5250,7 +5853,7 @@ COWPOXES	=COWPOX
 COWRIE	any of numerous tropical marine gastropods of the genus Cypraea having highly polished usually brightly marked shells
 COWRIES	=COWRY
 COWRY	any of numerous tropical marine gastropods of the genus Cypraea having highly polished usually brightly marked shells
-COWS	=COW
+COWS	domesticated bovine animals as a group regardless of sex or age
 COWSHED	a barn for cows
 COWSHEDS	=COWSHED
 COWSKIN	leather made from the hide of a cow
@@ -5278,27 +5881,36 @@ COYOTE	small wolf native to western North America
 COYOTES	=COYOTE
 COYPU	aquatic South American rodent resembling a small beaver
 COYPUS	=COYPU
+COZ	a cousin
+COZED	=COZ
 COZEN	be false to
 COZENAGE	a fraudulent business scheme
 COZENAGES	=COZENAGE
 COZENED	=COZEN
 COZENING	=COZEN
 COZENS	=COZEN
+COZES	=COZ
 COZIER	=COZY
 COZIES	=COZY
 COZIEST	=COZY
 COZILY	in a cozy manner
 COZINESS	a state of warm snug comfort
+COZING	=COZ
 COZY	enjoying or affording comforting warmth and shelter especially in a small space
+COZZIE	a swimsuit, in Australia
+COZZIES	=COZZIE
 CRAB	a sea animal with a hard shell and pincers that walks sideways
 CRABAPPLE	any of numerous varieties of crab apples cultivated for their small acidic fruit used for preserves or as ornamentals for their blossoms
 CRABBED	=CRAB
 CRABBER	=CRAB
+CRABBERS	=CRAB
 CRABBIER	=CRABBY
 CRABBIEST	=CRABBY
+CRABBILY	=CRABBY
 CRABBING	=CRAB
 CRABBY	annoyed and irritable
 CRABGRASS	grasses with creeping stems that root freely
+CRABLIKE	like crab
 CRABMEAT	the edible flesh of any of various crabs
 CRABMEATS	=CRABMEAT
 CRABS	=CRAB
@@ -5308,21 +5920,28 @@ CRACKDOWN	severely repressive actions
 CRACKED	used of skin roughened as a result of cold or exposure
 CRACKER	a thin crisp wafer made of flour and water with or without leavening and shortening
 CRACKERS	=CRACKER
+CRACKHEAD	a person addicted to crack
 CRACKING	a sudden sharp noise
 CRACKINGS	=CRACKING
 CRACKLE	the sharp sound of snapping noises
 CRACKLED	=CRACKLE
 CRACKLES	=CRACKLE
 CRACKLING	=CRACKLE
+CRACKLY	=CRACK
 CRACKPOT	a whimsically eccentric person
 CRACKPOTS	=CRACKPOT
 CRACKS	=CRACK
 CRACKSMAN	a thief who breaks open safes to steal valuable contents
 CRACKSMEN	=CRACKSMAN
+CRACKUP	a crash or a breakdown
+CRACKUPS	=CRACKUP
 CRADLE	hold gently and carefully
 CRADLED	=CRADLE
+CRADLER	=CRADLE
+CRADLERS	=CRADLE
 CRADLES	=CRADLE
 CRADLING	=CRADLE
+CRADLINGS	=CRADLE
 CRAFT	the skilled practice of a practical occupation
 CRAFTED	=CRAFT
 CRAFTER	a creator of great skill in the manual arts
@@ -5331,6 +5950,7 @@ CRAFTIER	=CRAFTY
 CRAFTIEST	=CRAFTY
 CRAFTILY	in an artful manner
 CRAFTING	=CRAFT
+CRAFTLESS	without craft
 CRAFTS	=CRAFT
 CRAFTSMAN	a professional whose work is consistently of high quality
 CRAFTSMEN	=CRAFTSMAN
@@ -5340,6 +5960,7 @@ CRAGFAST	stranded on or as if on a crag
 CRAGGED	having hills and crags
 CRAGGIER	=CRAGGY
 CRAGGIEST	=CRAGGY
+CRAGGILY	=CRAGGY
 CRAGGY	having hills and crags
 CRAGS	=CRAG
 CRAGSMAN	a climber of vertical rock faces
@@ -5349,6 +5970,7 @@ CRAKES	=CRAKE
 CRAM	crowd or pack to capacity
 CRAMBE	annual or perennial herbs with large leaves that resemble the leaves of cabbages
 CRAMBES	=CRAMBE
+CRAMMABLE	=CRAM
 CRAMMED	=CRAM
 CRAMMER	a student who crams
 CRAMMERS	=CRAMMER
@@ -5386,6 +6008,7 @@ CRANKER	=CRANK
 CRANKEST	=CRANK
 CRANKIER	=CRANKY
 CRANKIEST	=CRANKY
+CRANKILY	=CRANKY
 CRANKING	=CRANK
 CRANKS	=CRANK
 CRANKY	(used of boats) inclined to heel over easily under sail
@@ -5393,18 +6016,23 @@ CRANNIED	having small chinks or crannies (especially in or between rocks or ston
 CRANNIES	=CRANNY
 CRANNY	a long narrow depression in a surface
 CRANS	=CRAN
+CRAP	have a bowel movement
 CRAPAUD	large toothed frog of South America and Central America resembling the bullfrog
 CRAPAUDS	=CRAPAUD
 CRAPE	small very thin pancake
 CRAPED	=CRAPE
 CRAPES	=CRAPE
 CRAPING	=CRAPE
+CRAPPED	=CRAP
+CRAPPER	a plumbing fixture for defecation and urination
+CRAPPERS	=CRAPPER
 CRAPPIE	small sunfishes of the genus Pomoxis of central United States rivers
 CRAPPIER	=CRAPPY
 CRAPPIES	=CRAPPIE
 CRAPPIEST	=CRAPPY
+CRAPPING	=CRAP
 CRAPPY	very bad
-CRAPS	expressions used when when two dice are thrown and both come up showing one spot
+CRAPS	=CRAP
 CRAPSHOOT	a risky and uncertain venture
 CRAPULENT	suffering from excessive eating or drinking
 CRAPULOUS	suffering from excessive eating or drinking
@@ -5417,12 +6045,15 @@ CRASHING	=CRASH
 CRASS	(of persons) so unrefined as to be lacking in discrimination and sensibility
 CRASSER	=CRASS
 CRASSEST	=CRASS
+CRASSLY	=CRASS
 CRASSNESS	the quality of being crass--devoid of refinement
 CRATE	a rugged box (usually made of wood)
 CRATED	=CRATE
 CRATEFUL	the quantity contained in a crate
 CRATEFULS	=CRATEFUL
 CRATER	a bowl-shaped geological formation at the top of a volcano
+CRATERED	=CRATER
+CRATERING	=CRATER
 CRATERS	=CRATER
 CRATES	=CRATE
 CRATING	=CRATE
@@ -5436,10 +6067,13 @@ CRAVATS	=CRAVAT
 CRAVE	have a craving, appetite, or great desire for
 CRAVED	wanted intensely
 CRAVEN	lacking even the rudiments of courage
+CRAVENLY	=CRAVEN
 CRAVENS	=CRAVEN
+CRAVER	=CRAVE
+CRAVERS	=CRAVE
 CRAVES	=CRAVE
 CRAVING	=CRAVE
-CRAVINGS	=CRAVING
+CRAVINGS	=CRAVE
 CRAW	a pouch in many birds and some lower animals that resembles a stomach for storage and preliminary maceration of food
 CRAWDAD	tiny lobster-like crustaceans usually boiled briefly
 CRAWDADDY	small freshwater decapod crustacean that resembles a lobster
@@ -5449,15 +6083,21 @@ CRAWL	move slowly
 CRAWLED	=CRAWL
 CRAWLER	a person who tries to please someone in order to gain a personal advantage
 CRAWLERS	=CRAWLER
+CRAWLIER	=CRAWL
+CRAWLIEST	=CRAWL
 CRAWLING	=CRAWL
-CRAWLINGS	=CRAWLING
+CRAWLINGS	=CRAWL
 CRAWLS	=CRAWL
+CRAWLY	=CRAWL
 CRAWS	=CRAW
+CRAY	a crayfish
+CRAYER	=CRAY
 CRAYFISH	warm-water lobsters without claws
 CRAYON	writing implement consisting of a colored stick of composition wax used for writing and drawing
 CRAYONED	=CRAYON
 CRAYONING	=CRAYON
 CRAYONS	=CRAYON
+CRAYS	=CRAY
 CRAZE	an interest followed with exaggerated zeal
 CRAZED	driven insane
 CRAZES	=CRAZE
@@ -5481,17 +6121,22 @@ CREAM	the thick, rich part of milk
 CREAMCUPS	California plant with small pale yellow flowers
 CREAMED	=CREAM
 CREAMER	=CREAM
-CREAMERS	=CREAMER
+CREAMERS	=CREAM
 CREAMERY	a workplace where dairy products (butter and cheese etc.) are produced or sold
 CREAMIER	=CREAMY
 CREAMIEST	=CREAMY
+CREAMILY	=CREAMY
 CREAMING	=CREAM
+CREAMLIKE	like cream
 CREAMS	=CREAM
 CREAMY	of the color of cream
 CREASE	make wrinkles or creases on a smooth surface
 CREASED	=CREASE
+CREASER	=CREASE
+CREASERS	=CREASE
 CREASES	=CREASE
 CREASING	=CREASE
+CREATABLE	=CREATE
 CREATE	make or cause to be or to become|bring into existence
 CREATED	=CREATE
 CREATES	=CREATE
@@ -5503,6 +6148,7 @@ CREATINS	=CREATIN
 CREATION	the human act of creating|an artifact that has been brought into existence by someone
 CREATIONS	=CREATION
 CREATIVE	having the ability or power to create|promoting construction or creation
+CREATIVES	=CREATIVE
 CREATOR	a person who grows or makes or invents things
 CREATORS	=CREATOR
 CREATURE	a living organism characterized by voluntary movement
@@ -5543,6 +6189,7 @@ CREEPER	any plant (as ivy or periwinkle) that grows by creeping
 CREEPERS	=CREEPER
 CREEPIER	=CREEPY
 CREEPIEST	=CREEPY
+CREEPILY	=CREEPY
 CREEPING	=CREEP
 CREEPS	=CREEP
 CREEPY	annoying and unpleasant
@@ -5555,7 +6202,11 @@ CREMATED	=CREMATE
 CREMATES	=CREMATE
 CREMATING	=CREMATE
 CREMATION	the incineration of a dead body
+CREMATOR	=CREMATE
+CREMATORS	=CREMATE
 CREMATORY	a mortuary where corpses are cremated
+CREME	cream, or a thick liqueur
+CREMES	=CREME
 CREMONA	a city in Lombardy on the Po River
 CREMONAS	=CREMONA
 CRENATE	having a margin with rounded scallops
@@ -5598,6 +6249,7 @@ CRESSES	=CRESS
 CREST	the top line of a hill, mountain, or wave|the top or extreme point of something (usually a mountain or hill)
 CRESTED	bearing an heraldic device
 CRESTING	=CREST
+CRESTLESS	without crest
 CRESTS	=CREST
 CRETIN	a person of subnormal intelligence
 CRETINISM	severe hypothyroidism resulting in physical and mental stunting
@@ -5611,7 +6263,11 @@ CREVICE	a long narrow depression in a surface
 CREVICES	=CREVICE
 CREW	the men and women who man a vehicle (ship, aircraft, etc.)|an organized group of workmen
 CREWED	=CREW
+CREWEL	embroidery with wool
+CREWELLED	=CREWEL
+CREWELS	=CREWEL
 CREWING	=CREW
+CREWLESS	without crew
 CREWMAN	any member of a ship’s crew
 CREWMEN	=CREWMAN
 CREWS	=CREW
@@ -5619,6 +6275,8 @@ CRIB	baby bed with high sides made of slats
 CRIBBAGE	a card game in which each player is dealt six cards and discards one or two
 CRIBBAGES	=CRIBBAGE
 CRIBBED	=CRIB
+CRIBBER	=CRIB
+CRIBBERS	=CRIB
 CRIBBING	=CRIB
 CRIBS	=CRIB
 CRICK	a painful muscle spasm especially in the neck or back (‘rick’ and ‘wrick’ are British)
@@ -5633,7 +6291,9 @@ CRIED	=CRY
 CRIER	a person who weeps
 CRIERS	=CRIER
 CRIES	=CRY
+CRIKEY	a cry of surprise
 CRIME	an act punishable by law
+CRIMELESS	without crime
 CRIMES	=CRIME
 CRIMINAL	someone who has committed a crime or has been legally convicted of a crime
 CRIMINALS	=CRIMINAL
@@ -5649,8 +6309,11 @@ CRIMSONED	=CRIMSON
 CRIMSONS	=CRIMSON
 CRINGE	draw back, as with fear or pain
 CRINGED	=CRINGE
+CRINGER	=CRINGE
+CRINGERS	=CRINGE
 CRINGES	=CRINGE
 CRINGING	=CRINGE
+CRINGINGS	=CRINGE
 CRINGLE	fastener consisting of a metal ring for lining a small hole to permit the attachment of cords or lines
 CRINGLES	=CRINGLE
 CRINKLE	a slight depression or fold in the smoothness of a surface
@@ -5664,8 +6327,11 @@ CRINOIDS	=CRINOID
 CRINOLINE	a skirt stiffened with hoops
 CRIOLLO	a Spanish American of pure European stock (usually Spanish)
 CRIOLLOS	=CRIOLLO
+CRIPES	a cry of surprise
 CRIPPLE	deprive of strength or efficiency
 CRIPPLED	disabled in the feet or legs
+CRIPPLER	=CRIPPLE
+CRIPPLERS	=CRIPPLE
 CRIPPLES	=CRIPPLE
 CRIPPLING	that cripples or disables or incapacitates
 CRISES	=CRISIS
@@ -5688,6 +6354,7 @@ CRISPNESS	a pleasing firmness and freshness
 CRISPS	=CRISP
 CRISPY	tender and brittle
 CRIT	a bicycle race held on a short course (usually less than 5 km or 3 miles)
+CRITERIA	=CRITERION
 CRITERIAL	serving as a basis for evaluation
 CRITERION	a basis for comparison
 CRITERIUM	a bicycle race held on a short course (usually less than 5 km or 3 miles)
@@ -5715,8 +6382,10 @@ CROAKING	a harsh hoarse utterance (as of a frog)
 CROAKINGS	=CROAKING
 CROAKS	=CROAK
 CROAKY	like the sounds of frogs and crows
+CROC	a crocodile
 CROCHET	create by looping or crocheting
 CROCHETED	=CROCHET
+CROCHETER	=CROCHET
 CROCHETS	=CROCHET
 CROCK	a black colloidal substance consisting wholly or principally of amorphous carbon and used to make pigments and ink
 CROCKED	very drunk
@@ -5727,11 +6396,13 @@ CROCKETS	=CROCKET
 CROCKING	=CROCK
 CROCKS	=CROCK
 CROCODILE	large voracious aquatic reptile having a long snout with massive jaws and sharp teeth and a body covered with bony plates
+CROCS	=CROC
 CROCUS	any of numerous low-growing plants of the genus Crocus having slender grasslike leaves and white or yellow or purple flowers
 CROCUSES	=CROCUS
 CROFT	a small farm worked by a crofter
 CROFTER	an owner or tenant of a small farm in Great Britain
 CROFTERS	=CROFTER
+CROFTING	=CROFT
 CROFTS	=CROFT
 CROISSANT	very rich flaky crescent-shaped roll
 CROMLECH	a prehistoric megalithic tomb typically having two large upright stones and a capstone
@@ -5758,13 +6429,17 @@ CROONED	=CROON
 CROONER	a singer of popular ballads
 CROONERS	=CROONER
 CROONING	=CROON
-CROONINGS	=CROONING
+CROONINGS	=CROON
 CROONS	=CROON
 CROP	the yield from plants in a single growing season
+CROPLAND	land where crops grow
+CROPLANDS	=CROPLAND
+CROPLESS	without crop
 CROPPED	=CROP
 CROPPER	small farmers and tenants
 CROPPERS	=CROPPER
 CROPPING	=CROP
+CROPPINGS	=CROP
 CROPS	=CROP
 CROQUET	a game in which players hit a wooden ball through a series of hoops
 CROQUETED	=CROQUET
@@ -5775,6 +6450,7 @@ CRORES	=CRORE
 CROSIER	a staff surmounted by a crook or cross carried by bishops as a symbol of pastoral office
 CROSIERS	=CROSIER
 CROSS	travel across or pass over|meet at a point
+CROSSABLE	=CROSS
 CROSSBAR	a horizontal bar that goes across something
 CROSSBARS	=CROSSBAR
 CROSSBEAM	a horizontal beam that extends across something
@@ -5787,6 +6463,7 @@ CROSSCUTS	=CROSSCUT
 CROSSE	a long racket with a triangular frame
 CROSSED	placed crosswise
 CROSSER	=CROSS
+CROSSERS	=CROSS
 CROSSES	=CROSSE
 CROSSEST	=CROSS
 CROSSFIRE	a lively or heated interchange of ideas and opinions
@@ -5827,7 +6504,7 @@ CROUCHES	=CROUCH
 CROUCHING	=CROUCH
 CROUP	a disease of infants and young children
 CROUPIER	=CROUPY
-CROUPIERS	=CROUPIER
+CROUPIERS	=CROUPY
 CROUPIEST	=CROUPY
 CROUPS	=CROUP
 CROUPY	resembling or arising from or indicating croup
@@ -5840,22 +6517,31 @@ CROWBARS	=CROWBAR
 CROWBERRY	a low evergreen shrub with small purple flowers and black berrylike fruit
 CROWD	a large number of things or people considered together|cause to herd, drive, or crowd together
 CROWDED	overfilled or compacted or concentrated
+CROWDEDLY	=CROWDED
+CROWDER	=CROWD
+CROWDERS	=CROWD
+CROWDFUND	raise money from many people online
 CROWDING	=CROWD
 CROWDS	=CROWD
 CROWED	=CROW
+CROWER	=CROW
+CROWERS	=CROW
 CROWFOOT	any of various plants of the genus Ranunculus
 CROWFOOTS	=CROWFOOT
 CROWING	=CROW
 CROWN	the ornament a king or queen wears on the head
 CROWNED	having an (artificial) crown on a tooth
 CROWNER	=CROWN
+CROWNERS	=CROWN
 CROWNING	representing a level of the highest possible achievement or attainment
+CROWNINGS	=CROWN
 CROWNLESS	not (especially not yet) provided with a crown
 CROWNS	=CROWN
 CROWNWORK	dental appliance consisting of an artificial crown for a broken or decayed tooth
 CROWS	=CROW
 CROZIER	a staff surmounted by a crook or cross carried by bishops as a symbol of pastoral office
 CROZIERS	=CROZIER
+CRU	a French vineyard
 CRUCIAL	of extreme importance
 CRUCIALLY	to a crucial degree
 CRUCIATE	shaped like a cross
@@ -5864,11 +6550,15 @@ CRUCIBLES	=CRUCIBLE
 CRUCIFER	any of various plants of the family Cruciferae
 CRUCIFERS	=CRUCIFER
 CRUCIFIED	=CRUCIFY
+CRUCIFIER	=CRUCIFY
 CRUCIFIES	=CRUCIFY
 CRUCIFIX	representation of the cross on which Jesus died
 CRUCIFORM	shaped like a cross
 CRUCIFY	kill by nailing onto a cross
 CRUD	heavy wet snow that is unsuitable for skiing
+CRUDDIER	=CRUDDY
+CRUDDIEST	=CRUDDY
+CRUDDY	characterized by obscenity
 CRUDE	not carefully or expertly made
 CRUDELY	in a crude or unrefined manner
 CRUDENESS	a wild or unrefined state
@@ -5896,10 +6586,13 @@ CRUISER	a car in which policemen cruise the streets
 CRUISERS	=CRUISER
 CRUISES	=CRUISE
 CRUISING	=CRUISE
+CRUISINGS	=CRUISE
 CRULLER	small friedcake formed into twisted strips and fried
 CRULLERS	=CRULLER
 CRUMB	a very small quantity of something
 CRUMBED	=CRUMB
+CRUMBIER	=CRUMBY
+CRUMBIEST	=CRUMBY
 CRUMBING	=CRUMB
 CRUMBLE	fall apart
 CRUMBLED	=CRUMBLE
@@ -5908,6 +6601,7 @@ CRUMBLIER	=CRUMBLY
 CRUMBLING	=CRUMBLE
 CRUMBLY	easily broken into small fragments or reduced to powder
 CRUMBS	=CRUMB
+CRUMBY	full of crumbs
 CRUMHORN	a Renaissance woodwind with a double reed and a curving tube (crooked horn)
 CRUMHORNS	=CRUMHORN
 CRUMMIER	=CRUMMY
@@ -5925,6 +6619,8 @@ CRUMPLING	=CRUMPLE
 CRUMPS	=CRUMP
 CRUNCH	the sound of something crunching
 CRUNCHED	=CRUNCH
+CRUNCHER	=CRUNCH
+CRUNCHERS	=CRUNCH
 CRUNCHES	=CRUNCH
 CRUNCHIER	=CRUNCHY
 CRUNCHIES	=CRUNCHY
@@ -5933,7 +6629,7 @@ CRUNCHY	making a crisp noise when you bite
 CRUPPER	a strap from the back of a saddle passing under the horse’s tail
 CRUPPERS	=CRUPPER
 CRURAL	of or relating the leg from the knee to the foot
-CRUS	the leg from the knee to foot
+CRUS	=CRU
 CRUSADE	a series of actions advancing a principle or tending toward a particular end
 CRUSADED	=CRUSADE
 CRUSADER	a disputant who advocates reform
@@ -5943,6 +6639,7 @@ CRUSADING	=CRUSADE
 CRUSE	small jar
 CRUSES	=CRUSE
 CRUSH	come down on or keep down by unjust use of one’s authority|to compress with violence, out of natural shape or condition
+CRUSHABLE	=CRUSH
 CRUSHED	treated so as to have a permanently wrinkled appearance
 CRUSHER	a device that crushes something
 CRUSHERS	=CRUSHER
@@ -5954,7 +6651,9 @@ CRUSTAL	of or relating to or characteristic of the crust of the earth or moon
 CRUSTED	having a hardened crust as a covering
 CRUSTIER	=CRUSTY
 CRUSTIEST	=CRUSTY
+CRUSTILY	=CRUSTY
 CRUSTING	=CRUST
+CRUSTLESS	without crust
 CRUSTOSE	having a thin crusty thallus that adheres closely to the surface on which it is growing
 CRUSTS	=CRUST
 CRUSTY	having a hardened crust as a covering
@@ -5966,7 +6665,7 @@ CRY	utter a sudden loud cry|a loud utterance
 CRYBABIES	=CRYBABY
 CRYBABY	a person who lacks confidence, is irresolute and wishy-washy
 CRYING	=CRY
-CRYINGS	=CRYING
+CRYINGS	=CRY
 CRYOGEN	a liquid that boils at below -160 C and is used as a refrigerant
 CRYOGENIC	of or relating to very low temperatures
 CRYOGENS	=CRYOGEN
@@ -5986,6 +6685,7 @@ CRYPTOGAM	formerly recognized taxonomic group including all flowerless and seedl
 CRYPTS	=CRYPT
 CRYSTAL	a solid formed by the solidification of a chemical and having a highly regular atomic structure
 CRYSTALS	=CRYSTAL
+CS	a soft silver-white ductile metallic element (liquid at normal temperatures)
 CTENE	a locomotor organ consisting of a row of strong cilia whose bases are fused
 CTENES	=CTENE
 CTENIDIUM	comb-like respiratory structure serving as the gill of certain mollusks
@@ -6000,6 +6700,8 @@ CUBE	a hexahedron with six equal squares as faces
 CUBEB	spicy fruit of the cubeb vine
 CUBEBS	=CUBEB
 CUBED	=CUBE
+CUBER	=CUB
+CUBERS	=CUB
 CUBES	=CUBE
 CUBIC	involving the cube and no higher power of a quantity or variable
 CUBICAL	shaped like a cube
@@ -6023,7 +6725,9 @@ CUBOIDAL	shaped like a cube
 CUBOIDS	=CUBOID
 CUBS	=CUB
 CUCKOLD	a man whose wife committed adultery
+CUCKOLDED	=CUCKOLD
 CUCKOLDOM	the state of a husband whose wife has committed adultery
+CUCKOLDRY	the practice of making cuckolds
 CUCKOLDS	=CUCKOLD
 CUCKOO	a bird that lays its eggs in other birds’ nests
 CUCKOOED	=CUCKOO
@@ -6039,6 +6743,8 @@ CUDBEARS	=CUDBEAR
 CUDDIES	=CUDDY
 CUDDLE	move or arrange oneself in a comfortable and cozy position
 CUDDLED	=CUDDLE
+CUDDLER	=CUDDLE
+CUDDLERS	=CUDDLE
 CUDDLES	=CUDDLE
 CUDDLIER	=CUDDLY
 CUDDLIEST	=CUDDLY
@@ -6060,6 +6766,7 @@ CUES	=CUE
 CUFF	the lap consisting of a turned-back hem encircling the end of the sleeve or leg
 CUFFED	=CUFF
 CUFFING	=CUFF
+CUFFLESS	without cuff
 CUFFLINK	jewelry consisting of one of a pair of linked buttons used to fasten the cuffs of a shirt
 CUFFLINKS	=CUFFLINK
 CUFFS	=CUFF
@@ -6099,6 +6806,7 @@ CULTISTS	=CULTIST
 CULTIVAR	a variety of a plant developed from a natural species and maintained under cultivation
 CULTIVARS	=CULTIVAR
 CULTIVATE	foster the growth of
+CULTLIKE	like cult
 CULTS	=CULT
 CULTURAL	of or relating to the arts and manners that a group favors|denoting or deriving from or distinctive of the ways of living built up by a group of people
 CULTURATI	people interested in culture and cultural activities
@@ -6126,6 +6834,7 @@ CUMQUATS	=CUMQUAT
 CUMULATE	collect or gather
 CUMULATED	=CUMULATE
 CUMULATES	=CUMULATE
+CUMULI	=CUMULUS
 CUMULOUS	thrown together in a pile
 CUMULUS	a globular cloud
 CUNCTATOR	someone who postpones work (especially out of laziness or habitual carelessness)
@@ -6154,6 +6863,7 @@ CUPIDITY	extreme greed for material wealth
 CUPIDS	=CUPID
 CUPLIKE	resembling the shape of a cup
 CUPOLA	a vertical cylindrical furnace for melting iron for casting
+CUPOLAED	=CUPOLA
 CUPOLAS	=CUPOLA
 CUPPA	a cup of tea
 CUPPAS	=CUPPA
@@ -6161,7 +6871,7 @@ CUPPED	=CUP
 CUPPER	a cup of tea
 CUPPERS	=CUPPER
 CUPPING	=CUP
-CUPPINGS	=CUPPING
+CUPPINGS	=CUP
 CUPRESSUS	type genus of Cupressaceae
 CUPRIC	of or containing divalent copper
 CUPRITE	a mineral consisting of cuprous oxide that is a source of copper
@@ -6186,16 +6896,22 @@ CURARE	a toxic alkaloid found in certain tropical South American trees that is a
 CURARES	=CURARE
 CURASSOW	large crested arboreal game bird of warm parts of the Americas having long legs and tails
 CURASSOWS	=CURASSOW
-CURATE	a person authorized to conduct religious worship
+CURATE	a priest’s assistant|choose things for a show
+CURATED	=CURATE
 CURATES	=CURATE
+CURATING	=CURATE
 CURATIVE	a medicine or therapy that cures disease or relieve pain
 CURATIVES	=CURATIVE
 CURATOR	the custodian of a collection (as a museum or library)
 CURATORS	=CURATOR
 CURB	an edge between a sidewalk and a roadway consisting of a line of curbstones
+CURBABLE	=CURB
 CURBED	=CURB
+CURBER	=CURB
+CURBERS	=CURB
 CURBING	=CURB
-CURBINGS	=CURBING
+CURBINGS	=CURB
+CURBLESS	without curb
 CURBS	=CURB
 CURBSIDE	the side of a sidewalk that is bordered by a curb
 CURBSIDES	=CURBSIDE
@@ -6210,6 +6926,9 @@ CURDLING	=CURDLE
 CURDS	=CURD
 CURE	provide a cure for, make healthy again|a medicine or therapy that cures disease or relieve pain
 CURED	=CURE
+CURELESS	without cure
+CURER	=CURE
+CURERS	=CURE
 CURES	=CURE
 CURET	a surgical instrument shaped like a scoop to remove tissue from a bodily cavity
 CURETS	=CURET
@@ -6238,12 +6957,14 @@ CURLERS	=CURLER
 CURLEW	large migratory shorebirds of the sandpiper family
 CURLEWS	=CURLEW
 CURLICUE	a round shape formed by a series of concentric circles
+CURLICUED	=CURLICUE
 CURLICUES	=CURLICUE
 CURLIER	=CURLY
 CURLIEST	=CURLY
+CURLILY	=CURLY
 CURLINESS	(of hair) a tendency to curl
 CURLING	=CURL
-CURLINGS	=CURLING
+CURLINGS	=CURL
 CURLS	=CURL
 CURLY	(of hair) having curls or waves
 CURRAJONG	widely distributed tree of eastern Australia yielding a tough durable fiber and soft light attractively grained wood
@@ -6254,6 +6975,8 @@ CURRENCY	the metal or paper medium of exchange that is presently used
 CURRENT	occurring in or belonging to the present time|a flow of electricity through a conductor
 CURRENTLY	at this time or period
 CURRENTS	=CURRENT
+CURRICULA	=CURRICULUM
+CURRICULUM	an integrated course of academic studies
 CURRIED	=CURRY
 CURRIER	a craftsman who curries leather for use
 CURRIERS	=CURRIER
@@ -6269,8 +6992,11 @@ CURSED	deserving a curse
 CURSEDER	=CURSED
 CURSEDEST	=CURSED
 CURSEDLY	in a damnable manner
+CURSER	=CURSE
+CURSERS	=CURSE
 CURSES	=CURSE
 CURSING	=CURSE
+CURSINGS	=CURSE
 CURSIVE	rapid handwriting in which letters are set down in full and are cursively connected within words without lifting the writing implement from the paper
 CURSIVELY	in a cursive manner
 CURSIVES	=CURSIVE
@@ -6283,6 +7009,7 @@ CURST	deserving a curse
 CURT	marked by rude or peremptory shortness
 CURTAIL	place restrictions on
 CURTAILED	=CURTAIL
+CURTAILER	=CURTAIL
 CURTAILS	=CURTAIL
 CURTAIN	hanging cloth used as a blind (especially for a window)
 CURTAINED	furnished or concealed with curtains or draperies
@@ -6302,7 +7029,9 @@ CURTSY	bending the knees
 CURTSYING	=CURTSY
 CURVATURE	a curving or bending
 CURVE	the trace of a point whose direction of motion changes|a line on a graph representing data
+CURVEBALL	a ball thrown so that it bends|a surprise
 CURVED	having or marked by a curve or smoothly rounded bend
+CURVEDLY	=CURVED
 CURVES	=CURVE
 CURVET	a light leap by a horse in which both hind legs leave the ground before the forelegs come down
 CURVETED	=CURVET
@@ -6316,10 +7045,12 @@ CURVING	having or marked by a curve or smoothly rounded bend
 CURVY	having curves
 CUSCUS	woolly-haired monkey-like arboreal marsupial of New Guinea and northern Australia
 CUSCUSES	=CUSCUS
+CUSH	soft and easy
 CUSHAT	Eurasian pigeon with white patches on wings and neck
 CUSHATS	=CUSHAT
 CUSHAW	plant bearing squash having globose to ovoid fruit with variously striped grey and green and white warty rinds
 CUSHAWS	=CUSHAW
+CUSHES	=CUSH
 CUSHIER	=CUSHY
 CUSHIEST	=CUSHY
 CUSHION	protect from impact
@@ -6341,9 +7072,12 @@ CUSPIDORS	=CUSPIDOR
 CUSPIDS	=CUSPID
 CUSPS	=CUSP
 CUSS	a persistently annoying person
-CUSSED	stubbornly persistent in wrongdoing
+CUSSED	=CUSS
 CUSSEDLY	in a stubborn unregenerate manner
+CUSSER	=CUSS
+CUSSERS	=CUSS
 CUSSES	=CUSS
+CUSSING	=CUSS
 CUSTARD	sweetened mixture of milk and eggs baked or boiled or frozen
 CUSTARDS	=CUSTARD
 CUSTODIAL	providing protective supervision
@@ -6365,15 +7099,24 @@ CUTBACK	a reduction in quantity or rate
 CUTBACKS	=CUTBACK
 CUTCH	tannin extract derived from any of several mangrove barks of Pacific areas
 CUTCHES	=CUTCH
+CUTDOWN	made shorter or smaller
+CUTDOWNS	=CUTDOWN
 CUTE	attractive especially by means of smallness or prettiness or quaintness
 CUTELY	in an attractive manner
 CUTENESS	the quality of being appealing in a delicate or graceful way (of a girl or young woman)
 CUTER	=CUT
+CUTESIER	=CUTESY
+CUTESIEST	=CUTESY
 CUTEST	=CUT
+CUTESY	cute in a forced way
+CUTEY	a sweet or attractive person
+CUTEYS	=CUTEY
 CUTICLE	the dead skin at the base of a fingernail or toenail
 CUTICLES	=CUTICLE
 CUTICULA	the outer body wall of an insect
 CUTICULAR	of or relating to a cuticle or cuticula
+CUTIE	a sweet or attractive person
+CUTIES	=CUTIE
 CUTIN	a waxy transparent material that occurs in the cuticle of plants and consists of highly polymerized esters of fatty acids
 CUTINIZE	convert into cutin
 CUTINIZED	=CUTINIZE
@@ -6400,17 +7143,20 @@ CUTPURSES	=CUTPURSE
 CUTS	=CUT
 CUTTABLE	able to be chewed or cut
 CUTTER	=CUT
-CUTTERS	=CUTTER
+CUTTERS	=CUT
 CUTTHROAT	someone who murders by cutting the victim’s throat
 CUTTING	the activity of selecting the scenes to be shown and putting them together to create a film
 CUTTINGLY	in an intentionally unkind way
 CUTTINGS	=CUTTING
 CUTTLE	ten-armed oval-bodied cephalopod with narrow fins as long as the body and a large calcareous internal shell
 CUTTLES	=CUTTLE
+CUTUP	a person who clowns around
+CUTUPS	=CUTUP
 CUTWORK	embroidery in which the design is outlined in a buttonhole stitch and the intervening material is cut away
 CUTWORKS	=CUTWORK
 CUTWORM	North American moth whose larvae feed on young plant stems cutting them off at the ground
 CUTWORMS	=CUTWORM
+CUZ	because, said casually
 CWM	a steep-walled semicircular basin in a mountain
 CWMS	=CWM
 CYAN	a primary subtractive color for light
@@ -6424,11 +7170,13 @@ CYANITES	=CYANITE
 CYANOGEN	a colorless toxic gas with a pungent almond odor
 CYANOGENS	=CYANOGEN
 CYANOSIS	a bluish discoloration of the skin and mucous membranes
+CYANOTIC	blue from lack of oxygen
 CYANS	=CYAN
 CYBERCAFE	a cafe whose customers sit at computer terminals and log on to the internet while they eat and drink
 CYBERNATE	control a function, process, or creation by a computer
 CYBERNAUT	a computer user who uses the internet
 CYBERPUNK	a programmer who breaks into computer systems in order to steal or change or destroy information as a form of cyber-terrorism
+CYBERSEX	sexual arousal involving communication on the internet
 CYBERWAR	an assault on electronic communication networks
 CYBERWARS	=CYBERWAR
 CYBORG	a human being whose body has been taken over in whole or in part by electromechanical devices
@@ -6441,12 +7189,14 @@ CYCLAMEN	Mediterranean plant widely cultivated as a houseplant for its showy dar
 CYCLAMENS	=CYCLAMEN
 CYCLE	an interval during which a recurring sequence of events occurs
 CYCLED	=CYCLE
+CYCLER	=CYCLE
+CYCLERS	=CYCLE
 CYCLES	=CYCLE
 CYCLIC	conforming to the Carnot cycle
 CYCLICAL	recurring in cycles
 CYCLICITY	the quality of recurring at regular intervals
 CYCLING	=CYCLE
-CYCLINGS	=CYCLING
+CYCLINGS	=CYCLE
 CYCLIST	a person who rides a bicycle
 CYCLISTS	=CYCLIST
 CYCLOID	a line generated by a point on a circle rolling along a straight line
@@ -6511,8 +7261,10 @@ CYPRUSES	=CYPRUS
 CYST	a closed sac that develops abnormally in some body structure
 CYSTEINE	an amino acid containing sulfur that is found in most proteins
 CYSTEINES	=CYSTEINE
+CYSTIC	of or relating to or resembling a cyst
 CYSTINE	a crystalline amino acid found in proteins (especially keratin)
 CYSTINES	=CYSTINE
+CYSTITIS	inflammation of the urinary bladder and ureters
 CYSTOLITH	a calculus formed in the bladder
 CYSTS	=CYST
 CYTIDINE	a nucleoside component of DNA
@@ -6539,7 +7291,10 @@ CYTOTOXIN	any substance that has a toxic effect on cells
 CZAR	a male monarch or emperor (especially of Russia prior to 1917)
 CZARINA	the wife or widow of a czar
 CZARINAS	=CZARINA
+CZARISM	rule by a czar
+CZARISMS	=CZARISM
 CZARIST	of or relating to or characteristic of a czar
+CZARISTS	=CZARIST
 CZARITZA	the wife or widow of a czar
 CZARITZAS	=CZARITZA
 CZARS	=CZAR`;

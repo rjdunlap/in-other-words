@@ -1,6 +1,9 @@
 // From WordNet: see LICENSE.txt.
-export default `ZAFTIG	(of a female body) healthily plump and vigorous
-ZAG	an angular shape characterized by sharp turns in alternating directions
+export default `ZA	a pizza
+ZAFTIG	(of a female body) healthily plump and vigorous
+ZAG	turn sharply after a zig
+ZAGGED	=ZAG
+ZAGGING	=ZAG
 ZAGS	=ZAG
 ZAIRE	the basic unit of money in Zaire
 ZAIRES	=ZAIRE
@@ -16,6 +19,7 @@ ZAMIAS	=ZAMIA
 ZANIER	=ZANY
 ZANIES	=ZANY
 ZANIEST	=ZANY
+ZANINESS	=ZANY
 ZANY	a buffoon in one of the old comedies
 ZAP	a sudden event that imparts energy or excitement, usually with a dramatic impact
 ZAPATA	Mexican revolutionary who led a revolt for agrarian reforms (1879-1919)
@@ -23,13 +27,18 @@ ZAPPED	=ZAP
 ZAPPER	an electrical device that can injure or kill by means of electric currents
 ZAPPERS	=ZAPPER
 ZAPPING	=ZAP
+ZAPPY	=ZAP
 ZAPS	=ZAP
 ZARF	an ornamental metal cup-shaped holder for a hot coffee cup
 ZARFS	=ZARF
+ZAS	=ZA
+ZAX	a tool for cutting slates
+ZAXES	=ZAX
 ZAYIN	the 7th letter of the Hebrew alphabet
 ZAYINS	=ZAYIN
 ZEA	corn
 ZEAL	a feeling of strong eagerness (usually in favor of a person or cause)
+ZEALLESS	without zeal
 ZEALOT	a fervent and even militant proponent of something
 ZEALOTRY	excessive intolerance of opposing views
 ZEALOTS	=ZEALOT
@@ -42,11 +51,13 @@ ZEBRAS	=ZEBRA
 ZEBRAWOOD	handsomely striped or mottled wood of the zebrawood tree
 ZEBU	domesticated ox having a humped back and long horns and a large dewlap
 ZEBUS	=ZEBU
-ZED	the 26th letter of the Roman alphabet
+ZED	the letter Z
 ZEDS	=ZED
-ZEE	the 26th letter of the Roman alphabet
+ZEE	the letter Z
 ZEES	=ZEE
 ZEITGEIST	the spirit of the time
+ZEK	a prisoner in a Soviet camp
+ZEKS	=ZEK
 ZENITH	the point above the observer that is directly opposite the nadir on the imaginary sphere against which celestial bodies appear to be projected
 ZENITHAL	relating to or located at or near the zenith
 ZENITHS	=ZENITH
@@ -72,6 +83,7 @@ ZESTIER	=ZESTY
 ZESTIEST	=ZESTY
 ZESTILY	with zest
 ZESTING	=ZEST
+ZESTLESS	without zest
 ZESTS	=ZEST
 ZESTY	having an agreeably pungent taste
 ZETA	the 6th letter of the Greek alphabet
@@ -80,7 +92,13 @@ ZETTABYTE	a unit of information equal to 1000 exabytes or 10^21 bytes
 ZEUGMA	use of a verb with two or more complements, playing on the verb’s polysemy, for humorous effect
 ZEUGMAS	=ZEUGMA
 ZEUS	the supreme god of ancient Greek mythology
-ZIG	an angular shape characterized by sharp turns in alternating directions
+ZEX	a tool for cutting slates
+ZEXES	=ZEX
+ZHO	a cross between a yak and a cow
+ZHOS	=ZHO
+ZIG	turn sharply one way
+ZIGGED	=ZIG
+ZIGGING	=ZIG
 ZIGGURAT	a rectangular tiered temple or terraced mound erected by the ancient Assyrians and Babylonians
 ZIGGURATS	=ZIGGURAT
 ZIGS	=ZIG
@@ -98,16 +116,31 @@ ZILL	one of a pair of small metallic cymbals worn on the thumb and middle finger
 ZILLION	a very large indefinite number (usually hyperbole)
 ZILLIONS	=ZILLION
 ZILLS	=ZILL
+ZIN	a red wine from California
+ZINC	a bluish-white metal
+ZINCED	=ZINC
+ZINCING	=ZINC
+ZINCKED	=ZINC
+ZINCKING	=ZINC
+ZINCS	=ZINC
+ZINE	a homemade magazine
+ZINES	=ZINE
 ZINFANDEL	dry fruity red wine from California
-ZING	a brief high-pitched buzzing or humming sound
-ZINGER	a striking or amusing or caustic remark
-ZINGERS	=ZINGER
+ZING	a lively quality|move fast with a hum
+ZINGED	=ZING
+ZINGER	=ZING
+ZINGERS	=ZING
 ZINGIBER	tropical Asiatic and Polynesian perennial plants: ginger
 ZINGIBERS	=ZINGIBER
+ZINGIER	=ZINGY
+ZINGIEST	=ZINGY
+ZINGING	=ZING
 ZINGS	=ZING
+ZINGY	sharp and lively
 ZINKENITE	a steel grey metallic mineral (a sulphide of lead and antimony)
 ZINNIA	any of various plants of the genus Zinnia cultivated for their variously and brightly colored flower heads
 ZINNIAS	=ZINNIA
+ZINS	=ZIN
 ZIP	close with a zipper
 ZIPPED	=ZIP
 ZIPPER	a fastener for locking together two toothed edges by means of a sliding tab
@@ -124,8 +157,9 @@ ZIPS	=ZIP
 ZIRCON	a common mineral occurring in small crystals
 ZIRCONIA	a white crystalline oxide
 ZIRCONIAS	=ZIRCONIA
+ZIRCONIUM	a lustrous grey strong metallic element resembling titanium
 ZIRCONS	=ZIRCON
-ZIT	a small inflamed elevation of the skin
+ZIT	a pimple
 ZITHER	a musical stringed instrument with strings stretched over a flat sounding board
 ZITHERN	a musical stringed instrument with strings stretched over a flat sounding board
 ZITHERNS	=ZITHERN
@@ -133,30 +167,41 @@ ZITHERS	=ZITHER
 ZITI	medium-sized tubular pasta in short pieces
 ZITIS	=ZITI
 ZITS	=ZIT
+ZIZ	a short sleep
 ZIZANIA	wild rice
 ZIZANIAS	=ZIZANIA
 ZIZZ	a buzzing or whizzing sound
+ZIZZED	=ZIZ
 ZIZZES	=ZIZZ
+ZIZZING	=ZIZ
 ZLOTIES	=ZLOTY
 ZLOTY	the basic unit of money in Poland
 ZLOTYS	=ZLOTY
+ZO	a cross between a yak and a cow
+ZOA	whole animals that form from one egg
 ZODIAC	a belt-shaped region in the heavens on either side to the ecliptic
 ZODIACAL	relating to or included in the zodiac
 ZODIACS	=ZODIAC
 ZOFTIG	(of a female body) healthily plump and vigorous
 ZOIC	pertaining to animals or animal life or action
 ZOMBI	a spirit or supernatural force that reanimates a dead body
-ZOMBIE	a dead body that has been brought back to life by a supernatural force
+ZOMBIE	a dead body that walks
 ZOMBIES	=ZOMBIE
 ZOMBIS	=ZOMBI
 ZONA	any encircling or beltlike structure
 ZONAL	relating to or of the nature of a zone
+ZONALLY	=ZONAL
 ZONARY	relating to or of the nature of a zone
 ZONE	a locally circumscribed place characterized by some distinctive features
 ZONED	=ZONE
+ZONELESS	without zone
 ZONES	=ZONE
 ZONING	dividing an area into zones or sections reserved for different purposes such as residence and business and manufacturing etc
 ZONINGS	=ZONING
+ZONK	tire out
+ZONKED	=ZONK
+ZONKING	=ZONK
+ZONKS	=ZONK
 ZONULA	small beltlike zone
 ZONULAS	=ZONULA
 ZONULE	small beltlike zone
@@ -164,11 +209,12 @@ ZONULES	=ZONULE
 ZOO	the facility where wild animals are housed for exhibition
 ZOOID	one of the distinct individuals forming a colonial animal such as a bryozoan or hydrozoan
 ZOOIDS	=ZOOID
+ZOOKEEPER	a person who looks after zoo animals
 ZOOLATRY	the worship of animals
 ZOOLOGIES	=ZOOLOGY
 ZOOLOGIST	a specialist in the branch of biology dealing with animals
 ZOOLOGY	all the animal life in a particular region or period
-ZOOM	move along very quickly
+ZOOM	move very fast
 ZOOMED	=ZOOM
 ZOOMING	=ZOOM
 ZOOMS	=ZOOM
@@ -186,13 +232,19 @@ ZORI	a sandal attached to the foot by a thong over the toes
 ZORIL	muishond of northern Africa
 ZORILS	=ZORIL
 ZORIS	=ZORI
+ZOS	=ZO
 ZOSTER	eruptions along a nerve path often accompanied by severe neuralgia
 ZOSTERS	=ZOSTER
+ZOUNDS	a cry of surprise, in old writing
+ZOWIE	a cry of surprise
 ZOYSIA	any of several creeping grasses of the genus Zoysia
 ZOYSIAS	=ZOYSIA
 ZUCCHINI	marrow squash plant whose fruit are eaten when small
 ZUCCHINIS	=ZUCCHINI
+ZULU	the letter Z, over the radio
+ZULUS	=ZULU
 ZUMBOORUK	a camel cavalry used in the early modern era by Arab, Afghan, Persian, and Indian armies
+ZUZ	an old Hebrew silver coin
 ZWIEBACK	slice of sweet raised bread baked again until it is brown and hard and crisp
 ZWIEBACKS	=ZWIEBACK
 ZYDECO	music of southern Louisiana that combines French dance melodies with Caribbean music and blues
@@ -216,4 +268,6 @@ ZYMOLYTIC	of or relating to or causing fermentation
 ZYMOSIS	a process in which an agent causes an organic substance to break down into simpler substances
 ZYMOTIC	of or relating to or causing fermentation
 ZYMURGIES	=ZYMURGY
-ZYMURGY	the branch of chemistry concerned with fermentation`;
+ZYMURGY	the branch of chemistry concerned with fermentation
+ZZZ	the sound of snoring
+ZZZS	=ZZZ`;

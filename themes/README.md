@@ -12,4 +12,4 @@ Every place in the game is an entry in one of the `.txt` files here. No code is 
 - **Words:** at least 60 besides the answers. Endings such as -S, -ED and -ING count by themselves.
 
 Then run `npm run build`. It checks everything and says what to fix. A word that is right but missing
-from the dictionary goes in `extra.txt`.
+from the dictionary goes in `extra.txt`, and one without a meaning in `tools/definitions.txt`.

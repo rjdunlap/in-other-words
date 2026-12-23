@@ -1,8 +1,14 @@
 // From WordNet: see LICENSE.txt.
-export default `MAAR	a flat-bottomed volcanic crater that was formed by an explosion
+export default `MA	a mother
+MAA	make the sound of a goat
+MAAED	=MA
+MAAING	=MA
+MAAR	a flat-bottomed volcanic crater that was formed by an explosion
 MAARS	=MAAR
-MAC	a waterproof raincoat made of rubberized fabric
+MAAS	=MAA
+MAC	a raincoat
 MACABRE	shockingly repellent
+MACABRELY	=MACABRE
 MACADAM	broken stone used in macadamized roadways
 MACADAMIA	any tree of the genus Macadamia
 MACADAMS	=MACADAM
@@ -18,12 +24,13 @@ MACAWS	=MACAW
 MACBETH	king of Scotland (died in 1057)
 MACDUFF	the nobleman who kills Macbeth
 MACE	an official who carries a mace of office
+MACED	=MAC
 MACEDOINE	mixed diced fruits or vegetables
-MACER	an official who carries a mace of office
+MACER	=MAC
 MACERATE	separate into constituents by soaking
 MACERATED	=MACERATE
 MACERATES	=MACERATE
-MACERS	=MACER
+MACERS	=MAC
 MACES	=MACE
 MACH	Austrian physicist and philosopher who introduced the Mach number and who founded logical positivism
 MACHES	=MACH
@@ -42,6 +49,7 @@ MACHMETER	speedometer for measuring the speed of an aircraft relative to the spe
 MACHO	a male exhibiting or characterized by machismo
 MACHOS	=MACHO
 MACHS	=MACH
+MACING	=MAC
 MACINTOSH	a lightweight waterproof (usually rubberized) fabric
 MACK	a waterproof raincoat made of rubberized fabric
 MACKEREL	flesh of very important usually small (to 18 in) fatty Atlantic fish
@@ -84,8 +92,9 @@ MADDENED	marked by extreme anger
 MADDENING	extremely annoying or displeasing
 MADDENS	=MADDEN
 MADDER	=MAD
-MADDERS	=MADDER
+MADDERS	=MAD
 MADDEST	=MAD
+MADDING	acting madly, as in “the madding crowd”
 MADE	produced by a manufacturing process
 MADEIRA	a Brazilian river
 MADEIRAS	=MADEIRA
@@ -108,6 +117,8 @@ MADRASAH	Muslim schools in Bangladesh and Pakistan
 MADRASAHS	=MADRASAH
 MADRASAS	=MADRASA
 MADRASES	=MADRAS
+MADRASSA	a Muslim school
+MADRASSAS	=MADRASSA
 MADREPORE	corals having calcareous skeletons aggregations of which form reefs and islands
 MADRIGAL	sing madrigals
 MADRIGALS	=MADRIGAL
@@ -116,26 +127,32 @@ MADRONA	evergreen tree of the Pacific coast of North America having glossy leath
 MADRONAS	=MADRONA
 MADRONO	evergreen tree of the Pacific coast of North America having glossy leathery leaves and orange-red edible berries
 MADRONOS	=MADRONO
+MADS	=MAD
 MADWOMAN	a woman lunatic
 MADWOMEN	=MADWOMAN
 MADWORT	any garden plant of the genus Alyssum having clusters of small yellow or white flowers
 MADWORTS	=MADWORT
+MAE	more, in Scotland
 MAELSTROM	a powerful circular current of water (usually the result of conflicting tides)
 MAENAD	an unnaturally frenzied or distraught woman
 MAENADS	=MAENAD
+MAES	=MAE
 MAESTRO	an artist of consummate skill
 MAESTROS	=MAESTRO
 MAFFIA	any tightly knit group of trusted associates
 MAFFIAS	=MAFFIA
 MAFIA	any tightly knit group of trusted associates
 MAFIAS	=MAFIA
-MAFIOSO	a member of the Sicilian Mafia
+MAFIOSI	=MAFIOSO
+MAFIOSO	a member of the Mafia
 MAFIOSOS	=MAFIOSO
 MAG	a periodic publication containing pictures and stories and articles of interest to those who purchase it or subscribe to it
 MAGAZINE	a periodic publication containing pictures and stories and articles of interest to those who purchase it or subscribe to it
 MAGAZINES	=MAGAZINE
+MAGE	a wizard
 MAGENTA	a primary subtractive color for light
 MAGENTAS	=MAGENTA
+MAGES	=MAGE
 MAGGOT	the larva of the housefly and blowfly commonly found in decaying organic matter
 MAGGOTIER	=MAGGOTY
 MAGGOTS	=MAGGOT
@@ -146,6 +163,8 @@ MAGICAL	possessing or using or characteristic of or appropriate to supernatural 
 MAGICALLY	in a magical manner
 MAGICIAN	someone who performs magic tricks to amuse an audience
 MAGICIANS	=MAGICIAN
+MAGICKED	=MAGIC
+MAGICKING	using magic on
 MAGICS	=MAGIC
 MAGILP	a medium for oil-paints
 MAGILPS	=MAGILP
@@ -196,6 +215,7 @@ MAHARAJAS	=MAHARAJA
 MAHARANEE	a great rani
 MAHARANI	a great rani
 MAHARANIS	=MAHARANI
+MAHARISHI	a Hindu wise man
 MAHATMA	term of respect for a brahmin sage
 MAHATMAS	=MAHATMA
 MAHIMAHI	the lean flesh of a saltwater fish found in warm waters (especially in Hawaii)
@@ -220,10 +240,12 @@ MAIDHOOD	the childhood of a girl
 MAIDHOODS	=MAIDHOOD
 MAIDISM	a disease caused by deficiency of niacin or tryptophan
 MAIDISMS	=MAIDISM
+MAIDLESS	without maid
 MAIDS	=MAID
 MAIGRE	large European marine food fish
 MAIGRES	=MAIGRE
 MAIL	send via the postal service
+MAILABLE	=MAIL
 MAILBAG	pouch used in the shipment of mail
 MAILBAGS	=MAILBAG
 MAILBOX	a private box for delivery of mail
@@ -232,12 +254,15 @@ MAILED	=MAIL
 MAILER	a person who mails something
 MAILERS	=MAILER
 MAILING	=MAIL
-MAILINGS	=MAILING
+MAILINGS	=MAIL
+MAILLESS	without mail
 MAILLOT	a woman’s one-piece bathing suit
 MAILLOTS	=MAILLOT
 MAILMAN	a man who delivers the mail
 MAILMEN	=MAILMAN
 MAILS	=MAIL
+MAILSHOT	ads sent by mail to many people
+MAILSHOTS	=MAILSHOT
 MAIM	injure or wound seriously and leave permanent disfiguration or mutilation
 MAIMED	people who are wounded
 MAIMER	a person who mutilates or destroys or disfigures or cripples
@@ -276,14 +301,19 @@ MAJESTY	impressiveness in scale or proportion
 MAJOLICA	highly decorated earthenware with a glaze of tin oxide
 MAJOLICAS	=MAJOLICA
 MAJOR	of greater importance or stature or rank|greater in scope or effect
+MAJORDOMO	the head servant of a great house
 MAJORED	=MAJOR
 MAJORETTE	a female baton twirler who accompanies a marching band
 MAJORING	=MAJOR
 MAJORITY	the property resulting from being or relating to the greater in number of two parts|more than half of the votes
+MAJORLY	=MAJOR
 MAJORS	the most important league in any sport (especially baseball)
 MAJUSCULE	one of the large alphabetic characters used as the first letter in writing or printing proper names and sometimes for emphasis
 MAK	a terrorist organization founded by Osama bin Laden in the 1980s to provide money and recruit fighters around the world
+MAKABLE	=MAKE
 MAKE	engage in|give certain properties to something
+MAKEABLE	=MAKE
+MAKELESS	without make
 MAKEOVER	an overall beauty treatment intended to change or improve a person’s appearance
 MAKEOVERS	=MAKEOVER
 MAKER	a person who makes things
@@ -298,6 +328,7 @@ MAKINGS	=MAKING
 MAKO	powerful mackerel shark of the Atlantic and Pacific
 MAKOS	=MAKO
 MAKS	=MAK
+MAL	an illness, in French
 MALACCA	stem of the rattan palm used for making canes and umbrella handles
 MALACCAS	=MALACCA
 MALACHITE	a green or blue mineral used as an ore of copper and for making ornamental objects
@@ -324,6 +355,7 @@ MALARKIES	=MALARKY
 MALARKY	empty rhetoric or insincere or exaggerated talk
 MALARS	=MALAR
 MALATHION	a yellow insecticide used as a dust or spray to control garden pests and house flies and mites
+MALE	an animal that produces gametes (spermatozoa) that can fertilize female gametes (ova)
 MALEATE	a salt or ester of maleic acid
 MALEATES	=MALEATE
 MALEDICT	wish harm upon
@@ -332,6 +364,7 @@ MALEFIC	having or exerting a malignant influence
 MALEMUTE	breed of sled dog developed in Alaska
 MALEMUTES	=MALEMUTE
 MALENESS	the properties characteristic of the male sex
+MALES	=MALE
 MALFORMED	so badly formed or out of shape as to be ugly
 MALI	a landlocked republic in northwestern Africa
 MALICE	feeling a need to see others suffer
@@ -341,7 +374,7 @@ MALIGN	evil or harmful in nature or influence
 MALIGNANT	dangerous to health
 MALIGNED	=MALIGN
 MALIGNER	=MALIGN
-MALIGNERS	=MALIGNER
+MALIGNERS	=MALIGN
 MALIGNING	=MALIGN
 MALIGNITY	wishing evil to others
 MALIGNLY	in a malign and evil manner
@@ -355,12 +388,14 @@ MALL	a public area set aside as a pedestrian walk
 MALLARD	wild dabbling duck from which domestic ducks are descended
 MALLARDS	=MALLARD
 MALLEABLE	easily influenced
+MALLED	=MAL
 MALLEE	any of several low-growing Australian eucalypts
 MALLEES	=MALLEE
 MALLET	a sports implement with a long handle and a head like a hammer
 MALLETS	=MALLET
 MALLEUS	the ossicle attached to the eardrum
 MALLEUSES	=MALLEUS
+MALLING	=MAL
 MALLOW	any of various plants of the family Malvaceae
 MALLOWS	=MALLOW
 MALLS	=MALL
@@ -368,13 +403,15 @@ MALMSEY	sweet Madeira wine
 MALMSEYS	=MALMSEY
 MALPIGHIA	type genus of the Malpighiaceae
 MALPOSED	characterized by malposition
-MALS	a master’s degree in library science
+MALS	=MAL
 MALT	a milkshake made with malt powder
 MALTED	=MALT
-MALTEDS	=MALTED
+MALTEDS	=MALT
 MALTESE	a native or inhabitant of Malta
 MALTHA	a thick black tar intermediate between petroleum and asphalt
 MALTHAS	=MALTHA
+MALTIER	=MALT
+MALTIEST	=MALT
 MALTING	=MALT
 MALTMAN	a maker of malt
 MALTMEN	=MALTMAN
@@ -385,6 +422,7 @@ MALTREATS	=MALTREAT
 MALTS	=MALT
 MALTSTER	a maker of malt
 MALTSTERS	=MALTSTER
+MALTY	=MALT
 MALVA	herbs and subshrubs: mallows
 MALVAS	=MALVA
 MALVASIA	grape used to make malmsey wine
@@ -473,6 +511,7 @@ MANDRILS	=MANDRIL
 MANDUCATE	chew (food)
 MANE	long coarse hair growing from the crest of the animal’s neck
 MANED	=MAN
+MANELESS	without mane
 MANES	=MANE
 MANET	French painter whose work influenced the impressionists (1832-1883)
 MANEUVER	a military training exercise|direct the course
@@ -490,6 +529,7 @@ MANGE	a persistent and contagious disease of the skin causing inflammation and i
 MANGER	a container (usually in a barn or stable) from which cattle or horses feed
 MANGERS	=MANGER
 MANGES	=MANGE
+MANGETOUT	a pea eaten in its pod
 MANGEY	having many worn or threadbare spots in the nap
 MANGIER	=MANGY
 MANGIEST	=MANGY
@@ -525,7 +565,9 @@ MANIACAL	wildly disordered
 MANIACS	=MANIAC
 MANIAS	=MANIA
 MANIC	affected with or marked by frenzy or mania uncontrolled by reason
+MANICALLY	in a wild, excited way
 MANICOTTI	large pasta tubes stuffed with chopped meat or mild cheese and baked in tomato sauce
+MANICS	=MANIC
 MANICURE	professional care for the hands and fingernails
 MANICURED	=MANICURE
 MANICURES	=MANICURE
@@ -552,6 +594,7 @@ MANKIEST	=MANKY
 MANKIND	all of the living human inhabitants of the earth
 MANKINDS	=MANKIND
 MANKY	inferior and worthless
+MANLESS	without man
 MANLIER	=MANLY
 MANLIEST	=MANLY
 MANLIKE	possessing qualities befitting a man
@@ -570,11 +613,14 @@ MANNIKIN	a person who is very small but who is not otherwise deformed or abnorma
 MANNIKINS	=MANNIKIN
 MANNING	=MAN
 MANNISH	resembling or imitative of or suggestive of a man rather than a woman
+MANNISHLY	=MANNISH
+MANO	a hand, as in “mano a mano”
 MANOEUVRE	a plan for attaining a particular goal
 MANOMETER	a pressure gauge for comparing pressures of a gas
 MANOR	the mansion of a lord or wealthy person
 MANORIAL	of or relating to or based on the manor
 MANORS	=MANOR
+MANOS	=MANO
 MANPOWER	the force of workers available
 MANPOWERS	=MANPOWER
 MANQUE	unfulfilled or frustrated in realizing an ambition
@@ -592,6 +638,7 @@ MANTEL	shelf that projects from wall above fireplace
 MANTELET	portable bulletproof shelter
 MANTELETS	=MANTELET
 MANTELS	=MANTEL
+MANTES	more than one mantis
 MANTIC	resembling or characteristic of a prophet or prophecy
 MANTICORA	a mythical monster having the head of man and the body of a lion and the tail of a scorpion
 MANTICORE	a mythical monster having the head of man and the body of a lion and the tail of a scorpion
@@ -632,12 +679,17 @@ MAP	a diagrammatic representation of the earth’s surface (or part of it)|make 
 MAPLE	a tree with pointed leaves and sap that makes syrup
 MAPLELIKE	resembling maple
 MAPLES	=MAPLE
+MAPLESS	without map
+MAPLIKE	like map
+MAPMAKER	a person who makes maps
+MAPMAKERS	=MAPMAKER
 MAPMAKING	the making of maps and charts
+MAPPABLE	=MAP
 MAPPED	=MAP
 MAPPER	a clerk who marks data on a chart
 MAPPERS	=MAPPER
 MAPPING	=MAP
-MAPPINGS	=MAPPING
+MAPPINGS	=MAP
 MAPS	=MAP
 MAQUIS	a guerrilla fighter in the French underground in World War II
 MAQUISARD	a guerrilla fighter in the French underground in World War II
@@ -669,7 +721,7 @@ MARBLEISE	make something look like marble
 MARBLEIZE	make something look like marble
 MARBLES	a children’s game played with little balls made of a hard substance (as glass)
 MARBLING	=MARBLE
-MARBLINGS	=MARBLING
+MARBLINGS	=MARBLE
 MARC	made from residue of grapes or apples after pressing
 MARCEL	a hairdo characterized by deep regular waves that are made by a heated curling iron
 MARCELLED	=MARCEL
@@ -682,6 +734,7 @@ MARCHERS	=MARCHER
 MARCHES	=MARCHE
 MARCHING	the act of marching
 MARCHLAND	district consisting of the area on either side of a border or boundary of a country or an area
+MARCHLIKE	like march
 MARCHPANE	almond paste and egg whites
 MARCO	the shout that is answered with “Polo”
 MARCONI	Italian electrical engineer who invented wireless telegraphy and in 1901 transmitted radio signals across the Atlantic Ocean
@@ -700,6 +753,7 @@ MARGE	a spread made chiefly from vegetable oils and used as a substitute for but
 MARGES	=MARGE
 MARGIN	the boundary line or the area immediately inside the boundary
 MARGINAL	at or constituting a border or edge|of questionable or minimal quality
+MARGINALS	=MARGINAL
 MARGINS	=MARGIN
 MARGOSA	large semi-evergreen tree of the East Indies
 MARGOSAS	=MARGOSA
@@ -727,21 +781,25 @@ MARINATED	=MARINATE
 MARINATES	=MARINATE
 MARINE	of or relating to the sea
 MARINER	=MARINE
-MARINERS	=MARINER
+MARINERS	=MARINE
 MARINES	=MARINE
 MARIPOSA	any of several plants of the genus Calochortus having tulip-shaped flowers with 3 sepals and 3 petals
 MARIPOSAS	=MARIPOSA
 MARITAL	of or relating to the state of marriage
+MARITALLY	=MARITAL
 MARITIME	relating to or involving ships or shipping or navigation or seamen
 MARJORAM	aromatic Eurasian perennial
 MARJORAMS	=MARJORAM
 MARK	attach a tag or label to|designate as if by a mark
+MARKDOWN	a cut in price
+MARKDOWNS	=MARKDOWN
 MARKED	strongly marked
 MARKEDLY	in a clearly noticeable manner
 MARKER	some conspicuous object used to distinguish or mark something
 MARKERS	=MARKER
 MARKET	the world of commercial activity where goods and services are bought and sold|the customers for a particular product or service
 MARKETED	=MARKET
+MARKETEER	a person who sells in a market
 MARKETER	someone who promotes or exchanges goods or services for money
 MARKETERS	=MARKETER
 MARKETING	the exchange of goods for an agreed sum of money
@@ -785,8 +843,11 @@ MAROCAINS	=MAROCAIN
 MAROON	leave stranded or isolated with little hope of rescue
 MAROONED	=MAROON
 MAROONER	=MAROON
+MAROONERS	=MAROON
 MAROONING	=MAROON
 MAROONS	=MAROON
+MAROR	=MAR
+MARORS	=MAR
 MARQUE	a name given to a product or service
 MARQUEE	large and often sumptuous tent
 MARQUEES	=MARQUEE
@@ -797,11 +858,15 @@ MARQUIS	nobleman (in various countries) ranking above a count
 MARQUISE	a noblewoman ranking below a duchess and above a countess
 MARQUISES	=MARQUISE
 MARRED	=MAR
+MARRER	=MAR
+MARRERS	=MAR
 MARRI	very large red gum tree
 MARRIAGE	the state of being a married couple voluntarily joined for life (or until divorce)|two people who are married to each other
 MARRIAGES	=MARRIAGE
 MARRIED	joined in matrimony
 MARRIEDS	=MARRIED
+MARRIER	=MARRY
+MARRIERS	=MARRY
 MARRIES	=MARRY
 MARRING	=MAR
 MARRIS	=MARRI
@@ -809,14 +874,16 @@ MARROW	the fatty network of connective tissue that fills the cavities of bones
 MARROWS	=MARROW
 MARRY	take in marriage
 MARRYING	=MARRY
+MARRYINGS	=MARRY
 MARS	=MAR
 MARSALA	dark sweet or semisweet dessert wine from Sicily
 MARSALAS	=MARSALA
 MARSEILLE	strong cotton fabric with a raised pattern
-MARSES	=MARS
+MARSES	=MAR
 MARSH	low-lying wet land with grassy vegetation
 MARSHAL	a law officer having duties similar to those of a sheriff in carrying out the judgments of a court of law
 MARSHALED	=MARSHAL
+MARSHALER	=MARSHAL
 MARSHALL	a military officer of highest rank
 MARSHALLS	=MARSHALL
 MARSHALS	=MARSHAL
@@ -824,6 +891,7 @@ MARSHES	=MARSH
 MARSHIER	=MARSHY
 MARSHIEST	=MARSHY
 MARSHLAND	low-lying wet land with grassy vegetation
+MARSHLIKE	like marsh
 MARSHY	(of soil) soft and watery
 MARSUPIAL	mammals of which the females have a pouch containing the teats where the young are fed and carried
 MARSUPIUM	an external abdominal pouch in most marsupials where newborn offspring are suckled
@@ -860,9 +928,11 @@ MARVELS	=MARVEL
 MARY	the mother of Jesus
 MARZIPAN	almond paste and egg whites
 MARZIPANS	=MARZIPAN
+MAS	=MA
 MASA	an independent group of closely related Chadic languages spoken in the area between the Biu-Mandara and East Chadic languages
 MASAS	=MASA
 MASCARA	makeup that is used to darken and thicken the eye lashes
+MASCARAED	=MASCARA
 MASCARAS	=MASCARA
 MASCOT	a character, animal or object that is adopted by a team or group as a symbolic figure
 MASCOTS	=MASCOT
@@ -877,15 +947,21 @@ MASHES	=MASH
 MASHIE	middle-distance iron
 MASHIES	=MASHIE
 MASHING	=MASH
+MASHINGS	=MASH
+MASHUP	a mix of two or more songs
+MASHUPS	=MASHUP
 MASJID	a Muslim place of worship
 MASJIDS	=MASJID
 MASK	a covering to disguise or conceal the face
+MASKABLE	=MASK
 MASKED	=MASK
 MASKER	a participant in a masquerade
 MASKERS	=MASKER
 MASKING	the act of concealing the existence of something by obstructing the view of it
 MASKINGS	=MASKING
+MASKLIKE	like mask
 MASKS	=MASK
+MASOCHISM	sexual pleasure obtained from receiving punishment (physical or psychological)
 MASOCHIST	someone who obtains pleasure from receiving punishment
 MASON	a craftsman who works with stone or brick
 MASONIC	of or relating to stonemasons or masonry
@@ -901,6 +977,7 @@ MASQUES	=MASQUE
 MASS	the property of a body that causes it to have weight in a gravitational field|a large number or amount or extent
 MASSACRE	kill a large number of people indiscriminately
 MASSACRED	=MASSACRE
+MASSACRER	=MASSACRE
 MASSACRES	=MASSACRE
 MASSAGE	kneading and rubbing parts of the body to increase circulation and promote relaxation
 MASSAGED	=MASSAGE
@@ -924,6 +1001,7 @@ MASSIFS	=MASSIF
 MASSING	=MASS
 MASSIVE	imposing in size or bulk or solidity
 MASSIVELY	to a massive degree or in a massive manner
+MASSLESS	without mass
 MAST	a vertical spar for supporting sails
 MASTABA	an ancient Egyptian mud-brick tomb with a rectangular base and sloping sides and flat roof
 MASTABAH	an ancient Egyptian mud-brick tomb with a rectangular base and sloping sides and flat roof
@@ -946,6 +1024,8 @@ MASTICS	=MASTIC
 MASTIFF	an old breed of powerful deep-chested smooth-coated dog used chiefly as a watchdog and guard dog
 MASTIFFS	=MASTIFF
 MASTITIS	inflammation of a breast (or udder)
+MASTLESS	without mast
+MASTLIKE	like mast
 MASTODON	extinct elephant-like mammal that flourished worldwide from Miocene through Pleistocene times
 MASTODONS	=MASTODON
 MASTODONT	extinct elephant-like mammal that flourished worldwide from Miocene through Pleistocene times
@@ -960,6 +1040,7 @@ MATADORS	=MATADOR
 MATAI	conifer of Australia and New Zealand
 MATAIS	=MATAI
 MATCH	be compatible, similar or consistent|provide funds complementary to
+MATCHABLE	=MATCH
 MATCHBOOK	a small folder of paper safety matches
 MATCHBOX	a box for holding matches
 MATCHED	provided with a worthy adversary or competitor
@@ -976,6 +1057,7 @@ MATCHUPS	=MATCHUP
 MATCHWOOD	wood in small pieces or splinters
 MATE	the officer below the master on a commercial ship
 MATED	=MATE
+MATELESS	without mate
 MATELOTE	highly seasoned soup or stew made of freshwater fishes with wine and stock
 MATELOTES	=MATELOTE
 MATER	=MAT
@@ -985,9 +1067,10 @@ MATERIEL	equipment and supplies of a military force
 MATERIELS	=MATERIEL
 MATERNAL	characteristic of a mother
 MATERNITY	the state of being pregnant
-MATERS	=MATER
+MATERS	=MAT
 MATES	=MATE
-MATEY	(used colloquially) having the relationship of friends or pals
+MATEY	friendly|a pal, to a pirate
+MATEYS	=MATEY
 MATH	a science dealing with the logic of quantity and shape and arrangement
 MATHS	=MATH
 MATINEE	a theatrical performance held during the daytime (especially in the afternoon)
@@ -995,8 +1078,10 @@ MATINEES	=MATINEE
 MATING	the act of pairing a male and female for reproductive purposes
 MATINGS	=MATING
 MATINS	the first canonical hour
+MATLESS	without mat
 MATRIARCH	a female head of a family or tribe
 MATRIC	admission to a group (especially a college or university)
+MATRICES	=MATRIX
 MATRICIDE	a person who murders their mother
 MATRICS	=MATRIC
 MATRIMONY	the state of being a married couple voluntarily joined for life (or until divorce)
@@ -1009,6 +1094,7 @@ MATS	=MAT
 MATT	the property of having little or no contrast
 MATTE	a mixture of sulfides that forms when sulfide metal ores are smelted
 MATTED	tangled in a dense mass
+MATTEDLY	=MATTED
 MATTER	a vaguely specified concern|some situation or event that is thought about
 MATTERED	=MATTER
 MATTERING	=MATTER
@@ -1020,6 +1106,7 @@ MATTOCK	a kind of pick that is used for digging
 MATTOCKS	=MATTOCK
 MATTRESS	a large thick pad filled with resilient material and often incorporating coiled springs, used as a bed or part of a bed
 MATTS	=MATT
+MATURABLE	=MATURE
 MATURATE	develop and reach maturity
 MATURATED	=MATURATE
 MATURATES	=MATURATE
@@ -1027,6 +1114,7 @@ MATURE	develop and reach maturity|characteristic of maturity
 MATURED	=MATURE
 MATURELY	in a mature manner
 MATURER	=MATURE
+MATURERS	=MATURE
 MATURES	=MATURE
 MATUREST	=MATURE
 MATURING	=MATURE
@@ -1038,6 +1126,8 @@ MATZO	brittle flat bread eaten at Passover
 MATZOH	brittle flat bread eaten at Passover
 MATZOHS	=MATZOH
 MATZOS	=MATZO
+MATZOT	flat breads eaten at Passover
+MATZOTH	flat breads eaten at Passover
 MAUDLIN	effusively or insincerely emotional
 MAUL	a heavy long-handled hammer used to drive stakes or wedges
 MAULED	=MAUL
@@ -1070,13 +1160,15 @@ MAW	informal terms for the mouth
 MAWKISH	effusively or insincerely emotional
 MAWKISHLY	in a mawkish and emotional manner
 MAWS	=MAW
-MAX	street names for gamma hydroxybutyrate
+MAX	reach the limit
+MAXED	=MAX
 MAXES	=MAX
 MAXI	a long skirt ending below the calf
 MAXILLA	the jaw in vertebrates that is fused to the cranium
 MAXILLARY	the jaw in vertebrates that is fused to the cranium
 MAXILLAS	=MAXILLA
 MAXIM	a saying that is widely accepted on its own merits
+MAXIMA	=MAXIMUM
 MAXIMAL	the greatest or most complete or best possible
 MAXIMALLY	to a maximal degree
 MAXIMISE	make the most of
@@ -1084,27 +1176,35 @@ MAXIMISED	=MAXIMISE
 MAXIMISES	=MAXIMISE
 MAXIMIZE	make as big or large as possible
 MAXIMIZED	=MAXIMIZE
+MAXIMIZER	=MAXIMIZE
 MAXIMIZES	=MAXIMIZE
 MAXIMS	=MAXIM
 MAXIMUM	the greatest or most complete or best possible|the largest possible quantity
+MAXIMUMLY	=MAXIMUM
 MAXIMUMS	=MAXIMUM
+MAXING	=MAX
 MAXIS	=MAXI
 MAXWELL	a cgs unit of magnetic flux equal to the flux perpendicular to an area of 1 square centimeter in a magnetic field of 1 gauss
 MAXWELLS	=MAXWELL
+MAY	be allowed to|will perhaps
 MAYA	a member of an American Indian people of Yucatan and Belize and Guatemala who had a culture characterized by outstanding architecture and pottery and astronomy
 MAYAN	a member of an American Indian people of Yucatan and Belize and Guatemala who had a culture characterized by outstanding architecture and pottery and astronomy
 MAYAPPLE	North American herb with poisonous root stock and edible though insipid fruit
 MAYAPPLES	=MAYAPPLE
 MAYAS	=MAYA
 MAYBE	by chance
+MAYBES	=MAYBE
 MAYDAY	an internationally recognized distress signal via radiotelephone (from the French m’aider)
 MAYDAYS	=MAYDAY
+MAYED	=MAY
+MAYEST	=MAY
 MAYFLIES	=MAYFLY
 MAYFLOWER	low-growing evergreen shrub of eastern North America with leathery leaves and clusters of fragrant pink or white flowers
 MAYFLY	slender insect with delicate membranous wings having an aquatic larval stage and terrestrial adult stage usually lasting less than two days
 MAYHAP	by chance
 MAYHEM	the willful and unlawful crippling or mutilation of another person
 MAYHEMS	=MAYHEM
+MAYING	=MAY
 MAYO	egg yolks and oil and vinegar
 MAYOR	the head of a city government
 MAYORAL	of or relating to a mayor or the office of mayor
@@ -1116,11 +1216,14 @@ MAYPOLE	a vertical pole or post decorated with streamers that can be held by dan
 MAYPOLES	=MAYPOLE
 MAYPOP	of southern United States
 MAYPOPS	=MAYPOP
-MAYS	United States baseball player (born in 1931)
+MAYS	=MAY
+MAYST	may, in old writing
+MAYSTER	=MAYST
 MAYWEED	widespread rank-smelling weed having white-rayed flower heads with yellow discs
 MAYWEEDS	=MAYWEED
 MAZE	complex system of paths or tunnels in which it is easy to get lost
 MAZED	perplexed by many conflicting situations or statements
+MAZELIKE	like maze
 MAZER	a large hardwood drinking bowl
 MAZERS	=MAZER
 MAZES	=MAZE
@@ -1131,6 +1234,7 @@ MAZURKAS	=MAZURKA
 MAZY	resembling a labyrinth in form or complexity
 MAZZARD	wild or seedling sweet cherry used as stock for grafting
 MAZZARDS	=MAZZARD
+ME	the person who is speaking
 MEAD	made of fermented honey and water
 MEADOW	a field where grass or alfalfa are grown to be made into hay
 MEADOWS	=MEADOW
@@ -1146,6 +1250,8 @@ MEALIE	an ear of corn
 MEALIER	=MEALY
 MEALIES	=MEALIE
 MEALIEST	=MEALY
+MEALINESS	=MEALY
+MEALLESS	without meal
 MEALS	=MEAL
 MEALTIME	the hour at which a meal is habitually or customarily eaten
 MEALTIMES	=MEALTIME
@@ -1157,9 +1263,11 @@ MEALYBUGS	=MEALYBUG
 MEAN	mean or intend to express or convey|have as a logical consequence
 MEANDER	to move or cause to move in a sinuous, spiral, or circular course
 MEANDERED	=MEANDER
+MEANDERER	=MEANDER
 MEANDERS	=MEANDER
 MEANED	=MEAN
 MEANER	=MEAN
+MEANERS	=MEAN
 MEANEST	=MEAN
 MEANIE	a person of mean disposition
 MEANIES	=MEANY
@@ -1186,8 +1294,12 @@ MEASURING	the act or process of assigning numbers to phenomena according to a ru
 MEAT	the flesh of animals (including fishes and birds and snails) used as food
 MEATBALL	ground meat formed into a ball and fried or simmered in broth
 MEATBALLS	=MEATBALL
+MEATHEAD	a stupid person
+MEATHEADS	=MEATHEAD
 MEATIER	=MEATY
 MEATIEST	=MEATY
+MEATILY	=MEATY
+MEATINESS	=MEATY
 MEATLESS	lacking meat
 MEATLOAF	a baked loaf of ground meat
 MEATMAN	a retailer of meat
@@ -1205,7 +1317,7 @@ MECHANISM	the atomic process that occurs during a chemical reaction|the technica
 MECHANIST	a philosopher who subscribes to the doctrine of mechanism
 MECHANIZE	equip with armed and armored motor vehicles
 MECLIZINE	an antihistamine (trade name Antivert) used to treat or prevent motion sickness
-MED	a master’s degree in education
+MED	a medicine or medical student, for short
 MEDAL	an award for winning a championship or commemorating some other event
 MEDALIST	someone who has won a medal
 MEDALISTS	=MEDALIST
@@ -1217,7 +1329,8 @@ MEDDLED	=MEDDLE
 MEDDLER	an officious annoying person who interferes with others
 MEDDLERS	=MEDDLER
 MEDDLES	=MEDDLE
-MEDDLING	=MEDDLE
+MEDDLING	the act of altering something secretly or improperly
+MEDDLINGS	=MEDDLING
 MEDEVAC	the evacuation of persons to a place where they can receive medical care
 MEDEVACS	=MEDEVAC
 MEDFLIES	=MEDFLY
@@ -1229,6 +1342,7 @@ MEDIAEVAL	relating to or belonging to the Middle Ages
 MEDIAL	dividing an animal into right and left halves
 MEDIALLY	in a medial position
 MEDIAN	relating to or constituting the middle value of an ordered set of values
+MEDIANLY	=MEDIAN
 MEDIANS	=MEDIAN
 MEDIANT	the third note of a diatonic scale
 MEDIANTS	=MEDIANT
@@ -1247,6 +1361,7 @@ MEDICAID	health care for the needy
 MEDICAIDS	=MEDICAID
 MEDICAL	relating to the study or practice of medicine|requiring or amenable to treatment by medicine especially as opposed to surgery
 MEDICALLY	involving medical practice
+MEDICALS	=MEDICAL
 MEDICARE	health care for the aged
 MEDICARES	=MEDICARE
 MEDICATE	impregnate with a medicinal substance
@@ -1268,6 +1383,7 @@ MEDIOCRE	moderate to inferior in quality
 MEDITATE	reflect deeply on a subject
 MEDITATED	=MEDITATE
 MEDITATES	=MEDITATE
+MEDITATOR	=MEDITATE
 MEDIUM	a means or instrumentality for storing or communicating information|around the middle of a scale of evaluation
 MEDIUMS	=MEDIUM
 MEDIVAC	the evacuation of persons to a place where they can receive medical care
@@ -1281,24 +1397,31 @@ MEDULLA	a white fatty substance that forms a medullary sheath around the axis cy
 MEDULLARY	containing or consisting of or resembling bone marrow
 MEDULLAS	=MEDULLA
 MEDUSA	a monster with snakes for hair whose look turns you to stone
+MEDUSAE	=MEDUSA
 MEDUSAS	=MEDUSA
-MEED	a fitting reward
-MEEDS	=MEED
+MEE	a noodle dish
+MEED	=MEE
+MEEDS	=MEE
 MEEK	humble in spirit or manner
 MEEKER	=MEEK
 MEEKEST	=MEEK
 MEEKLY	in a submissive or spiritless manner
 MEEKNESS	the feeling of patient, submissive humbleness
+MEER	=MEE
 MEERKAT	a mongoose-like viverrine of South Africa having a face like a lemur and only four toes
 MEERKATS	=MEERKAT
+MEES	=MEE
 MEET	come together|get together socially or for a specific purpose
 MEETER	=MEET
-MEETERS	=MEETER
+MEETERS	=MEET
 MEETEST	=MEET
 MEETING	a formally arranged gathering|a small informal social gathering
 MEETINGS	=MEETING
 MEETS	=MEET
+MEETUP	an arranged informal meeting
+MEETUPS	=MEETUP
 MEG	the number that is represented as a one followed by 6 zeros
+MEGA	huge or excellent
 MEGABIT	a unit of information equal to 1000 kilobits or 10^6 (1,000,000) bits
 MEGABITS	=MEGABIT
 MEGABUCKS	a large sum of money (especially as pay or profit)
@@ -1314,9 +1437,12 @@ MEGAHITS	=MEGAHIT
 MEGALITH	memorial consisting of a very large stone forming part of a prehistoric structure
 MEGALITHS	=MEGALITH
 MEGAPHONE	a cone-shaped acoustic device held to the mouth to intensify and direct the human voice
+MEGAPIXEL	a million dots in a digital picture
 MEGAPODE	large-footed short-winged birds of Australasia
 MEGAPODES	=MEGAPODE
 MEGASPORE	larger of the two types of spore produced in heterosporous plants
+MEGASTAR	a very famous performer
+MEGASTARS	=MEGASTAR
 MEGATHERE	gigantic extinct terrestrial sloth-like mammal of the Pliocene and Pleistocene in America
 MEGATON	a measure of explosive power equal to that of one million tons of TNT
 MEGATONS	=MEGATON
@@ -1331,7 +1457,10 @@ MEGOHMS	=MEGOHM
 MEGRIM	a severe recurring vascular headache
 MEGRIMS	=MEGRIM
 MEGS	=MEG
+MEH	a sound that shows no interest
+MEIOSIS	understatement for rhetorical effect
 MEIOTIC	of or relating to meiosis
+MEL	honey, in medicine
 MELAMINE	a white crystalline organic base
 MELAMINES	=MELAMINE
 MELANGE	a motley assortment of things
@@ -1362,6 +1491,8 @@ MELILOTS	=MELILOT
 MELIORATE	to make better
 MELIORISM	the belief that the world can be made better by human effort
 MELIORIST	a disputant who advocates reform
+MELLED	=MEL
+MELLING	=MEL
 MELLOW	soften, make mellow
 MELLOWED	=MELLOW
 MELLOWER	=MELLOW
@@ -1385,6 +1516,7 @@ MELOIDS	=MELOID
 MELON	any of numerous fruits of the gourd family having a hard rind and sweet juicy flesh
 MELONS	=MELON
 MELPHALAN	antineoplastic drug used to treat multiple myeloma and some other malignancies
+MELS	=MEL
 MELT	reduce or cause to be reduced from a solid to a liquid state, usually by heating
 MELTABLE	capable of melting
 MELTDOWN	severe overheating of the core of a nuclear reactor resulting in the core melting and radiation escaping
@@ -1393,6 +1525,7 @@ MELTED	=MELT
 MELTER	a worker who melts substances (metal or wax etc.)
 MELTERS	=MELTER
 MELTING	the process whereby heat changes something from a solid to a liquid
+MELTINGLY	=MELTING
 MELTINGS	=MELTING
 MELTS	=MELT
 MELTWATER	melted snow or ice
@@ -1402,7 +1535,7 @@ MEMBERED	having members
 MEMBERS	=MEMBER
 MEMBRANE	a thin pliable sheet of material
 MEMBRANES	=MEMBRANE
-MEME	a cultural unit that is passed from one person to another by non-genetic means
+MEME	a joke or idea that spreads online
 MEMENTO	a reminder of past events
 MEMENTOES	=MEMENTO
 MEMENTOS	=MEMENTO
@@ -1412,7 +1545,8 @@ MEMOIR	an account of the author’s personal experiences
 MEMOIRS	=MEMOIR
 MEMORABLE	worth remembering
 MEMORABLY	in a memorable manner
-MEMORANDA	a written proposal or reminder
+MEMORANDA	=MEMORANDUM
+MEMORANDUM	a written proposal or reminder
 MEMORIAL	a recognition of meritorious service
 MEMORIALS	=MEMORIAL
 MEMORIES	=MEMORY
@@ -1432,6 +1566,8 @@ MEMSAHIBS	=MEMSAHIB
 MEN	the force of workers available
 MENACE	something that is a source of danger
 MENACED	=MENACE
+MENACER	=MENACE
+MENACERS	=MENACE
 MENACES	=MENACE
 MENACING	threatening or foreshadowing evil or tragic developments
 MENADIONE	a form of vitamin K
@@ -1441,6 +1577,7 @@ MENAGES	=MENAGE
 MENARCHE	the first occurrence of menstruation in a woman
 MENARCHES	=MENARCHE
 MEND	restore by replacing a part or putting together what is torn or broken
+MENDABLE	=MEND
 MENDACITY	the tendency to be untruthful
 MENDED	=MEND
 MENDER	a skilled worker who mends or repairs things
@@ -1448,8 +1585,10 @@ MENDERS	=MENDER
 MENDICANT	a male member of a religious order that originally relied solely on alms
 MENDICITY	the state of being a beggar or mendicant
 MENDING	=MEND
-MENDINGS	=MENDING
+MENDINGS	=MEND
 MENDS	=MEND
+MENFOLK	the men of a family or place
+MENFOLKS	=MENFOLK
 MENHADEN	shad-like North American marine fishes used for fish meal and oil and fertilizer
 MENHADENS	=MENHADEN
 MENHIR	a tall upright megalith
@@ -1460,6 +1599,7 @@ MENIALS	=MENIAL
 MENINGEAL	relating to the meninges
 MENINGES	a membrane (one of 3) that envelops the brain and spinal cord
 MENINX	a membrane (one of 3) that envelops the brain and spinal cord
+MENISCI	=MENISCUS
 MENISCUS	a disk of cartilage that serves as a cushion between the ends of bones that meet at a joint
 MENOMINEE	a member of the federally recognized tribe of Algonquian people living on a reservation in central Wisconsin
 MENOMINI	a member of the federally recognized tribe of Algonquian people living on a reservation in central Wisconsin
@@ -1473,13 +1613,17 @@ MENSAL	pertaining to or used at the dining table
 MENSAS	=MENSA
 MENSCH	a decent responsible person with admirable characteristics
 MENSCHES	=MENSCH
+MENSES	the monthly discharge of blood from the uterus of nonpregnant women from puberty to menopause
 MENSH	a decent responsible person with admirable characteristics
 MENSHES	=MENSH
 MENSTRUAL	of or relating to menstruation or the menses
 MENSTRUUM	a solvent
 MENSURAL	of or relating to measure
+MENSWEAR	clothes for men
+MENSWEARS	=MENSWEAR
 MENTAL	involving the mind or an intellectual process|of or relating to the mind
 MENTALISM	a doctrine that mind is the true reality and that objects exist only as aspects of the mind’s awareness
+MENTALIST	a performer who seems to read minds
 MENTALITY	a habitual or characteristic mental attitude that determines how you will interpret and respond to situations
 MENTALLY	in your mind
 MENTATION	the process of using your mind to consider something carefully
@@ -1504,6 +1648,8 @@ MEPACRINE	a drug used to treat certain worm infestations and once used to treat 
 MEPHITIC	of noxious stench from atmospheric pollution
 MERCENARY	a person hired to fight for another country than their own
 MERCER	a dealer in textiles (especially silks)
+MERCERISE	treat to strengthen and improve the luster
+MERCERIZE	treat to strengthen and improve the luster
 MERCERS	=MERCER
 MERCH	things a band or show sells to its fans
 MERCHANT	a businessperson engaged in retail trade
@@ -1520,6 +1666,8 @@ MERCURY	a heavy silvery toxic univalent and bivalent metallic element
 MERCY	leniency and compassion shown toward offenders by a person or agency charged with administering justice
 MERE	being nothing more than specified|apart from anything else
 MERELY	and nothing more
+MERENGUE	a lively dance from the Caribbean
+MERENGUES	=MERENGUE
 MERER	=MERE
 MERES	=MERE
 MEREST	=MERE
@@ -1571,17 +1719,19 @@ MERRILY	in a joyous manner
 MERRIMENT	a gay feeling
 MERRINESS	the trait of merry joking
 MERRY	full of or showing high-spirited merriment
+MES	=ME
 MESA	flat tableland with steep edges
 MESAS	=MESA
 MESCAL	a small spineless globe-shaped cactus
 MESCALINE	the hallucinatory alkaloid that is the active agent in mescal buttons
 MESCALS	=MESCAL
+MESDAMES	=MADAM
 MESENTERY	a double layer of peritoneum that attaches to the back wall of the abdominal cavity and supports the small intestines
 MESH	the number of openings per linear inch of a screen
 MESHED	=MESH
 MESHES	=MESH
 MESHING	=MESH
-MESHINGS	=MESHING
+MESHINGS	=MESH
 MESHUGA	senseless
 MESHUGAAS	craziness
 MESHUGGA	senseless
@@ -1625,6 +1775,7 @@ MESSIAHS	=MESSIAH
 MESSIANIC	of or relating to a messiah promising deliverance
 MESSIER	=MESSY
 MESSIEST	=MESSY
+MESSIEURS	gentlemen, in French
 MESSILY	in a messy, untidy manner
 MESSINESS	a state of confusion and disorderliness
 MESSING	=MESS
@@ -1640,6 +1791,7 @@ MESTIZOES	=MESTIZO
 MESTIZOS	=MESTIZO
 MESTRANOL	a synthetic form of estrogen used in combination with a progestin in oral contraceptives
 MET	=MEET
+META	aware of itself, as a film about films is
 METABOLIC	of or relating to metabolism
 METADATA	data about data
 METAL	any of several chemical elements that are usually shiny solids that conduct heat or electricity and can be formed into sheets etc.
@@ -1650,10 +1802,13 @@ METALIZE	coat with metal
 METALIZED	=METALIZE
 METALIZES	=METALIZE
 METALLED	=METAL
+METALLIC	a fabric made of a yarn that is partly or entirely of metal
+METALLICS	=METALLIC
 METALLIKE	resembling metal
 METALLING	=METAL
 METALLIZE	coat with metal
 METALLOID	of or being a nonmetallic element that has some of the properties of metal
+METALLY	=METAL
 METALS	=METAL
 METALWARE	household articles made of metal (especially for use at table)
 METALWORK	the metal parts of something
@@ -1663,10 +1818,12 @@ METAMERIC	having the body divided into successive metameres or segments, as in e
 METAPHASE	the second stage of meiosis
 METAPHOR	a figure of speech in which an expression is used to refer to something that it does not literally denote in order to suggest a similarity
 METAPHORS	=METAPHOR
+METATARSI	the long bones of the foot
 METAZOA	multicellular animals having cells differentiated into tissues and organs and usually a digestive cavity and nervous system
 METAZOAN	any animal of the subkingdom Metazoa
 METAZOANS	=METAZOAN
 METE	a line that indicates a boundary
+METED	=METE
 METEOR	any of the small solid extraterrestrial bodies that hits the earth’s atmosphere
 METEORIC	of or pertaining to atmospheric phenomena, especially weather and weather conditions
 METEORITE	stony or metallic object that is the remains of a meteoroid that has reached the earth’s surface
@@ -1689,10 +1846,12 @@ METHANES	=METHANE
 METHANOL	a light volatile flammable poisonous liquid alcohol
 METHANOLS	=METHANOL
 METHEGLIN	spiced or medicated mead
+METHINKS	it seems to me, in old writing
 METHOD	a way of doing something, especially a systematic way
 METHODISM	the religious beliefs and practices of Methodists characterized by concern with social welfare and public morals
 METHODIST	of or pertaining to or characteristic of the branch of Protestantism adhering to the views of Wesley
 METHODS	=METHOD
+METHOUGHT	it seemed to me, in old writing
 METHS	=METH
 METHYL	the univalent radical CH3- derived from methane
 METHYLENE	the bivalent radical CH2 derived from methane
@@ -1703,6 +1862,7 @@ METICALS	=METICAL
 METICS	=METIC
 METIER	an asset of special worth or utility
 METIERS	=METIER
+METING	=METE
 METIS	a person in western Canada who is of Caucasian and American Indian ancestry
 METONYM	a word that denotes one thing but refers to a related thing
 METONYMIC	using the name of one thing for that of another with which it is closely associated
@@ -1739,7 +1899,7 @@ MEWLED	=MEWL
 MEWLING	=MEWL
 MEWLS	=MEWL
 MEWS	=MEW
-MEWSES	=MEWS
+MEWSES	=MEW
 MEZCAL	a small spineless globe-shaped cactus
 MEZCALS	=MEZCAL
 MEZEREON	small European deciduous shrub with fragrant lilac-colored flowers followed by red berries on highly toxic twigs
@@ -1754,9 +1914,9 @@ MEZZANINE	first or lowest balcony
 MEZZO	a soprano with a voice between soprano and contralto
 MEZZOS	=MEZZO
 MEZZOTINT	print produced by an engraving that has been scraped to represent light or shade
-MHO	a unit of conductance equal to the reciprocal of an ohm
+MHO	a unit for how well something carries electricity
 MHOS	=MHO
-MI	a former British unit of length equivalent to 6,080 feet (1,853.184 meters)
+MI	the third note of a musical scale
 MIAOU	the sound made by a cat (or any sound resembling this)
 MIAOUED	=MIAOU
 MIAOUING	=MIAOU
@@ -1775,7 +1935,7 @@ MIAUL	the sound made by a cat (or any sound resembling this)
 MIAULS	=MIAUL
 MIB	a unit of information equal to 1024 kibibytes or 2^20 (1,048,576) bytes
 MIBS	=MIB
-MIC	device for converting sound waves into electrical energy
+MIC	a microphone
 MICA	any of various minerals consisting of hydrous silicates of aluminum or potassium etc. that crystallize in forms that allow perfect cleavage into very thin leaves
 MICACEOUS	hydrous silicates of or relating to or resembling mica
 MICAS	=MICA
@@ -1788,9 +1948,13 @@ MICHAEL	the guardian archangel of the Jews
 MICHAELS	=MICHAEL
 MICHIGAN	a midwestern state in north central United States in the Great Lakes region
 MICHIGANS	=MICHIGAN
+MICKEY	a drink secretly drugged
+MICKEYED	=MICKEY
+MICKEYING	=MICKEY
+MICKEYS	=MICKEY
 MICKLE	a large number or amount or extent
 MICKLES	=MICKLE
-MICRO	extremely small in scale or scope or capability
+MICRO	very small
 MICROBAR	the absolute unit of pressure equal to one dyne per square centimeter
 MICROBARS	=MICROBAR
 MICROBE	a minute life form (especially a disease-causing bacterium)
@@ -1807,9 +1971,11 @@ MICRODOTS	=MICRODOT
 MICROFILM	film on which materials are photographed at greatly reduced size
 MICROGLIA	neuroglial tissue of mesodermal origin that can become phagocytic
 MICROGRAM	one millionth (1/1,000,000) gram
+MICROLOAN	a very small loan
 MICRON	a metric unit of length equal to one millionth of a meter
 MICRONS	=MICRON
 MICROPYLE	minute opening in the wall of an ovule through which the pollen tube enters
+MICROS	=MICRO
 MICROSOME	a tiny granule in the cytoplasm that is where protein synthesis takes place under the direction of mRNA
 MICROTOME	scientific instrument that cuts thin slices of something for microscopic examination
 MICROVOLT	a unit of potential equal to one millionth of a volt
@@ -1833,7 +1999,7 @@ MIDDLEMEN	=MIDDLEMAN
 MIDDLER	=MIDDLE
 MIDDLES	=MIDDLE
 MIDDLING	=MIDDLE
-MIDDLINGS	=MIDDLING
+MIDDLINGS	=MIDDLE
 MIDDY	blouse with a sailor collar
 MIDFIELD	the middle part of a playing field (as in football or lacrosse)
 MIDFIELDS	=MIDFIELD
@@ -1849,6 +2015,8 @@ MIDIS	=MIDI
 MIDLAND	of or coming from the middle of a region or country
 MIDLANDER	=MIDLAND
 MIDLANDS	=MIDLAND
+MIDLIFE	the middle years of life
+MIDLIFER	=MIDLIFE
 MIDLINE	the median plane of the body (or some part of the body)
 MIDLINES	=MIDLINE
 MIDMOST	being in the exact middle
@@ -1862,12 +2030,16 @@ MIDRIBS	=MIDRIB
 MIDRIFF	the middle area of the human torso (usually in front)
 MIDRIFFS	=MIDRIFF
 MIDSHIPS	at or near or toward the center of a ship
+MIDSIZE	neither large nor small
+MIDSIZED	=MIDSIZE
 MIDST	the location of something surrounded by other things
 MIDSTREAM	the middle of a stream
 MIDSTS	=MIDST
 MIDSUMMER	June 21, when the sun is at its northernmost point
 MIDTERM	the middle of the gestation period
 MIDTERMS	=MIDTERM
+MIDTOWN	the central part of a city
+MIDTOWNS	=MIDTOWN
 MIDWATCH	a watch during the night (as from midnight to 8 a.m.)
 MIDWAY	equally distant from the extremes
 MIDWAYS	=MIDWAY
@@ -1875,18 +2047,27 @@ MIDWEEK	in the middle of the week
 MIDWEEKLY	occurring during the middle of the week
 MIDWEEKS	=MIDWEEK
 MIDWIFE	a woman skilled in aiding the delivery of babies
+MIDWIFED	=MIDWIFE
 MIDWIFERY	the branch of medicine dealing with childbirth and care of the mother
 MIDWIFES	=MIDWIFE
+MIDWIFING	=MIDWIFE
 MIDWINTER	the middle of winter
+MIDWIVES	=MIDWIFE
+MIDYEAR	the middle of the year
+MIDYEARS	=MIDYEAR
 MIEN	dignified manner or conduct
 MIENS	=MIEN
 MIFF	a state of irritation or annoyance
 MIFFED	=MIFF
 MIFFING	=MIFF
 MIFFS	=MIFF
+MIG	a playing marble
+MIGHT	great strength|will perhaps
+MIGHTEST	=MIGHT
 MIGHTIER	=MIGHTY
 MIGHTIEST	=MIGHTY
 MIGHTILY	powerfully or vigorously
+MIGHTS	=MIGHT
 MIGHTY	having or showing great strength or force or intensity|very
 MIGRAINE	a severe recurring vascular headache
 MIGRAINES	=MIGRAINE
@@ -1900,12 +2081,15 @@ MIGRATION	the movement of persons from one country or locality to another
 MIGRATOR	traveler who moves from one region or country to another
 MIGRATORS	=MIGRATOR
 MIGRATORY	used of animals that move seasonally
+MIGS	=MIG
 MIHRAB	a design in the shape of niche in a Muslim prayer rug
 MIHRABS	=MIHRAB
 MIKADO	the emperor of Japan
 MIKADOS	=MIKADO
 MIKE	device for converting sound waves into electrical energy
+MIKED	=MIKE
 MIKES	=MIKE
+MIKING	=MIKE
 MIKVAH	a ritual purification and cleansing bath that Orthodox Jews take on certain occasions
 MIKVAHS	=MIKVAH
 MIL	a Cypriot monetary unit equal to one thousandth of a pound
@@ -1955,7 +2139,9 @@ MILKER	cattle that are reared for their milk
 MILKERS	=MILKER
 MILKIER	=MILKY
 MILKIEST	=MILKY
+MILKINESS	=MILKY
 MILKING	=MILK
+MILKINGS	=MILK
 MILKLESS	having no milk
 MILKLIKE	resembling milk in color
 MILKMAID	a woman who works in a dairy
@@ -1972,15 +2158,22 @@ MILKWORT	any of various plants of the genus Polygala
 MILKWORTS	=MILKWORT
 MILKY	resembling milk in color
 MILL	a plant consisting of one or more buildings with facilities for manufacturing
+MILLABLE	=MILL
+MILLAGE	a rate of tax
+MILLAGES	=MILLAGE
 MILLBOARD	stout pasteboard used to bind books
 MILLDAM	dam to make a millpond to provide power for a water mill
 MILLDAMS	=MILLDAM
+MILLE	a thousand
 MILLED	=MILL
 MILLENARY	the 1000th anniversary (or the celebration of it)
+MILLENNIA	=MILLENNIUM
+MILLENNIUM	a span of 1000 years
 MILLEPEDE	any of numerous herbivorous nonpoisonous arthropods having a cylindrical body of 20 to 100 or more segments most with two pairs of legs
-MILLER	someone who works in a mill (especially a grain mill)
+MILLER	=MILLE
 MILLERITE	a yellow mineral consisting of nickel sulfide
-MILLERS	=MILLER
+MILLERS	=MILLE
+MILLES	=MILLE
 MILLET	any of various small-grained annual cereal and forage grasses of the genera Panicum, Echinochloa, Setaria, Sorghum, and Eleusine
 MILLETS	=MILLET
 MILLIARD	a billion
@@ -1996,7 +2189,7 @@ MILLINERS	=MILLINER
 MILLINERY	shop selling women’s hats
 MILLINES	=MILLINE
 MILLING	=MILL
-MILLINGS	=MILLING
+MILLINGS	=MILL
 MILLION	denoting a quantity consisting of 1,000,000 items or units|the number that is represented as a one followed by 6 zeros
 MILLIONS	=MILLION
 MILLIONTH	position 1,000,000 in a countable series of things
@@ -2025,31 +2218,39 @@ MILORDS	=MILORD
 MILOS	=MILO
 MILS	=MIL
 MILT	fish sperm or sperm-filled reproductive gland
+MILTED	=MILT
+MILTING	=MILT
 MILTONIA	genus of tropical American orchids
 MILTONIAS	=MILTONIA
 MILTS	=MILT
+MIM	prim, in some dialects
 MIME	an actor who communicates entirely by gesture and facial expression
 MIMED	=MIME
 MIMEO	a rotary duplicator that uses a stencil through which ink is pressed (trade mark Roneo)
 MIMEOED	=MIMEO
 MIMEOING	=MIMEO
 MIMEOS	=MIMEO
-MIMER	an actor who communicates entirely by gesture and facial expression
-MIMERS	=MIMER
+MIMER	=MIM
+MIMERS	=MIM
 MIMES	=MIME
 MIMESIS	the imitative representation of nature and human behavior in art and literature
 MIMESISES	=MIMESIS
 MIMETIC	characterized by or of the nature of or using mimesis
-MIMIC	someone who mimics (especially an actor or actress)
+MIMIC	copy the way someone speaks or acts
+MIMICKED	=MIMIC
 MIMICKER	someone who mimics (especially an actor or actress)
 MIMICKERS	=MIMICKER
+MIMICKING	=MIMIC
 MIMICRIES	=MIMICRY
 MIMICRY	the act of mimicking
 MIMICS	=MIMIC
 MIMING	=MIME
+MIMMER	=MIM
+MIMMEST	=MIM
 MIMOSA	evergreen Australasian tree having white or silvery bark and young leaves and yellow flowers
 MIMOSAS	=MIMOSA
 MINA	tropical Asian starlings
+MINABLE	=MINE
 MINACIOUS	threatening or foreshadowing evil or tragic developments
 MINARET	slender tower with balconies
 MINARETS	=MINARET
@@ -2070,11 +2271,13 @@ MINDERS	=MINDER
 MINDFUL	bearing in mind
 MINDFULLY	in a careful deliberate manner
 MINDING	=MIND
+MINDINGS	=MIND
 MINDLESS	lacking the thinking capacity characteristic of a conscious being
 MINDS	=MIND
 MINDSET	a habitual or characteristic mental attitude that determines how you will interpret and respond to situations
 MINDSETS	=MINDSET
 MINE	excavation in the earth from which ores and minerals are extracted|explosive device that explodes on contact
+MINEABLE	=MINE
 MINED	=MINE
 MINEFIELD	a region in which explosives mines have been placed
 MINELAYER	ship equipped for laying marine mines
@@ -2085,16 +2288,18 @@ MINERS	=MINER
 MINERVA	goddess of wisdom
 MINES	=MINE
 MINESHAFT	excavation consisting of a vertical or sloping passageway for finding or mining ore or for ventilating a mine
-MING	the imperial dynasty of China from 1368 to 1644
+MING	=ME
 MINGIER	=MINGY
 MINGIEST	=MINGY
 MINGINESS	extreme stinginess
 MINGLE	to bring or combine together or with something else
 MINGLED	=MINGLE
+MINGLER	=MINGLE
+MINGLERS	=MINGLE
 MINGLES	=MINGLE
 MINGLING	the action of people mingling and coming into contact
 MINGLINGS	=MINGLING
-MINGS	=MING
+MINGS	=ME
 MINGY	(used of persons or behavior) characterized by or indicative of lack of generosity
 MINI	a very short skirt
 MINIATE	paint with red lead or vermilion
@@ -2110,6 +2315,8 @@ MINIBUS	a light bus (4 to 10 passengers)
 MINIBUSES	=MINIBUS
 MINICAB	a minicar used as a taxicab
 MINICABS	=MINICAB
+MINICAM	a small video camera
+MINICAMS	=MINICAM
 MINICAR	a car that is even smaller than a subcompact car
 MINICARS	=MINICAR
 MINIER	=MINI
@@ -2119,6 +2326,7 @@ MINIFIES	=MINIFY
 MINIFY	make smaller
 MINIFYING	=MINIFY
 MINIM	a British imperial capacity measure equal to 1/60th fluid dram or 0.059194 cubic centimeters
+MINIMA	=MINIMUM
 MINIMAL	the least possible
 MINIMALLY	to a minimal degree
 MINIMISE	represent as less significant or important
@@ -2126,6 +2334,7 @@ MINIMISED	=MINIMISE
 MINIMISES	=MINIMISE
 MINIMIZE	make small or insignificant
 MINIMIZED	reduced to the smallest possible size or amount or degree
+MINIMIZER	=MINIMIZE
 MINIMIZES	=MINIMIZE
 MINIMS	=MINIM
 MINIMUM	the least possible|the smallest possible quantity
@@ -2152,12 +2361,13 @@ MINK	the expensive fur of a mink
 MINKS	=MINK
 MINNOW	very small European freshwater fish common in gravelly streams
 MINNOWS	=MINNOW
+MINO	a straw cape
 MINOR	of lesser importance or stature or rank|lesser in scope or effect
 MINORED	=MINOR
 MINORING	=MINOR
 MINORITY	a group of people who differ racially or politically from a larger group of which it is a part
 MINORS	=MINOR
-MINOS	son of Zeus and Europa
+MINOS	=MINO
 MINOTAUR	a mythical monster with the head of a bull and the body of a man
 MINOXIDIL	a vasodilator (trade name Loniten) used to treat severe hypertension
 MINSTER	any of certain cathedrals and large churches
@@ -2169,7 +2379,7 @@ MINTAGE	coins collectively
 MINTAGES	=MINTAGE
 MINTED	=MINT
 MINTER	=MINT
-MINTERS	=MINTER
+MINTERS	=MINT
 MINTIER	=MINTY
 MINTIEST	=MINTY
 MINTING	=MINT
@@ -2183,19 +2393,25 @@ MINUS	an arithmetic operation in which the difference between two numbers is cal
 MINUSCULE	the characters that were once kept in bottom half of a compositor’s type case
 MINUSES	=MINUS
 MINUTE	a unit of time equal to 60 seconds or 1/60th of an hour
+MINUTED	=MINUTE
 MINUTELY	in minute detail
 MINUTEMAN	an American militiaman prior to and during the American Revolution
 MINUTEMEN	=MINUTEMAN
 MINUTER	=MINUTE
 MINUTES	=MINUTE
 MINUTEST	=MINUTE
-MINUTIA	a small or minor detail
+MINUTIA	a tiny detail
+MINUTIAE	=MINUTIA
+MINUTING	=MINUTE
+MINX	a seductive woman who uses her sex appeal to exploit men
+MINXES	=MINX
 MINYAN	the quorum required by Jewish law to be present for public worship
 MINYANS	=MINYAN
 MIOCENE	from 25 million to 13 million years ago
 MIOTIC	a drug that causes miosis (constriction of the pupil of the eye)
 MIOTICS	=MIOTIC
 MIPS	a unit for measuring the execution speed of a computer’s CPU (but not the whole system)
+MIR	a Russian village community
 MIRABILIS	four o’clocks
 MIRACLE	any amazing or wonderful occurrence
 MIRACLES	=MIRACLE
@@ -2217,21 +2433,72 @@ MIRROR	polished surface that forms images by reflecting light|reflect as if in a
 MIRRORED	=MIRROR
 MIRRORING	=MIRROR
 MIRRORS	=MIRROR
+MIRS	=MIR
 MIRTH	great merriment
 MIRTHFUL	full of or showing high-spirited merriment
 MIRTHLESS	lacking mirth
 MIRTHS	=MIRTH
 MIRY	(of soil) soft and watery
 MIS	=MI
+MISACT	act badly or wrongly
+MISACTED	=MISACT
+MISACTING	=MISACT
+MISACTS	=MISACT
+MISADAPT	adapt badly or wrongly
+MISADAPTS	=MISADAPT
+MISADD	add badly or wrongly
+MISADDED	=MISADD
+MISADDING	=MISADD
+MISADDS	=MISADD
+MISADJUST	adjust badly or wrongly
 MISADVISE	give bad advice to
+MISAIM	aim badly or wrongly
+MISAIMED	=MISAIM
+MISAIMING	=MISAIM
+MISAIMS	=MISAIM
 MISALIGN	align imperfectly or badly
 MISALIGNS	=MISALIGN
+MISALLEGE	allege badly or wrongly
 MISALLIED	=MISALLY
 MISALLIES	=MISALLY
+MISALLOT	allot badly or wrongly
+MISALLOTS	=MISALLOT
 MISALLY	make a bad alliance
+MISALTER	alter badly or wrongly
+MISALTERS	=MISALTER
 MISAPPLY	apply to a wrong thing or person
-MISBEGOT	born out of wedlock
+MISARRAY	array badly or wrongly
+MISARRAYS	=MISARRAY
+MISASSAY	assay badly or wrongly
+MISASSAYS	=MISASSAY
+MISASSIGN	assign badly or wrongly
+MISATE	=MISEAT
+MISATONE	atone badly or wrongly
+MISATONED	=MISATONE
+MISATONES	=MISATONE
+MISAWARD	award badly or wrongly
+MISAWARDS	=MISAWARD
+MISBECAME	=MISBECOME
+MISBECOME	become badly or wrongly
+MISBEGAN	=MISBEGIN
+MISBEGET	beget badly or wrongly
+MISBEGIN	begin badly or wrongly
+MISBEGINS	=MISBEGIN
+MISBEGOT	=MISBEGET
+MISBEGUN	=MISBEGIN
 MISBEHAVE	behave badly
+MISBESTOW	bestow badly or wrongly
+MISBILL	bill badly or wrongly
+MISBILLED	=MISBILL
+MISBILLS	=MISBILL
+MISBIND	bind badly or wrongly
+MISBINDS	=MISBIND
+MISBOUND	bound badly or wrongly
+MISBRAND	brand badly or wrongly
+MISBRANDS	=MISBRAND
+MISBUILD	build badly or wrongly
+MISBUILDS	=MISBUILD
+MISBUILT	=MISBUILD
 MISCALL	assign in incorrect name to
 MISCALLED	=MISCALL
 MISCALLS	=MISCALL
@@ -2239,28 +2506,102 @@ MISCARRY	be unsuccessful
 MISCAST	cast an actor, singer, or dancer in an unsuitable role
 MISCASTS	=MISCAST
 MISCHANCE	an unpredictable outcome that is unfortunate
+MISCHARGE	charge badly or wrongly
 MISCHIEF	reckless or malicious behavior that causes discomfort or annoyance in others
 MISCHIEFS	=MISCHIEF
+MISCHOOSE	choose badly or wrongly
+MISCHOSE	=MISCHOOSE
+MISCHOSEN	=MISCHOOSE
 MISCIBLE	capable of being mixed
+MISCITE	cite badly or wrongly
+MISCITED	=MISCITE
+MISCITES	=MISCITE
+MISCITING	=MISCITE
+MISCLAIM	claim badly or wrongly
+MISCLAIMS	=MISCLAIM
+MISCLASS	class badly or wrongly
+MISCODE	code badly or wrongly
+MISCODED	=MISCODE
+MISCODES	=MISCODE
+MISCODING	=MISCODE
+MISCOIN	coin badly or wrongly
+MISCOINED	=MISCOIN
+MISCOINS	=MISCOIN
+MISCOLOR	color badly or wrongly
+MISCOLORS	=MISCOLOR
+MISCOOK	cook badly or wrongly
+MISCOOKED	=MISCOOK
+MISCOOKS	=MISCOOK
+MISCOPIED	=MISCOPY
+MISCOPIES	=MISCOPY
+MISCOPY	copy badly or wrongly
 MISCOUNT	an inaccurate count
 MISCOUNTS	=MISCOUNT
 MISCREANT	a person without moral scruples
 MISCREATE	shape or form or make badly
-MISCUE	a faulty shot in billiards
+MISCREDIT	credit badly or wrongly
+MISCUE	a mistake
+MISCUED	=MISCUE
+MISCUEING	=MISCUE
 MISCUES	=MISCUE
+MISCUING	=MISCUE
+MISCUT	cut badly or wrongly
+MISCUTS	=MISCUT
 MISDATE	assign the wrong date to
 MISDATED	=MISDATE
 MISDATES	=MISDATE
 MISDATING	=MISDATE
-MISDEAL	an incorrect deal
+MISDEAL	deal cards wrongly
+MISDEALER	=MISDEAL
 MISDEALS	=MISDEAL
+MISDEALT	=MISDEAL
 MISDEED	improper or wicked or immoral behavior
 MISDEEDS	=MISDEED
+MISDEEM	deem badly or wrongly
+MISDEEMED	=MISDEEM
+MISDEEMS	=MISDEEM
+MISDEFINE	define badly or wrongly
 MISDEMEAN	behave badly
+MISDESERT	desert badly or wrongly
+MISDIAL	dial badly or wrongly
+MISDIALED	=MISDIAL
+MISDIALS	=MISDIAL
+MISDID	=MISDO
 MISDIRECT	corrupt morally or by intemperance or sensuality
-MISDO	do wrongly or improperly
+MISDIVIDE	divide badly or wrongly
+MISDO	do wrongly
+MISDOER	=MISDO
 MISDOES	=MISDO
-MISDOING	=MISDO
+MISDOING	something done wrong
+MISDOINGS	=MISDOING
+MISDONE	=MISDO
+MISDOUBT	doubt badly or wrongly
+MISDOUBTS	=MISDOUBT
+MISDRAW	draw badly or wrongly
+MISDRAWN	=MISDRAW
+MISDRAWS	=MISDRAW
+MISDREAD	dread badly or wrongly
+MISDREADS	=MISDREAD
+MISDREW	=MISDRAW
+MISDRIVE	drive badly or wrongly
+MISDRIVEN	=MISDRIVE
+MISDRIVES	=MISDRIVE
+MISDROVE	=MISDRIVE
+MISEASE	ease badly or wrongly
+MISEASES	=MISEASE
+MISEAT	eat badly or wrongly
+MISEATEN	=MISEAT
+MISEATING	=MISEAT
+MISEATS	=MISEAT
+MISEDIT	edit badly or wrongly
+MISEDITED	=MISEDIT
+MISEDITS	=MISEDIT
+MISEMPLOY	employ badly or wrongly
+MISENROL	enrol badly or wrongly
+MISENROLL	enroll badly or wrongly
+MISENROLS	=MISENROL
+MISENTER	enter badly or wrongly
+MISENTERS	=MISENTER
 MISER	a stingy hoarder of money and possessions (often living miserably)
 MISERABLE	very unhappy
 MISERABLY	in a miserable manner
@@ -2269,85 +2610,293 @@ MISERLIER	=MISERLY
 MISERLY	(used of persons or behavior) characterized by or indicative of lack of generosity
 MISERS	=MISER
 MISERY	a state of ill-being due to affliction or misfortune
+MISESTEEM	esteem badly or wrongly
+MISFALL	fall badly or wrongly
+MISFALLEN	=MISFALL
+MISFALLS	=MISFALL
+MISFARE	fare badly or wrongly
+MISFARED	=MISFARE
+MISFARES	=MISFARE
+MISFARING	=MISFARE
+MISFED	=MISFEED
+MISFEED	feed badly or wrongly
+MISFEEDS	=MISFEED
+MISFEIGN	feign badly or wrongly
+MISFEIGNS	=MISFEIGN
+MISFELL	=MISFALL
+MISFIELD	field badly or wrongly
+MISFIELDS	=MISFIELD
+MISFILE	file badly or wrongly
+MISFILED	=MISFILE
+MISFILES	=MISFILE
+MISFILING	=MISFILE
 MISFIRE	fail to fire or detonate
 MISFIRED	=MISFIRE
 MISFIRES	=MISFIRE
 MISFIRING	=MISFIRE
 MISFIT	someone unable to adapt to their circumstances
 MISFITS	=MISFIT
+MISFITTED	=MISFIT
+MISFOCUS	focus badly or wrongly
+MISFORM	form badly or wrongly
+MISFORMED	=MISFORM
+MISFORMS	=MISFORM
+MISFORTUNE	bad luck
+MISFRAME	frame badly or wrongly
+MISFRAMED	=MISFRAME
+MISFRAMES	=MISFRAME
 MISGAUGE	gauge something incorrectly or improperly
 MISGAUGED	=MISGAUGE
 MISGAUGES	=MISGAUGE
+MISGAVE	=MISGIVE
+MISGET	get badly or wrongly
 MISGIVE	suggest fear or doubt
+MISGIVEN	=MISGIVE
 MISGIVES	=MISGIVE
 MISGIVING	uneasiness about the fitness of an action
+MISGOTTEN	=MISGET
 MISGOVERN	govern badly
+MISGRADE	grade badly or wrongly
+MISGRADED	=MISGRADE
+MISGRADES	=MISGRADE
+MISGREW	=MISGROW
+MISGROW	grow badly or wrongly
+MISGROWN	=MISGROW
+MISGROWS	=MISGROW
+MISGUESS	guess badly or wrongly
 MISGUIDE	lead someone in the wrong direction or give someone wrong directions
 MISGUIDED	poorly conceived or thought out
 MISGUIDES	=MISGUIDE
 MISHANDLE	make a mess of, destroy or ruin
 MISHAP	an unpredictable outcome that is unfortunate
+MISHAPPEN	happen badly or wrongly
 MISHAPS	=MISHAP
+MISHEAR	hear badly or wrongly
+MISHEARD	=MISHEAR
+MISHEARS	=MISHEAR
 MISHEGAAS	craziness
 MISHEGOSS	craziness
+MISHIT	hit badly or wrongly
+MISHITS	=MISHIT
 MISHMASH	a motley assortment of things
+MISINFER	infer badly or wrongly
+MISINFERS	=MISINFER
 MISINFORM	give false or misleading information to
+MISINTEND	intend badly or wrongly
+MISINTER	inter badly or wrongly
+MISINTERS	=MISINTER
+MISJOIN	join badly or wrongly
+MISJOINED	=MISJOIN
+MISJOINS	=MISJOIN
 MISJUDGE	judge incorrectly
 MISJUDGED	=MISJUDGE
+MISJUDGER	=MISJUDGE
 MISJUDGES	=MISJUDGE
-MISLAID	lost temporarily
+MISKEEP	keep badly or wrongly
+MISKEEPS	=MISKEEP
+MISKEPT	=MISKEEP
+MISKEY	key badly or wrongly
+MISKEYED	=MISKEY
+MISKEYING	=MISKEY
+MISKEYS	=MISKEY
+MISKICK	kick badly or wrongly
+MISKICKED	=MISKICK
+MISKICKS	=MISKICK
+MISKNEW	=MISKNOW
+MISKNOW	know badly or wrongly
+MISKNOWN	=MISKNOW
+MISKNOWS	=MISKNOW
+MISLABEL	label badly or wrongly
+MISLABELS	=MISLABEL
+MISLABOR	labor badly or wrongly
+MISLABORS	=MISLABOR
+MISLAID	=MISLAY
+MISLAIN	=MISLIE
 MISLAY	place (something) where one cannot find it again
+MISLAYER	layer badly or wrongly
+MISLAYERS	=MISLAYER
 MISLAYING	=MISLAY
 MISLAYS	=MISLAY
 MISLEAD	lead someone in the wrong direction or give someone wrong directions
 MISLEADER	someone who leads astray (often deliberately)
 MISLEADS	=MISLEAD
+MISLEARN	learn badly or wrongly
+MISLEARNS	=MISLEARN
+MISLEARNT	=MISLEARN
+MISLED	=MISLEAD
+MISLIE	lie badly or wrongly
+MISLIES	=MISLIE
+MISLIGHT	light badly or wrongly
+MISLIGHTS	=MISLIGHT
+MISLIKE	like badly or wrongly
+MISLIKED	=MISLIKE
+MISLIKES	=MISLIKE
+MISLIKING	=MISLIKE
+MISLIT	=MISLIGHT
+MISLIVE	live badly or wrongly
+MISLIVED	=MISLIVE
+MISLIVES	=MISLIVE
+MISLIVING	=MISLIVE
+MISLOCATE	locate badly or wrongly
+MISLODGE	lodge badly or wrongly
+MISLODGED	=MISLODGE
+MISLODGES	=MISLODGE
+MISLYING	=MISLIE
+MISMADE	=MISMAKE
+MISMAKE	make badly or wrongly
+MISMAKES	=MISMAKE
+MISMAKING	=MISMAKE
 MISMANAGE	manage badly or incompetently
+MISMARK	mark badly or wrongly
+MISMARKED	=MISMARK
+MISMARKS	=MISMARK
 MISMARRY	marry an unsuitable partner
 MISMATCH	a bad or unsuitable match
 MISMATE	provide with an unsuitable mate
 MISMATED	=MISMATE
 MISMATES	=MISMATE
 MISMATING	=MISMATE
+MISMEET	meet badly or wrongly
+MISMEETS	=MISMEET
+MISMET	=MISMEET
+MISMOVE	move badly or wrongly
+MISMOVED	=MISMOVE
+MISMOVES	=MISMOVE
+MISMOVING	=MISMOVE
 MISNAME	assign in incorrect name to
 MISNAMED	=MISNAME
 MISNAMES	=MISNAME
 MISNAMING	=MISNAME
 MISNOMER	an incorrect or unsuitable name
 MISNOMERS	=MISNOMER
+MISNUMBER	number badly or wrongly
 MISO	a thick paste made from fermented soybeans and barley or rice malt
 MISOGAMY	hatred of marriage
 MISOGYNIC	(used of men) having deep-seated distrust of women
 MISOGYNY	hatred of women
 MISOLOGY	hatred of reasoning
 MISONEISM	hatred of change or innovation
+MISORDER	order badly or wrongly
+MISORDERS	=MISORDER
+MISORIENT	orient badly or wrongly
 MISOS	=MISO
+MISPAGE	page badly or wrongly
+MISPAGED	=MISPAGE
+MISPAGES	=MISPAGE
+MISPAGING	=MISPAGE
+MISPAINT	paint badly or wrongly
+MISPAINTS	=MISPAINT
+MISPART	part badly or wrongly
+MISPARTED	=MISPART
+MISPARTS	=MISPART
+MISPATCH	patch badly or wrongly
+MISPEN	pen badly or wrongly
+MISPENNED	=MISPEN
+MISPENS	=MISPEN
+MISPHRASE	phrase badly or wrongly
 MISPICKEL	a silver-white or grey ore of arsenic
 MISPLACE	place (something) where one cannot find it again
 MISPLACED	put in the wrong place or position
 MISPLACES	=MISPLACE
+MISPLAN	plan badly or wrongly
+MISPLANS	=MISPLAN
+MISPLANT	plant badly or wrongly
+MISPLANTS	=MISPLANT
 MISPLAY	a failure of a defensive player to make an out when normal play would have sufficed
 MISPLAYED	=MISPLAY
 MISPLAYS	=MISPLAY
+MISPLEAD	plead badly or wrongly
+MISPLEADS	=MISPLEAD
+MISPLEASE	please badly or wrongly
+MISPLED	=MISPLEAD
+MISPOINT	point badly or wrongly
+MISPOINTS	=MISPOINT
+MISPOISE	poise badly or wrongly
+MISPOISED	=MISPOISE
+MISPOISES	=MISPOISE
+MISPRAISE	praise badly or wrongly
+MISPRICE	price badly or wrongly
+MISPRICED	=MISPRICE
+MISPRICES	=MISPRICE
 MISPRINT	a mistake in printed matter resulting from mechanical failures of some kind
 MISPRINTS	=MISPRINT
+MISPRISE	prise badly or wrongly
+MISPRISED	=MISPRISE
+MISPRISES	=MISPRISE
+MISPRIZE	prize badly or wrongly
+MISPRIZED	=MISPRIZE
+MISPRIZES	=MISPRIZE
 MISQUOTE	quote incorrectly
 MISQUOTED	=MISQUOTE
+MISQUOTER	=MISQUOTE
 MISQUOTES	=MISQUOTE
+MISRAISE	raise badly or wrongly
+MISRAISED	=MISRAISE
+MISRAISES	=MISRAISE
+MISRATE	rate badly or wrongly
+MISRATED	=MISRATE
+MISRATES	=MISRATE
+MISRATING	=MISRATE
 MISREAD	read or interpret wrongly
 MISREADS	=MISREAD
+MISRECKON	reckon badly or wrongly
+MISRECORD	record badly or wrongly
+MISREFER	refer badly or wrongly
+MISREFERS	=MISREFER
+MISREGARD	regard badly or wrongly
+MISRELATE	relate badly or wrongly
+MISRELIED	=MISRELY
+MISRELIES	=MISRELY
+MISRELY	rely badly or wrongly
+MISRENDER	render badly or wrongly
+MISREPORT	report badly or wrongly
+MISRHYME	rhyme badly or wrongly
+MISRHYMED	=MISRHYME
+MISROUT	rout badly or wrongly
+MISROUTED	=MISROUT
 MISRULE	government that is inefficient or dishonest
+MISRULED	=MISRULE
 MISRULES	=MISRULE
+MISRULING	=MISRULE
 MISS	fail to perceive or to catch with the senses or the mind|feel or suffer from the lack of
+MISSABLE	=MISS
+MISSAID	=MISSAY
 MISSAL	a book containing all the prayers and responses needed to celebrate Mass throughout the year
 MISSALS	=MISSAL
+MISSAW	=MISSEE
+MISSAY	say badly or wrongly
+MISSAYING	=MISSAY
+MISSAYS	=MISSAY
+MISSEAT	seat badly or wrongly
+MISSEATED	=MISSEAT
+MISSEATS	=MISSEAT
 MISSED	=MISS
+MISSEE	see badly or wrongly
+MISSEEING	=MISSEE
+MISSEEM	seem badly or wrongly
+MISSEEMED	=MISSEEM
+MISSEEMS	=MISSEEM
+MISSEEN	=MISSEE
+MISSEES	=MISSEE
+MISSELL	sell badly or wrongly
+MISSELLS	=MISSELL
+MISSEND	send badly or wrongly
+MISSENDS	=MISSEND
+MISSENSE	sense badly or wrongly
+MISSENSES	=MISSENSE
+MISSENT	=MISSEND
 MISSES	=MISS
+MISSET	set badly or wrongly
+MISSETS	=MISSET
+MISSHAPE	shape badly or wrongly
+MISSHAPED	=MISSHAPE
 MISSHAPEN	so badly formed or out of shape as to be ugly
+MISSHAPES	=MISSHAPE
 MISSIES	=MISSY
 MISSILE	a rocket carrying a warhead of conventional or nuclear explosives|a weapon that is forcibly thrown or projected at a targets but is not self-propelled
 MISSILES	=MISSILE
 MISSING	not able to be found
+MISSINGLY	=MISSING
 MISSION	an organization of missionaries in a foreign land sent to carry on religious work|an operation that is assigned by a higher headquarters
 MISSIONAL	relating to or connected to a religious mission
 MISSIONER	someone sent on a mission--especially a religious or charitable mission to a foreign country
@@ -2356,28 +2905,72 @@ MISSIS	informal term of address for someone’s wife
 MISSISES	=MISSIS
 MISSIVE	a written message addressed to a person or organization
 MISSIVES	=MISSIVE
+MISSOLD	=MISSELL
+MISSOUND	sound badly or wrongly
+MISSOUNDS	=MISSOUND
+MISSPACE	space badly or wrongly
+MISSPACED	=MISSPACE
+MISSPACES	=MISSPACE
 MISSPEAK	pronounce a word incorrectly
 MISSPEAKS	=MISSPEAK
 MISSPELL	spell incorrectly
 MISSPELLS	=MISSPELL
+MISSPELT	=MISSPELL
 MISSPEND	spend time badly or unwisely
 MISSPENDS	=MISSPEND
+MISSPENT	=MISSPEND
+MISSPOKE	=MISSPEAK
+MISSPOKEN	=MISSPEAK
+MISSTAMP	stamp badly or wrongly
+MISSTAMPS	=MISSTAMP
+MISSTART	start badly or wrongly
+MISSTARTS	=MISSTART
 MISSTATE	state something incorrectly
 MISSTATED	=MISSTATE
 MISSTATES	=MISSTATE
+MISSTEER	steer badly or wrongly
+MISSTEERS	=MISSTEER
 MISSTEP	an unintentional but embarrassing blunder
 MISSTEPS	=MISSTEP
+MISSTOP	stop badly or wrongly
+MISSTOPS	=MISSTOP
+MISSTRIKE	strike badly or wrongly
+MISSTRUCK	=MISSTRIKE
+MISSTYLE	style badly or wrongly
+MISSTYLED	=MISSTYLE
+MISSTYLES	=MISSTYLE
+MISSUIT	suit badly or wrongly
+MISSUITED	=MISSUIT
+MISSUITS	=MISSUIT
 MISSUS	informal term of address for someone’s wife
 MISSUSES	=MISSUS
 MISSY	a young female
 MIST	a thin fog with condensation near the ground
 MISTAKE	a wrong action attributable to bad judgment or ignorance or inattention|identify incorrectly
 MISTAKEN	wrong in e.g. opinion or judgment
+MISTAKER	=MISTAKE
+MISTAKERS	=MISTAKE
 MISTAKES	=MISTAKE
 MISTAKING	putting the wrong interpretation on
+MISTAUGHT	=MISTEACH
+MISTEACH	teach badly or wrongly
 MISTED	=MIST
+MISTELL	tell badly or wrongly
+MISTELLS	=MISTELL
+MISTEND	tend badly or wrongly
+MISTENDED	=MISTEND
+MISTENDS	=MISTEND
 MISTER	a form of address for a man
+MISTERM	term badly or wrongly
+MISTERMED	=MISTERM
+MISTERMS	=MISTERM
 MISTERS	=MISTER
+MISTHINK	think badly or wrongly
+MISTHINKS	=MISTHINK
+MISTHREW	=MISTHROW
+MISTHROW	throw badly or wrongly
+MISTHROWN	=MISTHROW
+MISTHROWS	=MISTHROW
 MISTIER	=MISTY
 MISTIEST	=MISTY
 MISTILY	in a misty manner
@@ -2387,24 +2980,62 @@ MISTIMES	=MISTIME
 MISTIMING	=MISTIME
 MISTINESS	cloudiness resulting from haze or mist or vapor
 MISTING	=MIST
+MISTINGS	=MIST
+MISTITLE	title badly or wrongly
+MISTITLED	=MISTITLE
+MISTITLES	=MISTITLE
 MISTLETOE	American plants closely resembling Old World mistletoe
+MISTOLD	=MISTELL
+MISTOOK	=MISTAKE
+MISTOUCH	touch badly or wrongly
+MISTRACE	trace badly or wrongly
+MISTRACED	=MISTRACE
+MISTRACES	=MISTRACE
+MISTRAIN	train badly or wrongly
+MISTRAINS	=MISTRAIN
 MISTRAL	a strong north wind that blows in France during the winter
 MISTRALS	=MISTRAL
 MISTREAT	treat badly
 MISTREATS	=MISTREAT
+MISTRESS	a woman schoolteacher (especially one regarded as strict)
 MISTRIAL	a trial that is invalid or inconclusive
 MISTRIALS	=MISTRIAL
 MISTRUST	regard as untrustworthy
 MISTRUSTS	=MISTRUST
 MISTS	=MIST
+MISTUNE	tune badly or wrongly
+MISTUNED	=MISTUNE
+MISTUNES	=MISTUNE
+MISTUNING	=MISTUNE
+MISTUTOR	tutor badly or wrongly
+MISTUTORS	=MISTUTOR
 MISTY	filled or abounding with fog or mist
+MISTYPE	type badly or wrongly
+MISTYPED	=MISTYPE
+MISTYPES	=MISTYPE
+MISTYPING	=MISTYPE
 MISUSE	apply to a wrong thing or person
 MISUSED	used incorrectly or carelessly or for an improper purpose
+MISUSER	=MISUSE
+MISUSERS	=MISUSE
 MISUSES	=MISUSE
 MISUSING	=MISUSE
+MISVALUE	value badly or wrongly
+MISVALUED	=MISVALUE
+MISVALUES	=MISVALUE
+MISWEND	wend badly or wrongly
+MISWENDS	=MISWEND
+MISWORD	word badly or wrongly
+MISWORDED	=MISWORD
+MISWORDS	=MISWORD
+MISWRITE	write badly or wrongly
+MISWRITES	=MISWRITE
+MISWROTE	=MISWRITE
 MITE	a slight but appreciable amount
 MITER	bevel the edges of, to make a miter joint
 MITERED	=MITER
+MITERER	=MITER
+MITERERS	=MITER
 MITERING	=MITER
 MITERS	=MITER
 MITERWORT	any of various rhizomatous perennial herbs of the genus Mitella having a capsule resembling a bishop’s miter
@@ -2413,6 +3044,7 @@ MITIGABLE	capable of being alleviated
 MITIGATE	lessen or to try to lessen the seriousness or extent of
 MITIGATED	=MITIGATE
 MITIGATES	=MITIGATE
+MITIGATOR	=MITIGATE
 MITOGEN	an agent that triggers mitosis
 MITOGENS	=MITOGEN
 MITOMYCIN	a complex of antibiotic substances obtained from a streptomyces bacterium
@@ -2420,8 +3052,10 @@ MITOSIS	cell division in which the nucleus divides into nuclei containing the sa
 MITOTIC	of or relating to or undergoing mitosis
 MITRAL	of or relating to or located in or near the mitral valve
 MITRE	joint that forms a corner
+MITRED	=MITRE
 MITRES	=MITRE
 MITREWORT	any of various rhizomatous perennial herbs of the genus Mitella having a capsule resembling a bishop’s miter
+MITRING	=MITRE
 MITSVAH	a precept or commandment of the Jewish law
 MITSVAHS	=MITSVAH
 MITT	the (prehensile) extremity of the superior limb
@@ -2433,6 +3067,8 @@ MITZVAHS	=MITZVAH
 MIX	mix together different elements
 MIXABLE	capable of being mixed
 MIXED	consisting of a haphazard assortment of different kinds
+MIXEDLY	=MIXED
+MIXEDNESS	=MIXED
 MIXER	a party of people assembled to promote sociability and communal activity
 MIXERS	=MIXER
 MIXES	=MIX
@@ -2449,17 +3085,19 @@ MIZZLE	very light rain
 MIZZLED	=MIZZLE
 MIZZLES	=MIZZLE
 MIZZLING	=MIZZLE
-MM	a metric unit of length equal to one thousandth of a meter
+MKAY	okay, said casually
+MM	a sound of pleasure or agreement
 MNEMONIC	a device (such as a rhyme or acronym) used to aid recall
 MNEMONICS	=MNEMONIC
 MNEMONIST	an expert in the use of mnemonics
-MO	an indefinitely short time
-MOA	extinct flightless bird of New Zealand
+MO	a moment
+MOA	a huge extinct bird that could not fly
 MOAN	indicate pain, discomfort, or displeasure
 MOANED	=MOAN
 MOANER	a person given to excessive complaints and crying and whining
 MOANERS	=MOANER
 MOANING	=MOAN
+MOANINGS	=MOAN
 MOANS	=MOAN
 MOAS	=MOA
 MOAT	ditch dug as a fortification and usually filled with water
@@ -2475,10 +3113,12 @@ MOBILE	able to move easily|a hanging decoration that turns in the air
 MOBILES	=MOBILE
 MOBILISE	call to arms
 MOBILISED	=MOBILISE
+MOBILISER	=MOBILISE
 MOBILISES	=MOBILISE
 MOBILITY	the quality of moving freely
 MOBILIZE	make ready for action or use
 MOBILIZED	=MOBILIZE
+MOBILIZER	=MOBILIZE
 MOBILIZES	=MOBILIZE
 MOBOCRACY	a political system in which a mob is the source of control
 MOBS	=MOB
@@ -2491,6 +3131,7 @@ MOCCASINS	=MOCCASIN
 MOCHA	soft suede glove leather from goatskin
 MOCHAS	=MOCHA
 MOCK	treat with contempt
+MOCKABLE	=MOCK
 MOCKED	=MOCK
 MOCKER	someone who jeers or mocks or treats something with contempt or calls out in derision
 MOCKERIES	=MOCKERY
@@ -2499,27 +3140,34 @@ MOCKERS	=MOCKER
 MOCKERY	showing your contempt by derision
 MOCKING	abusing vocally
 MOCKINGLY	in a disrespectful jeering manner
+MOCKINGS	=MOCK
 MOCKS	=MOCK
-MOD	a British teenager or young adult in the 1960s
+MOD	change a game or a machine|a stylish youth of the 1960s
 MODAL	relating to or constituting the most frequent value in a distribution
 MODALITY	a classification of propositions on the basis of whether they claim necessity or possibility or impossibility
+MODALLY	=MODAL
 MODALS	=MODAL
+MODDED	=MOD
 MODDER	=MOD
+MODDING	=MOD
 MODE	how something is done or how it happens
 MODEL	a hypothetical description of a complex entity or process|a type of product
 MODELED	resembling sculpture
 MODELER	=MODEL
-MODELERS	=MODELER
+MODELERS	=MODEL
 MODELING	=MODEL
-MODELINGS	=MODELING
+MODELINGS	=MODEL
 MODELLED	=MODEL
 MODELLER	=MODEL
-MODELLERS	=MODELLER
+MODELLERS	=MODEL
 MODELLING	=MODEL
 MODELS	=MODEL
 MODEM	electronic equipment consisting of a device used to connect computers by a telephone line
 MODEMS	=MODEM
 MODER	=MOD
+MODERATE	being within reasonable or average limits
+MODERATED	=MODERATE
+MODERATES	=MODERATE
 MODERATO	(of tempo) moderate
 MODERATOR	any substance used to slow down neutrons in nuclear reactors
 MODERN	belonging to the modern era
@@ -2531,9 +3179,12 @@ MODERNISM	genre of art and literature that makes a self-conscious break with pre
 MODERNIST	an artist who makes a deliberate break with previous styles
 MODERNITY	the quality of being current or of the present
 MODERNIZE	make repairs, renovations, revisions or adjustments to
+MODERNLY	=MODERN
 MODERNS	=MODERN
 MODES	=MODE
-MODEST	=MOD
+MODEST	marked by simplicity
+MODESTER	=MODEST
+MODESTEST	=MODEST
 MODESTIES	=MODESTY
 MODESTLY	with modesty
 MODESTY	freedom from vanity or conceit
@@ -2556,14 +3207,23 @@ MODULAR	constructed with standardized units or dimensions allowing flexibility a
 MODULATE	change the key of, in music
 MODULATED	=MODULATE
 MODULATES	=MODULATE
+MODULATOR	=MODULATE
 MODULE	one of the inherent cognitive or perceptual powers of the mind
 MODULES	=MODULE
 MODULUS	an integer that can be divided without remainder into the difference between two other integers
-MOES	=MO
+MODUS	a way, as in “modus operandi”
+MOE	more, in old writing
+MOER	=MOE
+MOES	=MOE
+MOG	a cat, in Britain
+MOGGED	=MOG
+MOGGIE	a cat, in Britain
 MOGGIES	=MOGGY
+MOGGING	=MOG
 MOGGY	an ordinary pet cat, in Britain
 MOGHUL	a member of the Muslim dynasty that ruled India until 1857
 MOGHULS	=MOGHUL
+MOGS	=MOG
 MOGUL	a bump on a ski slope
 MOGULS	=MOGUL
 MOHAIR	fabric made with yarn made from the silky hair of the Angora goat
@@ -2572,6 +3232,7 @@ MOHAWK	haircut in which the head is shaved except for a band of hair down the mi
 MOHAWKS	=MOHAWK
 MOHICAN	a member of the Algonquian people formerly living in the Hudson valley and eastward to the Housatonic
 MOHICANS	=MOHICAN
+MOI	me, said jokingly
 MOIETIES	=MOIETY
 MOIETY	one of two (approximately) equal parts
 MOIL	work hard
@@ -2599,7 +3260,7 @@ MOJOES	=MOJO
 MOJOS	=MOJO
 MOKE	British informal for donkey
 MOKES	=MOKE
-MOL	the molecular weight of a substance expressed in grams
+MOL	a chemist’s unit of amount
 MOLA	among the largest bony fish
 MOLAL	designating a solution containing one mole of solute per kilogram of solvent
 MOLALITY	concentration measured by the number of moles of solute per kilogram of solvent
@@ -2632,6 +3293,13 @@ MOLEHILLS	=MOLEHILL
 MOLES	=MOLE
 MOLESKIN	a durable cotton fabric with a velvety nap
 MOLESKINS	=MOLESKIN
+MOLEST	annoy continually or chronically
+MOLESTED	=MOLEST
+MOLESTER	someone who subjects others to unwanted or improper sexual activities
+MOLESTERS	=MOLESTER
+MOLESTING	=MOLEST
+MOLESTS	=MOLEST
+MOLIES	=MOLY
 MOLINE	a town in northwest Illinois on the Mississippi River
 MOLINES	=MOLINE
 MOLL	the girlfriend of a gangster
@@ -2640,6 +3308,7 @@ MOLLAHS	=MOLLAH
 MOLLIE	popular aquarium fish
 MOLLIES	=MOLLY
 MOLLIFIED	=MOLLIFY
+MOLLIFIER	=MOLLIFY
 MOLLIFIES	=MOLLIFY
 MOLLIFY	cause to be more favorably inclined
 MOLLS	=MOLL
@@ -2657,13 +3326,16 @@ MOLS	=MOL
 MOLT	periodic shedding of the cuticle in arthropods or the outer skin in reptiles
 MOLTED	=MOLT
 MOLTEN	reduced to liquid form by heating
+MOLTENLY	=MOLTEN
 MOLTER	an animal that periodically shed their outer layer
 MOLTERS	=MOLTER
 MOLTING	=MOLT
 MOLTO	much
 MOLTS	=MOLT
+MOLY	a magic herb in old tales
 MOM	informal terms for a mother
 MOMENT	a particular point in time|an indefinitely short time
+MOMENTA	=MOMENTUM
 MOMENTARY	lasting for a markedly brief time
 MOMENTLY	for an instant or moment
 MOMENTOUS	of very great significance
@@ -2694,7 +3366,7 @@ MONARCHY	an autocracy governed by a monarch who usually inherits the authority
 MONARDA	any of various aromatic herbs of the genus Monarda
 MONARDAS	=MONARDA
 MONAS	=MONA
-MONASES	=MONAS
+MONASES	=MONA
 MONASTERY	the residence of a religious community
 MONASTIC	of communal life sequestered from the world under religious vows
 MONASTICS	=MONASTIC
@@ -2704,6 +3376,8 @@ MONAULS	=MONAUL
 MONAURAL	relating to or having or hearing with only one ear
 MONAZITE	a reddish-brown mineral containing rare earth metals
 MONAZITES	=MONAZITE
+MONDO	very large or very much
+MONDOS	=MONDO
 MONECIOUS	having male and female reproductive organs in the same plant or animal
 MONERA	prokaryotic bacteria and blue-green algae and various primitive pathogens
 MONERAN	organisms that typically reproduce by asexual budding or fission and whose nutritional mode is absorption or photosynthesis or chemosynthesis
@@ -2719,6 +3393,7 @@ MONETIZES	=MONETIZE
 MONEY	the most common medium of exchange|wealth reckoned in terms of money
 MONEYBAG	a drawstring bag for holding money
 MONEYBAGS	=MONEYBAG
+MONEYBOX	a box for saving coins
 MONEYED	based on or arising from the possession of money or wealth
 MONEYER	a skilled worker who coins or stamps money
 MONEYERS	=MONEYER
@@ -2743,6 +3418,7 @@ MONGOS	=MONGO
 MONGREL	an inferior dog or one of mixed breed
 MONGRELS	=MONGREL
 MONIED	based on or arising from the possession of money or wealth
+MONIES	=MONEY
 MONIKER	a familiar name for a person (often a shortened version of a person’s given name)
 MONIKERS	=MONIKER
 MONILIA	any of the yeastlike imperfect fungi of the genus Monilia
@@ -2753,7 +3429,9 @@ MONISHES	=MONISH
 MONISHING	=MONISH
 MONISM	the doctrine that reality consists of a single basic substance or element
 MONISMS	=MONISM
+MONIST	a person who thinks everything is one thing
 MONISTIC	of or relating to the philosophical doctrine of monism
+MONISTS	=MONIST
 MONITION	a firm rebuke
 MONITIONS	=MONITION
 MONITOR	keep tabs on
@@ -2768,6 +3446,7 @@ MONKEYPOD	large ornamental tropical American tree with bipinnate leaves and glob
 MONKEYS	=MONKEY
 MONKFISH	flesh of a large-headed anglerfish of the Atlantic waters of North America
 MONKISH	befitting a monk
+MONKISHLY	=MONKISH
 MONKS	=MONK
 MONKSHOOD	a poisonous herb native to northern Europe having hooded blue-purple flowers
 MONO	an acute disease characterized by fever and swollen lymph nodes and an abnormal increase of mononuclear leucocytes or monocytes in the bloodstream
@@ -2781,6 +3460,7 @@ MONOCLINE	a geological formation in which all strata are inclined in the same di
 MONOCOT	a monocotyledonous flowering plant
 MONOCOTS	=MONOCOT
 MONOCRACY	a form of government in which the ruler is an absolute dictator
+MONOCULAR	for one eye
 MONOCYCLE	a vehicle with a single wheel that is driven by pedals
 MONOCYTE	a type of granular leukocyte that functions in the ingestion of bacteria
 MONOCYTES	=MONOCYTE
@@ -2827,6 +3507,7 @@ MONS	=MON
 MONSIEUR	used as a French courtesy title
 MONSIGNOR	an ecclesiastical title of honor bestowed on some priests
 MONSOON	a seasonal wind in southern Asia
+MONSOONAL	to do with the monsoon
 MONSOONS	=MONSOON
 MONSTER	an imaginary creature usually having various human and animal parts
 MONSTERA	any plant of the genus Monstera
@@ -2860,8 +3541,8 @@ MOODILY	in a moody manner
 MOODINESS	a sullen gloomy feeling
 MOODS	=MOOD
 MOODY	showing a brooding ill humor
-MOOED	=MOO
-MOOING	=MOO
+MOOED	=MO
+MOOING	=MO
 MOOLAH	informal terms for money
 MOOLAHS	=MOOLAH
 MOON	the natural satellite of the Earth
@@ -2881,9 +3562,13 @@ MOONLIGHT	the light of the Moon
 MOONLIKE	resembling the moon in shape
 MOONLIT	lighted by moonlight
 MOONS	=MOON
+MOONSCAPE	a view of the moon’s surface
 MOONSEED	plant of the family Menispermaceae having red or black fruit with crescent- or ring-shaped seeds
 MOONSEEDS	=MOONSEED
 MOONSHINE	the light of the Moon
+MOONSHOT	the launch of a spacecraft to the moon
+MOONSHOTS	=MOONSHOT
+MOONSTONE	a transparent or translucent gemstone with a pearly luster
 MOONWALK	a kind of dance step in which the dancer seems to be sliding on the spot
 MOONWALKS	=MOONWALK
 MOONWORT	of America and Eurasia and Australia
@@ -2900,7 +3585,7 @@ MOORFOWLS	=MOORFOWL
 MOORHEN	black gallinule that inhabits ponds and lakes
 MOORHENS	=MOORHEN
 MOORING	=MOOR
-MOORINGS	=MOORING
+MOORINGS	=MOOR
 MOORISH	a style of architecture common in Spain from the 13th to 16th centuries
 MOORLAND	open land usually with peaty soil covered with heather and bracken and moss
 MOORLANDS	=MOORLAND
@@ -2921,9 +3606,15 @@ MOPBOARD	a molding covering the joint formed by a wall and the floor
 MOPBOARDS	=MOPBOARD
 MOPE	someone who wastes time
 MOPED	=MOP
-MOPEDS	=MOPED
+MOPEDS	=MOP
+MOPER	=MOP
+MOPERS	=MOP
 MOPES	=MOPE
+MOPEY	gloomy and sulky
+MOPIER	=MOP
+MOPIEST	=MOP
 MOPING	=MOP
+MOPISH	=MOP
 MOPPED	=MOP
 MOPPER	a worker who uses a mop to clean a surface
 MOPPERS	=MOPPER
@@ -2933,6 +3624,7 @@ MOPPING	=MOP
 MOPS	=MOP
 MOQUETTE	a thick velvety synthetic fabric used for carpets and soft upholstery
 MOQUETTES	=MOQUETTE
+MOR	a layer of acid soil
 MORACEOUS	of or pertaining to or characteristic of plants of the family Moraceae
 MORAINE	accumulated earth and stones deposited by a glacier
 MORAINES	=MORAINE
@@ -2941,6 +3633,7 @@ MORALE	a state of individual psychological well-being based upon a sense of conf
 MORALES	=MORALE
 MORALISE	interpret the moral meaning of
 MORALISED	=MORALISE
+MORALISER	=MORALISE
 MORALISES	=MORALISE
 MORALISM	a moral maxim
 MORALISMS	=MORALISM
@@ -2949,12 +3642,15 @@ MORALISTS	=MORALIST
 MORALITY	concern with the distinction between good and evil or right and wrong|motivation based on ideas of right and wrong
 MORALIZE	interpret the moral meaning of
 MORALIZED	=MORALIZE
+MORALIZER	=MORALIZE
 MORALIZES	=MORALIZE
 MORALLER	=MORAL
 MORALLY	with respect to moral principles
 MORALS	motivation based on ideas of right and wrong
 MORASS	a soft wet area of low-lying land that sinks underfoot
 MORASSES	=MORASS
+MORATORIA	=MORATORIUM
+MORATORIUM	a legally authorized postponement before some obligation must be discharged
 MORAY	family of brightly colored voracious eels of warm coastal waters
 MORAYS	=MORAY
 MORBID	suggesting an unhealthy mental state
@@ -2967,14 +3663,17 @@ MORBILLI	an acute and highly contagious viral disease marked by distinct red spo
 MORCEAU	a short literary or musical composition
 MORDACITY	a disposition to biting
 MORDANT	a substance used to treat leather or other materials before dyeing
+MORDANTLY	=MORDANT
 MORDANTS	=MORDANT
 MORE	used to form the comparative of some adjectives and adverbs|a quantifier meaning greater in size or amount or extent or degree
 MOREEN	a heavy fabric of wool (or wool and cotton) used mostly in upholstery or for curtains
 MOREENS	=MOREEN
+MOREISH	so tasty that you want more
 MOREL	any of various edible mushrooms of the genus Morchella having a brownish spongelike cap
 MORELLO	any of several cultivated sour cherry trees bearing fruit with dark skin and juice
 MORELLOS	=MORELLO
 MORELS	=MOREL
+MORENESS	=MORE
 MOREOVER	in addition
 MORES	the conventions that embody the fundamental values of a group
 MORESQUE	relating to or characteristic of the Moors
@@ -3017,7 +3716,7 @@ MORRIS	United States suffragist in Wyoming (1814-1902)
 MORRISES	=MORRIS
 MORROW	the next day
 MORROWS	=MORROW
-MORS	Roman god of death
+MORS	=MOR
 MORSE	a telegraph code in which letters and numbers are represented by strings of dots and dashes
 MORSEL	a small quantity of anything
 MORSELS	=MORSEL
@@ -3078,8 +3777,11 @@ MOSS	tiny leafy-stemmed flowerless plants
 MOSSBACK	an extremely old-fashioned conservative
 MOSSBACKS	=MOSSBACK
 MOSSES	=MOSS
+MOSSIE	a mosquito, in Australia
 MOSSIER	=MOSSY
+MOSSIES	=MOSSIE
 MOSSIEST	=MOSSY
+MOSSLIKE	like moss
 MOSSY	overgrown with moss
 MOST	used to form the superlative|quantifier meaning the greatest in number
 MOSTEST	=MOST
@@ -3102,6 +3804,7 @@ MOTHERLY	befitting a mother
 MOTHERS	=MOTHER
 MOTHIER	=MOTHY
 MOTHIEST	=MOTHY
+MOTHLIKE	like moth
 MOTHPROOF	protect from moths
 MOTHS	=MOTH
 MOTHY	worn or eaten away by (or as if by) moths
@@ -3113,6 +3816,8 @@ MOTILITY	ability to move spontaneously and independently
 MOTION	the use of movements to communicate familiar or prearranged signals|a natural event that involves a change in the position or location of something
 MOTIONAL	of or relating to or characterized by motion
 MOTIONED	=MOTION
+MOTIONER	=MOTION
+MOTIONERS	=MOTION
 MOTIONING	=MOTION
 MOTIONS	=MOTION
 MOTIVATE	give an incentive for action
@@ -3122,13 +3827,15 @@ MOTIVATOR	a positive motivational influence
 MOTIVE	the psychological feature that arouses an organism to action toward a desired goal
 MOTIVES	=MOTIVE
 MOTIVITY	the power or ability to move
-MOTLEY	a collection containing a variety of sorts of things
+MOTLEY	made of many different kinds
 MOTLEYER	=MOTLEY
 MOTLEYEST	=MOTLEY
 MOTLEYS	=MOTLEY
 MOTMOT	tropical American bird resembling a blue jay and having greenish and bluish plumage
 MOTMOTS	=MOTMOT
+MOTOCROSS	motorcycle racing over rough ground
 MOTOR	machine that converts other forms of energy into mechanical energy and so imparts motion
+MOTORABLE	=MOTOR
 MOTORBIKE	small motorcycle with a low frame and small wheels and elevated handlebars
 MOTORBOAT	a boat propelled by an internal-combustion engine
 MOTORBUS	a vehicle carrying many passengers
@@ -3138,7 +3845,7 @@ MOTORCARS	=MOTORCAR
 MOTORED	=MOTOR
 MOTORIAL	of nerves and nerve impulses
 MOTORING	=MOTOR
-MOTORINGS	=MOTORING
+MOTORINGS	=MOTOR
 MOTORISE	equip with armed and armored motor vehicles
 MOTORISED	=MOTORISE
 MOTORISES	=MOTORISE
@@ -3157,9 +3864,11 @@ MOTS	=MOT
 MOTT	United States feminist and suffragist (1793-1880)
 MOTTLE	mark with spots or blotches of different color or shades of color as if stained
 MOTTLED	having spots or patches of color
+MOTTLER	=MOTTLE
+MOTTLERS	=MOTTLE
 MOTTLES	=MOTTLE
 MOTTLING	=MOTTLE
-MOTTLINGS	=MOTTLING
+MOTTLINGS	=MOTTLE
 MOTTO	a favorite saying of a sect or political group
 MOTTOES	=MOTTO
 MOTTOS	=MOTTO
@@ -3173,6 +3882,7 @@ MOUFLONS	=MOUFLON
 MOUJIK	a Russian peasant (especially prior to 1917)
 MOUJIKS	=MOUJIK
 MOULD	form in clay, wax, etc
+MOULDABLE	=MOULD
 MOULDED	=MOULD
 MOULDER	break down
 MOULDERED	=MOULDER
@@ -3180,7 +3890,7 @@ MOULDERS	=MOULDER
 MOULDIER	=MOULDY
 MOULDIEST	=MOULDY
 MOULDING	=MOULD
-MOULDINGS	=MOULDING
+MOULDINGS	=MOULD
 MOULDS	=MOULD
 MOULDY	covered with or smelling of mold
 MOULIN	a chute through which supraglacial water enters a glacier, boring either to the bedrock or to the depth of common crevasse formation
@@ -3190,20 +3900,21 @@ MOULTED	=MOULT
 MOULTER	an animal that periodically shed their outer layer
 MOULTERS	=MOULTER
 MOULTING	=MOULT
-MOULTINGS	=MOULTING
+MOULTINGS	=MOULT
 MOULTS	=MOULT
 MOUND	the slight elevation on which the pitcher stands
 MOUNDED	=MOUND
 MOUNDING	=MOUND
 MOUNDS	=MOUND
 MOUNT	attach to a support|go up or advance
+MOUNTABLE	=MOUNT
 MOUNTAIN	a land mass that projects well above its surroundings
 MOUNTAINS	=MOUNTAIN
 MOUNTED	assembled for use
 MOUNTER	a skilled worker who mounts pictures or jewels etc.
 MOUNTERS	=MOUNTER
 MOUNTING	=MOUNT
-MOUNTINGS	=MOUNTING
+MOUNTINGS	=MOUNT
 MOUNTS	=MOUNT
 MOURN	feel sadness
 MOURNED	=MOURN
@@ -3211,7 +3922,7 @@ MOURNER	a person who is feeling grief (as grieving over someone who has died)
 MOURNERS	=MOURNER
 MOURNFUL	expressing sorrow
 MOURNING	=MOURN
-MOURNINGS	=MOURNING
+MOURNINGS	=MOURN
 MOURNS	=MOURN
 MOUSE	any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails
 MOUSED	=MOUSE
@@ -3225,6 +3936,8 @@ MOUSETRAP	a trap for catching mice
 MOUSEY	infested with mice
 MOUSIER	=MOUSY
 MOUSIEST	=MOUSY
+MOUSILY	=MOUSY
+MOUSINESS	=MOUSY
 MOUSING	=MOUSE
 MOUSSAKA	casserole of eggplant and ground lamb with onion and tomatoes bound with white sauce and beaten eggs
 MOUSSAKAS	=MOUSSAKA
@@ -3235,15 +3948,22 @@ MOUSSING	=MOUSSE
 MOUSTACHE	an unshaved growth of hair on the upper lip
 MOUSY	quiet and timid and ineffectual
 MOUTH	the opening through which food is taken in and vocalizations emerge|the externally visible part of the oral cavity on the face and the system of organs surrounding the opening
+MOUTHABLE	=MOUTH
 MOUTHED	=MOUTH
+MOUTHER	=MOUTH
+MOUTHERS	=MOUTH
+MOUTHFEEL	how food feels in the mouth
 MOUTHFUL	the quantity that can be held in the mouth
 MOUTHFULS	=MOUTHFUL
+MOUTHIER	=MOUTH
+MOUTHIEST	=MOUTH
 MOUTHING	=MOUTH
 MOUTHLESS	having no mouth or mouthlike opening
 MOUTHLIKE	of an opening that resembles a mouth
 MOUTHPART	any part of the mouth of an insect or other arthropod especially one adapted to a specific way of feeding
 MOUTHS	=MOUTH
 MOUTHWASH	a medicated solution used for gargling and rinsing the mouth
+MOUTHY	=MOUTH
 MOUTON	meat from a mature domestic sheep
 MOUTONS	=MOUTON
 MOVABLE	personal as opposed to real property
@@ -3251,6 +3971,7 @@ MOVABLES	=MOVABLE
 MOVE	change location|cause to move or shift into a new position or place, both in a concrete and in an abstract sense
 MOVEABLE	capable of being moved or conveyed from one place to another
 MOVED	=MOVE
+MOVELESS	without move
 MOVEMENT	a change of position that does not entail a change of location|the act of changing location from one place to another
 MOVEMENTS	=MOVEMENT
 MOVER	workman employed by a moving company
@@ -3266,13 +3987,19 @@ MOWED	=MOW
 MOWER	garden tool for mowing grass on lawns
 MOWERS	=MOWER
 MOWING	=MOW
+MOWINGS	=MOW
 MOWN	=MOW
 MOWS	=MOW
 MOXIE	fortitude and determination
 MOXIES	=MOXIE
 MOZART	prolific Austrian composer and child prodigy
+MOZZIE	a mosquito, in Australia
+MOZZIES	=MOZZIE
+MS	the form of a literary work submitted for publication
+MU	a letter of the Greek alphabet
 MUCH	great in quantity or degree or extent|to a great degree or extent
 MUCHES	=MUCH
+MUCHLY	=MUCH
 MUCHNESS	greatness of quantity or measure or extent
 MUCILAGE	a gelatinous substance secreted by plants
 MUCILAGES	=MUCILAGE
@@ -3282,6 +4009,8 @@ MUCINOUS	relating to or containing mucin
 MUCINS	=MUCIN
 MUCK	remove muck, clear away muck, as in a mine
 MUCKED	=MUCK
+MUCKER	=MUCK
+MUCKERS	=MUCK
 MUCKHEAP	a heap of dung or refuse
 MUCKHEAPS	=MUCKHEAP
 MUCKIER	=MUCKY
@@ -3317,6 +4046,7 @@ MUDDIED	(of color) discolored by impurities
 MUDDIER	=MUDDY
 MUDDIES	=MUDDY
 MUDDIEST	=MUDDY
+MUDDILY	=MUDDY
 MUDDINESS	the wetness of ground that is covered or soaked with water
 MUDDING	=MUD
 MUDDLE	a confused multitude of things
@@ -3325,10 +4055,18 @@ MUDDLES	=MUDDLE
 MUDDLING	=MUDDLE
 MUDDY	(of soil) soft and watery
 MUDDYING	=MUDDY
+MUDFLAP	a flap behind a wheel that stops mud
+MUDFLAPS	=MUDFLAP
+MUDFLAT	muddy land left bare at low tide
+MUDFLATS	=MUDFLAT
 MUDGUARD	a curved piece above the wheel of a bicycle or motorcycle to protect the rider from water or mud thrown up by the wheels
 MUDGUARDS	=MUDGUARD
+MUDPACK	a paste of mud for the face
+MUDPACKS	=MUDPACK
 MUDRA	ritual hand movement in Hindu religious dancing
 MUDRAS	=MUDRA
+MUDROOM	a room for taking off muddy boots
+MUDROOMS	=MUDROOM
 MUDS	=MUD
 MUDSLIDE	a landslide of mud
 MUDSLIDES	=MUDSLIDE
@@ -3364,9 +4102,11 @@ MUGGIER	=MUGGY
 MUGGIEST	=MUGGY
 MUGGINESS	a state of warm humidity
 MUGGING	=MUG
-MUGGINGS	=MUGGING
+MUGGINGS	=MUG
 MUGGINS	a person who lacks good judgment
 MUGGINSES	=MUGGINS
+MUGGLE	a person without magic
+MUGGLES	=MUGGLE
 MUGGY	hot or warm and humid
 MUGS	=MUG
 MUGSHOT	a photograph of someone’s face (especially one made for police records)
@@ -3381,6 +4121,8 @@ MUJAHEDIN	a military force of Muslim guerilla warriors engaged in a jihad
 MUJAHIDIN	a military force of Muslim guerilla warriors engaged in a jihad
 MUJIK	a Russian peasant (especially prior to 1917)
 MUJIKS	=MUJIK
+MUKLUK	a soft warm boot of the Arctic
+MUKLUKS	=MUKLUK
 MULATTO	an offspring of a black and a white parent
 MULATTOES	=MULATTO
 MULATTOS	=MULATTO
@@ -3420,6 +4162,7 @@ MULLIONS	=MULLION
 MULLOWAY	large important food fish of Australia
 MULLOWAYS	=MULLOWAY
 MULLS	=MULL
+MULTI	many
 MULTIFORM	occurring in or having many forms or shapes or appearances
 MULTILANE	(of roads and highways) having two or more lanes for traffic
 MULTIPLE	having or involving or consisting of more than one part or entity or individual
@@ -3434,10 +4177,10 @@ MUMBLER	a person who speaks softly and indistinctly
 MUMBLERS	=MUMBLER
 MUMBLES	=MUMBLE
 MUMBLING	=MUMBLE
-MUMBLINGS	=MUMBLING
+MUMBLINGS	=MUMBLE
 MUMMER	=MUM
 MUMMERIES	=MUMMERY
-MUMMERS	=MUMMER
+MUMMERS	=MUM
 MUMMERY	meaningless ceremonies and flattery
 MUMMICHOG	silver-and-black killifish of saltwater marshes along the Atlantic coast of the United States
 MUMMIED	=MUMMY
@@ -3450,12 +4193,20 @@ MUMMYING	=MUMMY
 MUMPS	an acute contagious viral disease characterized by fever and by swelling of the parotid glands
 MUMPSIMUS	a traditional notion that is obstinately held although it is unreasonable
 MUMS	=MUM
+MUMSIER	=MUMSY
+MUMSIEST	=MUMSY
+MUMSY	homely and old-fashioned
+MUN	must, in some dialects
 MUNCH	chew noisily
 MUNCHED	=MUNCH
 MUNCHER	a chewer who makes a munching noise
 MUNCHERS	=MUNCHER
 MUNCHES	=MUNCH
+MUNCHIE	a snack
+MUNCHIES	snacks, or a sudden wish for them
 MUNCHING	=MUNCH
+MUNCHKIN	a small person
+MUNCHKINS	=MUNCHKIN
 MUNDANE	found in the ordinary course of events
 MUNDANELY	in a worldly manner
 MUNDANER	=MUNDANE
@@ -3467,6 +4218,7 @@ MUNICIPAL	relating or belonging to or characteristic of a municipality
 MUNIMENTS	deeds and other documentary evidence of title to land
 MUNITION	weapons considered collectively
 MUNITIONS	=MUNITION
+MUNS	=MUN
 MUNTJAC	small Asian deer with small antlers and a cry like a bark
 MUNTJACS	=MUNTJAC
 MUON	an elementary particle with a negative charge and a half-life of 2 microsecond
@@ -3509,7 +4261,7 @@ MURRAY	British classical scholar who advocated the League of Nations and the Uni
 MURRAYS	=MURRAY
 MURRE	black-and-white diving bird of northern seas
 MURRES	=MURRE
-MUS	type genus of the Muridae: common house mice
+MUS	=MU
 MUSCA	a small constellation in the polar region of the southern hemisphere near the Southern Cross and Chamaeleon
 MUSCADEL	wine from muscat grapes
 MUSCADELS	=MUSCADEL
@@ -3526,6 +4278,7 @@ MUSCLEMAN	a bully employed as a thug or bodyguard
 MUSCLEMEN	=MUSCLEMAN
 MUSCLES	=MUSCLE
 MUSCLING	=MUSCLE
+MUSCLY	=MUSCLE
 MUSCOVITE	a colorless or pale brown mica with potassium
 MUSCOVY	a Russian principality in the 13th to 16th centuries
 MUSCULAR	of or relating to or consisting of muscle|having a robust muscular body-build characterized by predominance of structures developed from the embryonic mesodermal layer
@@ -3552,10 +4305,13 @@ MUSHROOMS	=MUSHROOM
 MUSHY	having the consistency of mush
 MUSIC	an artistic form of auditory communication incorporating instrumental or vocal tones in a structured and continuous manner|any agreeable (pleasing and harmonious) sounds
 MUSICAL	characterized by or capable of producing music
+MUSICALE	a private concert
+MUSICALES	=MUSICALE
 MUSICALLY	in a musical manner
 MUSICALS	=MUSICAL
 MUSICIAN	someone who plays a musical instrument (as a profession)|artist who composes or conducts music as a profession
 MUSICIANS	=MUSICIAN
+MUSICLESS	without music
 MUSICS	=MUSIC
 MUSING	a calm, lengthy, intent consideration
 MUSINGLY	in a reflective manner
@@ -3563,15 +4319,20 @@ MUSINGS	=MUSING
 MUSJID	a Muslim place of worship
 MUSJIDS	=MUSJID
 MUSK	an odorous glandular secretion from the male musk deer
+MUSKEG	a mossy northern bog
+MUSKEGS	=MUSKEG
 MUSKET	a muzzle-loading shoulder gun with a long barrel
 MUSKETEER	a foot soldier armed with a musket
 MUSKETRY	musketeers and their muskets collectively
 MUSKETS	=MUSKET
+MUSKIE	a large North American pike
 MUSKIER	=MUSKY
+MUSKIES	=MUSKIE
 MUSKIEST	=MUSKY
 MUSKINESS	having the olfactory properties of musk
 MUSKMELON	any of several varieties of vine whose fruit has a netted rind and edible flesh and a musky smell
 MUSKOX	a large, shaggy animal of the Arctic
+MUSKOXEN	=MUSKOX
 MUSKRAT	the brown fur of a muskrat
 MUSKRATS	=MUSKRAT
 MUSKS	=MUSK
@@ -3579,17 +4340,18 @@ MUSKY	resembling the smell of musk
 MUSLIN	plain-woven cotton fabric
 MUSLINS	=MUSLIN
 MUSQUASH	beaver-like aquatic rodent of North America with dark glossy brown fur
-MUSS	=MUS
-MUSSED	=MUSS
+MUSS	=MU
+MUSSED	=MU
 MUSSEL	black marine bivalves usually steamed in wine
 MUSSELS	=MUSSEL
-MUSSES	=MUSS
+MUSSES	=MU
 MUSSIER	=MUSSY
 MUSSIEST	=MUSSY
 MUSSINESS	a state of confusion and disorderliness
-MUSSING	=MUSS
+MUSSING	=MU
 MUSSITATE	talk indistinctly
 MUSSY	dirty and disorderly
+MUST	have to
 MUSTACHE	an unshaved growth of hair on the upper lip
 MUSTACHED	having a moustache
 MUSTACHES	=MUSTACHE
@@ -3598,18 +4360,26 @@ MUSTANG	small hardy range horse of the western plains descended from horses brou
 MUSTANGS	=MUSTANG
 MUSTARD	any of several cruciferous plants of the genus Brassica
 MUSTARDS	=MUSTARD
+MUSTED	=MUST
 MUSTELID	fissiped fur-bearing carnivorous mammals
 MUSTELIDS	=MUSTELID
 MUSTELINE	fissiped fur-bearing carnivorous mammals
 MUSTER	gather or bring together
 MUSTERED	=MUSTER
+MUSTERER	=MUSTER
+MUSTERERS	=MUSTER
 MUSTERING	=MUSTER
 MUSTERS	=MUSTER
 MUSTIER	=MUSTY
 MUSTIEST	=MUSTY
+MUSTILY	=MUSTY
 MUSTINESS	the quality of smelling or tasting old or stale or mouldy
+MUSTING	=MUST
+MUSTS	=MUST
 MUSTY	covered with or smelling of mold
+MUT	a printer’s measure, as wide as the letter M
 MUTABLE	capable of or tending to change in form or quality or nature
+MUTABLY	=MUTABLE
 MUTAGEN	any agent that can induce a genetic mutation or can increase the rate of mutation
 MUTAGENIC	capable of inducing mutation
 MUTAGENS	=MUTAGEN
@@ -3626,6 +4396,7 @@ MUTCHKIN	a Scottish unit of liquid measure equal to 0.9 United States pint
 MUTCHKINS	=MUTCHKIN
 MUTE	expressed without speech
 MUTED	in a softened tone
+MUTEDLY	=MUTED
 MUTELY	without speaking
 MUTENESS	the condition of being unable or unwilling to speak
 MUTER	=MUTE
@@ -3647,6 +4418,7 @@ MUTISM	the condition of being unable or unwilling to speak
 MUTISMS	=MUTISM
 MUTON	the smallest unit of DNA where a mutation can occur
 MUTONS	=MUTON
+MUTS	=MUT
 MUTT	an inferior dog or one of mixed breed
 MUTTER	talk indistinctly|make complaining remarks or noises under one’s breath
 MUTTERED	=MUTTER
@@ -3656,6 +4428,7 @@ MUTTERING	a low continuous indistinct sound
 MUTTERS	=MUTTER
 MUTTON	meat from a mature domestic sheep
 MUTTONS	=MUTTON
+MUTTONY	=MUTTON
 MUTTS	=MUTT
 MUTUAL	common to or shared by two or more parties
 MUTUALISM	the relation between two different species of organisms that are interdependent
@@ -3664,12 +4437,19 @@ MUTUALITY	a reciprocality of sentiments
 MUTUALLY	in a mutual or shared manner
 MUUMUU	a woman’s loose unbelted dress
 MUUMUUS	=MUUMUU
+MUX	send several signals along one wire
+MUXED	=MUX
+MUXES	=MUX
+MUXING	=MUX
+MUZAK	dull background music
 MUZHIK	a Russian peasant (especially prior to 1917)
 MUZHIKS	=MUZHIK
 MUZJIK	a Russian peasant (especially prior to 1917)
 MUZJIKS	=MUZJIK
 MUZZIER	=MUZZY
 MUZZIEST	=MUZZY
+MUZZILY	=MUZZY
+MUZZINESS	=MUZZY
 MUZZLE	the open circular discharging end of a gun
 MUZZLED	=MUZZLE
 MUZZLER	someone who muzzles animals
@@ -3677,14 +4457,17 @@ MUZZLERS	=MUZZLER
 MUZZLES	=MUZZLE
 MUZZLING	=MUZZLE
 MUZZY	indistinct or hazy in outline
+MY	belonging to me
 MYALGIA	pain in a muscle or group of muscles
 MYALGIAS	=MYALGIA
 MYALGIC	of or relating to myalgia
+MYC	a gene linked to cancer
 MYCELIUM	the vegetative part of a fungus consisting of a mass of branching threadlike hyphae
 MYCOLOGY	the branch of botany that studies fungi and fungus-caused diseases
 MYCOPHAGY	the practice of eating fungi (especially mushrooms collected in the wild)
 MYCOSIS	an inflammatory condition caused by a fungus
 MYCOTOXIN	a toxin produced by a fungus
+MYCS	=MYC
 MYDRIASIS	reflex pupillary dilation as a muscle pulls the iris outward
 MYDRIATIC	a drug that causes the pupil of the eye to dilate
 MYELIN	a white fatty substance that forms a medullary sheath around the axis cylinder of some nerve fibers
@@ -3749,11 +4532,14 @@ MYRRH	aromatic resin that is burned as incense and used in perfume
 MYRRHS	=MYRRH
 MYRTLE	widely cultivated as a groundcover for its dark green shiny leaves and usually blue-violet flowers
 MYRTLES	=MYRTLE
+MYS	=MY
+MYSELF	my own self
 MYSTERIES	=MYSTERY
 MYSTERY	something that baffles understanding and cannot be explained
 MYSTIC	having an import not apparent to the senses nor obvious to the intelligence
 MYSTICAL	relating to or characteristic of mysticism
 MYSTICISM	a religion based on mystical communion with an ultimate reality
+MYSTICLY	=MYSTIC
 MYSTICS	=MYSTIC
 MYSTIFIED	=MYSTIFY
 MYSTIFIER	a particularly baffling problem that is said to have a correct solution

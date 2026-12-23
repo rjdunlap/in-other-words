@@ -1,20 +1,27 @@
 // From WordNet: see LICENSE.txt.
-export default `TAAL	an official language of the Republic of South Africa
+export default `TA	thank you, in Britain
+TAAL	an official language of the Republic of South Africa
 TAALS	=TAAL
 TAB	the bill in a restaurant
 TABARD	a short sleeveless outer tunic emblazoned with a coat of arms
 TABARDS	=TABARD
+TABBED	=TAB
 TABBIES	=TABBY
+TABBING	=TAB
 TABBOULEH	a finely chopped salad with tomatoes and parsley and mint and scallions and bulgur wheat
 TABBY	a cat with a grey or tawny coat mottled with black
 TABES	wasting of the body during a chronic disease
 TABI	a sock with a separation for the big toe
+TABLA	a pair of small Indian drums
+TABLAS	=TABLA
 TABLATURE	a musical notation indicating the fingering to be used
 TABLE	a set of data arranged in rows and columns|a piece of furniture having a smooth flat top that is usually supported by one or more vertical legs
 TABLEAU	a group of people attractively arranged (as if in a painting)
 TABLEAUS	=TABLEAU
+TABLEAUX	=TABLEAU
 TABLED	=TABLE
 TABLELAND	a relatively flat highland
+TABLELESS	without table
 TABLEMATE	someone you dine with
 TABLES	=TABLE
 TABLET	a slab of stone or wood suitable for bearing an inscription
@@ -53,8 +60,11 @@ TACHES	=TACH
 TACHOGRAM	a graphical record of speed and distance produced by a tachograph
 TACHS	=TACH
 TACHYLITE	a basic or basalt glass
+TACHYON	an imagined particle faster than light
+TACHYONS	=TACHYON
 TACIT	implied by or inferred from actions or statements
 TACITLY	in a tacit manner
+TACITNESS	=TACIT
 TACITURN	habitually reserved and uncommunicative
 TACK	fasten with tacks
 TACKED	=TACK
@@ -64,13 +74,14 @@ TACKIER	=TACKY
 TACKIEST	=TACKY
 TACKINESS	the property of being cohesive and sticky
 TACKING	=TACK
-TACKINGS	=TACKING
+TACKINGS	=TACK
 TACKLE	accept as a challenge
 TACKLED	=TACKLE
 TACKLER	a football player who tackles the ball carrier
 TACKLERS	=TACKLER
 TACKLES	=TACKLE
 TACKLING	=TACKLE
+TACKLINGS	=TACKLE
 TACKS	=TACK
 TACKY	not completely dried and slightly sticky to the touch
 TACO	a tortilla rolled cupped around a filling
@@ -85,6 +96,7 @@ TACTICAL	of or pertaining to tactic or tactics
 TACTICIAN	a person who is skilled at planning tactics
 TACTICS	the branch of military science dealing with detailed maneuvers to achieve objectives set by strategy
 TACTILE	of or relating to or proceeding from the sense of touch
+TACTILELY	=TACTILE
 TACTILITY	the faculty of perceiving (via the skin) pressure or heat or pain
 TACTLESS	lacking or showing a lack of what is fitting and considerate in dealing with others
 TACTS	=TACT
@@ -94,11 +106,17 @@ TAD	a slight amount or degree of difference
 TADPOLE	a larval frog or toad
 TADPOLES	=TADPOLE
 TADS	=TAD
+TAE	to, in Scotland
+TAED	=TAE
+TAEING	=TAE
 TAEKWONDO	a Korean martial art similar to karate
 TAEL	a unit of weight used in east Asia approximately equal to 1.3 ounces
 TAELS	=TAEL
 TAENIA	a narrow headband or strip of ribbon worn as a headband
 TAENIAS	=TAENIA
+TAES	=TAE
+TAFFETA	a crisp smooth lustrous fabric
+TAFFETAS	=TAFFETA
 TAFFIES	=TAFFY
 TAFFRAIL	the railing around the stern of a ship
 TAFFRAILS	=TAFFRAIL
@@ -110,14 +128,25 @@ TAGGED	bearing or marked with a label or tag
 TAGGER	someone who assigns labels to the grammatical constituents of textual matter
 TAGGERS	=TAGGER
 TAGGING	=TAG
+TAGGINGS	=TAG
+TAGLESS	without tag
+TAGLIKE	like tag
+TAGLINE	a short catchy phrase
+TAGLINES	=TAGLINE
 TAGS	=TAG
 TAGUAN	East Indian flying squirrel
 TAGUANS	=TAGUAN
 TAHINI	a thick Middle Eastern paste made from ground sesame seeds
 TAHINIS	=TAHINI
 TAI	a native or inhabitant of Thailand
+TAIGA	the great northern forest
+TAIGAS	=TAIGA
 TAIL	the posterior part of the body of a vertebrate especially when elongated and extending beyond the trunk or main part of the body
+TAILBACK	the person who plays tailback
+TAILBACKS	=TAILBACK
 TAILBOARD	a gate at the rear of a vehicle
+TAILBONE	the small bone at the end of the spine
+TAILBONES	=TAILBONE
 TAILCOAT	formalwear consisting of full evening dress for men
 TAILCOATS	=TAILCOAT
 TAILED	=TAIL
@@ -128,7 +157,7 @@ TAILGATED	=TAILGATE
 TAILGATER	a driver who follows too closely behind another motor vehicle
 TAILGATES	=TAILGATE
 TAILING	=TAIL
-TAILINGS	=TAILING
+TAILINGS	=TAIL
 TAILLESS	not having a tail
 TAILLIGHT	lamp (usually red) mounted at the rear of a motor vehicle
 TAILLIKE	resembling a tail
@@ -151,17 +180,22 @@ TAILWINDS	=TAILWIND
 TAINT	the state of being contaminated
 TAINTED	=TAINT
 TAINTING	=TAINT
+TAINTLESS	without taint
 TAINTS	=TAINT
 TAIPAN	large highly venomous snake of northeastern Australia
 TAIPANS	=TAIPAN
 TAIRA	long-tailed arboreal mustelid of Central America and South America
 TAIRAS	=TAIRA
 TAIS	=TAI
+TAJ	a tall cone-shaped cap
+TAK	take, in Scotland
 TAKA	the basic unit of money in Bangladesh
+TAKABLE	=TAKE
 TAKAHE	flightless New Zealand birds similar to gallinules
 TAKAHES	=TAKAHE
 TAKAS	=TAKA
 TAKE	carry out|require (time or space)
+TAKEABLE	=TAKE
 TAKEAWAY	prepared food that is intended to be eaten off of the premises
 TAKEAWAYS	=TAKEAWAY
 TAKEDOWN	being brought to the mat from a standing position
@@ -173,13 +207,14 @@ TAKEOUT	prepared food that is intended to be eaten off of the premises
 TAKEOUTS	=TAKEOUT
 TAKEOVER	a sudden and decisive change of government illegally or by force
 TAKEOVERS	=TAKEOVER
-TAKER	one who accepts an offer
-TAKERS	=TAKER
+TAKER	=TAK
+TAKERS	=TAK
 TAKES	=TAKE
 TAKIN	large heavily built goat antelope of eastern Himalayan area
 TAKING	=TAKE
 TAKINGS	the income or profit arising from such transactions as the sale of land or other property
 TAKINS	=TAKIN
+TAKS	=TAK
 TALA	the basic unit of money in Western Samoa
 TALAPOIN	smallest guenon monkey
 TALAPOINS	=TALAPOIN
@@ -205,6 +240,7 @@ TALIPOTS	=TALIPOT
 TALISMAN	a trinket or piece of jewelry usually hung about the neck and thought to be a magical protection against evil or disease
 TALISMANS	=TALISMAN
 TALK	exchange thoughts|express in speech
+TALKABLE	=TALK
 TALKATIVE	full of trivial conversation
 TALKED	=TALK
 TALKER	someone who expresses in language
@@ -213,6 +249,7 @@ TALKIE	a movie with synchronized speech and singing
 TALKIER	=TALKY
 TALKIES	=TALKIE
 TALKIEST	=TALKY
+TALKINESS	=TALKY
 TALKING	an exchange of ideas via conversation
 TALKINGS	=TALKING
 TALKS	a discussion intended to produce an agreement
@@ -224,6 +261,8 @@ TALLER	=TALL
 TALLEST	=TALL
 TALLGRASS	any of various grasses that are tall and that flourish with abundant moisture
 TALLIED	=TALLY
+TALLIER	=TALLY
+TALLIERS	=TALLY
 TALLIES	=TALLY
 TALLIS	a shawl with a ritually knotted fringe at each corner
 TALLISES	=TALLIS
@@ -233,8 +272,12 @@ TALLITHS	=TALLITH
 TALLNESS	the vertical dimension of extension
 TALLOW	obtained from suet and used in making soap, candles and lubricants
 TALLOWS	=TALLOW
+TALLOWY	=TALLOW
 TALLS	=TALL
 TALLY	a score in baseball made by a runner touching all four bases safely
+TALLYHO	a hunter’s cry
+TALLYHOED	=TALLYHO
+TALLYHOS	=TALLYHO
 TALLYING	=TALLY
 TALLYMAN	one who sells goods on the installment plan
 TALLYMEN	=TALLYMAN
@@ -282,10 +325,11 @@ TAMED	=TAME
 TAMELY	in a tame manner
 TAMENESS	the quality of being vapid and unsophisticated
 TAMER	=TAME
-TAMERS	=TAMER
+TAMERS	=TAME
 TAMES	=TAME
 TAMEST	=TAME
 TAMING	=TAME
+TAMINGS	=TAME
 TAMMIES	=TAMMY
 TAMMY	plain-woven fabric of wool or wool and cotton used especially formerly for linings and garments and curtains
 TAMOXIFEN	an antagonist for estrogen that is used in the treatment of breast cancer
@@ -293,6 +337,8 @@ TAMP	a tool for tamping
 TAMPED	=TAMP
 TAMPER	play around with or alter or falsify, usually secretively or dishonestly
 TAMPERED	=TAMPER
+TAMPERER	=TAMPER
+TAMPERERS	=TAMPER
 TAMPERING	the act of altering something secretly or improperly
 TAMPERS	=TAMPER
 TAMPING	=TAMP
@@ -314,6 +360,8 @@ TANBARKS	=TANBARK
 TANDEM	an arrangement of two or more objects or persons one behind another
 TANDEMS	=TANDEM
 TANDOOR	a clay oven used in northern India and Pakistan
+TANDOORI	cooked in a clay oven, in Indian food
+TANDOORIS	=TANDOORI
 TANDOORS	=TANDOOR
 TANG	a tart spicy quality
 TANGA	100 tanga equal 1 Tajikistani ruble
@@ -325,6 +373,7 @@ TANGENT	a straight line or plane that touches a curve or curved surface at a poi
 TANGENTS	=TANGENT
 TANGERINE	a variety of mandarin orange
 TANGIBLE	perceptible by the senses especially the sense of touch
+TANGIBLES	=TANGIBLE
 TANGIBLY	in a tangible manner
 TANGIER	=TANGY
 TANGIEST	=TANGY
@@ -336,6 +385,7 @@ TANGLING	=TANGLE
 TANGO	a ballroom dance of Latin-American origin
 TANGOED	=TANGO
 TANGOING	=TANGO
+TANGOLIKE	like tango
 TANGOS	=TANGO
 TANGRAM	a Chinese puzzle consisting of a square divided into seven pieces that must be arranged to match particular designs
 TANGRAMS	=TANGRAM
@@ -354,17 +404,19 @@ TANKERS	=TANKER
 TANKFUL	as much as a tank will hold
 TANKFULS	=TANKFUL
 TANKING	=TANK
+TANKLESS	without tank
+TANKLIKE	like tank
 TANKS	=TANK
 TANNED	(of skin) having a tan color from exposure to the sun
 TANNER	=TAN
 TANNERIES	=TANNERY
-TANNERS	=TANNER
+TANNERS	=TAN
 TANNERY	workplace where skins and hides are tanned
 TANNEST	=TAN
 TANNIC	derived from tannin
 TANNIN	any of various complex phenolic substances of plant origin
 TANNING	=TAN
-TANNINGS	=TANNING
+TANNINGS	=TAN
 TANNINS	=TANNIN
 TANNISH	of a color resembling tan
 TANNOY	a loudspeaker
@@ -375,6 +427,8 @@ TANSY	common perennial aromatic herb native to Eurasia having buttonlike yellow 
 TANTALISE	harass with persistent criticism or carping
 TANTALITE	a mineral consisting of tantalum oxide of iron and manganese that occurs with niobite or in coarse granite
 TANTALIZE	harass with persistent criticism or carping
+TANTALUM	a hard grey lustrous metallic element that is highly resistant to corrosion
+TANTALUMS	=TANTALUM
 TANTALUS	a wicked king and son of Zeus
 TANTRA	any of a fairly recent class of Hindu or Buddhist religious literature concerned with ritual acts of body and speech and mind
 TANTRAS	=TANTRA
@@ -383,21 +437,25 @@ TANTRISM	movement within Buddhism combining elements of Hinduism and paganism
 TANTRISMS	=TANTRISM
 TANTRUM	a display of bad temper
 TANTRUMS	=TANTRUM
-TAO	an adherent of any branch of Taoism
+TAO	the way of nature, in Chinese thought
 TAOS	=TAO
 TAP	cut a female screw thread with a tap|the sound made by a gentle blow
 TAPA	the thin fibrous bark of the paper mulberry and Pipturus albidus
 TAPAS	=TAPA
 TAPE	a long thin piece of cloth or paper as used for binding or fastening
 TAPED	secured or held in place by tape
+TAPELESS	without tape
+TAPELIKE	like tape
 TAPELINE	measuring instrument consisting of a narrow strip marked in inches or centimeters and used for measuring lengths
 TAPELINES	=TAPELINE
 TAPENADE	a spread consisting of capers and black olives and anchovies made into a puree with olive oil
 TAPENADES	=TAPENADE
 TAPER	diminish gradually
 TAPERED	=TAPER
+TAPERER	=TAPER
+TAPERERS	=TAPER
 TAPERING	=TAPER
-TAPERINGS	=TAPERING
+TAPERINGS	=TAPER
 TAPERS	=TAPER
 TAPES	=TAPE
 TAPESTRY	a heavy cloth with a picture woven into it
@@ -413,6 +471,7 @@ TAPIRS	=TAPIR
 TAPIS	a heavy textile with a woven design
 TAPISES	=TAPIS
 TAPPA	the thin fibrous bark of the paper mulberry and Pipturus albidus
+TAPPABLE	=TAP
 TAPPAS	=TAPPA
 TAPPED	=TAP
 TAPPER	a tavern keeper who taps kegs or casks
@@ -453,11 +512,14 @@ TARIFFED	=TARIFF
 TARIFFING	=TARIFF
 TARIFFS	=TARIFF
 TARING	=TAR
-TARMAC	a paving material of tar and broken stone
+TARMAC	a hard surface for roads
+TARMACKED	=TARMAC
 TARMACS	=TARMAC
 TARN	a mountain lake (especially one formed by glaciers)
+TARNATION	a mild cry of anger, in old America
 TARNISH	make dirty or spotty, as by exposure to air
 TARNISHED	=TARNISH
+TARNISHER	=TARNISH
 TARNISHES	=TARNISH
 TARNS	=TARN
 TARO	edible starchy tuberous root of taro plants
@@ -477,6 +539,7 @@ TARRED	=TAR
 TARRIANCE	the act of tarrying
 TARRIED	=TARRY
 TARRIER	=TARRY
+TARRIERS	=TARRY
 TARRIES	=TARRY
 TARRIEST	=TARRY
 TARRING	=TAR
@@ -485,17 +548,23 @@ TARRYING	=TARRY
 TARS	=TAR
 TARSAL	any bone of the tarsus
 TARSALS	=TARSAL
+TARSI	=TARSUS
 TARSIER	nocturnal arboreal primate of Indonesia and the Philippines having huge eyes and digits ending in pads to facilitate climbing
 TARSIERS	=TARSIER
-TARSUS	the part of the foot of a vertebrate between the metatarsus and the leg
+TARSUS	the bones of the ankle
 TART	tasting sour like a lemon
 TARTAN	a cloth having a crisscross design
 TARTANS	=TARTAN
 TARTAR	a salt used especially in baking powder
+TARTARE	served raw and chopped
+TARTARES	=TARTARE
 TARTARIC	relating to or derived from or resembling tartar
 TARTARS	=TARTAR
+TARTED	=TART
 TARTER	=TART
 TARTEST	=TART
+TARTIEST	=TART
+TARTING	=TART
 TARTLET	a small tart usually used as a canape
 TARTLETS	=TARTLET
 TARTLY	in a tart manner
@@ -507,23 +576,35 @@ TARTUFE	a hypocrite who pretends to religious piety (after the protagonist in a 
 TARTUFES	=TARTUFE
 TARTUFFE	a hypocrite who pretends to religious piety (after the protagonist in a play by Moliere)
 TARTUFFES	=TARTUFFE
+TARTY	=TART
 TARWEED	any of various resinous glandular plants of the genus Madia
 TARWEEDS	=TARWEED
 TARZAN	a man of great strength and agility
 TARZANS	=TARZAN
+TAS	=TA
+TASER	a gun that gives an electric shock
+TASERED	=TASER
+TASERING	=TASER
+TASERS	=TASER
 TASK	any piece of work that is undertaken or attempted|a specific piece of work required to be done as a duty or for a specific fee
+TASKBAR	a row of buttons along a computer screen
+TASKBARS	=TASKBAR
 TASKED	=TASK
 TASKING	=TASK
+TASKLESS	without task
 TASKS	=TASK
 TASSE	one of two pieces of armor plate hanging from the fauld to protect the upper thighs
 TASSEL	adornment consisting of a bunch of cords fastened at one end
 TASSELED	fringed or adorned with tassels
+TASSELING	=TASSEL
 TASSELLED	fringed or adorned with tassels
 TASSELS	=TASSEL
 TASSES	=TASSE
 TASSET	one of two pieces of armor plate hanging from the fauld to protect the upper thighs
 TASSETS	=TASSET
+TASTABLE	=TASTE
 TASTE	have flavor|the sensation that results when taste buds in the tongue and throat convey information about the chemical composition of a soluble stimulus
+TASTEABLE	=TASTE
 TASTED	=TASTE
 TASTEFUL	having or showing or conforming to good taste
 TASTELESS	lacking flavor
@@ -535,9 +616,11 @@ TASTIEST	=TASTY
 TASTILY	in a tasty manner
 TASTINESS	a pleasing palatability
 TASTING	=TASTE
-TASTINGS	=TASTING
+TASTINGS	=TASTE
 TASTY	pleasing to the sense of taste
 TAT	make lacework by knotting or looping
+TATAMI	a Japanese straw mat
+TATAMIS	=TATAMI
 TATAR	a member of the Mongolian people of central Asia who invaded Russia in the 13th century
 TATARS	=TATAR
 TATE	United States poet and critic (1899-1979)
@@ -552,12 +635,15 @@ TATS	=TAT
 TATTED	=TAT
 TATTER	a small piece of cloth or paper
 TATTERED	worn to shreds
+TATTERING	=TATTER
 TATTERS	=TATTER
+TATTIE	a potato, in Scotland
 TATTIER	=TATTY
+TATTIES	=TATTIE
 TATTIEST	=TATTY
 TATTILY	in a cheap manner
 TATTING	=TAT
-TATTINGS	=TATTING
+TATTINGS	=TAT
 TATTLE	disclosing information or giving evidence about another
 TATTLED	=TATTLE
 TATTLER	someone who gossips indiscreetly
@@ -567,7 +653,9 @@ TATTLING	=TATTLE
 TATTOO	a picture inked into the skin
 TATTOOED	=TATTOO
 TATTOOER	=TATTOO
+TATTOOERS	=TATTOO
 TATTOOING	=TATTOO
+TATTOOIST	a person who makes tattoos
 TATTOOS	=TATTOO
 TATTY	showing signs of wear and tear
 TATU	about three feet long exclusive of tail
@@ -576,6 +664,8 @@ TAU	the 19th letter of the Greek alphabet
 TAUGHT	=TEACH
 TAUNT	harass with persistent criticism or carping|aggravation by deriding or mocking or criticizing
 TAUNTED	=TAUNT
+TAUNTER	=TAUNT
+TAUNTERS	=TAUNT
 TAUNTING	abusing vocally
 TAUNTINGS	=TAUNTING
 TAUNTS	=TAUNT
@@ -599,24 +689,33 @@ TAUTNESS	the physical condition of being stretched or strained
 TAUTOG	large dark-colored food fish of the Atlantic coast of North America
 TAUTOGS	=TAUTOG
 TAUTOLOGY	a statement that is necessarily true
+TAV	a letter of the Hebrew alphabet
+TAVER	=TAV
 TAVERN	a building with a bar that is licensed to sell alcoholic drinks
 TAVERNS	=TAVERN
-TAW	the 23rd letter of the Hebrew alphabet
+TAVS	=TAV
+TAW	a large playing marble
 TAWDRIER	=TAWDRY
 TAWDRIEST	=TAWDRY
 TAWDRILY	in a tastelessly garish manner
 TAWDRY	tastelessly showy
+TAWED	=TAW
+TAWER	=TAW
+TAWING	=TAW
 TAWNEY	English economist remembered for his studies of the development of capitalism (1880-1962)
 TAWNEYS	=TAWNEY
 TAWNIER	=TAWNY
 TAWNIEST	=TAWNY
+TAWNILY	=TAWNY
 TAWNINESS	the quality or state of being the color of tanned leather
 TAWNY	of a light brown to brownish orange color
 TAWS	=TAW
 TAWSE	a leather strap for punishing children
 TAWSES	=TAWSE
 TAX	charge against a citizen’s person or property or activity for the support of government|levy a tax on
+TAXA	groups used to sort living things
 TAXABLE	(of goods or funds) subject to taxation
+TAXABLY	=TAXABLE
 TAXATION	charge against a citizen’s person or property or activity for the support of government
 TAXATIONS	=TAXATION
 TAXED	=TAX
@@ -633,9 +732,12 @@ TAXIMAN	someone who drives a taxi for a living
 TAXIMEN	=TAXIMAN
 TAXIMETER	a meter in a taxi that registers the fare (based on the length of the ride)
 TAXING	not easily borne
+TAXINGLY	=TAXING
+TAXINGS	=TAX
 TAXIS	=TAXI
 TAXIWAY	a paved surface in the form of a strip
 TAXIWAYS	=TAXIWAY
+TAXLESS	without tax
 TAXMAN	someone who collects taxes for the government
 TAXMEN	=TAXMAN
 TAXON	animal or plant group having natural relations
@@ -643,6 +745,8 @@ TAXONOMER	a biologist who specializes in the classification of organisms into gr
 TAXONOMIC	of or relating to taxonomy
 TAXONOMY	a classification of organisms into groups based on similarities of structure or origin etc
 TAXONS	=TAXON
+TAXOR	=TAX
+TAXORS	=TAX
 TAXPAYER	someone who pays taxes
 TAXPAYERS	=TAXPAYER
 TAXPAYING	not exempt from paying taxes
@@ -652,8 +756,10 @@ TAYRA	long-tailed arboreal mustelid of Central America and South America
 TAYRAS	=TAYRA
 TAYS	=TAY
 TCHOTCHKE	an attractive, unconventional woman
-TE	the syllable naming the seventh (subtonic) note of any musical scale in solmization
+TE	the seventh note of a musical scale
 TEA	a beverage made by steeping tea leaves in water
+TEABAG	a small bag of tea leaves
+TEABAGS	=TEABAG
 TEABERRY	creeping shrub of eastern North America having white bell-shaped flowers followed by spicy red berrylike fruit and shiny aromatic leaves that yield wintergreen oil
 TEACAKE	flat semisweet cookie or biscuit usually served with tea
 TEACAKES	=TEACAKE
@@ -677,6 +783,9 @@ TEAKS	=TEAK
 TEAKWOOD	hard strong durable yellowish-brown wood of teak trees
 TEAKWOODS	=TEAKWOOD
 TEAL	a blue-green color or pigment
+TEALIGHT	a small candle in a metal cup
+TEALIGHTS	=TEALIGHT
+TEALIKE	like tea
 TEALS	=TEAL
 TEAM	a cooperative unit (especially in sports)|two or more draft animals that work together to pull something
 TEAMED	=TEAM
@@ -691,11 +800,14 @@ TEAMWORKS	=TEAMWORK
 TEAPOT	pot for brewing tea
 TEAPOTS	=TEAPOT
 TEAR	separate or cause to separate abruptly|to separate or be separated by force
+TEARABLE	=TEAR
 TEARAWAY	a reckless and impetuous person
 TEARAWAYS	=TEARAWAY
 TEARDROP	anything shaped like a falling drop (as a pendant gem on an earring)
 TEARDROPS	=TEARDROP
 TEARED	=TEAR
+TEARER	=TEAR
+TEARERS	=TEAR
 TEARFUL	filled with or marked by tears
 TEARFULLY	with tears
 TEARGAS	a gas that makes the eyes fill with tears but does not damage them
@@ -709,6 +821,7 @@ TEAROOMS	=TEAROOM
 TEARS	the process of shedding tears (usually accompanied by sobs or other inarticulate sounds)
 TEARY	with eyes full of tears
 TEAS	=TEA
+TEASABLE	=TEASE
 TEASE	annoy persistently
 TEASED	=TEASE
 TEASEL	any of several herbs of the genus Dipsacus native to the Old World having flower heads surrounded by spiny bracts
@@ -729,7 +842,7 @@ TEATIMES	=TEATIME
 TEATS	=TEAT
 TEAZEL	any of several herbs of the genus Dipsacus native to the Old World having flower heads surrounded by spiny bracts
 TEAZELS	=TEAZEL
-TEC	a police officer who investigates crimes
+TEC	a detective
 TECH	a school teaching mechanical and industrial arts and the applied sciences
 TECHIE	a technician who is highly proficient and enthusiastic about some technical field
 TECHIER	=TECHY
@@ -744,19 +857,21 @@ TECHY	easily irritated or annoyed
 TECS	=TEC
 TECTONIC	pertaining to the structure or movement of the earth’s crust
 TECTONICS	the science of architecture
-TED	a tough youth of 1950’s and 1960’s wearing Edwardian style clothes
+TED	=TE
 TEDDIES	=TEDDY
 TEDDY	plaything consisting of a child’s toy bear (usually plush and stuffed with soft materials)
 TEDIOUS	so lacking in interest as to cause mental weariness
 TEDIOUSLY	in a tedious manner
 TEDIUM	the feeling of being bored by something tedious
 TEDIUMS	=TEDIUM
-TEDS	=TED
+TEDS	=TE
 TEE	the starting place for each hole on a golf course
 TEED	=TEE
-TEEING	=TEE
+TEEING	=TE
 TEEM	be teeming, be abuzz
 TEEMED	=TEEM
+TEEMER	=TEEM
+TEEMERS	=TEEM
 TEEMING	=TEEM
 TEEMS	=TEEM
 TEEN	being of the age 13 through 19
@@ -776,6 +891,7 @@ TEENTSY	(used informally) very small
 TEENY	(used informally) very small
 TEEPEE	a Native American tent
 TEEPEES	=TEEPEE
+TEER	=TE
 TEES	=TEE
 TEETER	move unsteadily, with a rocking motion
 TEETERED	=TEETER
@@ -786,16 +902,18 @@ TEETHE	grow teeth
 TEETHED	=TEETHE
 TEETHES	=TEETHE
 TEETHING	=TEETHE
-TEETHINGS	=TEETHING
+TEETHINGS	=TEETHE
 TEETOTAL	practice teetotalism and abstain from the consumption of alcoholic beverages
 TEETOTALS	=TEETOTAL
 TEETOTUM	a conical child’s plaything tapering to a steel point on which it can be made to spin
 TEETOTUMS	=TEETOTUM
+TEF	an Ethiopian grain
 TEFF	an African grass economically important as a cereal grass as well as for forage and hay
 TEFFS	=TEFF
 TEFILLIN	either of two small leather cases containing texts from the Hebrew Scriptures
 TEFLON	a material used to coat cooking utensils and in industrial applications where sticking is to be avoided
 TEFLONS	=TEFLON
+TEFS	=TEF
 TEG	two-year-old sheep
 TEGS	=TEG
 TEGU	a city in southeastern South Korea
@@ -807,6 +925,7 @@ TEIID	tropical New World lizard with a long tail and large rectangular scales on
 TEIIDS	=TEIID
 TEKTITE	thought to derive from meteorites
 TEKTITES	=TEKTITE
+TEL	an ancient mound of ruins
 TELAMON	a figure of a man used as a supporting column
 TELAMONS	=TELAMON
 TELCO	a public utility that provides telephone service
@@ -820,6 +939,7 @@ TELEFAXED	=TELEFAX
 TELEFAXES	=TELEFAX
 TELEFILM	a movie that is made to be shown on television
 TELEFILMS	=TELEFILM
+TELEGENIC	looking good on television
 TELEGRAM	a message transmitted by telegraph
 TELEGRAMS	=TELEGRAM
 TELEGRAPH	apparatus used to communicate at a distance over a wire (usually in Morse code)
@@ -834,13 +954,25 @@ TELEPATHY	apparent communication from one mind to another without using sensory 
 TELEPHONE	electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds|get or try to get into communication (with someone) by telephone
 TELEPHONY	transmitting speech at a distance
 TELEPHOTO	a photograph made with a telephoto lens
+TELEPLAY	a play written for television
+TELEPLAYS	=TELEPLAY
 TELEPORT	transport by dematerializing at one point and assembling at another
 TELEPORTS	=TELEPORT
+TELESALES	selling by phone
 TELESCOPE	crush together or collapse
 TELESCOPY	the art of making and using telescopes
+TELETEXT	news shown as text on a TV
+TELETEXTS	=TELETEXT
+TELETHON	a long TV show that raises money
+TELETHONS	=TELETHON
+TELETYPE	an old machine that sent typed messages
+TELETYPED	=TELETYPE
+TELETYPES	=TELETYPE
 TELEVISE	broadcast via television
 TELEVISED	=TELEVISE
+TELEVISER	=TELEVISE
 TELEVISES	=TELEVISE
+TELEVISOR	=TELEVISE
 TELEX	a character printer connected to a telegraph that operates like a typewriter
 TELEXED	=TELEX
 TELEXES	=TELEX
@@ -849,6 +981,7 @@ TELFER	one of the conveyances (or cars) in a telpherage
 TELFERAGE	a transportation system in which cars are suspended from cables and operated on electricity
 TELFERS	=TELFER
 TELL	express in words|let something be known
+TELLABLE	=TELL
 TELLER	a bank worker who takes in and pays out money
 TELLERED	=TELLER
 TELLERING	=TELLER
@@ -873,11 +1006,13 @@ TELOMERES	=TELOMERE
 TELOPHASE	the final stage of meiosis when the chromosomes move toward opposite ends of the nuclear spindle
 TELPHER	one of the conveyances (or cars) in a telpherage
 TELPHERS	=TELPHER
+TELS	=TEL
 TEMAZEPAM	a frequently prescribed benzodiazepine (trade name Restoril)
 TEMBLOR	shaking and vibration at the surface of the earth resulting from underground movement along a fault plane or from volcanic activity
 TEMBLORS	=TEMBLOR
 TEMERITY	fearless daring
-TEMP	a worker (especially in an office) hired on a temporary basis
+TEMP	a worker hired for a short time
+TEMPED	=TEMP
 TEMPER	a sudden outburst of anger
 TEMPERA	pigment mixed with water-soluble glutinous materials such as size and egg yolk
 TEMPERAS	=TEMPERA
@@ -888,6 +1023,7 @@ TEMPERS	=TEMPER
 TEMPEST	a violent storm
 TEMPESTED	=TEMPEST
 TEMPESTS	=TEMPEST
+TEMPING	=TEMP
 TEMPLAR	a knight of a religious military order established in 1118 to protect pilgrims and the Holy Sepulcher
 TEMPLARS	=TEMPLAR
 TEMPLATE	a model or standard for making comparisons
@@ -910,11 +1046,14 @@ TEMPTED	=TEMPT
 TEMPTER	a person who tempts others
 TEMPTERS	=TEMPTER
 TEMPTING	=TEMPT
+TEMPTINGS	=TEMPT
+TEMPTRESS	a woman who is considered to be dangerously seductive
 TEMPTS	=TEMPT
 TEMPURA	vegetables and seafood dipped in batter and deep-fried
 TEMPURAS	=TEMPURA
 TEN	being one more than nine
 TENABLE	based on sound reasoning or evidence
+TENABLY	=TENABLE
 TENACIOUS	good at remembering
 TENACITY	persistent determination
 TENANCIES	=TENANCY
@@ -932,6 +1071,7 @@ TENDENCY	an attitude of mind especially one that favors one alternative over oth
 TENDER	given to sympathy or gentleness or sentimentality
 TENDERED	=TENDER
 TENDERER	=TENDER
+TENDERERS	=TENDER
 TENDEREST	=TENDER
 TENDERING	=TENDER
 TENDERISE	make tender or more tender as by marinating, pounding, or applying a tenderizer
@@ -956,16 +1096,19 @@ TENGES	=TENGE
 TENIA	a narrow headband or strip of ribbon worn as a headband
 TENIAS	=TENIA
 TENNER	=TEN
-TENNERS	=TENNER
+TENNERS	=TEN
 TENNIS	a game played with rackets by two or four players who hit a ball back and forth over a net that divides the court
 TENNISES	=TENNIS
 TENNO	the emperor of Japan
 TENNOS	=TENNO
 TENON	a projection at the end of a piece of wood that is shaped to fit into a mortise and form a mortise joint
+TENONED	=TENON
+TENONING	=TENON
 TENONS	=TENON
 TENOR	the adult male singing voice above baritone
 TENORIST	a musician who plays the tenor saxophone
 TENORISTS	=TENORIST
+TENORLESS	without tenor
 TENOROON	a tenor bassoon
 TENOROONS	=TENOROON
 TENORS	=TENOR
@@ -978,6 +1121,7 @@ TENRECS	=TENREC
 TENS	=TEN
 TENSE	a grammatical category of verbs used to express distinctions of time
 TENSED	=TENSE
+TENSELESS	without tense
 TENSELY	in a tense manner
 TENSENESS	the physical condition of being stretched or strained
 TENSER	=TENSE
@@ -1005,6 +1149,8 @@ TENTHLY	in the tenth place
 TENTHS	=TENTH
 TENTING	the act of encamping and living in tents in a camp
 TENTINGS	=TENTING
+TENTLESS	without tent
+TENTLIKE	like tent
 TENTMAKER	someone who makes or repairs tents
 TENTORIUM	a fold of dura mater that covers the cerebellum and supports the occipital lobes of the cerebrum
 TENTS	=TENT
@@ -1031,6 +1177,8 @@ TEPIDNESS	a warmness resembling the temperature of the skin
 TEQUILA	Mexican liquor made from fermented juices of an agave plant
 TEQUILAS	=TEQUILA
 TERA	a three-tone Chadic language
+TERABIT	a unit of information equal to 1000 gigabits or 10^12 (1,000,000,000,000) bits
+TERABITS	=TERABIT
 TERABYTE	a unit of information equal to 1000 gigabytes or 10^12 (1,000,000,000,000) bytes
 TERABYTES	=TERABYTE
 TERAFLOP	a unit for measuring the speed of a computer system
@@ -1067,9 +1215,13 @@ TERMINAL	station where transport vehicles load or unload passengers or goods
 TERMINALS	=TERMINAL
 TERMINATE	bring to an end or halt
 TERMING	=TERM
+TERMINI	=TERMINUS
 TERMINUS	a place where something ends or is complete
 TERMITE	whitish soft-bodied ant-like social insect that feeds on wood
 TERMITES	=TERMITE
+TERMLESS	without term
+TERMOR	=TERM
+TERMORS	=TERM
 TERMS	status with respect to the relations between people or groups
 TERN	small slender gull having narrow wings and a forked tail
 TERNARIES	=TERNARY
@@ -1080,6 +1232,7 @@ TERNIONS	=TERNION
 TERNS	=TERN
 TERPENE	an unsaturated hydrocarbon obtained from plants
 TERPENES	=TERPENE
+TERRA	earth, in Latin
 TERRACE	usually paved outdoor area adjoining a residence
 TERRACED	=TERRACE
 TERRACES	=TERRACE
@@ -1089,6 +1242,9 @@ TERRAINS	=TERRAIN
 TERRAPIN	any of various edible North American web-footed turtles living in fresh or brackish water
 TERRAPINS	=TERRAPIN
 TERRARIUM	a vivarium in which selected living plants are kept and observed
+TERRAS	=TERRA
+TERRAZZO	a floor of polished stone chips
+TERRAZZOS	=TERRAZZO
 TERRENE	of or relating to or inhabiting the land as opposed to the sea or air
 TERRIBLE	causing fear or dread or terror
 TERRIBLY	used as intensifiers
@@ -1097,6 +1253,7 @@ TERRIERS	=TERRIER
 TERRIES	=TERRY
 TERRIFIC	very great or intense
 TERRIFIED	thrown into a state of intense fear or desperation
+TERRIFIER	=TERRIFY
 TERRIFIES	=TERRIFY
 TERRIFY	fill with terror
 TERRINE	a pate or fancy meatloaf baked in an earthenware casserole
@@ -1128,6 +1285,7 @@ TESSERA	a small square tile of stone or glass used in making mosaics
 TESSERACT	the four-dimensional analogue of a cube
 TEST	put to the test, as for its quality, or give experimental use to|trying something to find out about it
 TESTA	protective outer layer of seeds of flowering plants
+TESTABLE	=TEST
 TESTACEAN	any of various rhizopods of the order Testacea characterized by having a shell
 TESTAMENT	a profession of belief
 TESTATE	a person who makes a will
@@ -1141,6 +1299,7 @@ TESTEE	someone who is tested (as by an intelligence test or an academic examinat
 TESTEES	=TESTEE
 TESTER	someone who administers a test to determine your qualifications
 TESTERS	=TESTER
+TESTES	=TESTIS
 TESTICLE	one of the two male reproductive glands that produce spermatozoa and secrete androgens
 TESTICLES	=TESTICLE
 TESTIER	=TESTY
@@ -1159,7 +1318,7 @@ TESTS	=TEST
 TESTUDO	a movable protective covering that provided protection from above
 TESTUDOS	=TESTUDO
 TESTY	easily irritated or annoyed
-TET	the New Year in Vietnam
+TET	a letter of the Hebrew alphabet
 TETANIC	of or relating to or causing tetany
 TETANIES	=TETANY
 TETANUS	an acute and serious infection of the central nervous system caused by bacterial infection of open wounds
@@ -1193,18 +1352,29 @@ TETROXIDE	an oxide containing four atoms of oxygen in the molecule
 TETRYL	a yellow crystalline explosive solid that is used in detonators
 TETRYLS	=TETRYL
 TETS	=TET
+TETTER	=TET
+TEW	work hard, in some dialects
+TEWED	=TEW
+TEWING	=TEW
+TEWS	=TEW
 TEXAS	the second largest state
 TEXASES	=TEXAS
 TEXT	the words of something written
 TEXTBOOK	a book prepared for use in schools or colleges
 TEXTBOOKS	=TEXTBOOK
+TEXTED	=TEXT
 TEXTILE	artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers
 TEXTILES	=TEXTILE
+TEXTING	=TEXT
+TEXTLESS	without text
 TEXTS	=TEXT
-TEXTUAL	of or relating to or based on a text
+TEXTUAL	to do with written words
+TEXTUALLY	=TEXTUAL
+TEXTURAL	to do with how a surface feels
 TEXTURE	the feel of a surface or a fabric|the essential quality of something
 TEXTURED	having surface roughness
 TEXTURES	=TEXTURE
+TEXTURING	=TEXTURE
 THALAMUS	large egg-shaped structures of grey matter that form the dorsal subdivision of the diencephalon
 THALASSIC	relating to the seas, especially smaller or inland seas
 THALLIUM	a soft grey malleable metallic element that resembles tin but discolors on exposure to air
@@ -1214,57 +1384,76 @@ THALLUS	a plant body without true stems or roots or leaves or vascular system
 THALLUSES	=THALLUS
 THALWEG	the middle of the chief navigable channel of a waterway that forms the boundary line between states
 THALWEGS	=THALWEG
+THAN	compared with
 THANATOS	the Greek personification of death
 THANE	a feudal lord or baron
 THANES	=THANE
 THANESHIP	the position of thane
 THANK	express gratitude or show appreciation to
 THANKED	=THANK
+THANKER	=THANK
+THANKERS	=THANK
 THANKFUL	feeling or showing gratitude
 THANKING	=THANK
+THANKINGS	=THANK
 THANKLESS	not feeling or showing gratitude
 THANKS	an acknowledgment of appreciation
+THANKYOU	a word or note that shows you are grateful
+THANKYOUS	=THANKYOU
+THANS	=THAN
+THAT	the one over there or already mentioned
 THATCH	a roof of straw or reeds
 THATCHED	=THATCH
 THATCHER	=THATCH
-THATCHERS	=THATCHER
+THATCHERS	=THATCH
 THATCHES	=THATCH
 THATCHING	=THATCH
 THAW	become or cause to become soft or liquid
 THAWED	=THAW
+THAWER	=THAW
+THAWERS	=THAW
 THAWING	the process whereby heat changes something from a solid to a liquid
 THAWINGS	=THAWING
+THAWLESS	without thaw
 THAWS	=THAW
+THE	used before a particular thing
 THEATER	a building where theatrical performances or motion-picture shows can be presented|the art of writing and producing plays
 THEATERS	=THEATER
 THEATRE	a building where theatrical performances or motion-picture shows can be presented
 THEATRES	=THEATRE
+THEATRICS	showy, exaggerated behavior
 THEBE	100 thebe equal 1 pula in Botswana
 THEBES	=THEBE
 THECA	a case or sheath especially a pollen sac or moss capsule
 THECODONT	presumably in the common ancestral line to dinosaurs and crocodiles and birds
 THEE	an old word for you
 THEED	=THEE
-THEEING	=THEE
+THEEING	=THE
 THEELIN	a naturally occurring weak estrogenic hormone secreted by the mammalian ovary
 THEELINS	=THEELIN
 THEES	=THEE
 THEFT	the act of taking something from someone unlawfully
 THEFTS	=THEFT
+THEIR	belonging to them
+THEIRS	the one that belongs to them
 THEISM	the doctrine or belief in the existence of a God or gods
 THEISMS	=THEISM
 THEIST	one who believes in the existence of a god or gods
 THEISTIC	of or relating to theism
 THEISTS	=THEIST
+THEM	those people or things
 THEMATIC	relating to or constituting a topic of discourse
 THEME	the subject matter of a conversation or discussion|a unifying idea that is a recurrent element in literary or artistic work
 THEMED	=THEME
+THEMELESS	without theme
 THEMES	=THEME
 THEMING	=THEME
+THEN	at that time|after that
 THENAL	of or relating to the palm of the hand or to the area at the base of the thumb
 THENAR	the fleshy area of the palm at the base of the thumb
 THENARS	=THENAR
 THENCE	from that place or from there
+THENS	=THEN
 THEOCRACY	a political unit governed by a deity (or by officials thought to be divinely guided)
 THEODICY	the branch of theology that defends God’s goodness and justice in the face of the existence of evil
 THEOGONY	the study of the origins and genealogy of the gods
@@ -1291,6 +1480,7 @@ THERAPIST	a person skilled in a particular type of therapy
 THERAPSID	probably warm-blooded
 THERAPY	the act of caring for someone (as by medication or remedial training etc.)
 THERE	in or at that place or location
+THEREAT	at that
 THEREBY	by that means or because of that
 THEREFOR	for that or for it
 THEREFORE	(used to introduce a logical conclusion) from that fact or reason or as a result
@@ -1303,6 +1493,8 @@ THEREOF	of or concerning this or that
 THEREON	on that
 THERES	=THERE
 THERETO	to that
+THEREUNTO	to that, in old writing
+THEREUPON	right after that
 THEREWITH	with that or this or it
 THERM	a unit of heat equal to 100,000 British thermal units
 THERMAL	relating to or associated with heat
@@ -1320,7 +1512,10 @@ THERMOSET	having the property of becoming permanently hard and rigid when heated
 THERMS	=THERM
 THEROPOD	any of numerous carnivorous dinosaurs of the Triassic to Cretaceous with short forelimbs that walked or ran on strong hind legs
 THEROPODS	=THEROPOD
-THESAURUS	a book containing a classified list of synonyms
+THESAURI	=THESAURUS
+THESAURUS	a book of words with similar meanings
+THESE	the ones here
+THESES	=THESIS
 THESIS	an unproved statement put forward as a premise in an argument
 THESPIAN	a theatrical performer
 THESPIANS	=THESPIAN
@@ -1328,6 +1523,10 @@ THETA	the 8th letter of the Greek alphabet
 THETAS	=THETA
 THEURGIES	=THEURGY
 THEURGY	the effect of supernatural or divine intervention in human affairs
+THEW	muscle or strength
+THEWED	=THEW
+THEWS	=THEW
+THEY	those people or things
 THIAMIN	a B vitamin that prevents beriberi
 THIAMINE	a B vitamin that prevents beriberi
 THIAMINES	=THIAMINE
@@ -1350,9 +1549,13 @@ THICKETS	=THICKET
 THICKHEAD	Australian and southeastern Asian birds with a melodious whistling call
 THICKLY	spoken with poor articulation as if with a thick tongue
 THICKNESS	the dimension through an object as opposed to its length or width
+THICKO	a stupid person, in Britain
+THICKOES	=THICKO
+THICKOS	=THICKO
 THICKS	=THICK
 THICKSET	having a short and solid form or stature
 THIEF	a criminal who takes property belonging to someone else with the intention of keeping it or selling it
+THIEFLIKE	like thief
 THIEVE	take by theft
 THIEVED	=THIEVE
 THIEVERY	the act of taking something from someone unlawfully
@@ -1370,9 +1573,14 @@ THIMBLED	=THIMBLE
 THIMBLES	=THIMBLE
 THIMBLING	=THIMBLE
 THIN	of relatively small extent from one surface to the opposite or in cross section|lacking excess flesh
+THINE	yours, in old writing
 THING	a special situation|an action
+THINGIER	=THINGY
+THINGIES	=THINGY
+THINGIEST	=THINGY
 THINGS	any movable possession (especially articles of clothing)
 THINGUMMY	something unspecified whose name is either forgotten or not known
+THINGY	a thing whose name is forgotten
 THINK	judge or regard|expect, believe, or suppose
 THINKABLE	capable of being conceived or imagined or considered
 THINKER	an important intellectual
@@ -1383,11 +1591,11 @@ THINKS	=THINK
 THINLY	without force or sincere effort
 THINNED	=THIN
 THINNER	=THIN
-THINNERS	=THINNER
+THINNERS	=THIN
 THINNESS	relatively small dimension through an object as opposed to its length or width
 THINNEST	=THIN
 THINNING	=THIN
-THINNINGS	=THINNING
+THINNINGS	=THIN
 THINS	=THIN
 THIOTEPA	an antineoplastic drug used to treat certain malignancies
 THIOTEPAS	=THIOTEPA
@@ -1409,6 +1617,7 @@ THIRTEENS	=THIRTEEN
 THIRTIES	the time of life between 30 and 40
 THIRTIETH	coming next after the twenty-ninth in position
 THIRTY	being ten more than twenty
+THIS	the one here
 THISTLE	any of numerous plants of the family Compositae and especially of the genera Carduus and Cirsium and Onopordum having prickly-edged leaves
 THISTLES	=THISTLE
 THITHER	to or toward that place
@@ -1432,15 +1641,19 @@ THORNBILL	any of various South American hummingbirds with a sharp pointed bill
 THORNIER	=THORNY
 THORNIEST	=THORNY
 THORNLESS	lacking thorns
+THORNLIKE	like thorn
 THORNS	=THORN
 THORNY	bristling with perplexities
 THOROUGH	painstakingly careful and accurate|performed comprehensively and completely
 THORPE	outstanding United States athlete (1888-1953)
 THORPES	=THORPE
-THOU	the cardinal number that is the product of 10 and 100
+THOSE	the ones there
+THOU	you, in old writing
+THOUED	=THOU
 THOUGH	however
 THOUGHT	the content of cognition|the process of using your mind to consider something carefully
 THOUGHTS	=THOUGHT
+THOUING	=THOU
 THOUS	=THOU
 THOUSAND	the cardinal number that is the product of 10 and 100|denoting a quantity consisting of 1,000 items or units
 THOUSANDS	=THOUSAND
@@ -1448,6 +1661,8 @@ THRALDOM	the state of being under the control of another person
 THRALDOMS	=THRALDOM
 THRALL	the state of being under the control of another person
 THRALLDOM	the state of being under the control of another person
+THRALLED	=THRALL
+THRALLING	=THRALL
 THRALLS	=THRALL
 THRASH	give a thrashing to
 THRASHED	=THRASH
@@ -1470,6 +1685,7 @@ THREATENS	=THREATEN
 THREATS	=THREAT
 THREE	being one more than two
 THREEFOLD	three times as great or many
+THREENESS	=THREE
 THREES	=THREE
 THRENODY	a song or hymn of mourning composed or performed as a memorial to a dead person
 THREONINE	a colorless crystalline amino acid found in protein
@@ -1495,22 +1711,29 @@ THRILLING	causing a surge of emotion or excitement
 THRILLS	=THRILL
 THRIP	any of various small to minute sucking insects with narrow feathery wings if any
 THRIPS	=THRIP
-THRIPSES	=THRIPS
+THRIPSES	=THRIP
 THRIVE	grow vigorously
 THRIVED	=THRIVE
+THRIVER	=THRIVE
+THRIVERS	=THRIVE
 THRIVES	=THRIVE
 THRIVING	very lively and profitable
+THRIVINGS	=THRIVE
 THROAT	the passage to the stomach and lungs
 THROATED	having a throat as specified
 THROATIER	=THROATY
+THROATILY	=THROATY
 THROATS	=THROAT
 THROATY	sounding as if pronounced low in the throat
 THROB	pulsate or pound with abnormal force
 THROBBED	=THROB
+THROBBER	=THROB
+THROBBERS	=THROB
 THROBBING	an instance of rapid strong pulsation (of the heart)
 THROBS	=THROB
 THROE	severe spasm of pain
 THROES	=THROE
+THROMBI	=THROMBUS
 THROMBIN	an enzyme that acts on fibrinogen in blood causing it to clot
 THROMBINS	=THROMBIN
 THROMBOSE	become blocked by a thrombus
@@ -1530,14 +1753,18 @@ THROTTLED	=THROTTLE
 THROTTLER	someone who kills by strangling
 THROTTLES	=THROTTLE
 THROUGH	from beginning to end|having finished or arrived at completion
+THROUGHLY	=THROUGH
 THROW	propel through the air|move violently, energetically, or carelessly
+THROWAWAY	thrown away
 THROWBACK	an organism that has the characteristics of a more primitive type of that organism
 THROWER	a person who twists silk or rayon filaments into a thread or yarn
 THROWERS	=THROWER
 THROWING	=THROW
+THROWINGS	=THROW
 THROWN	=THROW
 THROWS	=THROW
 THROWSTER	a person who twists silk or rayon filaments into a thread or yarn
+THRU	through, spelled short
 THRUM	a thrumming sound
 THRUMMED	=THRUM
 THRUMMING	=THRUM
@@ -1549,6 +1776,8 @@ THRUSTED	=THRUST
 THRUSTER	one who intrudes or pushes himself forward
 THRUSTERS	=THRUSTER
 THRUSTING	=THRUST
+THRUSTOR	=THRUST
+THRUSTORS	=THRUST
 THRUSTS	=THRUST
 THRUWAY	a broad highway designed for high-speed traffic
 THRUWAYS	=THRUWAY
@@ -1560,6 +1789,7 @@ THUG	an aggressive and violent young criminal
 THUGGEE	murder and robbery by thugs
 THUGGEES	=THUGGEE
 THUGGERY	violent or brutal acts as of thugs
+THUGGISH	=THUG
 THUGS	=THUG
 THUJA	red cedar
 THUJAS	=THUJA
@@ -1569,6 +1799,8 @@ THUMB	the thick short innermost digit of the forelimb
 THUMBED	=THUMB
 THUMBHOLE	the hole in a woodwind that is closed and opened with the thumb
 THUMBING	=THUMB
+THUMBLESS	without thumb
+THUMBLIKE	like thumb
 THUMBNAIL	the nail of the thumb
 THUMBNUT	a threaded nut with winglike projections for thumb and forefinger leverage in turning
 THUMBNUTS	=THUMBNUT
@@ -1576,6 +1808,8 @@ THUMBS	=THUMB
 THUMBTACK	a tack for attaching papers to a bulletin board or drawing board
 THUMP	move rhythmically
 THUMPED	=THUMP
+THUMPER	=THUMP
+THUMPERS	=THUMP
 THUMPING	a heavy dull sound (as made by impact of heavy objects)
 THUMPS	=THUMP
 THUNDER	a deep prolonged loud noise|a booming or crashing noise caused by air expanding along the path of a bolt of lightning
@@ -1597,6 +1831,8 @@ THUSES	=THUS
 THUSLY	in the way indicated
 THWACK	a hard blow with a flat object
 THWACKED	=THWACK
+THWACKER	=THWACK
+THWACKERS	=THWACK
 THWACKING	=THWACK
 THWACKS	=THWACK
 THWART	hinder or prevent (the efforts, plans, or desires) of
@@ -1627,16 +1863,22 @@ THYROXINS	=THYROXIN
 THYRSE	a dense flower cluster in which the main axis is racemose and the branches are cymose
 THYRSES	=THYRSE
 THYRSUS	a dense flower cluster in which the main axis is racemose and the branches are cymose
-TI	shrub with terminal tufts of elongated leaves used locally for thatching and clothing
+THYSELF	yourself, in old writing
+TI	the seventh note of a musical scale
 TIARA	a jeweled headdress worn by women on formal occasions
 TIARAS	=TIARA
 TIBER	a river of central Italy
 TIBIA	the inner and thicker of the two bones of the human leg between the knee and ankle
+TIBIAE	=TIBIA
 TIBIAL	relating to or located near a tibia
 TIBIAS	=TIBIA
-TIC	a local and habitual twitching especially in the face
+TIC	a small twitch
 TICAL	the basic unit of money in Thailand
 TICALS	=TICAL
+TICCED	=TIC
+TICCING	=TIC
+TICED	=TIC
+TICING	=TIC
 TICK	a metallic tapping sound
 TICKED	=TICK
 TICKER	a strip or line of moving news or prices
@@ -1645,15 +1887,16 @@ TICKET	a commercial document showing that the holder is entitled to something
 TICKETED	=TICKET
 TICKETING	=TICKET
 TICKETS	=TICKET
+TICKIES	=TICKY
 TICKING	=TICK
-TICKINGS	=TICKING
+TICKINGS	=TICK
 TICKLE	a cutaneous sensation often resulting from light stroking
 TICKLED	=TICKLE
 TICKLER	a file of memoranda or notices that remind of things to be done
 TICKLERS	=TICKLER
 TICKLES	=TICKLE
 TICKLING	=TICKLE
-TICKLINGS	=TICKLING
+TICKLINGS	=TICKLE
 TICKLISH	difficult to handle
 TICKS	=TICK
 TICKSEED	any of numerous plants of the genus Coreopsis having a profusion of showy usually yellow daisylike flowers over long periods
@@ -1662,10 +1905,13 @@ TICKTACK	system of signalling by hand signs used by bookmakers at racetracks
 TICKTACKS	=TICKTACK
 TICKTOCK	steady recurrent ticking sound as made by a clock
 TICKTOCKS	=TICKTOCK
+TICKY	full of ticks or ticking
 TICS	=TIC
 TICTAC	steady recurrent ticking sound as made by a clock
 TICTACS	=TICTAC
+TID	a favorable moment, in Scotland
 TIDAL	of or relating to or caused by tides
+TIDALLY	=TIDAL
 TIDBIT	a small tasty bit of food
 TIDBITS	=TIDBIT
 TIDDLER	a young person of either sex
@@ -1677,6 +1923,8 @@ TIDE	the periodic rise and fall of the sea level under the gravitational pull of
 TIDED	=TIDE
 TIDELAND	land near the sea that is overflowed by the tide
 TIDELANDS	=TIDELAND
+TIDELESS	without tide
+TIDELIKE	like tide
 TIDEMARK	indicator consisting of a line at the highwater or low-water limits of the tides
 TIDEMARKS	=TIDEMARK
 TIDES	=TIDE
@@ -1691,36 +1939,47 @@ TIDILY	in a tidy manner
 TIDINESS	the habit of being tidy
 TIDING	=TIDE
 TIDINGS	information about recent and important events
+TIDS	=TID
 TIDY	receptacle that holds odds and ends (as sewing materials)
 TIDYING	=TIDY
 TIDYTIPS	California annual having flower heads with yellow rays tipped with white
 TIE	fasten or secure with a rope, string, or cord|neckwear consisting of a long narrow piece of material worn under a collar and tied in knot at the front
 TIEBACK	a device (as a decorative loop of cord or fabric) for holding or drawing something back
 TIEBACKS	=TIEBACK
+TIEBREAK	extra play to decide a draw
+TIEBREAKS	=TIEBREAK
 TIED	bound or secured closely
 TIEING	=TIE
+TIELESS	without tie
 TIEPIN	a pin used to hold the tie in place
 TIEPINS	=TIEPIN
-TIER	a relative position or degree of value in a graded group
+TIER	=TI
 TIERCE	the third canonical hour
 TIERCEL	male hawk especially male peregrine or gyrfalcon
 TIERCELS	=TIERCEL
 TIERCES	=TIERCE
 TIERED	having or arranged in tiers
-TIERS	=TIER
+TIERS	=TI
 TIES	=TIE
-TIFF	a quarrel about petty points
+TIFF	a small quarrel
 TIFFANIES	=TIFFANY
 TIFFANY	United States artist who developed Tiffany glass (1848-1933)
+TIFFED	=TIFF
 TIFFIN	a midday meal
+TIFFING	=TIFF
 TIFFINS	=TIFFIN
 TIFFS	=TIFF
+TIG	a children’s chasing game
 TIGER	a large orange cat with black stripes
 TIGERISH	resembling a tiger in fierceness and lack of mercy
+TIGERLIKE	like tiger
 TIGERS	=TIGER
+TIGGED	=TIG
+TIGGING	=TIG
 TIGHT	closely constrained or constricted or constricting|firmly or closely
 TIGHTEN	make tight or tighter
 TIGHTENED	=TIGHTEN
+TIGHTENER	=TIGHTEN
 TIGHTENS	=TIGHTEN
 TIGHTER	=TIGHT
 TIGHTEST	=TIGHT
@@ -1736,8 +1995,14 @@ TIGON	offspring of a male tiger and a female lion
 TIGONS	=TIGON
 TIGRESS	a female tiger
 TIGRESSES	=TIGRESS
+TIGS	=TIG
 TIKE	a crude uncouth ill-bred person lacking culture or refinement
 TIKES	=TIKE
+TIKI	a carved Polynesian figure
+TIKIED	=TIKI
+TIKIING	=TIKI
+TIKIS	=TIKI
+TIL	until
 TILAPIA	a genus of Cichlidae
 TILAPIAS	=TILAPIA
 TILDE	a diacritical mark placed over the letter n in Spanish to indicate a palatal nasal sound or over a vowel in Portuguese to indicate nasalization
@@ -1745,30 +2010,34 @@ TILDES	=TILDE
 TILE	a flat thin rectangular slab used to cover surfaces
 TILED	covered or furnished with tiles
 TILEFISH	important marine food fishes
-TILER	a worker who lays tile
-TILERS	=TILER
+TILELIKE	like tile
+TILER	=TIL
+TILERS	=TIL
 TILES	=TILE
 TILING	=TILE
-TILINGS	=TILING
+TILINGS	=TILE
 TILL	unstratified soil deposited by a glacier
 TILLABLE	(of farmland) capable of being farmed productively
 TILLAGE	arable land that is worked by plowing and sowing and raising crops
 TILLAGES	=TILLAGE
 TILLED	turned or stirred by plowing or harrowing or hoeing
-TILLER	a shoot that sprouts from the base of a grass
-TILLERED	=TILLER
-TILLERING	=TILLER
-TILLERS	=TILLER
-TILLING	=TILL
-TILLINGS	=TILLING
+TILLER	=TIL
+TILLERED	=TIL
+TILLERING	=TIL
+TILLERS	=TIL
+TILLING	=TIL
+TILLINGS	=TIL
 TILLS	=TILL
+TILS	=TIL
 TILT	to incline or bend from a vertical position
+TILTABLE	=TILT
 TILTED	departing or being caused to depart from the true vertical or horizontal
 TILTER	someone who engages in a tilt or joust
 TILTERS	=TILTER
 TILTH	the state of aggregation of soil and its condition for supporting plant growth
 TILTHS	=TILTH
 TILTING	=TILT
+TILTINGS	=TILT
 TILTS	=TILT
 TILTYARD	an enclosed field for tilting contests
 TILTYARDS	=TILTYARD
@@ -1776,6 +2045,7 @@ TIMBALE	individual serving of minced e.g. meat or fish in a rich creamy sauce ba
 TIMBALES	=TIMBALE
 TIMBER	the wood of trees cut and prepared for use as building material
 TIMBERED	furnished with or made of wood or timbers
+TIMBERING	=TIMBER
 TIMBERMAN	an owner or manager of a company that is engaged in lumbering
 TIMBERMEN	=TIMBERMAN
 TIMBERS	=TIMBER
@@ -1793,14 +2063,20 @@ TIMELIEST	=TIMELY
 TIMELINE	a sequence of related events arranged in chronological order and displayed along a line
 TIMELINES	=TIMELINE
 TIMELY	before a time limit expires
+TIMEOUT	a short break in play
+TIMEOUTS	=TIMEOUT
 TIMEPIECE	a measuring instrument or device for keeping time
 TIMER	a timepiece that measures a time interval and signals its end
 TIMERS	=TIMER
 TIMES	a more or less definite period of time now or previously present
+TIMESCALE	the length of time something takes
+TIMESHARE	a holiday home owned by several people
+TIMESTAMP	a record of when something happened
 TIMETABLE	a schedule listing events and the times at which they will take place
 TIMEWORK	work paid for at a rate per unit of time
 TIMEWORKS	=TIMEWORK
 TIMEWORN	repeated too often
+TIMEZONE	an area where all clocks agree
 TIMID	showing fear and lack of confidence
 TIMIDER	=TIMID
 TIMIDEST	=TIMID
@@ -1840,7 +2116,7 @@ TINEIDS	=TINEID
 TINES	=TINE
 TINFOIL	foil made of tin or an alloy of tin and lead
 TINFOILS	=TINFOIL
-TING	a light clear metallic sound as of a small bell
+TING	=TE
 TINGE	a slight but appreciable amount
 TINGED	=TINGE
 TINGEING	=TINGE
@@ -1848,12 +2124,16 @@ TINGES	=TINGE
 TINGING	=TINGE
 TINGLE	cause a stinging or tingling sensation
 TINGLED	=TINGLE
+TINGLER	=TINGLE
+TINGLERS	=TINGLE
 TINGLES	=TINGLE
 TINGLING	exciting by touching lightly so as to cause laughter or twitching movements
 TINGLINGS	=TINGLING
-TINGS	=TING
+TINGLY	=TINGLE
+TINGS	=TE
 TINIER	=TINY
 TINIEST	=TINY
+TINILY	=TINY
 TININESS	the property of being very small in size
 TINING	=TIN
 TINK	make or emit a high sound
@@ -1867,19 +2147,26 @@ TINKERS	=TINKER
 TINKING	=TINK
 TINKLE	make or emit a high sound
 TINKLED	=TINKLE
+TINKLER	=TINKLE
+TINKLERS	=TINKLE
 TINKLES	=TINKLE
 TINKLIER	=TINKLY
 TINKLIEST	=TINKLY
 TINKLING	=TINKLE
+TINKLINGS	=TINKLE
 TINKLY	like the short high ringing sound of a small bell
 TINKS	=TINK
+TINLIKE	like tin
 TINNED	=TIN
 TINNER	someone who makes or repairs tinware
 TINNERS	=TINNER
+TINNIE	a can of beer, in Australia
 TINNIER	=TINNY
+TINNIES	=TINNIE
 TINNIEST	=TINNY
+TINNINESS	=TINNY
 TINNING	=TIN
-TINNINGS	=TINNING
+TINNINGS	=TIN
 TINNITUS	a ringing or booming sensation in one or both ears
 TINNY	of or containing tin
 TINPLATE	a thin sheet of metal (iron or steel) coated with tin to prevent rusting
@@ -1902,14 +2189,19 @@ TINTED	=TINT
 TINTER	a hairdresser who tints hair
 TINTERS	=TINTER
 TINTING	=TINT
-TINTINGS	=TINTING
+TINTINGS	=TINT
+TINTLESS	without tint
 TINTS	=TINT
+TINTYPE	an old photograph on metal
+TINTYPES	=TINTYPE
 TINWARE	articles of commerce made of tin plate
 TINWARES	=TINWARE
 TINY	very small
 TIP	the extreme end of something|cause to tilt
 TIPI	a Native American tent
 TIPIS	=TIPI
+TIPLESS	without tip
+TIPPABLE	=TIP
 TIPPED	having a tip
 TIPPER	a person who leaves a tip
 TIPPERS	=TIPPER
@@ -1918,6 +2210,7 @@ TIPPETS	=TIPPET
 TIPPIER	=TIPPY
 TIPPIEST	=TIPPY
 TIPPING	=TIP
+TIPPINGS	=TIP
 TIPPLE	a serving of drink (usually alcoholic) drawn from a keg
 TIPPLED	=TIPPLE
 TIPPLER	someone who drinks liquor repeatedly in small quantities
@@ -1931,6 +2224,7 @@ TIPPYTOES	=TIPPYTOE
 TIPS	=TIP
 TIPSIER	=TIPSY
 TIPSIEST	=TIPSY
+TIPSILY	=TIPSY
 TIPSINESS	a temporary state resulting from excessive consumption of alcohol
 TIPSTAFF	staff with a metal tip carried as a sign of office by e.g. a bailiff or constable
 TIPSTAFFS	=TIPSTAFF
@@ -1957,6 +2251,7 @@ TIRELESS	showing sustained enthusiastic action with unflagging vitality
 TIRES	=TIRE
 TIRESOME	so lacking in interest as to cause mental weariness
 TIRING	producing exhaustion
+TIRINGS	=TIRE
 TIRO	someone new to a field or activity
 TIROES	=TIRO
 TIROS	=TIRO
@@ -1972,9 +2267,14 @@ TITANESS	any of the primordial giant goddesses who were offspring of Uranus and 
 TITANIA	a white powder used as a pigment for its high covering power and durability
 TITANIAS	=TITANIA
 TITANIC	of great force or power
+TITANIUM	a light strong grey lustrous corrosion-resistant metallic element used in strong lightweight alloys
+TITANIUMS	=TITANIUM
 TITANS	=TITAN
 TITBIT	a small tasty bit of food
 TITBITS	=TITBIT
+TITCH	a very small person
+TITCHES	=TITCH
+TITCHY	=TITCH
 TITER	the concentration of a solution as determined by titration
 TITERS	=TITER
 TITFER	a hat (Cockney rhyming slang: ‘tit for tat’ rhymes with ‘hat’)
@@ -1999,9 +2299,14 @@ TITLARK	a songbird that lives mainly on the ground in open country
 TITLARKS	=TITLARK
 TITLE	a heading that names a statute or legislative bill|the name of a work of art or literary composition etc.
 TITLED	belonging to the peerage
+TITLELESS	without title
+TITLER	=TITLE
+TITLERS	=TITLE
 TITLES	=TITLE
 TITLING	=TITLE
-TITMOUSE	small insectivorous birds
+TITLINGS	=TITLE
+TITMICE	=TITMOUSE
+TITMOUSE	a small songbird
 TITRATE	measure by (the volume or concentration of solutions) by titration
 TITRATED	=TITRATE
 TITRATES	=TITRATE
@@ -2027,27 +2332,40 @@ TITTUPPED	=TITTUP
 TITTUPS	=TITTUP
 TITULAR	of or relating to a legal title to something
 TITULARY	of or relating to a legal title to something
+TIX	tickets
 TIYIN	100 tiyin equal 1 som in Uzbekistan
 TIYINS	=TIYIN
+TIZZ	a state of worry
+TIZZES	=TIZZ
 TIZZIES	=TIZZY
 TIZZY	an excited state of agitation
+TO	in the direction of
 TOAD	any of various tailless stout-bodied amphibians with long hind limbs for leaping
 TOADFISH	bottom-dwelling fish having scaleless slimy skin and a broad thick head with a wide mouth
 TOADFLAX	common European perennial having showy yellow and orange flowers
 TOADIED	=TOADY
 TOADIES	=TOADY
+TOADLESS	without toad
+TOADLIKE	like toad
 TOADS	=TOAD
 TOADSTOOL	common name for an inedible or poisonous agaric (contrasting with the edible mushroom)
 TOADY	a person who tries to please someone in order to gain a personal advantage
 TOADYING	=TOADY
 TOADYISH	attempting to win favor from influential people by flattery
+TOADYISM	flattery to win favor
+TOADYISMS	=TOADYISM
 TOAST	slices of bread that have been toasted|make brown and crisp by heating
 TOASTED	=TOAST
 TOASTER	a machine for toasting bread
 TOASTERS	=TOASTER
+TOASTIE	a toasted sandwich
+TOASTIER	=TOASTIE
+TOASTIES	=TOASTIE
+TOASTIEST	=TOASTIE
 TOASTING	=TOAST
-TOASTINGS	=TOASTING
+TOASTINGS	=TOAST
 TOASTS	=TOAST
+TOASTY	=TOAST
 TOBACCO	leaves of the tobacco plant dried and prepared for smoking or ingestion
 TOBACCOES	=TOBACCO
 TOBACCOS	=TOBACCO
@@ -2055,9 +2373,15 @@ TOBIES	=TOBY
 TOBOGGAN	a long narrow sled without runners
 TOBOGGANS	=TOBOGGAN
 TOBY	a drinking mug in the shape of a stout man wearing a three-cornered hat
+TOC	the letter T, in an old signaling code
 TOCCATA	a baroque musical composition with full chords and rapid elaborate runs in a rhythmically free style
 TOCCATAS	=TOCCATA
+TOCK	the second sound of a clock
+TOCKED	=TOCK
+TOCKING	=TOCK
+TOCKS	=TOCK
 TOCOLOGY	the branch of medicine dealing with childbirth and care of the mother
+TOCS	=TOC
 TOCSIN	the sound of an alarm (usually a bell)
 TOCSINS	=TOCSIN
 TOD	a unit of weight for wool equal to about 28 pounds
@@ -2084,9 +2408,13 @@ TOEHOLD	a relatively insignificant position from which future progress might be 
 TOEHOLDS	=TOEHOLD
 TOEING	=TOE
 TOELESS	lacking a toe or toes
+TOELIKE	like toe
 TOENAIL	the nail at the end of a toe
 TOENAILED	=TOENAIL
 TOENAILS	=TOENAIL
+TOERAG	a nasty person, in Britain
+TOERAGGER	=TOERAG
+TOERAGS	=TOERAG
 TOES	=TOE
 TOETOE	tall grass of New Zealand grown for plumelike flower heads
 TOETOES	=TOETOE
@@ -2096,10 +2424,11 @@ TOFFEES	=TOFFEE
 TOFFIES	=TOFFY
 TOFFS	=TOFF
 TOFFY	caramelized sugar cooled in thin sheets
-TOFU	cheeselike food made of curdled soybean milk
+TOFU	soft white food made from soybeans
 TOFUS	=TOFU
 TOG	provide with clothes or put clothes on
 TOGA	a one-piece cloak worn by men in ancient Rome
+TOGAED	=TOGA
 TOGAS	=TOGA
 TOGED	=TOG
 TOGETHER	in contact with each other or in proximity|assembled in one place
@@ -2115,11 +2444,14 @@ TOILED	=TOIL
 TOILER	one who works strenuously
 TOILERS	=TOILER
 TOILET	a room or building equipped with one or more toilets
+TOILETED	=TOILET
+TOILETING	=TOILET
 TOILETRY	artifacts used in making your toilet (washing and taking care of your body)
 TOILETS	=TOILET
 TOILETTE	the act of dressing and preparing yourself
 TOILETTES	=TOILETTE
 TOILING	doing arduous or unpleasant work
+TOILINGS	=TOIL
 TOILS	=TOIL
 TOILSOME	characterized by effort to the point of exhaustion
 TOING	=TOE
@@ -2129,10 +2461,15 @@ TOKAMAK	a doughnut-shaped chamber used in fusion research
 TOKAMAKS	=TOKAMAK
 TOKAY	Hungarian wine made from Tokay grapes
 TOKAYS	=TOKAY
-TOKE	a puff of a marijuana or hashish cigarette
+TOKE	a puff on a cigarette
+TOKED	=TOKE
 TOKEN	an individual instance of a type of symbol
+TOKENISM	doing the least possible for show
+TOKENISMS	=TOKENISM
 TOKENS	=TOKEN
+TOKER	=TOKE
 TOKES	=TOKE
+TOKING	=TOKE
 TOLBOOTH	a booth at a tollgate where the toll collector collects tolls
 TOLBOOTHS	=TOLBOOTH
 TOLD	=TELL
@@ -2146,8 +2483,10 @@ TOLERANT	showing respect for the rights or opinions or practices of others
 TOLERATE	put up with something or somebody unpleasant
 TOLERATED	=TOLERATE
 TOLERATES	=TOLERATE
+TOLERATOR	=TOLERATE
 TOLES	=TOLE
 TOLL	a fee levied for the use of roads or bridges (used for maintenance)
+TOLLABLE	=TOLL
 TOLLBAR	a gate or bar across a toll bridge or toll road which is lifted when the toll is paid
 TOLLBARS	=TOLLBAR
 TOLLBOOTH	a booth at a tollgate where the toll collector collects tolls
@@ -2158,9 +2497,12 @@ TOLLGATE	a gate or bar across a toll bridge or toll road which is lifted when th
 TOLLGATES	=TOLLGATE
 TOLLHOUSE	a booth at a tollgate where the toll collector collects tolls
 TOLLING	=TOLL
+TOLLINGS	=TOLL
 TOLLMAN	someone employed to collect tolls
 TOLLMEN	=TOLLMAN
 TOLLS	=TOLL
+TOLLWAY	a road you pay to use
+TOLLWAYS	=TOLLWAY
 TOLU	aromatic yellowish brown balsam from the tolu balsam tree used especially in cough syrups
 TOLUENE	a colorless flammable liquid obtained from petroleum or coal tar
 TOLUENES	=TOLUENE
@@ -2178,6 +2520,10 @@ TOMBAC	an alloy of copper and zinc used to imitate gold in cheap jewelry and for
 TOMBACS	=TOMBAC
 TOMBAK	an alloy of copper and zinc used to imitate gold in cheap jewelry and for gilding
 TOMBAKS	=TOMBAK
+TOMBED	=TOMB
+TOMBING	=TOMB
+TOMBLESS	without tomb
+TOMBLIKE	like tomb
 TOMBOLA	a lottery in which tickets are drawn from a revolving drum
 TOMBOLAS	=TOMBOLA
 TOMBOY	a girl who behaves in a boyish manner
@@ -2207,15 +2553,22 @@ TOMTITS	=TOMTIT
 TON	a United States unit of weight equivalent to 2000 pounds
 TONAL	employing variations in pitch to distinguish meanings of otherwise similar words
 TONALITY	any of 24 major or minor diatonic scales that provide the tonal framework for a piece of music
+TONALLY	=TONAL
 TONE	the quality of a person’s voice|a pitch or change in pitch of the voice that serves to distinguish words in tonal languages
+TONEARM	the arm of a record player
+TONEARMS	=TONEARM
 TONED	having or characterized or distinguished by tone or a specific tone
 TONELESS	lacking in tone or expression
 TONER	a solution containing chemicals that can change the color of a photographic print
 TONERS	=TONER
 TONES	=TONE
+TONG	one arm of a tool for gripping things
 TONGA	a monarchy on a Polynesian archipelago in the South Pacific
 TONGAS	=TONGA
-TONGS	any of various devices for taking hold of objects
+TONGED	=TONG
+TONGER	=TONG
+TONGING	=TONG
+TONGS	=TONG
 TONGUE	a mobile mass of muscular tissue covered with mucous membrane and located in the oral cavity|a human written or spoken language used by a community
 TONGUED	provided with or resembling a tongue
 TONGUES	=TONGUE
@@ -2223,6 +2576,8 @@ TONGUING	=TONGUE
 TONIC	lime- or lemon-flavored carbonated water containing quinine
 TONICITY	the elastic tension of living muscles, arteries, etc. that facilitate response to stimuli
 TONICS	=TONIC
+TONIER	=TON
+TONIEST	=TON
 TONIGHT	during the night of the present day|the present or immediately coming night
 TONIGHTS	=TONIGHT
 TONING	=TONE
@@ -2244,14 +2599,23 @@ TONTINE	a form of life insurance whereby on the death or default of a participan
 TONTINES	=TONTINE
 TONUS	the elastic tension of living muscles, arteries, etc. that facilitate response to stimuli
 TONUSES	=TONUS
+TONY	=TON
 TOO	to a degree exceeding normal or proper limits|in addition
 TOOK	=TAKE
 TOOL	an implement used in the practice of a vocation|the means whereby some act is accomplished
+TOOLBAR	a row of buttons on a screen
+TOOLBARS	=TOOLBAR
 TOOLBOX	a box or chest or cabinet for holding hand tools
 TOOLBOXES	=TOOLBOX
 TOOLED	=TOOL
+TOOLER	=TOOL
+TOOLERS	=TOOL
 TOOLHOUSE	a shed for storing tools
 TOOLING	=TOOL
+TOOLINGS	=TOOL
+TOOLKIT	a set of tools
+TOOLKITS	=TOOLKIT
+TOOLLESS	without tool
 TOOLMAKER	someone skilled in making or repairing tools
 TOOLS	=TOOL
 TOOLSHED	a shed for storing tools
@@ -2261,11 +2625,14 @@ TOONS	=TOON
 TOOSHIE	the fleshy part of the human body that you sit on
 TOOT	a blast of a horn
 TOOTED	=TOOT
+TOOTER	=TOOT
+TOOTERS	=TOOT
 TOOTH	hard bonelike structures in the jaws of vertebrates
 TOOTHACHE	an ache localized in or around a tooth
 TOOTHED	having teeth especially of a certain number or type
 TOOTHIER	=TOOTHY
 TOOTHIEST	=TOOTHY
+TOOTHILY	=TOOTHY
 TOOTHLESS	lacking teeth
 TOOTHLIKE	resembling a tooth
 TOOTHPICK	pick consisting of a small strip of wood or plastic
@@ -2279,6 +2646,8 @@ TOOTLED	=TOOTLE
 TOOTLES	=TOOTLE
 TOOTLING	=TOOTLE
 TOOTS	=TOOT
+TOOTSIE	a toe or foot
+TOOTSIES	=TOOTSIE
 TOP	the upper part of anything|the highest or uppermost side of anything
 TOPAZ	a yellow quartz
 TOPAZES	=TOPAZ
@@ -2289,7 +2658,7 @@ TOPED	=TOP
 TOPEE	a lightweight hat worn in tropical countries for protection from the sun
 TOPEES	=TOPEE
 TOPER	=TOP
-TOPERS	=TOPER
+TOPERS	=TOP
 TOPES	=TOPE
 TOPHUS	a deposit of urates around a joint or in the external ear
 TOPI	a lightweight hat worn in tropical countries for protection from the sun
@@ -2315,10 +2684,10 @@ TOPONYMS	=TOPONYM
 TOPONYMY	the nomenclature of regional anatomy
 TOPPED	having a top of a specified character
 TOPPER	=TOP
-TOPPERS	=TOPPER
+TOPPERS	=TOP
 TOPPING	=TOP
 TOPPINGLY	(used as an intensifier) extremely well
-TOPPINGS	=TOPPING
+TOPPINGS	=TOP
 TOPPLE	fall down, as if collapsing
 TOPPLED	=TOPPLE
 TOPPLES	=TOPPLE
@@ -2341,12 +2710,14 @@ TORCH	a light usually carried in the hand
 TORCHED	=TORCH
 TORCHES	=TORCH
 TORCHING	=TORCH
+TORCHLIKE	like torch
 TORE	=TEAR
 TOREADOR	someone who fights bulls
 TOREADORS	=TOREADOR
 TORERO	a matador or one of the supporting team during a bull fight
 TOREROS	=TORERO
-TORES	=TORE
+TORES	=TEAR
+TORI	=TORUS
 TORIES	=TORY
 TORMENT	unbearable physical pain
 TORMENTED	experiencing intense pain especially mental pain
@@ -2373,7 +2744,9 @@ TORPIDLY	in a daze
 TORPOR	a state of motor and mental inactivity with a partial suspension of sensibility
 TORPORS	=TORPOR
 TORQUE	a twisting force
+TORQUED	=TORQUE
 TORQUES	=TORQUE
+TORQUING	=TORQUE
 TORR	a unit of pressure equal to 0.001316 atmosphere
 TORRENT	a heavy rain
 TORRENTS	=TORRENT
@@ -2381,6 +2754,7 @@ TORRID	characterized by intense emotion
 TORRIDER	=TORRID
 TORRIDEST	=TORRID
 TORRIDITY	extreme heat
+TORRIDLY	=TORRID
 TORRS	=TORR
 TORS	=TOR
 TORSION	a tortuous and twisted shape or position
@@ -2418,6 +2792,7 @@ TOSS	throw or toss with a light motion|lightly throw to see which side comes up
 TOSSED	=TOSS
 TOSSES	=TOSS
 TOSSING	=TOSS
+TOSSINGS	=TOSS
 TOSSUP	an unpredictable phenomenon
 TOSSUPS	=TOSSUP
 TOSTADA	a flat tortilla with various fillings piled on it
@@ -2474,26 +2849,31 @@ TOUCH	make physical contact with, come in contact with|the event of something co
 TOUCHABLE	perceptible by the senses especially the sense of touch
 TOUCHBACK	a play in which the opposing team has kicked the football into your end zone
 TOUCHDOWN	a score in American football
+TOUCHE	said when someone makes a good point
 TOUCHED	=TOUCH
-TOUCHER	a person who causes or allows a part of the body to come in contact with someone or something
-TOUCHERS	=TOUCHER
-TOUCHES	=TOUCH
+TOUCHER	=TOUCHE
+TOUCHERS	=TOUCHE
+TOUCHES	=TOUCHE
 TOUCHIER	=TOUCHY
 TOUCHIEST	=TOUCHY
 TOUCHILY	in a touchy manner
 TOUCHING	arousing affect
 TOUCHINGS	=TOUCHING
+TOUCHLESS	without touch
 TOUCHLINE	either of the sidelines in soccer or rugby
 TOUCHWOOD	material for starting a fire
 TOUCHY	quick to take offense
 TOUGH	not given to gentleness or sentimentality|very difficult
+TOUGHED	=TOUGH
 TOUGHEN	make tough or tougher
 TOUGHENED	=TOUGHEN
+TOUGHENER	=TOUGHEN
 TOUGHENS	=TOUGHEN
 TOUGHER	=TOUGH
 TOUGHEST	=TOUGH
 TOUGHIE	an aggressive and violent young criminal
 TOUGHIES	=TOUGHIE
+TOUGHING	=TOUGH
 TOUGHLY	in a ruggedly tough manner
 TOUGHNESS	enduring strength and energy
 TOUGHS	=TOUGH
@@ -2507,6 +2887,7 @@ TOURED	=TOUR
 TOURER	someone who travels for pleasure
 TOURERS	=TOURER
 TOURING	=TOUR
+TOURINGS	=TOUR
 TOURISM	the business of providing services to tourists
 TOURISMS	=TOURISM
 TOURIST	someone who travels for pleasure
@@ -2534,11 +2915,14 @@ TOVARISCH	a comrade (especially in Russian communism)
 TOW	the act of hauling something (as a vehicle) by means of a hitch or rope
 TOWAGE	the act of hauling something (as a vehicle) by means of a hitch or rope
 TOWAGES	=TOWAGE
+TOWARD	in the direction of
+TOWARDS	in the direction of
 TOWBOAT	a powerful small boat designed to pull or push larger ships
 TOWBOATS	=TOWBOAT
 TOWED	=TOW
 TOWEL	a rectangular piece of absorbent cloth (or paper) for drying or wiping
 TOWELED	=TOWEL
+TOWELETTE	a small damp paper towel
 TOWELING	any of various fabrics (linen or cotton) used to make towels
 TOWELINGS	=TOWELING
 TOWELLED	=TOWEL
@@ -2547,6 +2931,8 @@ TOWELS	=TOWEL
 TOWER	a structure taller than its diameter
 TOWERED	=TOWER
 TOWERING	=TOWER
+TOWERLESS	without tower
+TOWERLIKE	like tower
 TOWERS	=TOWER
 TOWHEAD	a person with light blond hair
 TOWHEADED	of hair color
@@ -2559,8 +2945,10 @@ TOWLINES	=TOWLINE
 TOWN	an urban area with a fixed boundary that is smaller than a city
 TOWNEE	townsman unacquainted with country life especially a slick and flashy male city dweller
 TOWNEES	=TOWNEE
+TOWNHOUSE	a tall house joined to others
 TOWNIE	resident of a college town not affiliated with the college
 TOWNIES	=TOWNY
+TOWNLESS	without town
 TOWNS	=TOWN
 TOWNSFOLK	the people living in a municipality smaller than a city
 TOWNSHIP	an administrative division of a county
@@ -2573,6 +2961,10 @@ TOWPATHS	=TOWPATH
 TOWROPE	a rope used in towing
 TOWROPES	=TOWROPE
 TOWS	=TOW
+TOXAEMIA	blood poisoning caused by bacterial toxic substances in the blood
+TOXAEMIAS	=TOXAEMIA
+TOXEMIA	blood poisoning caused by bacterial toxic substances in the blood
+TOXEMIAS	=TOXEMIA
 TOXIC	of or relating to or caused by a toxin or poison
 TOXICANT	any substance that causes injury or illness or death of a living organism
 TOXICANTS	=TOXICANT
@@ -2582,8 +2974,13 @@ TOXINS	=TOXIN
 TOXOID	a bacterial toxin that has been weakened until it is no longer toxic but is strong enough to induce the formation of antibodies and immunity to the specific disease caused by the toxin
 TOXOIDS	=TOXOID
 TOY	an artifact designed to be played with
+TOYBOY	a much younger boyfriend, in Britain
+TOYBOYS	=TOYBOY
 TOYED	=TOY
 TOYING	=TOY
+TOYINGS	=TOY
+TOYLESS	without toy
+TOYLIKE	like toy
 TOYON	ornamental evergreen treelike shrub of the Pacific coast of the United States having large white flowers and red berrylike fruits
 TOYONS	=TOYON
 TOYS	=TOY
@@ -2591,15 +2988,19 @@ TOYSHOP	shop where toys are sold
 TOYSHOPS	=TOYSHOP
 TRABEATE	not arcuate
 TRABEATED	not arcuate
+TRABECULA	rod-shaped structures of fibrous tissue that divide an organ into parts or stabilize the structure of an organ
 TRACE	follow, discover, or ascertain the course of development of something|a just detectable amount
 TRACEABLE	able to be traced to
+TRACEABLY	=TRACEABLE
 TRACED	=TRACE
+TRACELESS	without trace
 TRACER	an investigator who is employed to find missing persons or missing goods
 TRACERIES	=TRACERY
 TRACERS	=TRACER
 TRACERY	decoration consisting of an open pattern of interlacing ribs
 TRACES	=TRACE
 TRACHEA	membranous tube with cartilaginous rings that conveys inhaled air from the larynx to the bronchi
+TRACHEAE	=TRACHEA
 TRACHEAL	relating to or resembling or functioning like a trachea
 TRACHEAS	=TRACHEA
 TRACHEID	long tubular cell peculiar to xylem
@@ -2615,11 +3016,13 @@ TRACKED	=TRACK
 TRACKER	someone who tracks down game
 TRACKERS	=TRACKER
 TRACKING	=TRACK
-TRACKINGS	=TRACKING
+TRACKINGS	=TRACK
 TRACKLESS	having no tracks
 TRACKS	=TRACK
+TRACKSUIT	loose warm clothes for sport
 TRACT	an extended area of land|a system of body parts that together serve some particular purpose
 TRACTABLE	easily managed (controlled or taught or molded)
+TRACTABLY	=TRACTABLE
 TRACTILE	capable of being shaped or bent or drawn out
 TRACTION	the friction between a body and the surface on which it moves
 TRACTIONS	=TRACTION
@@ -2628,8 +3031,11 @@ TRACTOR	a wheeled vehicle with large wheels
 TRACTORS	=TRACTOR
 TRACTS	=TRACT
 TRAD	traditional jazz as revived in the 1950s
+TRADABLE	=TRADE
 TRADE	the commercial exchange of goods and services|the skilled practice of a practical occupation
+TRADEABLE	=TRADE
 TRADED	=TRADE
+TRADELESS	without trade
 TRADEMARK	a distinctive characteristic or attribute
 TRADEOFF	an exchange that occurs as a compromise
 TRADEOFFS	=TRADEOFF
@@ -2659,14 +3065,17 @@ TRAGOPAN	brilliantly colored Asian pheasant having wattles and two fleshy proces
 TRAGOPANS	=TRAGOPAN
 TRAGUS	a small cartilaginous flap in front of the external opening of the ear
 TRAIL	to lag or linger behind|a track or mark left by something that has passed
+TRAILABLE	=TRAIL
 TRAILED	=TRAIL
 TRAILER	a cart pulled by another vehicle|a short advert for a film
 TRAILERED	=TRAILER
 TRAILERS	=TRAILER
 TRAILHEAD	the beginning of a trail
 TRAILING	=TRAIL
+TRAILLESS	without trail
 TRAILS	=TRAIL
 TRAIN	public transport provided by a line of railway cars coupled together and drawn by a locomotive|create by training and teaching
+TRAINABLE	=TRAIN
 TRAINBAND	a company of militia in England or America from the 16th century to the 18th century
 TRAINED	shaped or conditioned or disciplined by training
 TRAINEE	someone who is being trained
@@ -2675,6 +3084,7 @@ TRAINER	a person who coaches people or animals
 TRAINERS	=TRAINER
 TRAINING	activity leading to skilled behavior
 TRAININGS	=TRAINING
+TRAINLESS	without train
 TRAINLOAD	quantity that can be carried by a train
 TRAINMAN	an employee of a railroad
 TRAINMEN	=TRAINMAN
@@ -2703,6 +3113,7 @@ TRAMPED	=TRAMP
 TRAMPER	someone who walks with a heavy noisy gait or who stamps on the ground
 TRAMPERS	=TRAMPER
 TRAMPING	=TRAMP
+TRAMPINGS	=TRAMP
 TRAMPLE	tread or stomp heavily or roughly
 TRAMPLED	=TRAMPLE
 TRAMPLER	someone who injures by trampling
@@ -2720,6 +3131,7 @@ TRANCHE	a portion of something (especially money)
 TRANCHES	=TRANCHE
 TRANCING	=TRANCE
 TRANQUIL	(of a body of water) free from disturbance by heavy waves
+TRANS	living as a different gender from that given at birth
 TRANSACT	conduct business
 TRANSACTS	=TRANSACT
 TRANSCEND	be greater in scope or size than some standard
@@ -2728,6 +3140,7 @@ TRANSECT	cut across or divide transversely
 TRANSECTS	=TRANSECT
 TRANSEPT	structure forming the transverse part of a cruciform church
 TRANSEPTS	=TRANSEPT
+TRANSES	=TRANS
 TRANSEUNT	of a mental act
 TRANSFER	the act of moving something from one location to another|transfer somebody to a different position or location of work
 TRANSFERS	=TRANSFER
@@ -2763,6 +3176,8 @@ TRAPEZIUM	a quadrilateral with no parallel sides
 TRAPEZIUS	either of two flat triangular muscles of the shoulder and upper back that are involved in moving the shoulders and arms
 TRAPEZOID	a quadrilateral with two parallel sides
 TRAPING	=TRAP
+TRAPLIKE	like trap
+TRAPPABLE	=TRAP
 TRAPPED	forced to turn and face attackers
 TRAPPER	someone who sets traps for animals (usually to obtain their furs)
 TRAPPERS	=TRAPPER
@@ -2770,12 +3185,15 @@ TRAPPING	stable gear consisting of a decorated covering for a horse, especially 
 TRAPPINGS	=TRAPPING
 TRAPS	=TRAP
 TRASH	worthless material that is to be disposed of
+TRASHCAN	a container for trash
+TRASHCANS	=TRASHCAN
 TRASHED	=TRASH
 TRASHES	=TRASH
 TRASHIER	=TRASHY
 TRASHIEST	=TRASHY
 TRASHING	=TRASH
 TRASHY	cheap and inferior
+TRATTORIA	a small Italian restaurant
 TRAUMA	any physical damage to the body caused by violence or accident or fracture etc.
 TRAUMAS	=TRAUMA
 TRAUMATIC	of or relating to a physical injury or wound to the body
@@ -2816,10 +3234,14 @@ TREACLIER	=TREACLY
 TREACLY	overly sweet
 TREAD	put down or press the foot, place the foot|tread or stomp heavily or roughly
 TREADED	=TREAD
+TREADER	=TREAD
+TREADERS	=TREAD
 TREADING	=TREAD
+TREADINGS	=TREAD
 TREADLE	a lever that is operated with the foot
 TREADLED	=TREADLE
 TREADLES	=TREADLE
+TREADLESS	without tread
 TREADLING	=TREADLE
 TREADMILL	an exercise device consisting of an endless belt on which a person can walk or jog without changing place
 TREADS	=TREAD
@@ -2831,11 +3253,13 @@ TREASURER	an officer charged with receiving and disbursing funds
 TREASURES	=TREASURE
 TREASURY	the funds of a government or institution or individual
 TREAT	interact in a certain way|subject to a process or treatment, with the aim of readying for some purpose, improving, or remedying a condition
+TREATABLE	=TREAT
 TREATED	subjected to a physical (or chemical) treatment or action or agent
 TREATER	someone who negotiates (confers with others in order to reach a settlement)
 TREATERS	=TREATER
 TREATIES	=TREATY
 TREATING	=TREAT
+TREATINGS	=TREAT
 TREATISE	a formal exposition
 TREATISES	=TREATISE
 TREATMENT	care provided to improve a situation|the management of someone or something
@@ -2845,6 +3269,7 @@ TREBLE	having or denoting a high range
 TREBLED	=TREBLE
 TREBLES	=TREBLE
 TREBLING	=TREBLE
+TREBLY	=TREBLE
 TREBUCHET	an engine that provided medieval artillery used during sieges
 TREBUCKET	an engine that provided medieval artillery used during sieges
 TREE	a tall perennial woody plant having a main trunk and branches forming a distinct elevated crown
@@ -2853,6 +3278,7 @@ TREEFROG	a small frog that lives in trees
 TREEING	=TREE
 TREELESS	not wooded
 TREELIKE	resembling a tree in form and branching structure
+TREELINE	the height above which no trees grow
 TREENAIL	a wooden peg that is used to fasten timbers in shipbuilding
 TREENAILS	=TREENAIL
 TREES	=TREE
@@ -2900,10 +3326,12 @@ TRENCHING	=TRENCH
 TREND	a general direction in which something tends to move
 TRENDED	=TREND
 TRENDIER	=TRENDY
+TRENDIES	=TRENDY
 TRENDIEST	=TRENDY
+TRENDILY	=TRENDY
 TRENDING	=TREND
 TRENDS	=TREND
-TRENDY	in accord with the latest fad
+TRENDY	very fashionable
 TRENTAL	a drug (trade name Trental) used to treat claudication
 TRENTALS	=TRENTAL
 TREPAN	a surgical instrument used to remove sections of bone from the skull
@@ -2924,19 +3352,26 @@ TRESTLES	=TRESTLE
 TREWS	(used in the plural) tight-fitting trousers
 TREY	the cardinal number that is the sum of one and one and one
 TREYS	=TREY
+TRIABLE	=TRY
 TRIAD	the cardinal number that is the sum of one and one and one
 TRIADS	=TRIAD
 TRIAGE	sorting and allocating aid on the basis of need for or likely benefit from medical treatment or food
 TRIAGES	=TRIAGE
 TRIAL	the act of testing something
+TRIALED	=TRIAL
+TRIALING	=TRIAL
+TRIALLED	=TRIAL
+TRIALLING	=TRIAL
 TRIALS	=TRIAL
 TRIANGLE	a three-sided polygon
 TRIANGLES	=TRIANGLE
 TRIASSIC	from 230 million to 190 million years ago
+TRIATHLON	a race of swimming, cycling and running
 TRIAZINE	any of three isomeric compounds having three carbon and three nitrogen atoms in a six-membered ring
 TRIAZINES	=TRIAZINE
 TRIBAL	relating to or characteristic of a tribe
 TRIBALISM	the state of living together in tribes
+TRIBALLY	=TRIBAL
 TRIBE	a social division of (usually preliterate) people
 TRIBES	=TRIBE
 TRIBESMAN	someone who lives in a tribe
@@ -2968,9 +3403,11 @@ TRICKIER	=TRICKY
 TRICKIEST	=TRICKY
 TRICKILY	in an artful manner
 TRICKING	=TRICK
+TRICKINGS	=TRICK
 TRICKLE	run or flow slowly, as in drops or in an unsteady stream
 TRICKLED	=TRICKLE
 TRICKLES	=TRICKLE
+TRICKLESS	without trick
 TRICKLING	=TRICKLE
 TRICKS	=TRICK
 TRICKSIER	=TRICKSY
@@ -3001,6 +3438,8 @@ TRIENNIAL	the 300th anniversary (or the celebration of it)
 TRIER	one (as a judge) who examines and settles a case
 TRIERS	=TRIER
 TRIES	=TRY
+TRIFECTA	a bet on the first three, in order
+TRIFECTAS	=TRIFECTA
 TRIFID	divided into three lobes
 TRIFLE	a cold pudding made of layers of sponge cake spread with fruit or jelly
 TRIFLED	=TRIFLE
@@ -3008,7 +3447,8 @@ TRIFLER	one who behaves lightly or not seriously
 TRIFLERS	=TRIFLER
 TRIFLES	=TRIFLE
 TRIFLING	=TRIFLE
-TRIFLINGS	=TRIFLING
+TRIFLINGS	=TRIFLE
+TRIFOCALS	glasses with three strengths of lens
 TRIFOLIUM	any leguminous plant having leaves divided into three leaflets
 TRIG	the mathematics of triangles and trigonometric functions
 TRIGGER	lever that activates the firing mechanism of a gun|put in motion or move to act
@@ -3029,7 +3469,7 @@ TRILBYS	=TRILBY
 TRILL	a note that alternates rapidly with another note a semitone above it
 TRILLED	=TRILL
 TRILLING	=TRILL
-TRILLINGS	=TRILLING
+TRILLINGS	=TRILL
 TRILLION	a very large indefinite number (usually hyperbole)
 TRILLIONS	=TRILLION
 TRILLIUM	any liliaceous plant of the genus Trillium having a whorl of three leaves at the top of the stem with a single three-petaled flower
@@ -3044,12 +3484,12 @@ TRIM	remove the edges from and cut down to the desired size
 TRIMARAN	a fast sailboat with 3 parallel hulls
 TRIMARANS	=TRIMARAN
 TRIMER	=TRIM
-TRIMERS	=TRIMER
+TRIMERS	=TRIM
 TRIMESTER	a period of three months
 TRIMLY	in a trim manner
 TRIMMED	=TRIM
 TRIMMER	=TRIM
-TRIMMERS	=TRIMMER
+TRIMMERS	=TRIM
 TRIMMEST	=TRIM
 TRIMMING	the act of adding decoration
 TRIMMINGS	=TRIMMING
@@ -3067,6 +3507,8 @@ TRIODE	a thermionic vacuum tube having three electrodes
 TRIODES	=TRIODE
 TRIOLEIN	a naturally occurring glyceride of oleic acid that is found in fats and oils
 TRIOLEINS	=TRIOLEIN
+TRIOR	=TRY
+TRIORS	=TRY
 TRIOS	=TRIO
 TRIOSE	any monosaccharide sugar containing three atoms of carbon per molecule
 TRIOSES	=TRIOSE
@@ -3082,8 +3524,9 @@ TRIPLET	the cardinal number that is the sum of one and one and one
 TRIPLETS	=TRIPLET
 TRIPLEX	having three units or components or elements
 TRIPLING	=TRIPLE
-TRIPLINGS	=TRIPLING
+TRIPLINGS	=TRIPLE
 TRIPLOID	of a cell or organism having three complete sets of chromosomes
+TRIPLY	=TRIPLE
 TRIPOD	a three-legged rack used for support
 TRIPODS	=TRIPOD
 TRIPOLI	a weathered and decomposed siliceous limestone
@@ -3094,9 +3537,12 @@ TRIPPED	=TRIP
 TRIPPER	someone who has taken a psychedelic drug and is undergoing hallucinations
 TRIPPERS	=TRIPPER
 TRIPPING	=TRIP
+TRIPPINGS	=TRIP
 TRIPS	=TRIP
 TRIPTYCH	art consisting of a painting or carving on three panels
 TRIPTYCHS	=TRIPTYCH
+TRIPWIRE	a wire that sets off a trap
+TRIPWIRES	=TRIPWIRE
 TRIREME	ancient Greek or Roman galley or warship having three tiers of oars on each side
 TRIREMES	=TRIREME
 TRISECT	cut in three
@@ -3126,6 +3572,7 @@ TRITONS	=TRITON
 TRIUMPH	a successful ending of a struggle or contest|the exultation of victory
 TRIUMPHAL	relating to or celebrating a triumph
 TRIUMPHED	=TRIUMPH
+TRIUMPHER	=TRIUMPH
 TRIUMPHS	=TRIUMPH
 TRIUMVIR	one of a group of three sharing public administration or civil authority especially in ancient Rome
 TRIUMVIRS	=TRIUMVIR
@@ -3153,20 +3600,24 @@ TRODDEN	=TREAD
 TROIKA	a Russian carriage pulled by three horses abreast
 TROIKAS	=TROIKA
 TROJAN	a program that appears desirable but actually contains something harmful
-TROLL	a supernatural creature that is supposed to live in caves or in the mountains
+TROLL	a giant or dwarf in Norse tales
 TROLLED	=TROLL
-TROLLER	a fisherman who uses a hook and line
-TROLLERS	=TROLLER
+TROLLER	=TROLL
+TROLLERS	=TROLL
 TROLLEY	a wheeled vehicle that runs on rails and is propelled by electricity
 TROLLEYS	=TROLLEY
 TROLLING	=TROLL
-TROLLINGS	=TROLLING
+TROLLINGS	=TROLL
 TROLLIUS	perennial herbs of north temperate regions: globeflowers
 TROLLOP	a dirty untidy woman
 TROLLOPS	=TROLLOP
 TROLLS	=TROLL
 TROMBONE	a brass instrument consisting of a long tube whose length can be varied by a U-shaped slide
 TROMBONES	=TROMBONE
+TROMP	walk heavily
+TROMPED	=TROMP
+TROMPING	=TROMP
+TROMPS	=TROMP
 TROOP	a group of soldiers|a cavalry unit corresponding to an infantry company
 TROOPED	=TROOP
 TROOPER	a soldier in a motorized army unit
@@ -3184,6 +3635,7 @@ TROPICAL	relating to or situated in or characteristic of the tropics
 TROPICS	=TROPIC
 TROPISM	an involuntary orienting response
 TROPISMS	=TROPISM
+TROPPO	too much, in music
 TROT	run at a moderately swift pace
 TROTH	a mutual promise to marry
 TROTHS	=TROTH
@@ -3194,6 +3646,7 @@ TROTTED	=TROT
 TROTTER	foot of a pig or sheep especially one used as food
 TROTTERS	=TROTTER
 TROTTING	=TROT
+TROTTINGS	=TROT
 TROUBLE	a source of difficulty|an angry disturbance
 TROUBLED	characterized by or indicative of distress or affliction or danger or need
 TROUBLER	someone who deliberately stirs up trouble
@@ -3205,12 +3658,16 @@ TROUGH	a narrow depression (as in the earth or between ocean waves or in the oce
 TROUGHS	=TROUGH
 TROUNCE	beat severely with a whip or rod
 TROUNCED	=TROUNCE
+TROUNCER	=TROUNCE
+TROUNCERS	=TROUNCE
 TROUNCES	=TROUNCE
 TROUNCING	=TROUNCE
 TROUPE	organization of performers and associated personnel (especially theatrical)
+TROUPED	=TROUPE
 TROUPER	a person who is reliable and uncomplaining and hard working
 TROUPERS	=TROUPER
 TROUPES	=TROUPE
+TROUPING	=TROUPE
 TROUSER	a garment (or part of a garment) designed for or relating to trousers
 TROUSERED	dressed in trousers
 TROUSERS	a garment extending from the waist to the knee or ankle, covering each leg separately
@@ -3219,25 +3676,34 @@ TROUT	flesh of any of several primarily freshwater game and food fishes
 TROUTS	=TROUT
 TROVE	treasure of unknown ownership found hidden (usually in the earth)
 TROVES	=TROVE
+TROW	believe, in old writing
+TROWED	=TROW
 TROWEL	a small hand tool with a handle and flat metal blade
 TROWELED	=TROWEL
 TROWELING	=TROWEL
 TROWELLED	=TROWEL
 TROWELS	=TROWEL
+TROWING	=TROW
+TROWS	=TROW
 TROY	a system of weights used for precious metals and gemstones
 TROYS	=TROY
 TRUANCIES	=TRUANCY
 TRUANCY	failure to attend (especially school)
 TRUANT	one who is absent from school without permission
+TRUANTED	=TRUANT
+TRUANTING	=TRUANT
 TRUANTS	=TRUANT
 TRUCE	a state of peace agreed to between opponents so they can discuss peace terms
 TRUCES	=TRUCE
 TRUCK	an automotive vehicle suitable for hauling
+TRUCKABLE	=TRUCK
 TRUCKAGE	a fee charged for transporting goods by truckage
 TRUCKAGES	=TRUCKAGE
 TRUCKED	=TRUCK
 TRUCKER	someone who drives a truck as an occupation
 TRUCKERS	=TRUCKER
+TRUCKIE	a truck driver, in Australia
+TRUCKIES	=TRUCKIE
 TRUCKING	the activity of transporting goods by truck
 TRUCKINGS	=TRUCKING
 TRUCKLE	a low bed to be slid under a higher bed
@@ -3246,6 +3712,7 @@ TRUCKLER	someone who humbles himself as a sign of respect
 TRUCKLERS	=TRUCKLER
 TRUCKLES	=TRUCKLE
 TRUCKLING	=TRUCKLE
+TRUCKLOAD	as much as a truck can carry
 TRUCKS	=TRUCK
 TRUCULENT	defiantly aggressive
 TRUDGE	walk heavily and firmly, as when weary, or through mud
@@ -3254,6 +3721,7 @@ TRUDGER	someone who walks in a laborious heavy-footed manner
 TRUDGERS	=TRUDGER
 TRUDGES	=TRUDGE
 TRUDGING	=TRUDGE
+TRUDGINGS	=TRUDGE
 TRUE	consistent with fact or reality
 TRUED	=TRUE
 TRUEING	=TRUE
@@ -3265,6 +3733,8 @@ TRUES	=TRUE
 TRUEST	=TRUE
 TRUFFLE	any of various highly prized edible subterranean fungi of the genus Tuber
 TRUFFLES	=TRUFFLE
+TRUG	a shallow wooden garden basket
+TRUGS	=TRUG
 TRUING	=TRUE
 TRUISM	an obvious truth
 TRUISMS	=TRUISM
@@ -3277,7 +3747,7 @@ TRUMPETED	=TRUMPET
 TRUMPETER	a musician who plays the trumpet or cornet
 TRUMPETS	=TRUMPET
 TRUMPING	=TRUMP
-TRUMPINGS	=TRUMPING
+TRUMPINGS	=TRUMP
 TRUMPS	=TRUMP
 TRUNCATE	replace a corner by a plane
 TRUNCATED	=TRUNCATE
@@ -3285,10 +3755,14 @@ TRUNCATES	=TRUNCATE
 TRUNCHEON	a short stout club used primarily by policemen
 TRUNDLE	move heavily
 TRUNDLED	=TRUNDLE
+TRUNDLER	=TRUNDLE
+TRUNDLERS	=TRUNDLE
 TRUNDLES	=TRUNDLE
 TRUNDLING	=TRUNDLE
 TRUNK	the main stem of a tree|luggage consisting of a large strong case used when traveling or for storage
 TRUNKFISH	any of numerous small tropical fishes having body and head encased in bony plates
+TRUNKING	=TRUNK
+TRUNKLESS	without trunk
 TRUNKS	=TRUNK
 TRUNNEL	a wooden peg that is used to fasten timbers in shipbuilding
 TRUNNELS	=TRUNNEL
@@ -3297,6 +3771,7 @@ TRUSSED	=TRUSS
 TRUSSES	=TRUSS
 TRUSSING	=TRUSS
 TRUST	have confidence or faith in|allow without fear
+TRUSTABLE	=TRUST
 TRUSTED	(of persons) worthy of trust or confidence
 TRUSTEE	a person to whom legal title to property is entrusted to use for another’s benefit
 TRUSTEES	=TRUSTEE
@@ -3307,25 +3782,37 @@ TRUSTIER	=TRUSTY
 TRUSTIES	=TRUSTY
 TRUSTIEST	=TRUSTY
 TRUSTING	=TRUST
+TRUSTLESS	without trust
 TRUSTOR	a person who creates a trust by giving real or personal property in trust to a trustee for the benefit of a beneficiary
 TRUSTORS	=TRUSTOR
 TRUSTS	=TRUST
 TRUSTY	a convict who is considered trustworthy and granted special privileges
 TRUTH	a fact that has been verified|conformity to reality or actuality
+TRUTHER	a person who doubts the official story
+TRUTHERS	=TRUTHER
 TRUTHFUL	expressing or given to expressing the truth
+TRUTHLESS	without truth
+TRUTHLIKE	like truth
 TRUTHS	=TRUTH
 TRY	make an effort or attempt
+TRYER	=TRY
+TRYERS	=TRY
 TRYING	hard to endure
+TRYINGLY	=TRYING
+TRYINGS	=TRY
 TRYOUT	trying something to find out about it
 TRYOUTS	=TRYOUT
 TRYPSIN	an enzyme of pancreatic origin
 TRYPSINS	=TRYPSIN
 TRYST	a date
+TRYSTED	=TRYST
+TRYSTING	=TRYST
 TRYSTS	=TRYST
 TSAR	a male monarch or emperor (especially of Russia prior to 1917)
 TSARINA	the wife or widow of a czar
 TSARINAS	=TSARINA
 TSARIST	of or relating to or characteristic of a czar
+TSARISTS	=TSARIST
 TSARITSA	the wife or widow of a czar
 TSARITSAS	=TSARITSA
 TSARS	=TSAR
@@ -3333,7 +3820,7 @@ TSATSKE	an attractive, unconventional woman
 TSATSKES	=TSATSKE
 TSETSE	bloodsucking African fly
 TSETSES	=TSETSE
-TSK	utter ‘tsk,’ ‘tut,’ or ‘tut-tut,’ as in disapproval
+TSK	a click of the tongue in disapproval
 TSKED	=TSK
 TSKING	=TSK
 TSKS	=TSK
@@ -3368,8 +3855,10 @@ TUBFUL	the amount that a tub will hold
 TUBFULS	=TUBFUL
 TUBING	conduit consisting of a long hollow object used to hold and conduct objects or liquids or gases
 TUBINGS	=TUBING
+TUBLIKE	like tub
 TUBS	=TUB
 TUBULAR	constituting a tube
+TUBULARLY	=TUBULAR
 TUBULE	a small tube
 TUBULES	=TUBULE
 TUCK	fit snugly into
@@ -3392,6 +3881,7 @@ TUFFETS	=TUFFET
 TUFFS	=TUFF
 TUFT	a bunch of hair or feathers or growing grass
 TUFTED	(of plants) growing in small dense clumps or tufts
+TUFTING	=TUFT
 TUFTS	=TUFT
 TUG	pull hard
 TUGBOAT	a powerful small boat designed to pull or push larger ships
@@ -3400,17 +3890,22 @@ TUGGED	=TUG
 TUGGER	someone who pulls or tugs or drags in an effort to move something
 TUGGERS	=TUGGER
 TUGGING	=TUG
+TUGGINGS	=TUG
 TUGHRIK	the basic unit of money in Mongolia
 TUGHRIKS	=TUGHRIK
+TUGLESS	without tug
 TUGRIK	the basic unit of money in Mongolia
 TUGRIKS	=TUGRIK
 TUGS	=TUG
+TUI	a New Zealand bird that mimics sounds
 TUILLE	armor plate that protects the hip and thigh
 TUILLES	=TUILLE
+TUIS	=TUI
 TUITION	a fee paid for instruction (especially for higher education)
 TUITIONS	=TUITION
 TULAREMIA	a highly infectious disease of rodents and sometimes transmitted to humans by ticks or flies or by handling infected animals
 TULIP	any of numerous perennial bulbous herbs having linear or broadly lanceolate leaves and usually a single showy flower
+TULIPLIKE	like tulip
 TULIPS	=TULIP
 TULIPWOOD	the variegated or showily striped ornamental wood of various tulipwood trees
 TULLE	a fine (often starched) net used for veils or tutus or gowns
@@ -3443,6 +3938,8 @@ TUMIDNESS	slight swelling of an organ or part
 TUMMIES	=TUMMY
 TUMMY	slang for a paunch
 TUMOR	an abnormal new mass of tissue that serves no purpose
+TUMORLIKE	like tumor
+TUMOROUS	like a tumor
 TUMORS	=TUMOR
 TUMOUR	an abnormal new mass of tissue that serves no purpose
 TUMOURS	=TUMOUR
@@ -3453,10 +3950,12 @@ TUMULUS	a heap of earth placed over prehistoric tombs
 TUMULUSES	=TUMULUS
 TUN	a large cask especially one holding a volume equivalent to 2 butts or 252 gals
 TUNA	tropical American prickly pear of Jamaica
+TUNABLE	=TUNE
 TUNAS	=TUNA
 TUNDRA	a vast treeless plain in the Arctic regions where the subsoil is permanently frozen
 TUNDRAS	=TUNDRA
 TUNE	a succession of notes forming a distinctive sequence
+TUNEABLE	=TUNE
 TUNED	=TUNE
 TUNEFUL	having a musical sound
 TUNEFULLY	in a melodious manner
@@ -3464,6 +3963,8 @@ TUNELESS	not having a musical sound or pleasing tune
 TUNER	someone who tunes pianos
 TUNERS	=TUNER
 TUNES	=TUNE
+TUNEUP	small repairs that make an engine run well
+TUNEUPS	=TUNEUP
 TUNG	Chinese tree bearing seeds that yield tung oil
 TUNGS	=TUNG
 TUNGSTATE	a salt of tungstic acid
@@ -3480,8 +3981,11 @@ TUNNAGE	a tax imposed on ships that enter the US
 TUNNAGES	=TUNNAGE
 TUNNEL	a passageway through or under something, usually underground
 TUNNELED	=TUNNEL
+TUNNELER	=TUNNEL
+TUNNELERS	=TUNNEL
 TUNNELING	=TUNNEL
 TUNNELLED	=TUNNEL
+TUNNELLER	=TUNNEL
 TUNNELS	=TUNNEL
 TUNNIES	=TUNNY
 TUNNY	important warm-water fatty fish of the genus Thunnus of the family Scombridae
@@ -3493,9 +3997,14 @@ TUPELO	pale soft wood of a tupelo tree especially the water gum
 TUPELOS	=TUPELO
 TUPIK	tent that is an Inuit summer dwelling
 TUPIKS	=TUPIK
+TUPLE	an ordered set of values
+TUPLES	=TUPLE
 TUPPENCE	a former United Kingdom silver coin
 TUPPENCES	=TUPPENCE
+TUPPENNY	costing two pence
 TUPS	=TUP
+TUQUE	a knitted winter hat
+TUQUES	=TUQUE
 TURACO	large brightly crested bird of Africa
 TURACOS	=TURACO
 TURACOU	large brightly crested bird of Africa
@@ -3510,20 +4019,28 @@ TURBINALS	=TURBINAL
 TURBINATE	any of the scrolled spongy bones of the nasal passages in man and other vertebrates
 TURBINE	rotary engine in which the kinetic energy of a moving fluid is converted into mechanical energy by causing a bladed rotor to rotate
 TURBINES	=TURBINE
+TURBO	a fan that gives an engine more power
 TURBOFAN	an airplane propelled by a fanjet engine
 TURBOFANS	=TURBOFAN
 TURBOJET	an airplane propelled by a fanjet engine
 TURBOJETS	=TURBOJET
 TURBOPROP	an airplane with an external propeller that is driven by a turbojet engine
+TURBOS	=TURBO
 TURBOT	flesh of a large European flatfish
 TURBOTS	=TURBOT
 TURBULENT	characterized by unrest or disorder or insubordination
+TURD	obscene terms for feces
+TURDS	=TURD
+TURDUCKEN	a chicken in a duck in a turkey
 TUREEN	large deep serving dish with a cover
 TUREENS	=TUREEN
 TURF	surface layer of ground containing a mat of grass and grass roots
 TURFED	=TURF
 TURFING	=TURF
+TURFLESS	without turf
+TURFLIKE	like turf
 TURFS	=TURF
+TURFY	=TURF
 TURGID	ostentatiously lofty in style
 TURGIDER	=TURGID
 TURGIDEST	=TURGID
@@ -3542,6 +4059,7 @@ TURMERICS	=TURMERIC
 TURMOIL	a violent disturbance
 TURMOILS	=TURMOIL
 TURN	change orientation or direction, also in the abstract sense
+TURNABLE	=TURN
 TURNABOUT	a decision to reverse an earlier decision
 TURNCOAT	a disloyal person who betrays or deserts his cause or religion or political party or friend etc.
 TURNCOATS	=TURNCOAT
@@ -3582,13 +4100,15 @@ TURPITUDE	a corrupt or depraved or degenerate act or practice
 TURPS	=TURP
 TURQUOISE	a blue to grey green mineral consisting of copper aluminum phosphate
 TURRET	a small tower extending above a building
+TURRETED	=TURRET
 TURRETS	=TURRET
 TURTLE	a slow reptile with a hard shell
 TURTLED	=TURTLE
 TURTLER	=TURTLE
-TURTLERS	=TURTLER
+TURTLERS	=TURTLE
 TURTLES	=TURTLE
 TURTLING	=TURTLE
+TURVES	=TURF
 TUSH	the fleshy part of the human body that you sit on
 TUSHERIES	=TUSHERY
 TUSHERY	writing of poor quality
@@ -3611,11 +4131,12 @@ TUSSLES	=TUSSLE
 TUSSLING	=TUSSLE
 TUSSOCK	a bunch of hair or feathers or growing grass
 TUSSOCKS	=TUSSOCK
+TUSSOCKY	=TUSSOCK
 TUSSORE	Asian moth that produces brownish silk
 TUSSORES	=TUSSORE
 TUSSUR	Asian moth that produces brownish silk
 TUSSURS	=TUSSUR
-TUT	utter ‘tsk,’ ‘tut,’ or ‘tut-tut,’ as in disapproval
+TUT	a click of the tongue in disapproval
 TUTEE	learns from a tutor
 TUTEES	=TUTEE
 TUTELAGE	teaching pupils individually (usually by a tutor hired privately)
@@ -3627,13 +4148,16 @@ TUTORED	=TUTOR
 TUTORIAL	a session of intensive tuition given by a tutor to an individual or to a small number of students
 TUTORIALS	=TUTORIAL
 TUTORING	=TUTOR
+TUTORINGS	=TUTOR
 TUTORS	=TUTOR
 TUTORSHIP	teaching pupils individually (usually by a tutor hired privately)
 TUTS	=TUT
 TUTSAN	deciduous bushy Eurasian shrub with golden yellow flowers and reddish-purple fruits from which a soothing salve is made in Spain
 TUTSANS	=TUTSAN
 TUTTED	=TUT
+TUTTI	all together, in music
 TUTTING	=TUT
+TUTTIS	=TUTTI
 TUTU	very short skirt worn by ballerinas
 TUTUS	=TUTU
 TUX	semiformal evening dress for men
@@ -3642,6 +4166,7 @@ TUXEDOED	dressed in a tuxedo
 TUXEDOES	=TUXEDO
 TUXEDOS	=TUXEDO
 TUXES	=TUX
+TWA	two, in Scotland
 TWADDLE	pretentious or silly talk or writing
 TWADDLED	=TWADDLE
 TWADDLER	someone who twaddles
@@ -3652,23 +4177,35 @@ TWAIN	two items of the same kind
 TWAINS	=TWAIN
 TWANG	a sharp vibrating sound (as of a plucked string)
 TWANGED	=TWANG
+TWANGIER	=TWANG
+TWANGIEST	=TWANG
 TWANGING	=TWANG
 TWANGS	=TWANG
+TWANGY	=TWANG
+TWAS	it was, in old writing
 TWAYBLADE	orchid having a pair of ovate leaves and a long slender raceme of green flowers sometimes tinged red-brown
 TWEAK	a squeeze with the fingers
 TWEAKED	=TWEAK
+TWEAKER	a person who makes small changes
+TWEAKERS	=TWEAKER
 TWEAKING	=TWEAK
 TWEAKS	=TWEAK
 TWEE	affectedly dainty or refined
 TWEED	thick woolen fabric used for clothing
 TWEEDIER	=TWEEDY
 TWEEDIEST	=TWEEDY
+TWEEDILY	=TWEEDY
 TWEEDLE	sing in modulation
 TWEEDLED	=TWEEDLE
 TWEEDLES	=TWEEDLE
 TWEEDLING	=TWEEDLE
 TWEEDS	=TWEED
 TWEEDY	of textiles
+TWEEN	a child almost in their teens
+TWEENED	=TWEEN
+TWEENER	=TWEEN
+TWEENING	=TWEEN
+TWEENS	=TWEEN
 TWEER	=TWEE
 TWEEST	=TWEE
 TWEET	a weak chirping sound as of a small bird
@@ -3684,12 +4221,19 @@ TWEEZERS	=TWEEZER
 TWEEZES	=TWEEZE
 TWEEZING	=TWEEZE
 TWELFTH	coming next after the eleventh and just before the thirteenth in position
+TWELFTHLY	=TWELFTH
 TWELFTHS	=TWELFTH
 TWELVE	denoting a quantity consisting of 12 items or units
 TWELVES	=TWELVE
 TWENTIES	the time of life between 20 and 30
 TWENTIETH	coming next after the nineteenth in position
 TWENTY	denoting a quantity consisting of 20 items or units
+TWERK	dance with fast hip shakes
+TWERKED	=TWERK
+TWERKING	=TWERK
+TWERKS	=TWERK
+TWERP	someone who is regarded as contemptible
+TWERPS	=TWERP
 TWICE	two times|to double the degree
 TWIDDLE	turn in a twisting or spinning motion
 TWIDDLED	=TWIDDLE
@@ -3697,12 +4241,16 @@ TWIDDLER	someone who manipulates in a nervous or unconscious manner
 TWIDDLERS	=TWIDDLER
 TWIDDLES	=TWIDDLE
 TWIDDLING	=TWIDDLE
+TWIDDLY	=TWIDDLE
 TWIG	a small branch or division of a branch (especially a terminal division)
 TWIGGED	=TWIG
+TWIGGER	=TWIG
+TWIGGERS	=TWIG
 TWIGGIER	=TWIGGY
 TWIGGIEST	=TWIGGY
 TWIGGING	=TWIG
 TWIGGY	thin as a twig
+TWIGLESS	without twig
 TWIGLIKE	thin as a twig
 TWIGS	=TWIG
 TWILIGHT	the time of day immediately following sunset
@@ -3717,7 +4265,7 @@ TWINBERRY	shrubby honeysuckle with purple flowers
 TWINE	spin, wind, or twist together
 TWINED	=TWINE
 TWINER	=TWIN
-TWINERS	=TWINER
+TWINERS	=TWIN
 TWINES	=TWINE
 TWINGE	a sudden sharp feeling
 TWINGED	=TWINGE
@@ -3725,6 +4273,7 @@ TWINGEING	=TWINGE
 TWINGES	=TWINGE
 TWINGING	=TWINGE
 TWINING	=TWINE
+TWININGS	=TWINE
 TWINJET	a jet plane propelled by two jet engines
 TWINJETS	=TWINJET
 TWINKLE	gleam or glow intermittently
@@ -3737,13 +4286,17 @@ TWINKLY	smiling with happiness or optimism
 TWINNED	=TWIN
 TWINNING	=TWIN
 TWINS	=TWIN
+TWINSET	a matching sweater and cardigan
+TWINSETS	=TWINSET
 TWIRL	turn in a twisting or spinning motion
 TWIRLED	=TWIRL
 TWIRLER	someone who twirls a baton
 TWIRLERS	=TWIRLER
 TWIRLING	=TWIRL
 TWIRLS	=TWIRL
+TWIRLY	=TWIRL
 TWIST	to move in a twisting or contorted motion, (especially when struggling)|cause (a plastic object) to assume a crooked or angular form
+TWISTABLE	=TWIST
 TWISTED	having an intended meaning altered or misrepresented
 TWISTER	a localized and violently destructive windstorm occurring over land characterized by a funnel-shaped cloud extending toward the ground
 TWISTERS	=TWISTER
@@ -3751,30 +4304,49 @@ TWISTIER	=TWISTY
 TWISTIEST	=TWISTY
 TWISTING	the act of distorting something so it seems to mean something it was not intended to mean
 TWISTINGS	=TWISTING
+TWISTOR	=TWIST
+TWISTORS	=TWIST
 TWISTS	=TWIST
 TWISTY	marked by repeated turns and bends
+TWIT	harass with persistent criticism or carping
 TWITCH	make an uncontrolled, short, jerky motion
 TWITCHED	=TWITCH
+TWITCHER	=TWITCH
+TWITCHERS	=TWITCH
 TWITCHES	=TWITCH
+TWITCHIER	=TWITCHY
 TWITCHING	=TWITCH
+TWITCHY	nervous and restless
+TWITS	=TWIT
+TWITTED	=TWIT
 TWITTER	a series of chirps
 TWITTERED	=TWITTER
 TWITTERER	a bird that twitters
 TWITTERS	=TWITTER
+TWITTERY	=TWITTER
+TWITTING	=TWIT
+TWIXT	between, in old writing
 TWO	being one more than one
 TWOER	=TWO
 TWOFER	an offer of two for the price of one
 TWOFERS	=TWOFER
 TWOFOLD	having more than one decidedly dissimilar aspects or qualities
+TWONESS	=TWO
 TWOPENCE	a former United Kingdom silver coin
 TWOPENCES	=TWOPENCE
 TWOPENNY	of trifling worth
 TWOS	=TWO
 TWOSOME	two items of the same kind
 TWOSOMES	=TWOSOME
+TWP	stupid, in Wales
 TYBALT	Juliet’s hot-tempered cousin
 TYCOON	a very wealthy or powerful businessman
 TYCOONS	=TYCOON
+TYE	a chain on a ship
+TYED	=TYE
+TYEING	=TYE
+TYER	=TYE
+TYES	=TYE
 TYING	=TIE
 TYIYN	100 tyiyn equal 1 som in Kyrgyzstan
 TYIYNS	=TYIYN
@@ -3791,7 +4363,9 @@ TYMPANUM	the main cavity of the ear
 TYMPANUMS	=TYMPANUM
 TYNE	a river in northern England that flows east to the North Sea
 TYNES	=TYNE
+TYPABLE	=TYPE
 TYPE	a subdivision of a particular kind of thing
+TYPEABLE	=TYPE
 TYPECAST	cast repeatedly in the same kind of role
 TYPECASTS	=TYPECAST
 TYPED	=TYPE
@@ -3800,7 +4374,8 @@ TYPEFACES	=TYPEFACE
 TYPES	=TYPE
 TYPESET	set in type
 TYPESETS	=TYPESET
-TYPEWRITE	write by means of a keyboard with types
+TYPEWRITE	write with a typewriter
+TYPEWROTE	=TYPEWRITE
 TYPHOID	serious infection marked by intestinal inflammation and ulceration
 TYPHOIDS	=TYPHOID
 TYPHON	a monster with a hundred heads who breathed out flames
@@ -3813,6 +4388,8 @@ TYPIC	being or serving as an illustration of a type
 TYPICAL	exhibiting the qualities or characteristics that identify a group or kind or category
 TYPICALLY	in a typical manner
 TYPIFIED	=TYPIFY
+TYPIFIER	=TYPIFY
+TYPIFIERS	=TYPIFY
 TYPIFIES	=TYPIFY
 TYPIFY	embody the essential characteristics of or be a typical example of
 TYPIFYING	=TYPIFY

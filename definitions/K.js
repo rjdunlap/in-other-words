@@ -1,5 +1,6 @@
 // From WordNet: see LICENSE.txt.
-export default `KA	unknown god
+export default `KA	the spirit of a person, in ancient Egypt
+KAB	an old Hebrew measure
 KABALA	an esoteric or occult matter resembling the Kabbalah that is traditionally secret
 KABALAS	=KABALA
 KABBALA	an esoteric or occult matter resembling the Kabbalah that is traditionally secret
@@ -10,23 +11,41 @@ KABBALISM	adherence to some extreme traditional theological concept or interpret
 KABBALIST	an expert who is highly skilled in obscure or difficult or esoteric matters
 KABOB	cubes of meat marinated and cooked on a skewer usually with vegetables
 KABOBS	=KABOB
+KABOOM	the sound of a big explosion
+KABS	=KAB
+KABUKI	a style of Japanese theater
+KABUKIS	=KABUKI
 KACHINA	a masked dancer during a Pueblo religious ceremony who is thought to embody some particular spirit
 KACHINAS	=KACHINA
+KADDISH	a Jewish prayer for the dead
+KADDISHES	=KADDISH
+KAE	a jackdaw, in Scotland
+KAED	=KAE
+KAEING	=KAE
+KAES	=KAE
+KAF	a letter of the Hebrew alphabet
 KAFFIYEH	an Arab headdress consisting of a square piece of cloth folded into a triangle and fastened over the crown by an agal
 KAFFIYEHS	=KAFFIYEH
+KAFS	=KAF
 KAFTAN	a woman’s dress style that imitates the caftan cloaks worn by men in the Near East
 KAFTANS	=KAFTAN
 KAHIKATEA	New Zealand evergreen valued for its light easily worked wood
+KAHUNA	a wise man or important person in Hawaii
+KAHUNAS	=KAHUNA
+KAIES	=KAY
 KAIL	a hardy cabbage with coarse curly leaves that do not form a head
 KAILS	=KAIL
+KAING	=KAE
 KAINITE	a white mineral consisting of magnesium sulphate and potassium chloride
 KAINITES	=KAINITE
 KAISER	the title of the Holy Roman Emperors or the emperors of Austria or of Germany until 1918
 KAISERS	=KAISER
+KAK	worthless rubbish, in South Africa
 KAKEMONO	a Japanese (paper or silk) wall hanging
 KAKEMONOS	=KAKEMONO
 KAKI	small deciduous Asiatic tree bearing large red or orange edible astringent fruit
 KAKIS	=KAKI
+KAKS	=KAK
 KALE	informal terms for money
 KALES	=KALE
 KALI	bushy plant of Old World salt marshes and sea beaches having prickly leaves
@@ -44,14 +63,22 @@ KALPACS	=KALPAC
 KAMEEZ	a long tunic worn by many people from the Indian subcontinent
 KAMEEZES	=KAMEEZ
 KAMI	one the Shinto deities
+KAMIKAZE	a pilot trained and willing to cause a suicidal crash
+KAMIKAZES	=KAMIKAZE
 KAMIS	=KAMI
 KAMPONG	a native village in Malaysia
 KAMPONGS	=KAMPONG
+KANA	the Japanese letters that stand for sounds
 KANAMYCIN	antibiotic (trade name Kantrex) used to treat severe infections
+KANAS	=KANA
 KANDIES	=KANDY
 KANDY	a city of central Sri Lanka that was the last capital of the ancient kings of Ceylon
+KANGA	a kangaroo
 KANGAROO	any of several herbivorous leaping marsupials of Australia and New Guinea having large powerful hind legs and a long thick tail
 KANGAROOS	=KANGAROO
+KANGAS	=KANGA
+KANJI	Japanese characters that came from Chinese
+KANJIS	=KANJI
 KANT	influential German idealist philosopher (1724-1804)
 KANTS	=KANT
 KANZU	a long garment (usually white) with long sleeves
@@ -85,6 +112,13 @@ KARATES	=KARATE
 KARATS	=KARAT
 KARMA	the effects of a person’s actions that determine his destiny in his next incarnation
 KARMAS	=KARMA
+KARMIC	to do with karma
+KARST	rocky land full of caves and holes
+KARSTS	=KARST
+KART	a small low racing car
+KARTER	=KART
+KARTING	=KART
+KARTS	=KART
 KARYON	a part of the cell containing DNA and RNA and responsible for growth and reproduction
 KARYONS	=KARYON
 KARYOTYPE	the appearance of the chromosomal makeup of a somatic cell in an individual or species
@@ -98,6 +132,8 @@ KASHMIRS	=KASHMIR
 KAT	the leaves of the shrub Catha edulis which are chewed like tobacco or used to make tea
 KATABATIC	of an air current or wind
 KATABOLIC	relating to or characterized by catabolism
+KATAKANA	the angular Japanese letters
+KATAKANAS	=KATAKANA
 KATHARSIS	purging the body by the use of a cathartic to stimulate evacuation of the bowels
 KATS	=KAT
 KATYDID	large green long-horned grasshopper of North America
@@ -110,6 +146,7 @@ KAVA	an alcoholic drink made from the aromatic roots of the kava shrub
 KAVAKAVA	an alcoholic drink made from the aromatic roots of the kava shrub
 KAVAKAVAS	=KAVAKAVA
 KAVAS	=KAVA
+KAY	the letter K
 KAYAK	a small canoe consisting of a light frame made watertight with animal skins
 KAYAKED	=KAYAK
 KAYAKING	=KAYAK
@@ -119,6 +156,7 @@ KAYOED	=KAYO
 KAYOES	=KAYO
 KAYOING	=KAYO
 KAYOS	=KAYO
+KAYS	=KAY
 KAZOO	a toy wind instrument that has a membrane that makes a sound when you hum into the mouthpiece
 KAZOOS	=KAZOO
 KEA	large brownish-green New Zealand parrot
@@ -133,6 +171,8 @@ KEEL	a projection or ridge that suggests a keel
 KEELBOAT	river boat with a shallow draught and a keel but no sails
 KEELBOATS	=KEELBOAT
 KEELED	=KEEL
+KEELHAUL	drag under a ship as a punishment
+KEELHAULS	=KEELHAUL
 KEELING	=KEEL
 KEELS	=KEEL
 KEELSON	a longitudinal beam connected to the keel of ship to strengthen it
@@ -146,6 +186,7 @@ KEENLY	in a keen or penetrating way
 KEENNESS	a quick and penetrating intelligence
 KEENS	=KEEN
 KEEP	cause to continue in a certain state, position, or activity|continue a certain state, condition, or activity
+KEEPABLE	=KEEP
 KEEPER	someone in charge of other people
 KEEPERS	=KEEPER
 KEEPING	conformity or harmony
@@ -155,6 +196,8 @@ KEEPSAKE	something of sentimental value
 KEEPSAKES	=KEEPSAKE
 KEESHOND	a spitz-like dog having a shaggy greyish coat and tightly curled tail originating in Holland
 KEESHONDS	=KEESHOND
+KEF	a dreamy state
+KEFS	=KEF
 KEG	the quantity contained in a keg
 KEGS	=KEG
 KEISTER	the fleshy part of the human body that you sit on
@@ -178,6 +221,9 @@ KEMPT	(of hair) neat and tidy
 KEN	range of what one can know or understand
 KENAF	fiber from an East Indian plant Hibiscus cannabinus
 KENAFS	=KENAF
+KENDO	Japanese fencing with bamboo swords
+KENDOS	=KENDO
+KENNED	=KEN
 KENNEL	outbuilding that serves as a shelter for a dog
 KENNELED	=KENNEL
 KENNELING	=KENNEL
@@ -192,15 +238,23 @@ KENOSISES	=KENOSIS
 KENS	=KEN
 KENT	a county in southeastern England on the English Channel
 KENTS	=KENT
+KEP	catch, in Scotland
 KEPI	a cap with a flat circular top and a visor
 KEPIS	=KEPI
+KEPPED	=KEP
+KEPPING	=KEP
+KEPS	=KEP
 KEPT	=KEEP
 KERATIN	a fibrous scleroprotein that occurs in the outer layer of the skin and in horny tissues such as hair, feathers, nails, and hooves
 KERATINS	=KERATIN
 KERATITIS	inflammation of the cornea causing watery painful eyes and blurred vision
 KERATOSIS	a skin condition marked by an overgrowth of layers of horny skin
 KERB	an edge between a sidewalk and a roadway consisting of a line of curbstones
+KERBED	=KERB
+KERBING	=KERB
 KERBS	=KERB
+KERBSIDE	the edge of a pavement
+KERBSIDES	=KERBSIDE
 KERBSTONE	a paving stone forming part of a curb
 KERCHIEF	a square scarf that is folded into a triangle and worn over the head or about the neck
 KERCHIEFS	=KERCHIEF
@@ -221,6 +275,7 @@ KERYGMA	preaching the gospel of Christ in the manner of the early church
 KERYGMAS	=KERYGMA
 KESTREL	small North American falcon
 KESTRELS	=KESTREL
+KET	carrion or filth, in some dialects
 KETAMINE	a general anesthetic and tranquilizer that is administered intravenously or intramuscularly
 KETAMINES	=KETAMINE
 KETCH	a sailing vessel with two masts
@@ -233,9 +288,14 @@ KETONES	=KETONE
 KETOSE	any monosaccharide sugar that contains a ketone group or its hemiacetal
 KETOSES	=KETOSE
 KETOSIS	an abnormal increase of ketone bodies in the blood as in diabetes mellitus
+KETS	=KET
 KETTLE	a metal pot for stewing or boiling
 KETTLEFUL	the quantity a kettle will hold
 KETTLES	=KETTLE
+KEWPIE	a small plump doll with a curl on its head
+KEWPIES	=KEWPIE
+KEX	a dry hollow stalk
+KEXES	=KEX
 KEY	metal device shaped in such a way that when it is inserted into the appropriate lock the lock’s mechanism can be rotated|serving as an essential component
 KEYBOARD	device consisting of a set of keys on a piano or organ or typewriter or typesetting machine or computer or the like
 KEYBOARDS	=KEYBOARD
@@ -245,17 +305,23 @@ KEYED	=KEY
 KEYHOLE	the hole where a key is inserted
 KEYHOLES	=KEYHOLE
 KEYING	=KEY
+KEYINGS	=KEY
 KEYLESS	lacking or not requiring a key
 KEYNOTE	set the keynote of
 KEYNOTED	=KEYNOTE
+KEYNOTER	=KEYNOTE
+KEYNOTERS	=KEYNOTE
 KEYNOTES	=KEYNOTE
 KEYNOTING	=KEYNOTE
 KEYPAD	a keyboard that is a data input device for computers
 KEYPADS	=KEYPAD
+KEYPUNCH	a machine that made holes in cards
 KEYS	=KEY
 KEYSTONE	a central cohesive source of support and stability
 KEYSTONES	=KEYSTONE
 KEYSTROKE	the stroke of a key
+KEYWORD	a word used to search for something
+KEYWORDS	=KEYWORD
 KHADDAR	a coarse homespun cotton cloth made in India
 KHADDARS	=KHADDAR
 KHADI	a coarse homespun cotton cloth made in India
@@ -284,7 +350,7 @@ KHIMARS	=KHIMAR
 KHIS	=KHI
 KHOUM	5 khoums equal 1 ouguiya in Mauritania
 KHOUMS	=KHOUM
-KI	the circulating life energy that in Chinese philosophy is thought to be inherent in all things
+KI	life energy, in Japanese thought
 KIAAT	deciduous South African tree having large odd-pinnate leaves and profuse fragrant orange-yellow flowers
 KIAATS	=KIAAT
 KIANG	wild ass of Tibet and Mongolia
@@ -293,8 +359,12 @@ KIBBITZ	make unwanted and intrusive comments
 KIBBITZED	=KIBBITZ
 KIBBITZES	=KIBBITZ
 KIBBLE	coarsely ground grain in the form of pellets (as for pet food)
+KIBBLED	=KIBBLE
 KIBBLES	=KIBBLE
+KIBBLING	=KIBBLE
 KIBBUTZ	a collective farm or settlement owned by its members in modern Israel
+KIBBUTZES	=KIBBUTZ
+KIBBUTZIM	=KIBBUTZ
 KIBE	ulcerated chilblain on the heel
 KIBES	=KIBE
 KIBITZ	make unwanted and intrusive comments
@@ -308,11 +378,16 @@ KIBOSHED	=KIBOSH
 KIBOSHES	=KIBOSH
 KIBOSHING	=KIBOSH
 KICK	drive or propel with the foot|thrash about or strike out with the feet
+KICKABLE	=KICK
 KICKBACK	a commercial bribe paid by a seller to a purchasing agent in order to induce the agent to enter into the transaction
 KICKBACKS	=KICKBACK
+KICKBALL	a game like baseball with a kicked ball
+KICKBALLS	=KICKBALL
 KICKED	=KICK
 KICKER	a player who kicks the football
 KICKERS	=KICKER
+KICKIER	=KICK
+KICKIEST	=KICK
 KICKING	=KICK
 KICKOFF	a kick from the center of the field to start a football game or to resume it after a score
 KICKOFFS	=KICKOFF
@@ -320,12 +395,20 @@ KICKS	=KICK
 KICKSHAW	something considered choice to eat
 KICKSHAWS	=KICKSHAW
 KICKSTAND	a swiveling metal rod attached to a bicycle or motorcycle or other two-wheeled vehicle
+KICKY	=KICK
 KID	a young person of either sex
 KIDDED	=KID
+KIDDER	=KID
+KIDDERS	=KID
 KIDDIE	informal term for a young child
 KIDDIES	=KIDDY
 KIDDING	=KID
+KIDDISH	=KID
+KIDDO	a friendly name for a child
+KIDDOES	=KIDDO
+KIDDOS	=KIDDO
 KIDDY	informal term for a young child
+KIDLIKE	like kid
 KIDNAP	take away to an undisclosed location against their will and usually in order to extract a ransom
 KIDNAPED	=KIDNAP
 KIDNAPER	someone who unlawfully seizes and detains a victim (usually for ransom)
@@ -339,9 +422,14 @@ KIDNEYS	=KIDNEY
 KIDS	=KID
 KIDSKIN	soft smooth leather from the hide of a young goat
 KIDSKINS	=KIDSKIN
+KIELBASA	a smoked Polish sausage
+KIELBASAS	=KIELBASA
+KIER	=KY
 KIESERITE	a white mineral consisting of hydrous magnesium sulfate often found in salt mines
 KIEV	capital and largest city of the Ukraine
 KIEVS	=KIEV
+KIF	a dreamy state
+KIFS	=KIF
 KILDERKIN	an obsolete British unit of capacity equal to 18 Imperial gallons
 KILEY	an Australian boomerang
 KILEYS	=KILEY
@@ -360,6 +448,8 @@ KILLJOY	someone who spoils the pleasure of others
 KILLJOYS	=KILLJOY
 KILLS	=KILL
 KILN	a furnace for firing or burning or drying such things as porcelain or bricks
+KILNED	=KILN
+KILNING	=KILN
 KILNS	=KILN
 KILO	one thousand grams
 KILOBIT	a unit of information equal to 1000 bits
@@ -382,9 +472,12 @@ KILOVOLTS	=KILOVOLT
 KILOWATT	a unit of power equal to 1000 watts
 KILOWATTS	=KILOWATT
 KILT	a knee-length pleated tartan skirt worn by men as part of the traditional dress in the Highlands of northern Scotland
+KILTED	=KILT
 KILTER	in working order
 KILTERS	=KILTER
 KILTS	=KILT
+KIMCHI	spicy Korean pickled cabbage
+KIMCHIS	=KIMCHI
 KIMONO	a loose robe
 KIMONOS	=KIMONO
 KIN	a person having kinship with another or others
@@ -393,21 +486,26 @@ KINAS	=KINA
 KINASE	an enzyme that catalyzes the conversion of a proenzyme to an active enzyme
 KINASES	=KINASE
 KIND	a category of things distinguished by some common characteristic or quality
-KINDA	to some (great or small) extent
+KINDA	kind of, said quickly
 KINDER	=KIND
 KINDEST	=KIND
 KINDLE	catch fire
 KINDLED	set afire
 KINDLES	=KINDLE
+KINDLESS	without kind
 KINDLIER	=KINDLY
 KINDLIEST	=KINDLY
+KINDLILY	=KINDLY
 KINDLING	=KINDLE
-KINDLINGS	=KINDLING
+KINDLINGS	=KINDLE
 KINDLY	showing or motivated by sympathy and understanding and generosity
 KINDNESS	the quality of being warmhearted and considerate and humane and sympathetic
 KINDRED	similar in quality or character
 KINDREDS	=KINDRED
 KINDS	=KIND
+KINE	domesticated bovine animals as a group regardless of sex or age
+KINEMATIC	to do with movement
+KINES	=KINE
 KINESCOPE	a cathode-ray tube in a television receiver
 KINESIS	a movement that is a response to a stimulus but is not oriented with respect to the source of stimulation
 KINETIC	relating to the motion of material bodies and the forces associated therewith
@@ -424,6 +522,7 @@ KINGCUPS	=KINGCUP
 KINGDOM	a domain in which something is dominant
 KINGDOMS	=KINGDOM
 KINGFISH	the lean flesh of any of several fish caught off the Atlantic coast of the United States
+KINGLESS	without king
 KINGLET	small birds resembling warblers but having some of the habits of titmice
 KINGLETS	=KINGLET
 KINGLIER	=KINGLY
@@ -445,8 +544,13 @@ KINK	a painful muscle spasm especially in the neck or back (‘rick’ and ‘wr
 KINKAJOU	arboreal fruit-eating mammal of tropical America with a long prehensile tail
 KINKAJOUS	=KINKAJOU
 KINKED	=KINK
+KINKIER	=KINKY
+KINKIEST	=KINKY
+KINKILY	=KINKY
+KINKINESS	=KINKY
 KINKING	=KINK
 KINKS	=KINK
+KINKY	(of hair) in small tight curls
 KINO	a gum obtained from various tropical plants
 KINOS	=KINO
 KINS	=KIN
@@ -463,13 +567,17 @@ KIOSKS	=KIOSK
 KIP	sleep
 KIPPED	=KIP
 KIPPER	salted and smoked herring
+KIPPERED	=KIPPER
+KIPPERING	=KIPPER
 KIPPERS	=KIPPER
 KIPPING	=KIP
 KIPS	=KIP
+KIR	white wine with blackcurrant liqueur
 KIRK	a Scottish church
 KIRKS	=KIRK
 KIRPAN	a ceremonial four-inch curved dagger that Sikh men and women are obliged to wear at all times
 KIRPANS	=KIRPAN
+KIRS	=KIR
 KIRSCH	from fermented juice of black morello cherries
 KIRSCHES	=KIRSCH
 KIRTLE	a garment resembling a tunic that was worn by men in the Middle Ages
@@ -482,11 +590,18 @@ KISMATS	=KISMAT
 KISMET	the will of Allah
 KISMETS	=KISMET
 KISS	touch with the lips or press the lips as an expression of love, greeting, etc.|the act of caressing with the lips (or an instance thereof)
+KISSABLE	=KISS
 KISSED	=KISS
 KISSER	someone who kisses
 KISSERS	=KISSER
 KISSES	=KISS
-KISSING	=KISS
+KISSIER	=KISSY
+KISSIEST	=KISSY
+KISSING	affectionate play (or foreplay without contact with the genital organs)
+KISSINGS	=KISSING
+KISSOFF	a rude dismissal
+KISSOFFS	=KISSOFF
+KISSY	fond of kissing
 KIT	a case for containing a set of articles
 KITBAG	a knapsack (usually for a soldier)
 KITBAGS	=KITBAG
@@ -520,6 +635,7 @@ KITTY	the combined stakes of the betters
 KITUL	fishtail palm of India to Malay Peninsula
 KITULS	=KITUL
 KIWI	climbing vine native to China
+KIWIFRUIT	a green fruit with a fuzzy brown skin
 KIWIS	=KIWI
 KLAVERN	a local unit of the Ku Klux Klan
 KLAVERNS	=KLAVERN
@@ -537,6 +653,9 @@ KLUDGE	a badly assembled collection of parts hastily assembled to serve some par
 KLUDGES	=KLUDGE
 KLUTZ	a clumsy dolt
 KLUTZES	=KLUTZ
+KLUTZIER	=KLUTZY
+KLUTZIEST	=KLUTZY
+KLUTZY	clumsy
 KLYSTRON	an electron tube used to generate or amplify electromagnetic radiation in the microwave region by velocity modulation
 KLYSTRONS	=KLYSTRON
 KNACK	a special way of doing something
@@ -563,12 +682,17 @@ KNAWEL	widely distributed low-growing Eurasian herb having narrow leaves and inc
 KNAWELS	=KNAWEL
 KNAWES	=KNAWE
 KNEAD	make uniform
+KNEADABLE	=KNEAD
 KNEADED	=KNEAD
+KNEADER	=KNEAD
+KNEADERS	=KNEAD
 KNEADING	=KNEAD
 KNEADS	=KNEAD
 KNEE	hinge joint in the human leg connecting the tibia and fibula with the femur and protected in front by the patella
 KNEECAP	a small flat triangular bone in front of the knee that protects the knee joint
 KNEECAPS	=KNEECAP
+KNEED	=KNEE
+KNEEING	=KNEE
 KNEEL	rest one’s weight on one’s knees
 KNEELED	=KNEEL
 KNEELER	a person in a kneeling position
@@ -586,9 +710,11 @@ KNELT	=KNEEL
 KNESSET	the Israeli unicameral parliament
 KNESSETS	=KNESSET
 KNEW	=KNOW
+KNICKER	=KNICKERS
 KNICKERS	(used in the plural) trousers ending above the knee
 KNIFE	edge tool used as a cutting instrument|a weapon with a handle and blade with a sharp point
 KNIFED	=KNIFE
+KNIFELESS	without knife
 KNIFELIKE	cutting or able to cut as if with a knife
 KNIFES	=KNIFE
 KNIFING	=KNIFE
@@ -602,11 +728,12 @@ KNISH	a baked or fried turnover filled with potato or meat or cheese
 KNISHES	=KNISH
 KNIT	make (textiles) by knitting
 KNITS	=KNIT
+KNITTABLE	=KNIT
 KNITTED	=KNIT
 KNITTER	someone who makes garments (or fabrics) by intertwining yarn or thread
 KNITTERS	=KNITTER
 KNITTING	=KNIT
-KNITTINGS	=KNITTING
+KNITTINGS	=KNIT
 KNITWEAR	knitted clothing
 KNITWEARS	=KNITWEAR
 KNIVES	=KNIFE
@@ -619,6 +746,7 @@ KNOBBLES	=KNOBBLE
 KNOBBLIER	=KNOBBLY
 KNOBBLY	having knobs
 KNOBBY	having knobs
+KNOBLIKE	like knob
 KNOBS	=KNOB
 KNOCK	deliver a sharp blow or push|rap with the knuckles
 KNOCKDOWN	a blow that knocks the opponent off his feet
@@ -627,8 +755,11 @@ KNOCKER	a big shot who knows it and acts that way
 KNOCKERS	=KNOCKER
 KNOCKING	the sound of knocking (as on a door or in an engine or bearing)
 KNOCKINGS	=KNOCKING
+KNOCKLESS	without knock
 KNOCKOFF	an unauthorized copy or imitation
 KNOCKOFFS	=KNOCKOFF
+KNOCKOUT	very strong or vigorous
+KNOCKOUTS	=KNOCKOUT
 KNOCKS	=KNOCK
 KNOLL	a small natural hill
 KNOLLS	=KNOLL
@@ -636,11 +767,17 @@ KNOT	a tight cluster of people or things
 KNOTGRASS	low-growing weedy grass with spikelets along the leaf stems
 KNOTHOLE	a hole in a board where a knot came out
 KNOTHOLES	=KNOTHOLE
+KNOTLESS	without knot
+KNOTLIKE	like knot
 KNOTS	=KNOT
 KNOTTED	tied with a knot
+KNOTTER	=KNOT
+KNOTTERS	=KNOT
 KNOTTIER	=KNOTTY
 KNOTTIEST	=KNOTTY
+KNOTTILY	=KNOTTY
 KNOTTING	=KNOT
+KNOTTINGS	=KNOT
 KNOTTY	making great mental demands
 KNOUT	a whip with a lash of leather thongs twisted with wire
 KNOUTS	=KNOUT
@@ -661,13 +798,19 @@ KNUCKLER	a baseball pitch thrown with little speed or spin
 KNUCKLERS	=KNUCKLER
 KNUCKLES	=KNUCKLE
 KNUCKLING	=KNUCKLE
+KNURL	a small ridge that gives grip
+KNURLED	=KNURL
+KNURLING	=KNURL
+KNURLS	=KNURL
 KNUT	king of Denmark and Norway who forced Edmund II to divide England with him
 KNUTS	=KNUT
-KO	a blow that renders the opponent unconscious
+KO	a digging stick used in New Zealand
+KOA	a Hawaiian tree with hard wood
 KOALA	sluggish tailless Australian arboreal marsupial with grey furry ears and coat
 KOALAS	=KOALA
 KOAN	a paradoxical anecdote or a riddle that has no solution
 KOANS	=KOAN
+KOAS	=KOA
 KOB	an orange-brown antelope of southeast Africa
 KOBO	100 kobos equal 1 naira in Nigeria
 KOBOS	=KOBO
@@ -696,6 +839,7 @@ KOOK	someone regarded as eccentric or crazy and standing out from a group
 KOOKIE	informal or slang terms for mentally irregular
 KOOKIER	=KOOKY
 KOOKIEST	=KOOKY
+KOOKINESS	=KOOKY
 KOOKS	=KOOK
 KOOKY	informal or slang terms for mentally irregular
 KOPECK	100 kopecks equal 1 ruble in Russia
@@ -708,17 +852,21 @@ KOPJE	a small hill rising up from the African veld
 KOPJES	=KOPJE
 KOPPIE	a small hill rising up from the African veld
 KOPPIES	=KOPPIE
-KOR	an ancient Hebrew unit of capacity equal to 10 baths or 10 ephahs
+KOR	an old Hebrew measure
 KORE	daughter of Zeus and Demeter
 KORES	=KORE
+KORMA	a mild creamy curry
+KORMAS	=KORMA
 KORS	=KOR
 KORUNA	the basic unit of money in Slovakia
 KORUNAS	=KORUNA
 KOS	=KO
-KOSES	=KOS
+KOSES	=KO
 KOSHER	conforming to dietary laws
+KOSHERED	=KOSHER
+KOSHERING	=KOSHER
 KOSHERS	=KOSHER
-KOSS	=KOS
+KOSS	=KO
 KOTO	Japanese stringed instrument that resembles a zither
 KOTOS	=KOTO
 KOTOW	a former Chinese custom of touching the ground with the forehead as a sign of respect or submission
@@ -749,6 +897,8 @@ KRIS	a Malayan dagger with a wavy blade
 KRISES	=KRIS
 KRONA	the basic unit of money in Sweden
 KRONE	the basic unit of money in Norway
+KRONER	the money of Denmark and Norway
+KRONOR	the money of Sweden
 KROON	the basic unit of money in Estonia
 KROONS	=KROON
 KRUBI	malodorous tropical plant having a spathe that resembles the corolla of a morning glory and attains a diameter of several feet
@@ -756,12 +906,17 @@ KRUBIS	=KRUBI
 KRUMMHORN	a Renaissance woodwind with a double reed and a curving tube (crooked horn)
 KRYPTON	a colorless element that is one of the six inert gasses
 KRYPTONS	=KRYPTON
+KS	a state in midwestern United States
+KUCHEN	a German coffee cake
+KUCHENS	=KUCHEN
 KUDOS	an expression of approval and commendation
 KUDOSES	=KUDOS
 KUDU	either of two spiral-horned antelopes of the African bush
 KUDUS	=KUDU
 KUDZU	fast-growing vine from eastern Asia having tuberous starchy roots and hairy trifoliate leaves and racemes of purple flowers followed by long hairy pods containing many seeds
 KUDZUS	=KUDZU
+KUE	the letter Q
+KUES	=KUE
 KUMIS	an alcoholic beverage made from fermented mare’s milk
 KUMISS	=KUMIS
 KUMMEL	liqueur flavored with caraway seed or cumin
@@ -782,6 +937,8 @@ KVASS	fermented beverage resembling beer but made from rye or barley
 KVASSES	=KVASS
 KVETCH	a constant complainer
 KVETCHED	=KVETCH
+KVETCHER	=KVETCH
+KVETCHERS	=KVETCH
 KVETCHES	=KVETCH
 KVETCHING	=KVETCH
 KWACHA	the basic unit of money in Zambia
@@ -790,14 +947,18 @@ KWANZA	the basic unit of money in Angola
 KWANZAS	=KWANZA
 KWELA	a kind of danceable music popular among black South Africans
 KWELAS	=KWELA
-KY	a state in east central United States
+KY	cows, in Scotland
 KYANITE	a grey or greenish-blue mineral consisting of aluminum silicate in crystalline form
 KYANITES	=KYANITE
 KYAT	the basic unit of money in Myanmar
 KYATS	=KYAT
+KYE	cows, in Scotland
+KYES	=KYE
 KYLIE	an Australian boomerang
 KYLIES	=KYLIE
 KYLIX	a shallow drinking cup with two handles
 KYMOGRAPH	scientific instrument consisting of a rotating drum holding paper on which a stylus traces a continuous record
 KYPHOSIS	an abnormal backward curve to the vertebral column
-KYPHOTIC	characteristic of or suffering from kyphosis, an abnormality of the vertebral column`;
+KYPHOTIC	characteristic of or suffering from kyphosis, an abnormality of the vertebral column
+KYU	a beginner’s grade in judo
+KYUS	=KYU`;

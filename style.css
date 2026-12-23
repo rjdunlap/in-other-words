@@ -54,7 +54,6 @@ h1 { font-size: 21px; margin: 0 12px 0 0; }
 .clue.on { box-shadow: inset 0 0 0 3px var(--world); }
 .blanks { display: flex; gap: 3px; }
 .blanks span { width: 19px; height: 24px; border-bottom: 3px solid var(--world); text-align: center; font-weight: 700; line-height: 22px; }
-.solved b { color: var(--world); }
 .rule:empty { display: none; }
 .rule { white-space: pre-line; font-size: 15px; line-height: 1.25; color: var(--soft); }
 .rule b { color: var(--text); }

@@ -1,21 +1,29 @@
 // From WordNet: see LICENSE.txt.
-export default `LAAGER	a camp defended by a circular formation of wagons
+export default `LA	the sixth note of a musical scale
+LAAGER	a camp defended by a circular formation of wagons
 LAAGERS	=LAAGER
 LAB	a workplace for the conduct of scientific research
 LABDANUM	a dark brown to greenish oleoresin that has a fragrant odor and is used as a fixative in perfumes
 LABDANUMS	=LABDANUM
 LABEL	assign a label to|a brief description given for purposes of identification
+LABELABLE	=LABEL
 LABELED	bearing or marked with a label or tag
+LABELER	=LABEL
+LABELERS	=LABEL
 LABELING	=LABEL
 LABELLED	=LABEL
+LABELLER	=LABEL
+LABELLERS	=LABEL
 LABELLING	=LABEL
 LABELS	=LABEL
+LABIA	=LABIUM
 LABIAL	a consonant whose articulation involves movement of the lips
 LABIALISE	pronounce with rounded lips
 LABIALIZE	pronounce with rounded lips
 LABIALS	=LABIAL
 LABIATE	having lips or parts that resemble lips
 LABILE	readily undergoing change or breakdown
+LABIUM	a liplike structure that bounds a bodily orifice
 LABLAB	one species: hyacinth bean
 LABLABS	=LABLAB
 LABOR	a social class comprising those who do manual labor or work for wages|productive work (especially physical work done for wages)
@@ -60,11 +68,15 @@ LACEWORKS	=LACEWORK
 LACHRYMAL	of or relating to tears
 LACIER	=LACY
 LACIEST	=LACY
+LACILY	=LACY
+LACINESS	=LACY
 LACING	=LACE
-LACINGS	=LACING
+LACINGS	=LACE
 LACINIATE	having edges irregularly and finely slashed
 LACK	the state of needing something that is absent or unavailable|be without
 LACKED	=LACK
+LACKER	=LACK
+LACKERS	=LACK
 LACKEY	a male servant (especially a footman)
 LACKEYS	=LACKEY
 LACKING	inadequate in amount or degree
@@ -92,6 +104,7 @@ LACTIC	of or relating to or obtained from milk (especially sour milk or whey)
 LACTOSE	a sugar comprising one glucose molecule linked to a galactose molecule
 LACTOSES	=LACTOSE
 LACUNA	a blank gap or missing part
+LACUNAE	=LACUNA
 LACUNAR	an ornamental sunken panel in a ceiling or dome
 LACUNARS	=LACUNAR
 LACUNAS	=LACUNA
@@ -105,6 +118,7 @@ LADDERING	=LADDER
 LADDERS	=LADDER
 LADDIE	a male child (a familiar term of address to a boy)
 LADDIES	=LADDIE
+LADDISH	=LAD
 LADE	remove with or as if with a ladle
 LADED	=LADE
 LADEN	filled with a great quantity
@@ -114,7 +128,7 @@ LADENS	=LADEN
 LADES	=LADE
 LADIES	=LADY
 LADING	=LADE
-LADINGS	=LADING
+LADINGS	=LADE
 LADINO	the Spanish dialect spoken by Sephardic Jews but written in the Hebrew script
 LADINOS	=LADINO
 LADLE	a spoon-shaped vessel with a long handle
@@ -133,6 +147,7 @@ LADYLOVE	a woman who is a man’s sweetheart
 LADYLOVES	=LADYLOVE
 LADYSHIP	a title used to address any peeress except a duchess
 LADYSHIPS	=LADYSHIP
+LAER	=LA
 LAETRILE	a substance derived from amygdalin
 LAETRILES	=LAETRILE
 LAEVULOSE	a simple sugar found in honey and in many ripe fruits
@@ -144,12 +159,13 @@ LAGENDS	=LAGEND
 LAGER	a camp defended by a circular formation of wagons
 LAGERS	=LAGER
 LAGGARD	someone who takes more time than necessary
+LAGGARDLY	=LAGGARD
 LAGGARDS	=LAGGARD
 LAGGED	=LAG
 LAGGER	someone who takes more time than necessary
 LAGGERS	=LAGGER
 LAGGING	=LAG
-LAGGINGS	=LAGGING
+LAGGINGS	=LAG
 LAGNIAPPE	a small gift (especially one given by a merchant to a customer who makes a purchase)
 LAGOMORPH	relative large gnawing animals
 LAGOON	a body of water cut off from a larger body by a reef of sand or coral
@@ -173,6 +189,7 @@ LAICIZED	=LAICIZE
 LAICIZES	=LAICIZE
 LAICIZING	=LAICIZE
 LAID	set down according to a plan
+LAIDLY	=LAID
 LAIN	=LIE
 LAIR	the habitation of wild animals
 LAIRD	a landowner
@@ -184,6 +201,7 @@ LAKE	a body of (usually fresh) water surrounded by land
 LAKEFRONT	land bordering a lake
 LAKELAND	a popular tourist area in northwestern England including England’s largest lake and highest mountain
 LAKELANDS	=LAKELAND
+LAKELIKE	like lake
 LAKES	=LAKE
 LAKESHORE	the shore of a lake
 LAKESIDE	the shore of a lake
@@ -199,6 +217,8 @@ LAMA	a Tibetan or Mongolian priest of Lamaism
 LAMAS	=LAMA
 LAMASERY	a monastery for lamas
 LAMB	young sheep
+LAMBADA	a fast close dance from Brazil
+LAMBADAS	=LAMBADA
 LAMBAST	beat with a cane
 LAMBASTE	beat with a cane
 LAMBASTED	=LAMBASTE
@@ -209,6 +229,7 @@ LAMBDAS	=LAMBDA
 LAMBED	=LAMB
 LAMBENCY	an appearance of reflected light
 LAMBENT	softly bright or radiant
+LAMBENTLY	=LAMBENT
 LAMBERT	a cgs unit of illumination equal to the brightness of a perfectly diffusing surface that emits or reflects one lumen per square centimeter
 LAMBERTS	=LAMBERT
 LAMBING	=LAMB
@@ -220,7 +241,9 @@ LAMBLIKE	like a lamb in meekness and gentleness
 LAMBS	=LAMB
 LAMBSKIN	the skin of a lamb with the wool still on
 LAMBSKINS	=LAMBSKIN
+LAMBSWOOL	soft wool from a lamb
 LAME	someone who doesn’t understand what is going on
+LAMEBRAIN	a stupid person
 LAMED	=LAM
 LAMEDH	the 12th letter of the Hebrew alphabet
 LAMEDHS	=LAMEDH
@@ -249,9 +272,13 @@ LAMINATED	=LAMINATE
 LAMINATES	=LAMINATE
 LAMINATOR	a person who makes laminates (especially plastic laminates)
 LAMING	=LAM
+LAMINGTON	a chocolate and coconut sponge square
 LAMINITIS	inflammation of the laminated tissue that attaches the hoof to the foot of a horse
 LAMMED	=LAM
+LAMMER	=LAM
+LAMMERS	=LAM
 LAMMING	=LAM
+LAMMINGS	=LAM
 LAMP	an artificial source of visible illumination
 LAMPBLACK	a black colloidal substance consisting wholly or principally of amorphous carbon and used to make pigments and ink
 LAMPLIGHT	light from a lamp
@@ -309,6 +336,9 @@ LANDMARK	the position of a prominent or well-known object in a particular landsc
 LANDMARKS	=LANDMARK
 LANDMASS	a large continuous extent of land
 LANDMEN	=LANDMAN
+LANDMINE	a bomb hidden in the ground
+LANDMINED	=LANDMINE
+LANDMINES	=LANDMINE
 LANDOWNER	a holder or proprietor of land
 LANDS	=LAND
 LANDSCAPE	an expanse of scenery that can be seen in a single view
@@ -345,7 +375,10 @@ LANKER	=LANK
 LANKEST	=LANK
 LANKIER	=LANKY
 LANKIEST	=LANKY
+LANKILY	=LANKY
 LANKINESS	a tall and thin physique
+LANKLY	=LANK
+LANKNESS	=LANK
 LANKY	tall and thin and having long slender limbs
 LANOLIN	a yellow viscous animal oil extracted from wool
 LANOLINS	=LANOLIN
@@ -378,19 +411,25 @@ LAPIDISTS	=LAPIDIST
 LAPIN	the fur of a rabbit
 LAPINS	=LAPIN
 LAPPED	=LAP
+LAPPER	=LAP
+LAPPERS	=LAP
 LAPPET	a fleshy wrinkled and often brightly colored fold of skin hanging from the neck or throat of certain birds or lizards
 LAPPETS	=LAPPET
 LAPPING	=LAP
-LAPPINGS	=LAPPING
+LAPPINGS	=LAP
 LAPS	=LAP
+LAPSABLE	=LAPSE
 LAPSE	a mistake resulting from inattention
 LAPSED	no longer active or practicing
+LAPSER	=LAPSE
+LAPSERS	=LAPSE
 LAPSES	=LAPSE
 LAPSING	=LAPSE
 LAPTOP	a portable computer small enough to use in your lap
 LAPTOPS	=LAPTOP
 LAPWING	large crested Old World plover having wattles and spurs
 LAPWINGS	=LAPWING
+LAR	a household god of ancient Rome
 LARBOARD	the left side of a ship or aircraft to someone who is aboard and facing the bow or nose
 LARBOARDS	=LARBOARD
 LARCENER	a person who commits larceny
@@ -405,8 +444,11 @@ LARD	soft white semisolid fat obtained by rendering the fatty tissue of the hog
 LARDED	=LARD
 LARDER	a supply of food especially for a household
 LARDERS	=LARDER
+LARDIER	=LARD
+LARDIEST	=LARD
 LARDING	=LARD
 LARDS	=LARD
+LARDY	=LARD
 LARGE	above average in size or number or quantity or magnitude or extent
 LARGELY	in large part
 LARGENESS	the capacity to understand a broad range of topics
@@ -434,18 +476,23 @@ LARN	gain knowledge or skills
 LARNED	=LARN
 LARNING	=LARN
 LARNS	=LARN
+LARRIKIN	a cheeky, wild youth, in Australia
+LARRIKINS	=LARRIKIN
 LARRUP	give a spanking to
 LARRUPED	=LARRUP
 LARRUPING	=LARRUP
 LARRUPS	=LARRUP
+LARS	=LAR
 LARVA	the immature free-living form of most invertebrates and amphibians and fish which at hatching from the egg is fundamentally unlike its parent and must metamorphose
 LARVAE	=LARVA
 LARVAL	immature of its kind
 LARVAS	=LARVA
 LARVICIDE	a chemical used to kill larval pests
 LARYNGEAL	of or relating to or situated in the larynx
+LARYNGES	=LARYNX
 LARYNX	a cartilaginous structure at the top of the trachea
 LARYNXES	=LARYNX
+LAS	=LA
 LASAGNA	baked dish of layers of lasagna pasta with sauce and cheese and meat or vegetables
 LASAGNAS	=LASAGNA
 LASAGNE	baked dish of layers of lasagna pasta with sauce and cheese and meat or vegetables
@@ -460,6 +507,7 @@ LASHER	a driver who urges the animals on with lashes of a whip
 LASHERS	=LASHER
 LASHES	=LASH
 LASHING	beating with a whip or strap or rope as a form of punishment
+LASHINGLY	=LASHING
 LASHINGS	=LASHING
 LASS	a girl or young woman who is unmarried
 LASSES	=LASS
@@ -474,8 +522,10 @@ LASSOS	=LASSO
 LAST	immediately past|coming after all others in time or space or degree or being the only one remaining
 LASTED	=LAST
 LASTER	=LAST
+LASTERS	=LAST
 LASTING	continuing or enduring without marked change in status or condition or place
 LASTINGLY	in an enduring or permanent manner
+LASTINGS	=LAST
 LASTLY	the item at the end
 LASTS	=LAST
 LAT	a broad flat muscle on either side of the back
@@ -499,8 +549,10 @@ LATENCIES	=LATENCY
 LATENCY	the time it takes for a specific block of data on a data track to rotate around to the read/write head
 LATENESS	quality of coming late or later in time
 LATENT	potentially existing but not presently evident or realized
+LATENTLY	=LATENT
 LATER	happening at a time subsequent to a reference time|at some eventual time in the future
 LATERAL	a pass to a receiver upfield from the passer
+LATERALED	=LATERAL
 LATERALLY	to or by or from the side
 LATERALS	=LATERAL
 LATERITE	a red soil produced by rock decay
@@ -511,6 +563,7 @@ LATEX	a milky exudate from certain plants that coagulates on exposure to air
 LATEXES	=LATEX
 LATH	a narrow thin strip of wood used as backing for plaster or to make latticework
 LATHE	machine tool for shaping metal or wood
+LATHED	=LATH
 LATHEE	club consisting of a heavy stick (often bamboo) bound with iron
 LATHEES	=LATHEE
 LATHER	the froth produced by soaps or detergents
@@ -521,6 +574,7 @@ LATHERS	=LATHER
 LATHERY	resembling lather or covered with lather
 LATHES	=LATHE
 LATHI	club consisting of a heavy stick (often bamboo) bound with iron
+LATHING	=LATH
 LATHIS	=LATHI
 LATHS	=LATH
 LATHYRUS	genus of climbing herbs of Old World and temperate North and South America: vetchling
@@ -574,6 +628,7 @@ LAUGHED	=LAUGH
 LAUGHER	a person who is laughing or who laughs easily
 LAUGHERS	=LAUGHER
 LAUGHING	=LAUGH
+LAUGHINGS	=LAUGH
 LAUGHS	=LAUGH
 LAUGHTER	the sound of laughing
 LAUGHTERS	=LAUGHTER
@@ -588,6 +643,7 @@ LAUNCHING	the act of moving a newly built vessel into the water for the first ti
 LAUNCHPAD	a platform from which rockets or space craft are launched
 LAUNDER	cleanse with a cleaning agent, such as soap, and water
 LAUNDERED	=LAUNDER
+LAUNDERER	=LAUNDER
 LAUNDERS	=LAUNDER
 LAUNDRESS	a working woman who takes in washing
 LAUNDRIES	=LAUNDRY
@@ -627,6 +683,7 @@ LAVING	=LAVE
 LAVISH	expend profusely
 LAVISHED	=LAVISH
 LAVISHER	=LAVISH
+LAVISHERS	=LAVISH
 LAVISHES	=LAVISH
 LAVISHEST	=LAVISH
 LAVISHING	=LAVISH
@@ -641,17 +698,20 @@ LAWGIVER	a maker of laws
 LAWGIVERS	=LAWGIVER
 LAWLESS	without law or control
 LAWLESSLY	in an illegal manner
+LAWLIKE	like law
 LAWMAKER	a maker of laws
 LAWMAKERS	=LAWMAKER
 LAWMAKING	the act of making or enacting laws
 LAWMAN	an officer of the law
 LAWMEN	=LAWMAN
 LAWN	a field of cultivated and mowed grass
+LAWNMOWER	a machine for cutting grass
 LAWNS	=LAWN
 LAWS	=LAW
 LAWSUIT	a comprehensive term for any proceeding in a court of law whereby an individual seeks a legal remedy
 LAWSUITS	=LAWSUIT
 LAWYER	a professional person authorized to practice law
+LAWYERING	the work of a lawyer
 LAWYERS	=LAWYER
 LAX	lacking in rigor or strictness
 LAXATIVE	a mild cathartic
@@ -666,10 +726,13 @@ LAXNESSES	=LAXNESS
 LAY	put into a certain place or abstract location|put in a horizontal position
 LAYABOUT	person who does no work
 LAYABOUTS	=LAYABOUT
+LAYAWAY	a way to buy something by paying in parts
+LAYAWAYS	=LAYAWAY
 LAYED	=LAY
 LAYER	single thickness of usually some homogeneous substance|make or form a layer
 LAYERED	=LAYER
 LAYERING	=LAYER
+LAYERINGS	=LAYER
 LAYERS	=LAYER
 LAYETTE	kit consisting of a complete outfit (clothing and accessories) for a new baby
 LAYETTES	=LAYETTE
@@ -683,10 +746,13 @@ LAYOUT	a plan or design of something that is laid out
 LAYOUTS	=LAYOUT
 LAYOVER	a brief stay in the course of a journey
 LAYOVERS	=LAYOVER
-LAYPERSON	someone who is not a clergyman or a professional person
+LAYPEOPLE	=LAYPERSON
+LAYPERSON	a person who is not an expert
 LAYS	=LAY
 LAYUP	a basketball shot made with one hand from a position under or beside the basket
 LAYUPS	=LAYUP
+LAYWOMAN	a woman who is not a priest or expert
+LAYWOMEN	=LAYWOMAN
 LAZAR	a person afflicted with leprosy
 LAZARET	hospital for persons with infectious diseases (especially leprosy)
 LAZARETS	=LAZARET
@@ -696,28 +762,33 @@ LAZARS	=LAZAR
 LAZE	be idle
 LAZED	=LAZE
 LAZES	=LAZE
+LAZIED	=LAZY
 LAZIER	=LAZY
+LAZIES	=LAZY
 LAZIEST	=LAZY
 LAZILY	in a slow and lazy manner
 LAZINESS	inactivity resulting from a dislike of work
 LAZING	=LAZE
 LAZULI	an azure blue semiprecious stone
 LAZULIS	=LAZULI
-LAZY	moving slowly and gently
+LAZY	not willing to work
 LAZYBONES	a lazy person
+LAZYING	=LAZY
 LE	a chronic inflammatory collagen disease affecting connective tissue (skin or joints)
 LEA	a unit of length of thread or yarn
 LEACH	the process of leaching
 LEACHED	=LEACH
 LEACHES	=LEACH
 LEACHING	=LEACH
-LEACHINGS	=LEACHING
+LEACHINGS	=LEACH
 LEAD	take somebody somewhere|produce as a result or residue
 LEADED	(of panes of glass) fixed in place by means of thin strips of lead
 LEADEN	darkened with overcast
+LEADENLY	=LEADEN
 LEADER	a person who rules or guides or inspires others
 LEADERS	the body of people who lead a group
 LEADING	indicating the most important performer or role|greatest in importance or degree or significance or achievement
+LEADINGLY	=LEADING
 LEADINGS	=LEADING
 LEADLESS	not treated with lead
 LEADPLANT	shrub of sandy woodlands and stream banks of western United States having hoary pinnate flowers and dull-colored racemose flowers
@@ -733,6 +804,7 @@ LEAFIEST	=LEAFY
 LEAFING	=LEAF
 LEAFLESS	having no leaves
 LEAFLET	a thin triangular flap of a heart valve
+LEAFLETED	=LEAFLET
 LEAFLETS	=LEAFLET
 LEAFLIKE	resembling a leaf
 LEAFS	=LEAF
@@ -740,6 +812,8 @@ LEAFSTALK	the slender stem that supports the blade of a leaf
 LEAFY	having or covered with leaves
 LEAGUE	an association of sports teams that organizes matches for its members
 LEAGUED	=LEAGUE
+LEAGUER	=LEAGUE
+LEAGUERS	=LEAGUE
 LEAGUES	=LEAGUE
 LEAGUING	=LEAGUE
 LEAK	an accidental hole that allows something (fluid or light etc.) to enter or escape
@@ -752,6 +826,7 @@ LEAKIER	=LEAKY
 LEAKIEST	=LEAKY
 LEAKINESS	the condition of permitting leaks or leakage
 LEAKING	=LEAK
+LEAKLESS	without leak
 LEAKPROOF	not subject to leaks
 LEAKS	=LEAK
 LEAKY	permitting the unwanted passage of fluids or gases
@@ -761,10 +836,11 @@ LEALEST	=LEAL
 LEAN	to incline or bend from a vertical position|cause to lean or incline
 LEANED	=LEAN
 LEANER	=LEAN
-LEANERS	=LEANER
+LEANERS	=LEAN
 LEANEST	=LEAN
 LEANING	departing or being caused to depart from the true vertical or horizontal
 LEANINGS	=LEANING
+LEANLY	=LEAN
 LEANNESS	the quality of being meager
 LEANS	=LEAN
 LEAP	move forward by leaps and bounds|a light, self-propelled movement upwards or forwards
@@ -778,6 +854,7 @@ LEAPS	=LEAP
 LEAPT	=LEAP
 LEAR	British artist and writer of nonsense verse (1812-1888)
 LEARN	gain knowledge or skills|get to know or become aware of, usually accidentally
+LEARNABLE	=LEARN
 LEARNED	having or showing profound knowledge|highly educated
 LEARNEDLY	with erudition
 LEARNER	someone who learns or takes up knowledge or beliefs
@@ -789,15 +866,19 @@ LEARNT	=LEARN
 LEARS	=LEAR
 LEARY	United States psychologist who experimented with psychoactive drugs and became a well-known advocate of their use
 LEAS	=LEA
+LEASABLE	=LEASE
 LEASE	let for money
 LEASED	=LEASE
 LEASEHOLD	land or property held under a lease
+LEASER	=LEASE
+LEASERS	=LEASE
 LEASES	=LEASE
 LEASH	restraint consisting of a rope (or light chain) used to restrain an animal
 LEASHED	=LEASH
 LEASHES	=LEASH
 LEASHING	=LEASH
 LEASING	=LEASE
+LEASINGS	=LEASE
 LEAST	used to form the superlative
 LEASTS	=LEAST
 LEASTWAYS	if nothing else (‘leastwise’ is informal and ‘leastways’ is colloquial)
@@ -819,6 +900,15 @@ LEAVING	the act of departing
 LEAVINGS	=LEAVING
 LECANORA	any lichen of the genus Lecanora
 LECANORAS	=LECANORA
+LECH	man with strong sexual desires
+LECHED	=LECH
+LECHER	man with strong sexual desires
+LECHERIES	=LECHERY
+LECHEROUS	given to excessive indulgence in sexual activity
+LECHERS	=LECHER
+LECHERY	unrestrained indulgence in sexual activity
+LECHES	=LECH
+LECHING	=LECH
 LECHWE	tawny-colored African antelope inhabiting wet grassy plains
 LECHWES	=LECHWE
 LECITHIN	a yellow phospholipid essential for the metabolism of fats
@@ -856,11 +946,14 @@ LEER	look suggestively or obliquely
 LEERED	=LEER
 LEERIER	=LEERY
 LEERIEST	=LEERY
+LEERINESS	=LEERY
 LEERING	showing sly or knowing malice in a glance
+LEERINGLY	=LEERING
+LEERINGS	=LEER
 LEERS	=LEER
 LEERY	openly distrustful and unwilling to confide
 LEES	=LEE
-LEESES	=LEES
+LEESES	=LEE
 LEEWARD	the direction in which the wind is blowing
 LEEWARDS	=LEEWARD
 LEEWAY	(of a ship or plane) sideways drift
@@ -878,6 +971,8 @@ LEFTMOST	farthest to the left
 LEFTOVER	a small part or portion that remains after the main part no longer exists
 LEFTOVERS	=LEFTOVER
 LEFTS	=LEFT
+LEFTWARD	towards the left
+LEFTWARDS	towards the left
 LEFTY	a person who uses the left hand with greater skill than the right
 LEG	a human limb
 LEGACIES	=LEGACY
@@ -895,6 +990,7 @@ LEGALIZE	make legal
 LEGALIZED	=LEGALIZE
 LEGALIZES	=LEGALIZE
 LEGALLY	by law
+LEGALS	=LEGAL
 LEGATE	a member of a legation
 LEGATEE	someone to whom a legacy is bequeathed
 LEGATEES	=LEGATEE
@@ -902,6 +998,7 @@ LEGATES	=LEGATE
 LEGATION	the post or office of legate
 LEGATIONS	=LEGATION
 LEGATO	without breaks between notes
+LEGATOS	=LEGATO
 LEGEND	a story about mythical or supernatural beings or events
 LEGENDARY	so celebrated as to having taken on the nature of a legend
 LEGENDS	=LEGEND
@@ -911,6 +1008,7 @@ LEGERS	=LEGER
 LEGGED	having legs of a specified kind or number
 LEGGIER	=LEGGY
 LEGGIEST	=LEGGY
+LEGGINESS	=LEGGY
 LEGGING	a garment covering the leg (usually extending from the knee to the ankle)
 LEGGINGS	=LEGGING
 LEGGY	(of plants) having tall spindly stems
@@ -922,13 +1020,20 @@ LEGION	archaic terms for army
 LEGIONARY	a soldier who is a member of a legion (especially the French Foreign Legion)
 LEGIONS	=LEGION
 LEGISLATE	make laws, bills, etc. or bring into effect by legislation
+LEGIT	honest or legal, for short
+LEGITS	=LEGIT
 LEGLESS	not having legs
 LEGLIKE	resembling or functioning like a leg
 LEGO	a child’s plastic construction set for making mechanical models
+LEGROOM	space for the legs
+LEGROOMS	=LEGROOM
 LEGS	=LEG
 LEGUME	an erect or climbing bean or pea plant of the family Leguminosae
 LEGUMES	=LEGUME
-LEI	flower arrangement consisting of a circular band of foliage or flowers for ornamental purposes
+LEGWARMER	a knitted cover for the lower leg
+LEGWORK	work that needs a lot of walking about
+LEGWORKS	=LEGWORK
+LEI	a garland of flowers
 LEIOMYOMA	benign tumor of smooth muscle (usually in the uterus or digestive tract)
 LEIPOA	Australian mound bird
 LEIPOAS	=LEIPOA
@@ -947,8 +1052,9 @@ LEKVAR	a sweet filling made of prunes or apricots
 LEKVARS	=LEKVAR
 LEMMA	a subsidiary proposition that is assumed to be true in order to prove another proposition
 LEMMAS	=LEMMA
-LEMMING	any of various short-tailed furry-footed rodents of circumpolar distribution
-LEMMINGS	=LEMMING
+LEMME	let me, said quickly
+LEMMING	=LEMME
+LEMMINGS	=LEMME
 LEMNISCUS	a bundle of sensory nerve fibers going to the thalamus
 LEMON	yellow oval fruit with juicy acidic flesh
 LEMONADE	sweetened beverage of diluted lemon juice
@@ -993,6 +1099,7 @@ LENITY	mercifulness as a consequence of being lenient or tolerant
 LENS	a transparent optical device used to converge or diverge transmitted light and to form images
 LENSE	a transparent optical device used to converge or diverge transmitted light and to form images
 LENSES	=LENSE
+LENSLESS	without lens
 LENSMAN	someone who takes photographs professionally
 LENSMEN	=LENSMAN
 LENT	=LEND
@@ -1015,20 +1122,26 @@ LEOPARD	the pelt of a leopard
 LEOPARDS	=LEOPARD
 LEOTARD	a tight-fitting garment of stretchy material that covers the body from the shoulders to the thighs
 LEOTARDS	=LEOTARD
-LEPER	a person afflicted with leprosy
-LEPERS	=LEPER
+LEP	leapt, in some dialects
+LEPER	=LEP
+LEPERS	=LEP
 LEPIDOTE	rough to the touch
 LEPORID	rabbits and hares
 LEPORIDAE	hares and rabbits
 LEPORIDS	=LEPORID
+LEPPED	=LEP
+LEPPING	=LEP
 LEPROSE	rough to the touch
 LEPROSIES	=LEPROSY
 LEPROSY	chronic granulomatous communicable disease occurring in tropical and subtropical regions
 LEPROUS	relating to or resembling or having leprosy
+LEPS	=LEP
 LEPTON	100 lepta equal 1 drachma in Greece
 LEPTONS	=LEPTON
 LEPTOTENE	the first stage of the prophase of meiosis
 LES	=LE
+LESBIAN	a female homosexual
+LESBIANS	=LESBIAN
 LESBOS	an island of eastern Greece in the eastern Aegean Sea
 LESION	any localized abnormal structural change in a bodily part
 LESIONS	=LESION
@@ -1045,18 +1158,25 @@ LESSON	a unit of instruction|punishment intended as a warning to others
 LESSONS	=LESSON
 LESSOR	someone who grants a lease
 LESSORS	=LESSOR
+LEST	for fear that
+LESTED	=LEST
+LESTING	=LEST
+LESTS	=LEST
 LET	make it possible through a specific action or lack of action for something to happen
 LETDOWN	a feeling of dissatisfaction that results when your expectations are not realized
 LETDOWNS	=LETDOWN
 LETHAL	of an instrument of certain death
 LETHALITY	the quality of being deadly
+LETHALLY	=LETHAL
 LETHARGIC	deficient in alertness or activity
 LETHARGY	a state of comatose torpor (as found in sleeping sickness)
 LETHE	a river in Hades
 LETHES	=LETHE
 LETS	=LET
+LETTABLE	=LET
 LETTED	=LET
 LETTER	a written message addressed to a person or organization
+LETTERBOX	a slot or box for mail
 LETTERED	=LETTER
 LETTERER	a painter of letters
 LETTERERS	=LETTERER
@@ -1065,12 +1185,12 @@ LETTERMAN	an athlete who has earned a letter in a school sport
 LETTERMEN	=LETTERMAN
 LETTERS	the literary culture
 LETTING	=LET
-LETTINGS	=LETTING
+LETTINGS	=LET
 LETTUCE	informal terms for money
 LETTUCES	=LETTUCE
 LETUP	a pause during which things are calm or activities are diminished
 LETUPS	=LETUP
-LEU	the basic unit of money in Moldova
+LEU	the money of Romania
 LEUCAEMIA	malignant neoplasm of blood-forming tissues
 LEUCINE	a white crystalline amino acid occurring in proteins that is essential for nutrition
 LEUCINES	=LEUCINE
@@ -1081,11 +1201,13 @@ LEUCOTOMY	surgical interruption of nerve tracts to and from the frontal lobe of 
 LEUKAEMIA	malignant neoplasm of blood-forming tissues
 LEUKEMIA	malignant neoplasm of blood-forming tissues
 LEUKEMIAS	=LEUKEMIA
+LEUKEMIC	to do with leukemia
+LEUKEMICS	=LEUKEMIC
 LEUKOCYTE	blood cells that engulf and digest bacteria and fungi
 LEUKOMA	eye disease consisting of an opaque white spot on the cornea
 LEUKOMAS	=LEUKOMA
 LEUKOTOMY	surgical interruption of nerve tracts to and from the frontal lobe of the brain
-LEV	the basic unit of money in Bulgaria
+LEV	the money of Bulgaria
 LEVANT	run off without paying a debt
 LEVANTED	=LEVANT
 LEVANTER	an easterly wind in the western Mediterranean area
@@ -1100,13 +1222,15 @@ LEVEES	=LEVEE
 LEVEL	a position on a scale of intensity or amount or quality|a relative position or degree of value in a graded group
 LEVELED	=LEVEL
 LEVELER	=LEVEL
-LEVELERS	=LEVELER
+LEVELERS	=LEVEL
 LEVELING	=LEVEL
 LEVELLED	=LEVEL
 LEVELLER	=LEVEL
-LEVELLERS	=LEVELLER
+LEVELLERS	=LEVEL
 LEVELLEST	=LEVEL
 LEVELLING	=LEVEL
+LEVELLY	=LEVEL
+LEVELNESS	=LEVEL
 LEVELS	=LEVEL
 LEVER	a rigid bar pivoted about a fulcrum
 LEVERAGE	the mechanical advantage gained by being in a position to use a lever
@@ -1117,8 +1241,11 @@ LEVERET	a young hare especially one in its first year
 LEVERETS	=LEVERET
 LEVERING	=LEVER
 LEVERS	=LEVER
+LEVIABLE	=LEVY
 LEVIATHAN	the largest or most massive thing of its kind
 LEVIED	=LEVY
+LEVIER	=LEVY
+LEVIERS	=LEVY
 LEVIES	=LEVY
 LEVIRATE	the biblical institution whereby a man must marry the widow of his childless brother in order to maintain the brother’s line
 LEVIRATES	=LEVIRATE
@@ -1137,12 +1264,19 @@ LEVULOSE	a simple sugar found in honey and in many ripe fruits
 LEVULOSES	=LEVULOSE
 LEVY	impose and collect
 LEVYING	=LEVY
+LEWD	suggestive of or tending to moral looseness
+LEWDER	=LEWD
+LEWDEST	=LEWD
+LEWDLY	in a lewd and obscene manner
+LEWDNESS	the trait of behaving in an obscene manner
 LEWIS	United States rock star singer and pianist (born in 1935)
 LEWISES	=LEWIS
 LEWISIA	genus of western North American low-growing herbs having linear woolly leaves and large pink flowers
 LEWISIAS	=LEWISIA
+LEX	law, in Latin
 LEXEME	a minimal unit (as a word or stem) in the lexicon of a language
 LEXEMES	=LEXEME
+LEXES	=LEX
 LEXICAL	of or relating to words
 LEXICALLY	by means of words
 LEXICON	a language user’s knowledge of words
@@ -1151,7 +1285,7 @@ LEXIS	all of the words in a language
 LEXISES	=LEXIS
 LEY	a field covered with grass or herbage and suitable for grazing by livestock
 LEYS	=LEY
-LI	being one more than fifty
+LI	a Chinese measure of distance
 LIABILITY	the state of being legally obliged and responsible
 LIABLE	at risk of or subject to experiencing something usually unpleasant
 LIAISE	act between parties with a view to reconciling differences
@@ -1166,20 +1300,26 @@ LIAR	a person who has lied or who lies repeatedly
 LIARS	=LIAR
 LIATRIS	genus of perennial North American herbs with aromatic usually cormous roots
 LIATRISES	=LIATRIS
+LIB	freedom and equal rights, for short
 LIBATION	a serving of an alcoholic beverage
 LIBATIONS	=LIBATION
-LIBBER	a supporter of feminism
-LIBBERS	=LIBBER
+LIBBED	=LIB
+LIBBER	=LIB
+LIBBERS	=LIB
+LIBBING	=LIB
 LIBEL	a false and malicious publication printed for the purpose of defaming a living person
 LIBELED	=LIBEL
 LIBELER	one who attacks the reputation of another by slander or libel
 LIBELERS	=LIBELER
 LIBELING	=LIBEL
 LIBELLED	=LIBEL
+LIBELLER	=LIBEL
+LIBELLERS	=LIBEL
 LIBELLING	=LIBEL
 LIBELLOUS	(used of statements) harmful and often untrue
 LIBELOUS	(used of statements) harmful and often untrue
 LIBELS	=LIBEL
+LIBER	=LIB
 LIBERAL	a person who favors a political philosophy of progress and reform and the protection of civil liberties|showing or characterized by broad-mindedness
 LIBERALLY	freely in a nonliteral manner
 LIBERALS	=LIBERAL
@@ -1191,6 +1331,8 @@ LIBERTIES	=LIBERTY
 LIBERTINE	a dissolute person
 LIBERTY	immunity from arbitrary exercise of authority: political independence
 LIBIDINAL	belonging to the libido
+LIBIDO	a Freudian term for sexual urge or desire
+LIBIDOS	=LIBIDO
 LIBRA	a person who is born while the sun is in Libra
 LIBRARIAN	a professional person trained in library science and engaged in library services
 LIBRARIES	=LIBRARY
@@ -1203,6 +1345,7 @@ LIBRATING	=LIBRATE
 LIBRATION	a real or apparent slow oscillation of a moon or satellite
 LIBRETTO	the words of an opera or musical play
 LIBRETTOS	=LIBRETTO
+LIBS	=LIB
 LICE	=LOUSE
 LICENCE	excessive freedom
 LICENCED	=LICENCE
@@ -1216,6 +1359,8 @@ LICENSER	an official who can issue a license or give authoritative permission
 LICENSERS	=LICENSER
 LICENSES	=LICENSE
 LICENSING	=LICENSE
+LICENSOR	=LICENSE
+LICENSORS	=LICENSE
 LICHEE	Chinese tree cultivated especially in Philippines and India for its edible fruit
 LICHEES	=LICHEE
 LICHEN	any of several eruptive skin diseases characterized by hard thick lesions grouped together and resembling lichens growing on rocks
@@ -1224,10 +1369,13 @@ LICHGATE	a roofed gate to a churchyard, formerly used as a temporary shelter for
 LICHGATES	=LICHGATE
 LICHI	Chinese fruit having a thin brittle shell enclosing a sweet jellylike pulp and a single seed
 LICHIS	=LICHI
+LICIT	authorized, sanctioned by, or in accordance with law
 LICITLY	in a manner acceptable to common custom
 LICITNESS	the quality of strictly conforming to law
 LICK	beat thoroughly and conclusively in a competition or fight|pass the tongue over
 LICKED	having been got the better of
+LICKER	=LICK
+LICKERS	=LICK
 LICKING	an unsuccessful ending to a struggle or contest
 LICKINGS	=LICKING
 LICKS	=LICK
@@ -1243,8 +1391,12 @@ LIDOCAINE	a local anesthetic used topically on the skin and mucous membranes
 LIDOS	=LIDO
 LIDS	=LID
 LIE	be located or situated somewhere|be lying, be prostrate
-LIED	=LIE
-LIEF	in a willing manner
+LIED	a German song
+LIEDER	German songs
+LIEF	gladly
+LIEFER	=LIEF
+LIEFEST	=LIEF
+LIEFS	=LIEF
 LIEGE	a person holding a fief
 LIEGEMAN	a person holding a fief
 LIEGEMEN	=LIEGEMAN
@@ -1254,13 +1406,20 @@ LIEN	the right to take another’s property if an obligation is not discharged
 LIENAL	of or relating to the spleen
 LIENS	=LIEN
 LIER	=LI
+LIERS	=LIE
 LIES	=LIE
 LIEU	the post or function properly or customarily occupied or served by another
 LIEUS	=LIEU
 LIFE	a characteristic state or mode of living|the experience of being alive
+LIFEBELT	a ring that keeps a person afloat
+LIFEBELTS	=LIFEBELT
 LIFEBLOOD	the blood considered as the seat of vitality
 LIFEBOAT	a strong sea boat designed to rescue people from a sinking ship
 LIFEBOATS	=LIFEBOAT
+LIFEBUOY	a ring that keeps a person afloat
+LIFEBUOYS	=LIFEBUOY
+LIFEFORM	any living thing
+LIFEFORMS	=LIFEFORM
 LIFEGUARD	an attendant employed at a beach or pool to protect swimmers from accidents
 LIFEHACK	make one’s day-to-day activities more efficient
 LIFEHACKS	=LIFEHACK
@@ -1281,6 +1440,7 @@ LIFETIMES	=LIFETIME
 LIFEWORK	the principal work of your career
 LIFEWORKS	=LIFEWORK
 LIFT	raise from a lower to a higher position|take hold of something and move it to a different location
+LIFTABLE	=LIFT
 LIFTED	held up in the air
 LIFTER	an athlete who lifts barbells
 LIFTERS	=LIFTER
@@ -1304,6 +1464,9 @@ LIGATES	=LIGATE
 LIGATING	=LIGATE
 LIGATION	tying a duct or blood vessel with a ligature (as to prevent bleeding during surgery)
 LIGATIONS	=LIGATION
+LIGATURE	something used to tie
+LIGATURED	=LIGATURE
+LIGATURES	=LIGATURE
 LIGER	offspring of a male lion and a female tiger
 LIGERS	=LIGER
 LIGHT	electromagnetic radiation that can produce a visual sensation|any device serving as a source of illumination
@@ -1311,11 +1474,13 @@ LIGHTBULB	electric lamp consisting of a transparent or translucent glass housing
 LIGHTED	set afire or burning|provided with artificial light
 LIGHTEN	make more cheerful
 LIGHTENED	=LIGHTEN
+LIGHTENER	=LIGHTEN
 LIGHTENS	=LIGHTEN
 LIGHTER	=LIGHT
-LIGHTERED	=LIGHTER
-LIGHTERS	=LIGHTER
+LIGHTERED	=LIGHT
+LIGHTERS	=LIGHT
 LIGHTEST	=LIGHT
+LIGHTHOUSE	a tower with a light to guide ships
 LIGHTING	having abundant light or illumination
 LIGHTINGS	=LIGHTING
 LIGHTLESS	giving no light
@@ -1354,6 +1519,7 @@ LIKENESS	similarity in appearance or character or nature between persons or thin
 LIKENING	=LIKEN
 LIKENS	=LIKEN
 LIKER	=LIKE
+LIKERS	=LIKE
 LIKES	=LIKE
 LIKEST	=LIKE
 LIKEWISE	in like or similar manner|in addition
@@ -1402,16 +1568,20 @@ LIMEKILN	a kiln used to reduce naturally occurring forms of calcium carbonate to
 LIMEKILNS	=LIMEKILN
 LIMELIGHT	a focus of public attention
 LIMEN	=LIMAN
-LIMENS	=LIMEN
+LIMENS	=LIMAN
 LIMERICK	a humorous verse form of 5 anapestic lines with a rhyme scheme aabba
 LIMERICKS	=LIMERICK
 LIMES	=LIME
+LIMESCALE	white crust left by hard water
 LIMESTONE	a sedimentary rock consisting mainly of calcium that was deposited by the remains of marine animals
 LIMEWATER	solution of calcium hydroxide in water used as an antacid
 LIMEY	a man of English descent
 LIMEYS	=LIMEY
+LIMIER	=LIMY
+LIMIEST	=LIMY
 LIMING	=LIME
 LIMIT	the greatest possible degree of something|place limits on (extent or amount or access)
+LIMITABLE	=LIMIT
 LIMITED	small in range or scope
 LIMITEDLY	in a limited manner
 LIMITEDS	=LIMITED
@@ -1440,14 +1610,15 @@ LIMPA	a rye bread made with molasses or brown sugar
 LIMPAS	=LIMPA
 LIMPED	=LIMP
 LIMPER	=LIMP
-LIMPERS	=LIMPER
+LIMPERS	=LIMP
 LIMPEST	=LIMP
 LIMPET	mollusk with a low conical shell
 LIMPETS	=LIMPET
+LIMPID	transmitting light
 LIMPIDITY	free from obscurity and easy to understand
 LIMPIDLY	in a clear and lucid manner
 LIMPING	=LIMP
-LIMPINGS	=LIMPING
+LIMPINGS	=LIMP
 LIMPKIN	wading bird of Florida, Cuba and Jamaica having a drooping bill and a distinctive wailing call
 LIMPKINS	=LIMPKIN
 LIMPLY	without rigidity
@@ -1455,7 +1626,9 @@ LIMPNESS	a flabby softness
 LIMPS	=LIMP
 LIMULUS	type genus of the family Limulidae
 LIMULUSES	=LIMULUS
+LIMY	like limes
 LIN	United States sculptor and architect whose public works include the memorial to veterans of the Vietnam War in Washington
+LINABLE	=LINE
 LINAC	ions are accelerated along a linear path by voltage differences on electrodes along the path
 LINACS	=LINAC
 LINAGE	the number of lines in a piece of printed material
@@ -1473,6 +1646,7 @@ LINDIES	=LINDY
 LINDS	=LIND
 LINDY	an energetic American dance that was popular in the 1930s
 LINE	a formation of people or things one beside another|a mark that is long relative to its width
+LINEABLE	=LINE
 LINEAGE	the descendants of one individual
 LINEAGES	=LINEAGE
 LINEAL	in a straight unbroken line of descent from parent to child
@@ -1487,12 +1661,15 @@ LINEATION	the line that appears to bound an object
 LINECUT	a print obtained from a line drawing
 LINECUTS	=LINECUT
 LINED	bordered by a line of things
+LINEFEED	the signal that starts a new line
+LINELESS	without line
 LINELIKE	resembling a line
 LINEMAN	one of the players on the line of scrimmage
 LINEMEN	=LINEMAN
 LINEN	a fabric woven with fibers from the flax plant
 LINENS	=LINEN
 LINER	a hit that flies straight out from the batter
+LINERLESS	without liner
 LINERS	=LINER
 LINES	=LINE
 LINESMAN	official who assists the referee in some way
@@ -1534,14 +1711,17 @@ LINIMENT	a medicinal liquid that is rubbed into the skin to relieve muscular sti
 LINIMENTS	=LINIMENT
 LININ	an obsolete term for the network of viscous material in the cell nucleus on which the chromatin granules were thought to be suspended
 LINING	=LINE
-LININGS	=LINING
+LININGS	=LINE
 LININS	=LININ
 LINK	make a logical or causal connection|the means of connection between things linked in series
+LINKABLE	=LINK
 LINKAGE	an associative relation
 LINKAGES	=LINKAGE
 LINKBOY	an attendant hired to carry a torch for pedestrians in dark streets
 LINKBOYS	=LINKBOY
 LINKED	=LINK
+LINKER	=LINK
+LINKERS	=LINK
 LINKING	=LINK
 LINKMAN	an attendant hired to carry a torch for pedestrians in dark streets
 LINKMEN	=LINKMAN
@@ -1568,8 +1748,12 @@ LINSTOCKS	=LINSTOCK
 LINT	fine ravellings of cotton or linen fibers
 LINTEL	horizontal beam used as a finishing piece over a door or window
 LINTELS	=LINTEL
+LINTIER	=LINT
+LINTIEST	=LINT
+LINTLESS	without lint
 LINTS	=LINT
 LINTWHITE	small Old World finch whose male has a red breast and forehead
+LINTY	=LINT
 LINUM	a herbaceous plant genus of the family Linaceae with small sessile leaves
 LINUMS	=LINUM
 LINURON	a herbicide that kills weeds without harming vegetables
@@ -1588,8 +1772,11 @@ LIONISES	=LIONISE
 LIONISING	=LIONISE
 LIONIZE	assign great social importance to
 LIONIZED	=LIONIZE
+LIONIZER	=LIONIZE
+LIONIZERS	=LIONIZE
 LIONIZES	=LIONIZE
 LIONIZING	=LIONIZE
+LIONLIKE	like lion
 LIONS	=LION
 LIP	either of two fleshy folds of tissue that surround the mouth and play a role in speaking
 LIPAEMIA	presence of excess lipids in the blood
@@ -1614,7 +1801,9 @@ LIPOMAS	=LIPOMA
 LIPOSOME	an artificially made microscopic vesicle into which nucleic acids can be packaged
 LIPOSOMES	=LIPOSOME
 LIPPED	having a lip or lips
+LIPPY	=LIP
 LIPREAD	interpret by lipreading
+LIPREADER	=LIPREAD
 LIPREADS	=LIPREAD
 LIPS	=LIP
 LIPSTICK	makeup that is used to color the lips
@@ -1629,12 +1818,15 @@ LIQUIDATE	get rid of (someone who may be a threat) by killing
 LIQUIDISE	make (a solid substance) liquid, as by heating
 LIQUIDITY	the state in which a substance exhibits a characteristic readiness to flow with little or no tendency to disperse and relatively high incompressibility
 LIQUIDIZE	sell or get rid of all one’s merchandise
+LIQUIDLY	=LIQUID
 LIQUIDS	=LIQUID
 LIQUIFIED	=LIQUIFY
 LIQUIFIES	=LIQUIFY
 LIQUIFY	make (a solid substance) liquid, as by heating
 LIQUOR	an alcoholic beverage that is distilled rather than fermented|a liquid substance that is a solution used or obtained in an industrial process
+LIQUORED	=LIQUOR
 LIQUORICE	deep-rooted coarse-textured plant native to the Mediterranean region having blue flowers and pinnately compound leaves
+LIQUORING	=LIQUOR
 LIQUORS	=LIQUOR
 LIRA	the basic unit of money on Malta
 LIRAS	=LIRA
@@ -1653,6 +1845,7 @@ LISPS	=LISP
 LISSOM	gracefully thin and bending and moving with ease
 LISSOME	gracefully thin and bending and moving with ease
 LIST	a database containing an ordered array of items (names or topics)|give or make a list of
+LISTABLE	=LIST
 LISTED	on a list
 LISTEN	hear with intention|listen and pay attention
 LISTENED	=LISTEN
@@ -1665,7 +1858,7 @@ LISTERIA	any species of the genus Listeria
 LISTERIAS	=LISTERIA
 LISTERS	=LISTER
 LISTING	=LIST
-LISTINGS	=LISTING
+LISTINGS	=LIST
 LISTLESS	lacking zest or vivacity
 LISTS	=LIST
 LIT	provided with artificial light
@@ -1687,6 +1880,7 @@ LITERATI	the literary intelligentsia
 LITERATIM	letter for letter
 LITERS	=LITER
 LITHE	gracefully thin and bending and moving with ease
+LITHELY	=LITHE
 LITHENESS	the gracefulness of a person or animal that is flexible and supple
 LITHER	=LITHE
 LITHESOME	gracefully thin and bending and moving with ease
@@ -1737,6 +1931,7 @@ LIVEDO	skin disorder characterized by patchy bluish discolorations on the skin
 LIVEDOS	=LIVEDO
 LIVELIER	=LIVELY
 LIVELIEST	=LIVELY
+LIVELILY	=LIVELY
 LIVELONG	perennial northern temperate plant with toothed leaves and heads of small purplish-white flowers
 LIVELONGS	=LIVELONG
 LIVELY	full of life and energy
@@ -1750,6 +1945,7 @@ LIVERIED	wearing livery
 LIVERIES	=LIVERY
 LIVERISH	suffering from or suggesting a liver disorder or gastric distress
 LIVERLEAF	any of several plants of the genus Hepatica having three-lobed leaves and white or pinkish flowers in early spring
+LIVERLESS	without liver
 LIVERS	=LIVER
 LIVERWORT	any of numerous small green nonvascular plants of the class Hepaticopsida growing in wet places and resembling green seaweeds or leafy mosses
 LIVERY	uniform worn by some menservants and chauffeurs
@@ -1765,16 +1961,21 @@ LIVIDITY	a state of fury so great the face becomes discolored
 LIVIDLY	in a livid manner
 LIVIDNESS	unnatural lack of color in the skin (as from bruising or sickness or emotional distress)
 LIVING	the experience of being alive
+LIVINGLY	=LIVING
 LIVINGS	=LIVING
+LIVOR	=LIVE
+LIVORS	=LIVE
 LIZARD	relatively long-bodied reptile with usually two pairs of legs and a tapering tail
 LIZARDS	=LIZARD
 LLAMA	wild or domesticated South American cud-chewing animal related to camels but smaller and lacking a hump
 LLAMAS	=LLAMA
 LLANO	an extensive grassy and nearly treeless plain (especially in Latin America)
 LLANOS	=LLANO
+LO	look, in old writing
 LOACH	slender freshwater fishes of Eurasia and Africa resembling catfishes
 LOACHES	=LOACH
 LOAD	weight to be borne or conveyed|fill or place a load on
+LOADABLE	=LOAD
 LOADED	filled with a great quantity|(of weapons) charged with ammunition
 LOADER	a laborer who loads and unloads vessels in a port
 LOADERS	=LOADER
@@ -1789,7 +1990,7 @@ LOAFED	=LOAF
 LOAFER	person who does no work
 LOAFERS	=LOAFER
 LOAFING	=LOAF
-LOAFINGS	=LOAFING
+LOAFINGS	=LOAF
 LOAFS	=LOAF
 LOAM	a rich soil consisting of a mixture of sand and clay and decaying organic materials
 LOAMIER	=LOAMY
@@ -1798,11 +1999,12 @@ LOAMLESS	having no loam
 LOAMS	=LOAM
 LOAMY	consisting of or having the character of loam
 LOAN	the temporary provision of money (usually at interest)|give temporarily
+LOANABLE	=LOAN
 LOANED	=LOAN
-LOANER	someone who lends money or gives credit in business matters
+LOANER	something lent while another is fixed
 LOANERS	=LOANER
 LOANING	=LOAN
-LOANINGS	=LOANING
+LOANINGS	=LOAN
 LOANS	=LOAN
 LOANWORD	a word borrowed from another language
 LOANWORDS	=LOANWORD
@@ -1810,22 +2012,28 @@ LOATH	unwillingness to do something contrary to your custom
 LOATHE	find repugnant
 LOATHED	=LOATHE
 LOATHER	=LOATH
-LOATHERS	=LOATHER
+LOATHERS	=LOATH
 LOATHES	=LOATHE
 LOATHEST	=LOATH
 LOATHING	=LOATHE
-LOATHINGS	=LOATHING
+LOATHINGS	=LOATHE
+LOATHSOME	causing or able to cause nausea
 LOAVES	=LOAF
 LOB	propel in a high arc
 LOBAR	of or relating to or affecting a lobe
 LOBATE	having or resembling a lobe or lobes
 LOBATED	having or resembling a lobe or lobes
 LOBBED	=LOB
+LOBBER	=LOB
+LOBBERS	=LOB
 LOBBIED	=LOBBY
 LOBBIES	=LOBBY
 LOBBING	=LOB
 LOBBY	a large entrance or reception room or area
+LOBBYER	=LOBBY
+LOBBYERS	=LOBBY
 LOBBYING	=LOBBY
+LOBBYINGS	=LOBBY
 LOBBYISM	the practice of lobbying
 LOBBYISMS	=LOBBYISM
 LOBBYIST	someone who is employed to persuade legislators to vote for legislation that favors the lobbyist’s employer
@@ -1835,10 +2043,12 @@ LOBECTOMY	surgical removal of a lobe from any organ of the body (as the lung or 
 LOBED	=LOB
 LOBEFIN	any fish of the order Crossopterygii
 LOBEFINS	=LOBEFIN
+LOBELESS	without lobe
 LOBELIA	any plant or flower of the genus Lobelia
 LOBELIAS	=LOBELIA
 LOBES	=LOBE
 LOBING	=LOB
+LOBINGS	=LOB
 LOBLOLLY	thick gruel
 LOBOTOMY	surgical interruption of nerve tracts to and from the frontal lobe of the brain
 LOBS	=LOB
@@ -1848,6 +2058,7 @@ LOBSTERED	=LOBSTER
 LOBSTERER	=LOBSTER
 LOBSTERS	=LOBSTER
 LOBULAR	of or relating to or resembling a lobule
+LOBULARLY	=LOBULAR
 LOBULE	a small lobe or subdivision of a lobe
 LOBULES	=LOBULE
 LOBWORM	marine worms having a row of tufted gills along each side of the back
@@ -1865,7 +2076,9 @@ LOCALIZE	identify the location or place of
 LOCALIZED	=LOCALIZE
 LOCALIZES	=LOCALIZE
 LOCALLY	by a particular locality
+LOCALNESS	=LOCAL
 LOCALS	=LOCAL
+LOCATABLE	=LOCATE
 LOCATE	discover the location of|determine or indicate the place, site, or limits of, as if by an instrument or by a survey
 LOCATED	situated in a particular spot or position
 LOCATER	a person who fixes the boundaries of land claims
@@ -1878,9 +2091,13 @@ LOCATIVE	the semantic role of the noun phrase that designates the place of the s
 LOCATIVES	=LOCATIVE
 LOCATOR	a person who fixes the boundaries of land claims
 LOCATORS	=LOCATOR
+LOCAVORE	a person who eats local food
+LOCAVORES	=LOCAVORE
 LOCH	a long narrow inlet of the sea in Scotland (especially when it is nearly landlocked)
 LOCHS	=LOCH
+LOCI	=LOCUS
 LOCK	fasten with a lock|keep engaged
+LOCKABLE	=LOCK
 LOCKAGE	a fee charged for passage through a lock in a canal or waterway
 LOCKAGES	=LOCKAGE
 LOCKBOX	a fireproof metal strongbox (usually in a bank) for storing valuables
@@ -1893,9 +2110,10 @@ LOCKERS	=LOCKER
 LOCKET	a small ornamental case
 LOCKETS	=LOCKET
 LOCKING	=LOCK
-LOCKINGS	=LOCKING
+LOCKINGS	=LOCK
 LOCKJAW	an acute and serious infection of the central nervous system caused by bacterial infection of open wounds
 LOCKJAWS	=LOCKJAW
+LOCKLESS	without lock
 LOCKMAN	a worker in charge of a lock (on a canal)
 LOCKMEN	=LOCKMAN
 LOCKNUT	supplementary nut that is screwed down on a primary nut to prevent it from loosening
@@ -1915,6 +2133,7 @@ LOCOMOTE	change location
 LOCOMOTED	=LOCOMOTE
 LOCOMOTES	=LOCOMOTE
 LOCOMOTOR	of or relating to locomotion
+LOCOS	=LOCO
 LOCOWEED	any of several leguminous plants of western North America causing locoism in livestock
 LOCOWEEDS	=LOCOWEED
 LOCULE	a small cavity or space within an organ or in a plant or animal
@@ -1928,12 +2147,14 @@ LOCUSTA	a genus of Acrididae
 LOCUSTS	=LOCUST
 LOCUTION	a word or phrase that particular people use in particular situations
 LOCUTIONS	=LOCUTION
+LOD	a measure of how likely two genes are linked
 LODE	a deposit of valuable ore occurring within definite boundaries separating it from surrounding rocks
 LODES	=LODE
 LODESTAR	guiding star
 LODESTARS	=LODESTAR
 LODESTONE	a permanent magnet consisting of magnetite that possess polarity and has the power to attract as well as to be attracted magnetically
 LODGE	be a lodger
+LODGEABLE	=LODGE
 LODGED	=LODGE
 LODGEMENT	bringing a charge or accusation against someone
 LODGEPOLE	shrubby two-needled pine of coastal northwestern United States
@@ -1944,6 +2165,7 @@ LODGING	structures collectively in which people are housed
 LODGINGS	temporary living quarters
 LODGMENT	bringing a charge or accusation against someone
 LODGMENTS	=LODGMENT
+LODS	=LOD
 LOESS	a fine-grained unstratified accumulation of clay and silt deposited by the wind
 LOESSES	=LOESS
 LOFT	floor consisting of a large unpartitioned space over a factory or warehouse or other commercial space
@@ -1953,6 +2175,8 @@ LOFTIEST	=LOFTY
 LOFTILY	in a lofty manner
 LOFTINESS	the quality of being high or lofty
 LOFTING	=LOFT
+LOFTLESS	without loft
+LOFTLIKE	like loft
 LOFTS	=LOFT
 LOFTY	of high moral or intellectual value
 LOG	a segment of the trunk of a tree when stripped of branches
@@ -1979,10 +2203,13 @@ LOGICIAN	a person skilled at symbolic logic
 LOGICIANS	=LOGICIAN
 LOGICISM	the philosophical theory that all of mathematics can be derived from formal logic
 LOGICISMS	=LOGICISM
+LOGICLESS	without logic
 LOGICS	=LOGIC
 LOGIER	=LOGY
 LOGIEST	=LOGY
+LOGIN	the steps to get into a computer system
 LOGINESS	a dull and listless state resulting from weariness
+LOGINS	=LOGIN
 LOGION	a saying of Jesus that is regarded as authentic although it is not recorded in the Gospels
 LOGIONS	=LOGION
 LOGISTIC	of or relating to logistics
@@ -1990,16 +2217,22 @@ LOGISTICS	handling an operation that involves providing labor and materials be s
 LOGJAM	any stoppage attributable to unusual activity
 LOGJAMS	=LOGJAM
 LOGO	a company emblem or device
+LOGOFF	the end of a session on a computer
+LOGOFFS	=LOGOFF
 LOGOGRAM	a single written symbol that represents an entire word or phrase without indicating its pronunciation
 LOGOGRAMS	=LOGOGRAM
 LOGOGRAPH	a single written symbol that represents an entire word or phrase without indicating its pronunciation
 LOGOMACH	someone given to disputes over words
 LOGOMACHS	=LOGOMACH
 LOGOMACHY	argument about words or the meaning of words
+LOGON	the steps to get into a computer system
+LOGONS	=LOGON
 LOGORRHEA	pathologically excessive (and often incoherent) talking
 LOGOS	=LOGO
 LOGOTYPE	a company emblem or device
 LOGOTYPES	=LOGOTYPE
+LOGOUT	the end of a session on a computer
+LOGOUTS	=LOGOUT
 LOGROLL	work toward the passage of some legislation by exchanging political favors such as trading votes
 LOGROLLED	=LOGROLL
 LOGROLLS	=LOGROLL
@@ -2011,7 +2244,7 @@ LOHAN	a Buddhist who has attained nirvana
 LOHANS	=LOHAN
 LOIN	a cut of meat taken from the side and back of an animal between the ribs and the rump
 LOINCLOTH	a garment that provides covering for the loins
-LOINS	=LOIN
+LOINS	the region of the hips and groin and lower abdomen
 LOIR	large European dormouse
 LOIRS	=LOIR
 LOITER	be about
@@ -2020,6 +2253,8 @@ LOITERER	someone who lingers aimlessly in or about a place
 LOITERERS	=LOITERER
 LOITERING	=LOITER
 LOITERS	=LOITER
+LOLCAT	a funny picture of a cat with words
+LOLCATS	=LOLCAT
 LOLIGO	somewhat flattened cylindrical squid
 LOLIGOS	=LOLIGO
 LOLIUM	darnel
@@ -2045,9 +2280,11 @@ LOMES	=LOME
 LONE	lacking companions or companionship
 LONELIER	=LONELY
 LONELIEST	=LONELY
+LONELILY	=LONELY
 LONELY	lacking companions or companionship|marked by dejection from being alone
+LONENESS	=LONE
 LONER	=LONE
-LONERS	=LONER
+LONERS	=LONE
 LONESOME	being the only one
 LONG	primarily temporal sense|primarily spatial sense
 LONGAN	tree of southeastern Asia to Australia grown primarily for its sweet edible fruit resembling litchi nuts
@@ -2061,16 +2298,20 @@ LONGER	for more time
 LONGERS	=LONGER
 LONGEST	=LONG
 LONGEVITY	duration of service
+LONGHAIR	a person or cat with long hair
+LONGHAIRS	=LONGHAIR
 LONGHAND	rapid handwriting in which letters are set down in full and are cursively connected within words without lifting the writing implement from the paper
 LONGHANDS	=LONGHAND
 LONGHORN	long-horned beef cattle formerly common in southwestern United States
 LONGHORNS	=LONGHORN
+LONGHOUSE	a long wooden house shared by families
 LONGICORN	long-bodied beetle having very long antennae
 LONGING	prolonged unfulfilled desire or need
 LONGINGLY	in a yearning manner
 LONGINGS	=LONGING
 LONGISH	somewhat long
 LONGITUDE	the angular distance between a point on any meridian and the prime meridian at Greenwich
+LONGLY	=LONG
 LONGNESS	the property of being of long spatial extent
 LONGS	=LONG
 LONGTIME	having existed or persisted or continued in a particular role or state for a long time
@@ -2081,11 +2322,14 @@ LONGWISE	in the direction of the length
 LONICERA	woodbine
 LONICERAS	=LONICERA
 LOO	a toilet in Britain
+LOOED	=LO
 LOOFA	the dried fibrous part of the fruit of a plant of the genus Luffa
 LOOFAH	the dried fibrous part of the fruit of a plant of the genus Luffa
 LOOFAHS	=LOOFAH
 LOOFAS	=LOOFA
+LOOING	=LO
 LOOK	perceive with attention|give a certain impression or have a certain outward aspect
+LOOKALIKE	a person who looks like another
 LOOKDOWN	similar to moonfish but with eyes high on the truncated forehead
 LOOKDOWNS	=LOOKDOWN
 LOOKED	=LOOK
@@ -2113,13 +2357,13 @@ LOONY	someone deranged and possibly dangerous
 LOOP	a shape made by a line that curves round and crosses itself
 LOOPED	=LOOP
 LOOPER	=LOOP
-LOOPERS	=LOOPER
+LOOPERS	=LOOP
 LOOPHOLE	an ambiguity that makes it possible to evade a difficulty or obligation
 LOOPHOLES	=LOOPHOLE
 LOOPIER	=LOOPY
 LOOPIEST	=LOOPY
 LOOPING	=LOOP
-LOOPINGS	=LOOPING
+LOOPINGS	=LOOP
 LOOPS	=LOOP
 LOOPY	consisting of or covered with or having loops
 LOOS	=LOO
@@ -2128,6 +2372,8 @@ LOOSED	=LOOSE
 LOOSELY	in a relaxed manner
 LOOSEN	make loose or looser
 LOOSENED	=LOOSEN
+LOOSENER	=LOOSEN
+LOOSENERS	=LOOSEN
 LOOSENESS	frequent and watery bowel movements
 LOOSENING	=LOOSEN
 LOOSENS	=LOOSEN
@@ -2135,16 +2381,19 @@ LOOSER	=LOOSE
 LOOSES	=LOOSE
 LOOSEST	=LOOSE
 LOOSING	=LOOSE
+LOOSINGS	=LOOSE
 LOOT	goods or money obtained illegally
 LOOTED	wrongfully emptied or stripped of anything of value
 LOOTER	someone who takes spoils or plunder (as in war)
 LOOTERS	=LOOTER
 LOOTING	=LOOT
-LOOTINGS	=LOOTING
+LOOTINGS	=LOOT
 LOOTS	=LOOT
 LOP	cut off from a whole
 LOPE	run easily
 LOPED	=LOPE
+LOPER	=LOPE
+LOPERS	=LOPE
 LOPES	=LOPE
 LOPING	=LOPE
 LOPPED	=LOP
@@ -2156,11 +2405,16 @@ LOPSIDED	having one side lower or smaller or lighter than the other
 LOQUACITY	the quality of being wordy and talkative
 LOQUAT	evergreen tree of warm regions having fuzzy yellow olive-sized fruit with a large free stone
 LOQUATS	=LOQUAT
+LOR	a mild cry of surprise, in old Britain
 LORAZEPAM	tranquilizer (trade name Ativan) used to treat anxiety and tension and insomnia
 LORD	a person who has general authority over others
 LORDED	=LORD
 LORDING	=LORD
 LORDLESS	having no lord or master
+LORDLIER	=LORDLY
+LORDLIEST	=LORDLY
+LORDLIKE	like lord
+LORDLY	of or befitting a lord
 LORDOSIS	an abnormal inward (forward) curvature of the vertebral column
 LORDOTIC	having abnormal sagging of the spine (especially in horses)
 LORDS	=LORD
@@ -2173,9 +2427,15 @@ LORICA	a hard protective sheath (as secreted by certain protoctists, for example
 LORIES	=LORY
 LORIKEET	any of various small lories
 LORIKEETS	=LORIKEET
+LORING	=LOR
+LORIS	a small slow animal with big eyes
+LORISES	=LORIS
+LORN	lonely and left behind
 LORRIES	=LORRY
 LORRY	a large low horse-drawn wagon without sides
 LORY	small brightly colored Australasian parrots having a brush-tipped tongue for feeding on nectar and soft fruits
+LOS	=LO
+LOSABLE	=LOSE
 LOSE	fail to keep or to maintain|fail to win
 LOSED	=LOSE
 LOSER	a contestant who loses the contest
@@ -2190,10 +2450,13 @@ LOSSIEST	=LOSSY
 LOSSLESS	characterized by or causing no dissipation of energy
 LOSSY	characterized by or causing dissipation of energy
 LOST	no longer in your possession or control|having lost your bearings
+LOSTNESS	=LOST
 LOT	a large number or amount or extent|a parcel of land having fixed boundaries
 LOTA	a globular water bottle used in Asia
 LOTAS	=LOTA
 LOTH	unwillingness to do something contrary to your custom
+LOTHARIO	a man who charms many women
+LOTHARIOS	=LOTHARIO
 LOTHER	=LOTH
 LOTHEST	=LOTH
 LOTI	the basic unit of money in Lesotho
@@ -2234,6 +2497,7 @@ LOUNGER	someone who wastes time
 LOUNGERS	=LOUNGER
 LOUNGES	=LOUNGE
 LOUNGING	=LOUNGE
+LOUNGINGS	=LOUNGE
 LOUPE	small magnifying glass (usually set in an eyepiece) used by jewelers and horologists
 LOUPES	=LOUPE
 LOUR	set lower
@@ -2241,12 +2505,17 @@ LOURED	=LOUR
 LOURING	=LOUR
 LOURS	=LOUR
 LOUSE	wingless usually flattened bloodsucking insect parasitic on warm-blooded animals
+LOUSED	=LOUSE
 LOUSES	=LOUSE
 LOUSIER	=LOUSY
 LOUSIEST	=LOUSY
+LOUSILY	=LOUSY
 LOUSINESS	infestation with lice (Pediculus humanus) resulting in severe itching
+LOUSING	=LOUSE
 LOUSY	very bad
 LOUT	an awkward stupid person
+LOUTISH	ill-mannered and coarse and contemptible in behavior or appearance
+LOUTISHLY	=LOUTISH
 LOUTS	=LOUT
 LOUVAR	large silvery fish found worldwide in warm seas but nowhere common
 LOUVARS	=LOUVAR
@@ -2254,22 +2523,27 @@ LOUVER	one of a set of parallel slats in a door or window to admit air and rejec
 LOUVERED	supplied with louvers for ventilation
 LOUVERS	=LOUVER
 LOUVRE	one of a set of parallel slats in a door or window to admit air and reject rain
+LOUVRED	=LOUVRE
 LOUVRES	=LOUVRE
 LOVABLE	having characteristics that attract love or affection
+LOVABLY	=LOVABLE
 LOVAGE	herb native to southern Europe
 LOVAGES	=LOVAGE
 LOVE	have a great affection or liking for|a strong positive emotion of regard and affection
 LOVEABLE	having characteristics that attract love or affection
 LOVEBIRD	small Australian parakeet usually light green with black and yellow markings in the wild but bred in many colors
 LOVEBIRDS	=LOVEBIRD
+LOVECHILD	a child whose parents are not married
 LOVED	=LOVE
 LOVELESS	without love
 LOVELIER	=LOVELY
 LOVELIES	=LOVELY
 LOVELIEST	=LOVELY
+LOVELILY	=LOVELY
 LOVELORN	unhappy in love
 LOVELY	appealing to the emotions as well as the eye
 LOVER	a person who loves someone or is loved by someone
+LOVERLESS	without lover
 LOVERLY	like or in the manner of a lover
 LOVERS	=LOVER
 LOVES	=LOVE
@@ -2277,8 +2551,11 @@ LOVESEAT	small sofa that seats two people
 LOVESEATS	=LOVESEAT
 LOVESICK	languishing because of love
 LOVESOME	having or displaying warmth or affection
+LOVEY	a sweetheart
+LOVEYS	=LOVEY
 LOVING	feeling or showing love and affection
 LOVINGLY	with fondness
+LOVINGS	=LOVE
 LOW	less than normal in degree or intensity or amount|literal meanings
 LOWAN	Australian mound bird
 LOWANS	=LOWAN
@@ -2292,8 +2569,11 @@ LOWBRED	(of persons) lacking in refinement or grace
 LOWBROW	a person who is uninterested in intellectual pursuits
 LOWBROWED	characteristic of a person who is not cultivated or does not have intellectual tastes
 LOWBROWS	=LOWBROW
+LOWDOWN	the important facts
+LOWDOWNS	=LOWDOWN
 LOWED	=LOW
 LOWER	move something or somebody to a lower position|set lower
+LOWERABLE	=LOWER
 LOWERCASE	the characters that were once kept in bottom half of a compositor’s type case
 LOWERED	below the surround or below the normal position
 LOWERING	darkened by clouds
@@ -2302,11 +2582,16 @@ LOWERMOST	farthest down
 LOWERS	=LOWER
 LOWEST	=LOW
 LOWING	=LOW
+LOWISH	=LOW
 LOWLAND	low level country
 LOWLANDER	=LOWLAND
 LOWLANDS	=LOWLAND
 LOWLIER	=LOWLY
 LOWLIEST	=LOWLY
+LOWLIFE	a nasty or criminal person
+LOWLIFER	=LOWLIFE
+LOWLIFES	=LOWLIFE
+LOWLILY	=LOWLY
 LOWLINESS	the state of being humble and unimportant
 LOWLY	low or inferior in station or quality
 LOWNESS	a position of inferior status
@@ -2320,11 +2605,14 @@ LOXODROME	a line on a sphere that cuts all meridians at the same angle
 LOYAL	steadfast in allegiance or duty
 LOYALER	=LOYAL
 LOYALEST	=LOYAL
+LOYALISM	support for a ruler or government
+LOYALISMS	=LOYALISM
 LOYALIST	a person who is loyal to their allegiance (especially in times of revolt)
 LOYALISTS	=LOYALIST
 LOYALLER	=LOYAL
 LOYALLEST	=LOYAL
 LOYALLY	with loyalty
+LOYALNESS	=LOYAL
 LOYALTIES	=LOYALTY
 LOYALTY	the quality of being loyal
 LOZENGE	a small aromatic or medicated candy
@@ -2340,6 +2628,7 @@ LUBES	=LUBE
 LUBING	=LUBE
 LUBRICANT	a substance capable of reducing friction by making surfaces smooth or slippery
 LUBRICATE	have lubricating properties
+LUBRICITY	feeling morbid sexual desire or a propensity to lewdness
 LUCE	United States publisher of magazines (1898-1967)
 LUCENT	softly bright or radiant
 LUCERNE	important European leguminous forage plant with trifoliate leaves and blue-violet flowers grown widely as a pasture and hay crop
@@ -2357,10 +2646,12 @@ LUCIFERS	=LUCIFER
 LUCITE	a transparent thermoplastic acrylic resin
 LUCITES	=LUCITE
 LUCK	your overall circumstances or condition in life (including everything that happens to you)|an unknown and unpredictable phenomenon that causes an event to result one way rather than another
+LUCKED	=LUCK
 LUCKIER	=LUCKY
 LUCKIEST	=LUCKY
 LUCKILY	by good fortune
 LUCKINESS	an auspicious state resulting from favorable outcomes
+LUCKING	=LUCK
 LUCKLESS	having or bringing misfortune
 LUCKS	=LUCK
 LUCKY	occurring by chance
@@ -2369,10 +2660,12 @@ LUCRE	informal terms for money
 LUCRES	=LUCRE
 LUCUBRATE	add details, as to an account or idea
 LUCULENT	(of language) transparently clear
+LUD	a lord, when speaking to a judge
 LUDIC	relating to play or playfulness
 LUDICROUS	broadly or extravagantly humorous
 LUDO	a simple board game in which players move counters according to the throw of dice
 LUDOS	=LUDO
+LUDS	=LUD
 LUES	a common venereal disease caused by the treponema pallidum spirochete
 LUFF	the forward edge of a fore-and-aft sail that is next to the mast
 LUFFA	the dried fibrous part of the fruit of a plant of the genus Luffa
@@ -2387,14 +2680,17 @@ LUGEING	=LUGE
 LUGER	someone who races the luge
 LUGERS	=LUGER
 LUGES	=LUGE
+LUGGABLE	=LUG
 LUGGAGE	cases used to carry belongings when traveling
 LUGGAGES	=LUGGAGE
 LUGGED	=LUG
 LUGGER	small fishing boat rigged with one or more lugsails
 LUGGERS	=LUGGER
 LUGGING	=LUG
+LUGHOLE	an ear, in Britain
+LUGHOLES	=LUGHOLE
 LUGING	=LUG
-LUGINGS	=LUGING
+LUGINGS	=LUG
 LUGS	=LUG
 LUGSAIL	a sail with four corners that is hoisted from a yard that is oblique to the mast
 LUGSAILS	=LUGSAIL
@@ -2406,13 +2702,20 @@ LULL	a pause during which things are calm or activities are diminished
 LULLABIES	=LULLABY
 LULLABY	a quiet song intended to lull a child to sleep
 LULLED	=LULL
+LULLER	=LULL
+LULLERS	=LULL
 LULLING	=LULL
 LULLS	=LULL
+LULU	a very attractive or seductive looking woman
+LULUS	=LULU
+LUM	a chimney, in Scotland
 LUMBAGO	backache affecting the lumbar region or lower back
 LUMBAGOS	=LUMBAGO
 LUMBAR	of or relating to or near the part of the back between the ribs and the hipbones
 LUMBER	the wood of trees cut and prepared for use as building material
 LUMBERED	=LUMBER
+LUMBERER	=LUMBER
+LUMBERERS	=LUMBER
 LUMBERING	=LUMBER
 LUMBERMAN	a person who fells trees
 LUMBERMEN	=LUMBERMAN
@@ -2436,10 +2739,13 @@ LUMPERS	=LUMPER
 LUMPFISH	clumsy soft thick-bodied northern Atlantic fish with pelvic fins fused into a sucker
 LUMPIER	=LUMPY
 LUMPIEST	=LUMPY
+LUMPINESS	=LUMPY
 LUMPING	=LUMP
 LUMPISH	mentally sluggish
+LUMPISHLY	=LUMPISH
 LUMPS	=LUMP
 LUMPY	like or containing small sticky lumps
+LUMS	=LUM
 LUNA	the goddess of the Moon
 LUNACIES	=LUNACY
 LUNACY	obsolete terms for legal insanity
@@ -2471,9 +2777,12 @@ LUNGER	someone who moves forward suddenly (as in fencing)
 LUNGERS	=LUNGER
 LUNGES	=LUNGE
 LUNGFISH	air-breathing fish having an elongated body and fleshy paired fins
+LUNGFUL	as much air as the lungs hold
+LUNGFULS	=LUNGFUL
 LUNGI	a long piece of brightly colored cloth used as clothing in India and Pakistan and Burma
 LUNGING	=LUNGE
 LUNGIS	=LUNGI
+LUNGLESS	without lung
 LUNGS	=LUNG
 LUNGYI	a long piece of brightly colored cloth used as clothing in India and Pakistan and Burma
 LUNGYIS	=LUNGYI
@@ -2491,6 +2800,7 @@ LUPINES	=LUPINE
 LUPINS	=LUPIN
 LUPUS	any of several forms of ulcerative skin disease
 LUPUSES	=LUPUS
+LUR	a long bronze horn
 LURCH	walk as if unable to control one’s movements|move abruptly
 LURCHED	=LURCH
 LURCHER	someone waiting in concealment
@@ -2499,35 +2809,54 @@ LURCHES	=LURCH
 LURCHING	=LURCH
 LURE	provoke someone to do something through promises or persuasion
 LURED	=LURE
+LURER	=LUR
+LURERS	=LURE
 LURES	=LURE
+LURGIES	=LURGY
+LURGY	a made-up illness
 LURID	horrible in fierceness or savagery|glaringly vivid and graphic
 LURIDER	=LURID
 LURIDEST	=LURID
 LURIDLY	in a lurid manner
+LURIDNESS	unnatural lack of color in the skin (as from bruising or sickness or emotional distress)
 LURING	=LURE
+LURINGS	=LURE
 LURK	lie in wait, lie in ambush, behave in a sneaky and secretive manner
 LURKED	=LURK
 LURKER	someone waiting in concealment
 LURKERS	=LURKER
 LURKING	=LURK
+LURKINGS	=LURK
 LURKS	=LURK
+LURS	=LUR
+LUSCIOUS	extremely pleasing to the sense of taste
 LUSH	produced or growing in extreme abundance
 LUSHER	=LUSH
 LUSHES	=LUSH
 LUSHEST	=LUSH
+LUSHLY	=LUSH
 LUSHNESS	the property of being lush and abundant and a pleasure to the senses
+LUST	have a craving, appetite, or great desire for
+LUSTED	=LUST
 LUSTER	a quality that outshines the usual
 LUSTERS	=LUSTER
+LUSTFUL	vigorously passionate
+LUSTFULLY	in a lustful manner
 LUSTIER	=LUSTY
 LUSTIEST	=LUSTY
+LUSTILY	in a healthy manner
 LUSTINESS	the property of being strong and healthy in constitution
+LUSTING	=LUST
+LUSTLESS	without lust
 LUSTRATE	purify by means of a ritual
 LUSTRATED	=LUSTRATE
 LUSTRATES	=LUSTRATE
 LUSTRE	a surface coating for ceramics or porcelain
 LUSTRES	=LUSTRE
+LUSTROUS	made smooth and bright by or as if by rubbing
 LUSTRUM	a period of five years
 LUSTRUMS	=LUSTRUM
+LUSTS	=LUST
 LUSTY	vigorously passionate
 LUTANIST	a musician who plays the lute
 LUTANISTS	=LUTANIST
@@ -2552,6 +2881,8 @@ LUTING	a substance for packing a joint or coating a porous surface to make it im
 LUTINGS	=LUTING
 LUTIST	a musician who plays the lute
 LUTISTS	=LUTIST
+LUV	love, said fondly
+LUVS	=LUV
 LUX	a unit of illumination equal to 1 lumen per square meter
 LUXATE	move out of position
 LUXATED	=LUXATE
@@ -2588,7 +2919,7 @@ LYCOPODS	=LYCOPOD
 LYE	a strong solution of sodium or potassium hydroxide
 LYES	=LYE
 LYING	=LIE
-LYINGS	=LYING
+LYINGS	=LIE
 LYMPH	a thin coagulable fluid containing white blood cells and chyle
 LYMPHATIC	of or relating to or produced by lymph
 LYMPHOID	resembling lymph or lymphatic tissues
@@ -2597,9 +2928,11 @@ LYMPHOMAS	=LYMPHOMA
 LYMPHS	=LYMPH
 LYNCH	kill without legal sanction
 LYNCHED	=LYNCH
+LYNCHER	=LYNCH
+LYNCHERS	=LYNCH
 LYNCHES	=LYNCH
 LYNCHING	=LYNCH
-LYNCHINGS	=LYNCHING
+LYNCHINGS	=LYNCH
 LYNCHPIN	a central cohesive source of support and stability
 LYNCHPINS	=LYNCHPIN
 LYNX	a text browser
