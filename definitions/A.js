@@ -4760,6 +4760,8 @@ AWRY	turned or twisted toward one side
 AX	a tool with a heavy blade for chopping
 AXE	an edge tool with a heavy bladed head mounted across a handle
 AXED	=AXE
+AXEL	a jump in skating, with an extra half turn
+AXELS	=AXEL
 AXENIC	(of experimental animals) raised under sterile conditions
 AXES	=AXE
 AXIAL	of or relating to or resembling an axis of rotation

@@ -244,6 +244,7 @@ HALLOOS	=HALLOO
 HALLOS	=HALLO
 HALLOW	render holy by means of religious rites
 HALLOWED	worthy of religious veneration
+HALLOWEEN	the last night of October, for costumes and candy
 HALLOWING	=HALLOW
 HALLOWS	=HALLOW
 HALLS	=HALL

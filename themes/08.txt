@@ -1,0 +1,360 @@
+# Coffee Shop | 1 | 24 40
+LATTE: Mostly milk, with a leaf drawn in the foam
+ESPRESSO: Tiny, dark, and gone in one gulp
+BARISTA: She spells your name wrong on the cup
+MUG: Hold it with both hands on a cold day
+BEANS: Roast them, then grind them
+FOAM: It leaves you a white mustache
+STRAW: Sip your iced one through this
+SCONE: It crumbles, and wants jam and cream
+DECAF: All the taste, none of the buzz
+LAPTOP: Someone's been typing on theirs since breakfast
+MOCHA: Half coffee, half chocolate
+REFILL: Same again, in the same cup
+CREAM: Say when, and I'll stop pouring
+aroma awake bitter black blend boil bold brew brown buzz cafe caffeine cake caramel chair chat chocolate cinnamon coffee cold cookie counter cozy cup dark drink drip filter flavor froth grind hot ice iced jar jolt kettle lid line machine menu milk muffin napkin order pastry pot pour roast seat sip sleeve smell spoon steam stir strong sugar sweet syrup table tea tip wait warm
+# Picnic | 1 | 96 8
+BASKET: Wicker, with a lid and two handles
+BLANKET: Spread it on the grass and sit
+ANTS: Tiny guests you never asked
+SANDWICH: Anything you like, between two slices
+LEMONADE: When life gives you sour fruit, make this
+SHADE: Sit in it, out of the sun
+WASP: Stripy, angry, and after your jam
+FLASK: It keeps the soup hot until lunch
+GRAPES: A bunch without any flowers
+PARK: Swings, benches, and a pond with ducks
+EGG: Peel it, salt it, and don't mind the smell
+NAPKIN: The wind just took it off my lap
+SUNNY: The forecast you were hoping for
+apple bag bee berry bird blue bottle bowl bread butter cake cheese cherry chips clouds cold cookie cooler cup drink eat family field fly food fork friends fruit games grass green ham hat hill jam juice kite knife lunch meadow melon mustard nap olive outdoors pack peach pickle pie plate play pop rain relax rest river salad salt share sit snack spoon summer sun thermos tree walk warm
+# Snow Day | 1 | 206 0
+SNOWMAN: He has a carrot nose and won't see spring
+SLEIGH: Jingle bells, and a horse to pull it
+MITTEN: Three little kittens each lost one
+SHOVEL: Dig out the car with it
+ICICLE: It hangs from the gutter, sharp and dripping
+SLED: Drag it up, ride it down
+COCOA: What you come in for, with marshmallows
+BOOTS: Leave these by the door in a puddle
+FLAKE: No two are the same
+FREEZE: What puddles do overnight
+SCARF: Wind it round twice and tuck in the end
+CANCELED: No school today! It's been...
+ANGEL: Lie down, wave your arms, and get up carefully
+arctic ball blanket blizzard bundle carrot chill chilly coal coat cold cozy crunch crystal dig drift fall fire flurry fort frost frosty frozen fun gloves hat hill home hot ice icy igloo jacket ladle layer melt mug nose numb pack parka path penguin play pile plow powder red roll shiver skate ski slide slip slippery slope slush snow snowball snowy soft soup storm thaw throw toasty warm white wind window winter wool
+# Backyard | 1 | 118 20
+TREE: There's a house in it, up the ladder
+TIRE: An old one on a rope makes a swing
+GRILL: Dad's in charge of it, in an apron
+FENCE: The neighbor's cat walks along the top
+DOGHOUSE: Rover's sulking in there
+HAMMOCK: Tie it up, climb in, fall out
+LAWN: Keep off it, or mow it
+PUDDLE: Jump in it with both boots
+MOLE: It ruins the grass from underneath
+GATE: It squeaks, so nobody can sneak in
+PATIO: Paving stones, chairs, and an umbrella
+SPRINKLE: Water the grass and soak the children
+BARBECUE: Burnt sausages, eaten standing up
+badminton ball basket bat bee bench bike bird birdbath bone branch bug bush cat chair chalk climb compost deck dig dirt dog flower football fort frisbee garden gnome grass green hedge hide hose kids ladder leaf leaves mower mud nest outside paddle path picnic plant play pool porch pot rake rope rose run sand sandbox seed shade shed slide soil spade squirrel sun swing table tag tent vine wall weed worm yard
+# Sleepover | 1 | 262 330
+PAJAMAS: Everybody wears these all night
+PILLOW: Fight with it, then sleep on it
+WHISPER: Shh, his parents will hear us
+FLASH: This kind of light goes under your chin for ghost tales
+GIGGLE: You start, I start, and we can't stop
+SNACKS: They've all gone by midnight
+MOVIE: We picked a scary one, and I'm fine, really
+SECRET: Promise you won't tell?
+SNORE: The one who fell asleep first does this
+PIZZA: Order two, half pepperoni
+DARE: The other choice is truth
+TEDDY: I only brought him by accident
+BLANKET: Hang it over the chairs to make a fort
+awake bag bed bedtime board braid breakfast candy carpet cards cartoon chat chips cookie couch cozy crumbs dance dark dream floor fort friend friends fun game ghost gossip hair hall host hug invite joke lamp late laugh light mattress midnight morning music nail night nap noise pancake pals party play polish popcorn prank promise quiet quilt room scary sheet sing sleep sleepy slippers sock soda stay story tent tickle tired truth yawn
+# Breakfast | 1 | 42 190
+CEREAL: Snap, crackle and pop
+PANCAKE: Flip it, and hope it doesn't stick to the ceiling
+TOAST: It always lands butter side down
+YOLK: The sunny part of the egg
+JUICE: Freshly squeezed, with or without bits
+YOGURT: It's thick, it's Greek, it's in a pot
+OATMEAL: Goldilocks would say it's just right
+BACON: You can smell it from upstairs
+SAUSAGE: Links or patties?
+SYRUP: Pour it on slowly and watch it run
+NEWS: Read it over your coffee, if you must
+COFFEE: Don't talk to me until I've had mine
+apple bagel banana beans berries biscuit blueberry box brunch bun butter cinnamon crust donut egg eggs fried grits ham hash hot hungry jam jelly maple meal melon milk morning muffin mug mushroom oats omelet orange pastry poached porridge raisin scramble sizzle spread sunrise table tea teapot toaster waffle wake alarm dawn early crunchy flakes fluffy grape hearty linger granola papaya poach prune robe rooster scone slippers smoothie squeeze toasty yawn yum
+
+# Pet Shop | 1 | 170 40
+HAMSTER: Round and round in his wheel all night
+GOLDFISH: It lives in a bowl and forgets why
+PUPPY: How much is that one in the window?
+CAGE: Budgies live behind these bars
+LEASH: Hold the other end and be pulled along
+AQUARIUM: A glass box full of water, plants and fins
+COLLAR: It buckles round the neck, with a name tag
+IGUANA: Green, scaly, and basking under a lamp
+RABBIT: Long ears, and a nose that won't keep still
+SQUEAKY: The noise of a rubber bone when you bite it
+ADOPT: Take one home and make it family
+GERBIL: Like a mouse, with a furry tail and a sandy box
+TREAT: Sit. Stay. Good boy! Here's your...
+animal bag bark basket bed bell bird biscuit bite bone bowl box brush bubble budgie canary care cat chew chirp clean comb cricket cuddle cute dog feather feed ferret fetch filter fin fish flea fluffy food fur furry gentle gravel groom hay hutch kennel kitten litter lizard loyal mouse nest parakeet parrot paw pet pets play purr rat reptile scratch seed shell snake snail spider straw tail tame tank toad toy train turtle vet wag water wheel whiskers
+# Shoe Store | 1 | 14 160
+LACES: Tie these before you trip
+SNEAKER: Rubber sole, made for running
+SANDAL: Your toes can get some sun in one
+HEEL: High ones hurt by midnight
+SOCK: Pull it on first
+BOOT: Laced to the knee, and good in mud
+SIZE: Are you a nine or a ten?
+LEATHER: Soft brown cow hide
+SLIPPER: Fluffy, and never worn outdoors
+BUCKLE: One, two, do this to my shoe
+POLISH: Rub it on until you can see your face
+BLISTER: What a stiff new pair gives you by lunch
+TOE: Can you wiggle it? Then they fit
+ankle arch athletic bench black boots box brand brown bunion canvas casual chair clog cobbler comfy cork court cushion dress fancy fit flat floor foot footwear formal grip hiker hole hook horn insole jog knot left loafer loop mirror moccasin narrow new pair patent pinch platform price pump red right rubber run sale shelf shiny shoe shoebox shoes snug sole sport stiff strap stretch stride strut suede tap tight tongue tread try velcro walk wedge wide zip
+# Grocery Store | 1 | 140 28
+CART: One wheel always squeaks
+AISLE: Pasta is in number seven
+CASHIER: Did you find everything all right? asks this person
+COUPON: Clip it and save fifty cents
+RECEIPT: It's a yard long for three things
+FREEZER: Peas, pizzas, and cold hands
+SCANNER: Beep. Beep. Beep
+BAG: Paper, plastic, or bring your own?
+PRODUCE: The leafy section that gets misted with water
+COUNTER: Take a number and wait at this for sliced ham
+LIST: You left it on the fridge at home
+BARGAIN: Three for the price of two
+CEREAL: The boxes with cartoon tigers and prizes inside
+apple avocado bakery banana basket beans beef beet bread broccoli butter cabbage can candy carrot carton cash celery change checkout cheese chicken chips corn crackers dairy deli dozen eggs fish flour food fresh frozen fruit garlic grape ham honey jar juice lemon lettuce magazine market meat melon milk mushroom noodles onion orange pasta pay pepper pickle pizza pork potato price queue rice salad sale salt sauce shelf shop snack soap soup spice stock store sugar tomato weigh yogurt
+# Rainy Day | 1 | 214 48
+UMBRELLA: The wind turns it inside out
+PUDDLE: A small lake on the sidewalk
+RAINCOAT: Yellow, shiny, and down to your knees
+GUTTER: It carries the water along the roof
+THUNDER: It rumbles, and the dog goes under the bed
+PUZZLE: Two hours in, and a piece of sky is missing
+BOOTS: Rubber ones, up to the knee
+SOAKED: Wet right through to my socks
+CLOUD: Gray, low, and not going anywhere
+DRIP: There's a bucket on the landing to catch this
+BORED: There's nothing to do!
+NAP: What the cat's having on the radiator
+WINDOW: Race the drops down it
+blanket board book boot bubble cancel cards chill cold cookies cozy craft damp dark day dismal downpour draw drain drench dribble drizzle drop drops duck film flood fog frog galoshes game glass gloomy gray gust hat home hood indoors lightning mist moist movie mud muddy paint patter play pour quilt rain rainbow read roof shelter shower sky slicker sleep snail soggy soup splash splatter spray storm stream tea trickle umbrellas warm wash water weather wet wind worm
+# Hotel | 2 | 32 275
+LOBBY: Marble floor, big sofa, and a desk to check in at
+SUITE: More than one room, and a better view
+KEYCARD: Swipe it, red light, swipe it again
+BELLHOP: He takes your cases up on a brass trolley
+MINIBAR: Eight dollars for these peanuts?
+ELEVATOR: Going up?
+TOWEL: The white one you may be tempted to take home
+MAID: She makes the bed and leaves a chocolate
+PILLOW: There's a mint on it
+BUFFET: Breakfast from seven to ten, help yourself
+RESERVE: Book it in advance
+LUGGAGE: Suitcases, all of it together
+GUEST: He's staying two nights in room 204
+balcony bath bathrobe bed bell bill blanket book breakfast butler carpet chain check clean comfort concierge corridor curtain desk disturb door double floor front hall hallway hanger inn key king lamp laundry lift linen lock lounge luxury manager mattress menu message motel night number pay pool porter privacy queen quiet register rest robe room sauna service sheet shower single slippers soap spa stairs star stars stay suitcase tip travel tray vacancy valet view waiter wake
+# Bowling Alley | 2 | 300 45
+STRIKE: All ten, first ball!
+SPARE: It took two tries to clear them
+GUTTER: Where mine always ends up
+PINS: Ten of them, waiting to be knocked over
+LANE: Long, shiny, and please don't step on it
+SHOES: Rent them, and don't think who had them last
+BALL: Three holes and sixteen pounds
+SCORE: A perfect one is three hundred
+NACHOS: Chips and orange cheese at the snack bar
+THUMB: It goes in the biggest hole
+LEAGUE: Thursday nights, in matching shirts
+SPLIT: One pin left on each side. Good luck
+TURKEY: Three in a row, or a Thanksgiving bird
+aim alley arcade arm arrow bounce bowl bowler bumper cheer clatter count crash curve down drop finger floor foul frame friends fries fun game glove grip heavy hit hole hook juke knock laugh lights line loud machine marble match miss music neon night oil party pit pitcher pizza play player point polish pound power push rack rent return ring roll row screen shirt shiny shot skid slide slip snack soda spin sport straight swing target team ten throw trophy turn wood wrist
+# Karate Dojo | 2 | 356 40
+BELT: White, then yellow, and one day black
+KICK: Foot up, as high as his head
+SENSEI: Bow to the teacher
+CHOP: Hand like an axe, straight through the board
+BOW: Bend from the waist before you fight
+PUNCH: Make a fist and throw one
+BLOCK: Wax on, wax off
+NINJA: You won't see him until it's too late
+FOCUS: Clear your mind, breathe, look at one thing
+HONOR: Win fairly, or don't win
+BAREFOOT: Leave your shoes and socks at the door
+SPAR: Practice fight, nobody gets hurt
+STANCE: Feet apart, knees bent, ready
+agile air arm art attack balance bamboo black blow board brave break breath calm champion defend defense dodge duck elbow energy enemy fast fight fist flexible flip foot force form grab grip guard hand hard hit hold jab judo jump karate knee knuckle land leap learn leg lesson lock lunge martial master mat match move opponent pain patience power practice pupil quick respect robe roll samurai skill spin spirit staff strength stretch strike strong student sweep sword teach throw train training trip twist uniform warrior wrist yell
+# Bookstore | 2 | 20 85
+SHELF: It bends under all those hardbacks
+NOVEL: Three hundred pages of somebody making things up
+COVER: Don't judge by it
+AUTHOR: Meet her Saturday, and she'll sign your copy
+BROWSE: Just looking, thanks
+BLURB: The gushing bit on the back
+POETRY: The smallest section, and it might rhyme
+THRILLER: You'll miss your stop reading it
+CLASSIC: Everyone means to read it one day
+BOOKMARK: Better than folding the corner down
+CHAPTER: End of this one, then I'll turn the light off
+COMICS: Capes, punches, and speech bubbles
+STAFF: These picks have a handwritten card underneath
+aisle adventure art atlas bag bargain bible bind biography book bookworm box buy cafe calendar cashier cat chair character children cookbook copy corner crime diary display edition editor end essay fable fantasy fiction flip genre gift guide hardback history horror ink journal ladder library list literary magazine map memoir mystery note page pages paper paperback pen pile plot poem poet print prose publish read reader recipe romance saga sale section sell sequel series shop signed spine stack story table tale text title travel used volume window word words writer
+# Ice Rink | 2 | 192 340
+SKATES: Lace them tight, and mind the blades
+PUCK: A black rubber disc, slapped very fast
+GOALIE: Big pads, a mask, and three posts to guard
+ZAMBONI: The slow machine everybody loves to watch
+SPIN: Arms in, and you go faster
+AXEL: A jump with an extra half turn, or Mr. Foley
+TUMBLE: Down you go, and it's cold and wet
+HOCKEY: Sticks, checks, and missing teeth
+JUDGES: They hold up the 9.8s
+BLADE: Sharpen it, or you'll slide sideways
+RAILING: Beginners never let go of it
+GLIDE: One push, and off you go without a sound
+SEQUIN: One sparkly dot from a costume
+ankle arena balance bench boards bruise bump champion chill clumsy coach coat cocoa cold crash crowd dance dizzy edge elegant fall fast figure floor freeze frozen glove goal grace graceful hat helmet hold ice jacket jump kids knee laces leap lesson lift loop medal mittens music net numb olympics pads pair partner pass penalty pivot practice program puffy rent ring rink routine scarf score scrape shiver shot skater slap slick slide slip slippery smooth speed stick stumble sweater swirl team toe turn twirl wall warm whistle winter wobble
+# Playing Cards | 2 | 350 210
+SPADE: Black, pointed, and good for digging
+QUEEN: She made some tarts, all on a summer's day
+JOKER: He's left in the box for most games
+SHUFFLE: Mix them up, seven times or more
+DEALER: He gives everybody five
+TRUMP: This suit beats all the others
+BLUFF: I've got nothing, but you don't know that
+SNAP: Two the same! Shout it and slap the pile
+HEARTS: The red suit you might send on Valentine's Day
+SUIT: There are four, and none of them has a jacket
+BRIDGE: Four players, two partners, and a lot of bidding
+JACK: Worth more than a ten, less than a lady
+ace aces ante bank bet bid black blackjack bust call cards casino cheat chip chips club clubs count crib cribbage cut deal deck deuce diamond diamonds discard draw drop face fan fish five flip flop flush fold four full gin go hand heart hold house king kitty luck lucky magic match meld nine number odds old pack pair partner pass pick pile play player poker pot queens raise red river round rule rummy run score set seven sharp sleeve spades stack straight stud ten three trick two war wild win
+# Football Game | 2 | 90 30
+HELMET: Hard hat with a cage on the front
+TACKLE: Grab him round the legs and bring him down
+HUDDLE: Heads together, here's the plan
+FUMBLE: Oops, he's dropped it!
+PUNT: Fourth down, so boot it away
+REFEREE: Striped shirt, yellow flag
+KICKOFF: How it all begins
+BLITZ: Everybody rush the quarterback!
+END: This zone is where you dance
+MASCOT: Someone's inside that bear, waving
+LINEMAN: Three hundred pounds, and in your way
+HALFTIME: The marching band comes on, and you go for a hot dog
+TAILGATE: Grill in the parking lot before you go in
+JERSEY: Number twelve, with grass stains
+ball band bench block bleacher bowl brown bruise captain carry catch champion charge cheer chant cleats coach coin crowd dash defense dive down drive fan fans field first flag football foul game goal grass guard gridiron grip half hit hold hotdog injury interval jog jump kick leather leg line lose loss mud muscle offense pads pass penalty pile pitch play player playoff point points post pump quarter ring rival roar rookie rough run runner rush sack safety score season shoulder sideline snap sport spiral stadium strategy sweat team ticket throw trophy turf win yard yards zone
+# Tennis Court | 2 | 122 60
+RACKET: It has strings, and you swing it
+SERVE: Toss it up and smash it over
+LOVE: Zero, for some reason
+NET: Hit it, and you lose the point
+VOLLEY: Strike it before it bounces
+DEUCE: Forty all
+UMPIRE: Sits in a tall chair and gets argued with
+BACKHAND: The swing from the other side of your body
+RALLY: Back and forth, forty shots without a miss
+ACE: He never even touched it!
+MATCH: Game, set and...
+DOUBLES: Two against two
+GRUNT: The noise that comes with every shot
+advantage agile angle ankle arm athlete ball baseline bounce champion chase clay coach court cross crowd cup deep drop elbow face fast fault final finals flat footwork forehand forty game grass green grip hard hat hit judge jump line lines lob long loser lunge miss out partner pitch play player point points practice press quick rain reach return rival round run score seed set shade shoe shorts shot singles skirt slam slice slide smash spin sport stretch string strings strong sweat swing towel tour toss trophy visor wall white winner wrist
+# Golf Course | 2 | 104 350
+CADDIE: He carries the bag and knows the wind
+BIRDIE: One under, and not a feathered one
+BUNKER: A pit of sand, right where you don't want it
+PUTTER: The flat club for the last few feet
+GREEN: The smoothest grass, round the hole
+FORE: Shout it before your ball hits someone
+TEE: A little wooden peg
+FLAG: It shows you where to aim
+CART: It hums along the path with two bags on the back
+SWING: Head down, arms straight, follow through
+HANDICAP: Mine's twenty, so give me a head start
+CLUB: There are fourteen in the bag
+DIVOT: The lump of turf you just dug up
+aim air arc ball bag bogey bounce breeze chip course cup distance dogleg drive driver eagle fairway fly game glove golf golfer grass grip hat hazard hill hit hole iron irons lake lawn lesson links long lost match miss mulligan nine open pants par patience path penalty pin pitch plaid play player pond pro putt range retired rough round sand score shade shirt shoe short shot sink slice slope spikes stance stroke strokes sun sunny swear tap target trap tree trees trophy umbrella visor walk water wedge wind wood wrist yard
+# Hot Springs | 2 | 176 15
+GEYSER: Old Faithful goes off every ninety minutes
+STEAM: It rises off the water in the cold air
+SOAK: Get in up to your neck and stay there
+MINERAL: Something dissolved in the water that's good for you
+SULFUR: That eggy smell
+ROBE: White, fluffy, and tied at the waist
+MONKEY: In Japan, a snowy one gets in for a bath
+RELAX: Let your shoulders drop
+BUBBLE: It comes up from the bottom and pops
+TOWEL: Fold it and put it on your head
+SCALD: Too hot! Test it with a toe first
+SPA: A place to be pampered
+WRINKLE: Stay in too long and your fingers do this
+ache bamboo bare basin bath bathe bathing blue boil boiling breath calm candle clay clean cold comfort cure deep dip earth ease gentle ground heal health heat hiss hot lava leisure lounge magma massage mist moon mountain mud muscle nature ooze outdoor pail peace peaceful pine pipe pool pour puddle quiet rest retreat rinse river rock rocks sauna scrub serene shower silence sink skin sleepy slippers slippery smooth snow soothe spring springs steamy stone stones stream sweat tea therapy thermal tile travel tub unwind vapor vent volcanic wade warm warmth water wet wooden
+# River | 2 | 200 95
+RAFT: Logs tied together, and off went Huckleberry Finn
+RAPIDS: White water. Hold on tight!
+SALMON: It swims upstream and jumps the falls
+BRIDGE: Trolls like to live under one
+OTTER: It slides down the muddy bank for fun
+DAM: Beavers build one out of sticks
+CURRENT: Swim against it and you'll go nowhere
+TROUT: Speckled, slippery, and fond of flies
+CANOE: Kneel, dip the paddle, try not to tip
+DELTA: Where it fans out to meet the sea
+SOURCE: Where it all begins, a trickle in the hills
+FERRY: It crosses over and back, all day
+BANK: Sit here with a rod, or keep your money in one
+angler bait bass bend boat boulder brook bucket bubbles calm canal cast catch channel clean clear cold cool creek crocodile cross deep dip dock downhill drift duck eddy edge falls fish fishing float flood flow fly ford fresh gorge gravel heron hook island jetty kayak lake lazy lock log lure meander mill moss mouth mud muddy net oar paddle pebble pebbles pier plunge pool rapid reed reeds reel ripple rock rocks rod row rush shallow shore silt slow splash steamer stepping stone stones stream swan swift swim tide tow valley wade water waterfall wet whirlpool wide willow winding
+# Lighthouse | 2 | 226 50
+BEACON: A light to warn or guide you
+KEEPER: He climbs the stairs every night, all alone
+SPIRAL: The shape of the staircase
+FOG: Ships can't see a thing in this
+ROCKS: What the light is warning you about
+LAMP: A big one, turning at the top
+SHIPS: They pass in the night
+STORM: The waves are as high as the windows
+CLIFF: Don't stand too near the edge
+LONELY: No neighbors but the gulls
+SEAGULL: It stands on the rail and screams
+STRIPE: A red one, round and round the white tower
+HORN: It goes OOOO when the mist comes down
+alone beam blink boat brass bright bulb captain climb coast cold crash dark danger dawn dock foam glass glow guard guide gull harbor high house island isolated keep ladder lantern lens light lights lightning log lookout mariner mist moon navy night oil paint path pier port radio rail rain red reef rescue rock rope rotate sail sailor salt sea sentry shine shipwreck shore signal sky solitary spray stairs stone sweep tall tide tower turn view warn warning watch water wave waves whale white wick wild wind window wreck
+# Radio Station | 2 | 276 140
+VINYL: It crackles, and it's back in fashion
+REQUEST: Can you play this one for my girlfriend?
+STATIC: Shhhkkkrrr between stations
+HOST: Good morning! It's six o'clock, and I'm your...
+MUTE: Press it before you sneeze
+CALLER: You're on the air! Hello, line two?
+JINGLE: The tune that sells you mattresses
+TRAFFIC: Stay off the ring road this morning
+WEATHER: Cloudy, with a chance of more records
+DIAL: Turn it until the music comes in clear
+ANTENNA: Pull it up and point it at the window
+SILENCE: Dead air, the worst thing you can broadcast
+air album announce antennas band bass beat broadcast button cable cassette channel chart chat chorus club college cue dance debate deejay disc drama drums echo earphones fade fan frequency funk guest guitar hit hits hum indie interview jazz joke knob listen listener live local loud lyrics mic mixer morning music news night noise note pop podcast playlist program prize punk quiet radio record records report rock scan show signal sing slot song songs soul sound speaker spin sponsor sports station stereo studio switch talk tape tower track tune tuner turntable voice volume wave waves wire
+# Pumpkin Patch | 1 | 28 100
+PUMPKIN: Big, orange, and about to be carved
+VINE: It curls along the ground and joins them all up
+WAGON: Load them in and pull it home
+STEM: The handle on top. Don't carry it by that!
+HAYRIDE: A bumpy trip behind the tractor
+CARVE: Cut two eyes and a crooked grin
+LANTERN: Jack's is lit by a candle
+SEEDS: Scoop these out and roast them
+CIDER: A hot cup of apples and cinnamon
+MAZE: I think we've passed this corn before
+CROW: It isn't scared at all by the man of straw
+OCTOBER: The month for this
+WARTY: Bumpy, like the ugly ones we always pick
+ORANGE: Nothing rhymes with it
+acorn apple autumn bale barn basket big brown bucket bumpy candle carrot cart chill cinnamon cold corn costume crisp crunchy dirt donut face fair fall family farm farmer fat fence field flannel flat ghost giant glow goat goblin gourd grin grow growing guts halloween harvest hat hay heavy hollow huge jacket jam knife leaf leaves lift lumpy moon mud muddy nutmeg overalls patch path petting pick pie plaid plant plump pony pulp rake ripe roll rotten round row scary scoop smile soil soup spice spider spooky squash straw sweater tractor treat trick weigh witch wheel

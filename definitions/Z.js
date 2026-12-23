@@ -13,6 +13,7 @@ ZAMAN	large ornamental tropical American tree with bipinnate leaves and globose 
 ZAMANG	large ornamental tropical American tree with bipinnate leaves and globose clusters of flowers with crimson stamens and seed pods that are eaten by cattle
 ZAMANGS	=ZAMANG
 ZAMANS	=ZAMAN
+ZAMBONI	the machine that smooths the ice at a rink
 ZAMBOORAK	a camel cavalry used in the early modern era by Arab, Afghan, Persian, and Indian armies
 ZAMIA	any of various cycads of the genus Zamia
 ZAMIAS	=ZAMIA

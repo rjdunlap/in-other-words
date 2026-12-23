@@ -2177,6 +2177,8 @@ SENSATE	having physical sensation
 SENSATION	an unelaborated elementary awareness of stimulation
 SENSE	a general conscious awareness|perceive by a physical sensation, e.g., coming from the skin or muscles
 SENSED	=SENSE
+SENSEI	a teacher of karate or another martial art
+SENSEIS	=SENSEI
 SENSELESS	not marked by the use of reason
 SENSES	=SENSE
 SENSIBLE	showing reason or sound judgment

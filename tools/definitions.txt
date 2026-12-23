@@ -2473,3 +2473,9 @@ YECH: a sound of disgust
 ZOWIE: a cry of surprise
 PRONTO: right away
 BICEPS: the large muscle at the front of the upper arm
+
+ZAMBONI: the machine that smooths the ice at a rink
+OCTOBER: the tenth month of the year
+HALLOWEEN: the last night of October, for costumes and candy
+SENSEI: a teacher of karate or another martial art
+AXEL: a jump in skating, with an extra half turn

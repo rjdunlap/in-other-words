@@ -287,6 +287,7 @@ OCTETS	=OCTET
 OCTETTE	eight performers or singers who perform together
 OCTETTES	=OCTETTE
 OCTILLION	the number that is represented as a one followed by 27 zeros
+OCTOBER	the tenth month of the year
 OCTONARY	the cardinal number that is the sum of seven and one
 OCTOPI	=OCTOPUS
 OCTOPOD	a cephalopod with eight arms but lacking an internal shell
