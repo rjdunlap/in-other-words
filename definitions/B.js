@@ -1754,7 +1754,9 @@ BENTHIC	of or relating to or happening on the bottom under a body of water
 BENTHONIC	of or relating to or happening on the bottom under a body of water
 BENTHOS	a region including the bottom of the sea and the littoral zones
 BENTHOSES	=BENTHOS
+BENTO	a Japanese lunch packed in a box with sections
 BENTONITE	an absorbent aluminum silicate clay formed from volcanic ash
+BENTOS	=BENTO
 BENTS	=BENT
 BENTWOOD	wood that is steamed until it becomes pliable and then is shaped for use in making furniture
 BENTWOODS	=BENTWOOD

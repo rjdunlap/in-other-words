@@ -614,6 +614,7 @@ FEBRICITY	a rise in the temperature of the body
 FEBRIFUGE	any medicine that lowers body temperature to prevent or alleviate fever
 FEBRILE	of or relating to or characterized by fever
 FEBRILITY	a rise in the temperature of the body
+FEBRUARY	the second and shortest month
 FECES	solid excretory product evacuated from the bowels
 FECKLESS	not fit to assume responsibility
 FECULA	excreta (especially of insects)

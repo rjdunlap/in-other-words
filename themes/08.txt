@@ -98,7 +98,7 @@ AQUARIUM: A glass box full of water, plants and fins
 COLLAR: It buckles round the neck, with a name tag
 IGUANA: Green, scaly, and basking under a lamp
 RABBIT: Long ears, and a nose that won't keep still
-SQUEAKY: The noise of a rubber bone when you bite it
+SQUEAKY: How a rubber bone sounds when you bite it
 ADOPT: Take one home and make it family
 GERBIL: Like a mouse, with a furry tail and a sandy box
 TREAT: Sit. Stay. Good boy! Here's your...
@@ -280,7 +280,7 @@ FLAG: It shows you where to aim
 CART: It hums along the path with two bags on the back
 SWING: Head down, arms straight, follow through
 HANDICAP: Mine's twenty, so give me a head start
-CLUB: There are fourteen in the bag
+CLUB: Swing it, or join it and pay a fee
 DIVOT: The lump of turf you just dug up
 aim air arc ball bag bogey bounce breeze chip course cup distance dogleg drive driver eagle fairway fly game glove golf golfer grass grip hat hazard hill hit hole iron irons lake lawn lesson links long lost match miss mulligan nine open pants par patience path penalty pin pitch plaid play player pond pro putt range retired rough round sand score shade shirt shoe short shot sink slice slope spikes stance stroke strokes sun sunny swear tap target trap tree trees trophy umbrella visor walk water wedge wind wood wrist yard
 # Hot Springs | 2 | 176 15

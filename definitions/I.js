@@ -543,13 +543,15 @@ IMPRISON	lock up or confine, in or as in a jail
 IMPRISONS	=IMPRISON
 IMPROMPTU	an extemporaneous speech or remark
 IMPROPER	not suitable or right or appropriate
+IMPROV	acting or playing made up on the spot
 IMPROVE	to make better|get better
 IMPROVED	made more desirable or valuable or profitable
-IMPROVER	someone devoted to the promotion of human welfare and to social reforms
-IMPROVERS	=IMPROVER
+IMPROVER	=IMPROV
+IMPROVERS	=IMPROV
 IMPROVES	=IMPROVE
 IMPROVING	=IMPROVE
 IMPROVISE	perform without preparation
+IMPROVS	=IMPROV
 IMPRUDENT	not prudent or wise
 IMPS	=IMP
 IMPUDENCE	an impudent statement

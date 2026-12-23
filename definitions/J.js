@@ -152,6 +152,7 @@ JANGLY	like the discordant ringing of nonmusical metallic objects striking toget
 JANISSARY	a loyal supporter
 JANITOR	someone employed to clean and maintain a building
 JANITORS	=JANITOR
+JANUARY	the first month of the year
 JAPAN	coat with a lacquer, as done in Japan
 JAPANNED	=JAPAN
 JAPANNING	=JAPAN

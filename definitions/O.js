@@ -582,6 +582,8 @@ OLIVINE	a mineral consisting of magnesium iron silicate
 OLIVINES	=OLIVINE
 OLLA	leaf or strip from a leaf of the talipot palm used in India for writing paper
 OLLAS	=OLLA
+OLLIE	a jump on a skateboard with no hands
+OLLIES	=OLLIE
 OLM	European aquatic salamander with permanent external gills that lives in caves
 OLMS	=OLM
 OLOGIES	=OLOGY

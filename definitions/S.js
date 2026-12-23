@@ -538,6 +538,7 @@ SANNYASIS	=SANNYASI
 SANS	without
 SANSERIF	a plain style of printed letter
 SANSERIFS	=SANSERIF
+SANTA	the man in red who brings presents at Christmas
 SANTIMS	100 santimi equal 1 lats in Latvia
 SANTOLINA	genus of Mediterranean subshrubs with rayless flower heads
 SANTOS	a port city in southwestern Brazil on an offshore island near Sao Paulo
@@ -1070,7 +1071,7 @@ SCARRING	=SCAR
 SCARS	=SCAR
 SCARVES	=SCARF
 SCARY	provoking fear terror
-SCAT	singing jazz
+SCAT	singing made-up sounds instead of words
 SCATHE	the act of damaging something or someone
 SCATHES	=SCATHE
 SCATHING	marked by harshly abusive criticism

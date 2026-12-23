@@ -2483,3 +2483,11 @@ CODEBOOK: a list of what each secret word or sign stands for
 KATANA: a long, curved Japanese sword
 DAIMYO: a great lord in old Japan
 RONIN: a samurai with no master
+ATLANTIS: an island in Greek legend that sank into the sea
+SANTA: the man in red who brings presents at Christmas
+JANUARY: the first month of the year
+FEBRUARY: the second and shortest month
+OLLIE: a jump on a skateboard with no hands
+SCAT: singing made-up sounds instead of words
+IMPROV: acting or playing made up on the spot
+BENTO: a Japanese lunch packed in a box with sections

@@ -4204,6 +4204,7 @@ ATHWART	at right angles to the center line of a ship
 ATILT	departing or being caused to depart from the true vertical or horizontal
 ATISHOO	the sound of a sneeze
 ATISHOOS	=ATISHOO
+ATLANTIS	an island in Greek legend that sank into the sea
 ATLAS	a collection of maps in book form
 ATLASES	=ATLAS
 ATMOMETER	an instrument that measures rate of evaporation of water

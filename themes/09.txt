@@ -222,7 +222,7 @@ anvil arc ash bar beam bellows bend blast blaze boiler boots brick burn carbon c
 # Clockmaker | 4 | 36 175
 PENDULUM: Back and forth, back and forth, under the face
 CUCKOO: A small bird that comes out every hour to shout
-MINUTE: The long hand counts these
+MINUTE: The long hand takes one to move from dot to dot
 SPRING: Wind it up tight and it runs all day
 SUNDIAL: It's no use at night
 COGWHEEL: Round, with teeth, and it turns its neighbor
@@ -280,7 +280,7 @@ HAIKU: Three short lines about a frog, a pond, and a splash
 BAMBOO: Pandas eat it, and it creaks in the wind
 SCREEN: Paper and wood, and it slides open
 GEISHA: White face, red lips, and she plays the shamisen
-MASTER: The student bows to this one
+MASTER: Jack of all trades is this of none
 KOI: A fat orange fish in the garden pond
 ancient archer arrow balance battle blade bow bowl bravery bridge brush calm cedar ceremony clan code courage court crane crest daimyo defend dragon drum east emperor enemy fan feudal fight fold fortress garden gate gold guard helmet horse incense ink island ivory jade justice kabuki knight lacquer lantern legend lily lord lotus mask mat moat moon mountain noble paper peace pine poem pond power pride protect rice ritual roof ronin rope sake sandal sash scroll sheath shield shrine silence silk soldier spear spirit stance steel stone strike swift sword tatami tea temple throne tower training tradition vow warrior wind wooden
 # Swamp | 4 | 128 75

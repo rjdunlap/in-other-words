@@ -6,7 +6,7 @@ import { ADJECTIVES, ADJ_IDS } from './adjectives.js';
 const list = (s) => s.trim().split(/\s+/).map((w) => w.toUpperCase());
 
 export const PLACES = Object.fromEntries(themes.map(([id, name, tier, hue, accent, clues, words]) => [id, {
-  name, tier, hue, color: `hsl(${accent} 88% 70%)`, clues: clues.split('|').map((c) => c.split(':')), fits: words.split(' '),
+  name, tier, hue, color: `hsl(${accent} 88% 70%)`, clues: clues.split('|').map((c) => [c.slice(0, c.indexOf(':')), c.slice(c.indexOf(':') + 1)]), fits: words.split(' '),
 }]));
 export const PLACE_IDS = Object.keys(PLACES);
 export { ADJECTIVES, ADJ_IDS };
