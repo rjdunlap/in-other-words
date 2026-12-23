@@ -90,9 +90,9 @@ function clearTyped() { typed = []; respell(); }
 
 function spell() {
   if (!result?.w) return;
-  if (!result.afford) return toast(`Needs ${fmt(result.cost)} ${INK}`);
+  if (!result.afford) return toast(`Needs ${fmt(result.cost - result.paid)} ${INK}`);
   lastCells = s().cells;
-  const r = game.spell(result.w, pins(), pick, result.cost);
+  const r = game.spell(result.w, pins(), pick, result);
   if (!r) return;
   typed = [];
  
@@ -323,6 +323,13 @@ function sources() {
 }
 
 let rackSeen = 0;
+/** What a word earns counts toward what its letters cost, so only the difference matters. */
+function setLabel(r) {
+  if (!r?.cost) return 'Set';
+  const net = r.paid - r.cost;
+  const size = `${fmt(Math.abs(net)).replace('.0', '')} ${INK}`;
+  return r.afford ? `Set: ${net < 0 ? '−' : '+'}${size}` : `Needs ${size}`;
+}
 /** The price of a letter now, which goes up with each one already being crafted for this word. */
 const craftLabel = (l) => fmt(game.letterPrice(l, sources().filter((f) => f.from === 'craft').length)).replace('.0', '');
 function drawMaker() {
@@ -366,7 +373,7 @@ function drawMaker() {
     shuffleButton(),
     el('button', { id: 'swap', textContent: 'Redraw', disabled: s().swapWait > 0, onclick: () => { if (desktop.matches) s().swapClicks++; swap(); } }),
     el('button', { id: 'craft', textContent: crafting ? 'Rack' : 'Craft', onclick: () => { crafting = !crafting; drawMaker(); } }),
-    el('button', { id: 'place', className: 'main', textContent: r?.cost ? `${r.afford ? 'Set:' : 'Needs'} ${fmt(r.cost).replace('.0', '')} ${INK}` : 'Set', disabled: !r?.w || !r.afford, onclick: spell }));
+    el('button', { id: 'place', className: 'main', textContent: setLabel(r), disabled: !r?.w || !r.afford, onclick: spell }));
 }
 /** What will happen, in up to three short lines. */
 function explain(r) {
@@ -390,7 +397,8 @@ function explain(r) {
   const changes = [...spot.replaces.map((w) => `${w} → ${r.w}`), ...spot.made.map((m) => (m.from ? `${m.from} → ${m.to}` : `+ ${m.to}`))];
   if (spot.missing.length) changes.push(`craft ${spot.missing.join(', ')}`);
   if (spot.loose && !game.onBoard(r.w)) changes.push(`no room: ×${TUNING.offBoard}`);
-  return [el('div', {}, el('span', { className: 'big up', textContent: `+${fmt(r.paid)} ${INK}` }), ` ${perMinute(gain)}`),
+  // With letters to craft, the button shows the ink instead: the pay less the price.
+  return [el('div', {}, r.cost ? null : el('span', { className: 'big up', textContent: `+${fmt(r.paid)} ${INK}` }), ` ${perMinute(gain)}`),
     changes.length ? el('div', { textContent: changes.join(', ') }) : null,
     el('div', { className: r.fits ? 'fit' : 'soft', textContent: why.join(' · ') })].filter(Boolean);
 }
@@ -420,7 +428,7 @@ function tickButtons() {
     hint.style.setProperty('--p', `${100 - (wait / game.hintSeconds) * 100}%`);
   }
   const go = $('place');
-  if (go && result?.w) { const now = s().ink >= result.cost; if (now !== result.afford) { result.afford = now; drawMaker(); } }
+  if (go && result?.w) { const now = s().ink + result.paid >= result.cost; if (now !== result.afford) { result.afford = now; drawMaker(); } }
   $('rack').querySelector('.slot')?.style.setProperty('--p', `${Math.min(100, (s().letterTimer / game.letterSeconds) * 100)}%`);
 }
 

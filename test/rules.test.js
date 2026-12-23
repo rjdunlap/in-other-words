@@ -346,14 +346,20 @@ test('every theme word has a meaning, and forms point to the word they come from
   assert.equal(await define('ZZZQX'), null);
 });
 
-test('ink is spent only when a word is set, at the price shown, and never below nothing', () => {
+test('ink is spent only when a word is set, at the price shown', () => {
   const g = game({ rack: [...'SINGXXXX'], ink: 500 });
-  const { cost } = g.check('SWING');
+  const shown = g.check('SWING');
   assert.equal(g.s.ink, 500);
   g.s.heat = 3; // prices move before the word is set
-  const r = g.spell('SWING', [], 0, cost);
-  close(g.s.ink, 500 - cost + r.paid);
-  const poor = game({ rack: [...'SINGXXXX'], ink: cost - 1 });
-  assert.equal(poor.spell('SWING'), null);
-  assert.deepEqual([poor.s.ink, poor.wordCount], [cost - 1, 0]);
+  g.spell('SWING', [], 0, shown);
+  close(g.s.ink, 500 - shown.cost + shown.paid);
+});
+test('what a word pays goes toward what its letters cost', () => {
+  const short = (ink) => game({ rack: [...'XXXXXXXX'], ink });
+  const { cost, paid } = short(0).check('CAT');
+  assert.ok(cost > paid);
+  assert.equal(short(cost - paid - 1).spell('CAT'), null);
+  const g = short(cost - paid);
+  assert.ok(g.spell('CAT'));
+  close(g.s.ink, 0);
 });

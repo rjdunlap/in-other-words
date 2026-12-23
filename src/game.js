@@ -375,15 +375,15 @@ export class Game {
       paid += this.payout(o, first ? clue : null, after.info.get(o).bonus) * (o === w ? (chain ? TUNING.chain : 1) * thaw * loose : 1);
     }
     paid = Math.max(1, Math.round(paid));
-    return { w, level: words[w], clues, fits: !!themed(this.s, w), chain, touched, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink >= spot.cost };
+    return { w, level: words[w], clues, fits: !!themed(this.s, w), chain, touched, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink + paid >= spot.cost };
   }
-  /** Set a word. Ink is only ever spent here: `price` is what the player was shown, in case prices moved since. */
-  spell(w, pins, pick, price) {
+  /** Set a word. Ink is only ever spent here: `shown` is the check the player saw, in case prices moved since. */
+  spell(w, pins, pick, shown) {
     const r = this.check(w, pins, pick);
     const { s } = this;
     if (!r.w) return null;
-    r.cost = price ?? r.cost;
-    if (s.ink < r.cost) return null;
+    if (shown) { r.cost = shown.cost; r.paid = shown.paid; }
+    if (s.ink + r.paid < r.cost) return null;
     s.ink -= r.cost;
     s.heat += r.spot.missing.length;
     this.earn(r.paid);
