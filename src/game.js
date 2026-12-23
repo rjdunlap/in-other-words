@@ -88,6 +88,7 @@ export class Game {
     this.s.stars = this.countStars();
     if (this.s.last && !this.s.choices) this.drawChoices();
     this.refresh();
+    if (!state) this.firstWorld();
     if (!Object.keys(this.s.cells).length) this.fillBoard();
   }
   get rackSize() { return 8 + this.s.up.rack + this.s.perm.rack + (hasRule(this.s, 'deep') ? TUNING.deepRack : 0); }
@@ -449,6 +450,16 @@ export class Game {
     this.s.up.help = perm.help;
     this.drawChoices();
     this.goTo(this.s.choices[0]);
+  }
+  /** A new game starts in any easy place, with one of the gentlest adjectives. */
+  firstWorld() {
+    const any = (ids) => ids[Math.floor(this.rng() * ids.length)];
+    this.s.place = any(PLACE_IDS.filter((id) => PLACES[id].tier === 1));
+    this.s.adj = any(ADJ_IDS.filter((id) => ADJECTIVES[id].keepsRule));
+    this.s.clues = this.drawClues();
+    this.refresh();
+    this.swap();
+    this.s.swapWait = 0;
   }
   /** Pick where the board you are about to play is set. Only before its first word. */
   goTo({ place, adj }) {

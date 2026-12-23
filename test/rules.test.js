@@ -306,3 +306,20 @@ test('hints take longer to come back each time, until a new board', () => {
   g.startOver();
   assert.deepEqual([g.s.hints, g.s.hintWait], [0, 0]);
 });
+
+test('new games start in different easy worlds, and restarts keep varying', () => {
+  const starts = new Set();
+  const offers = new Set();
+  for (let seed = 1; seed <= 60; seed++) {
+    const g = new Game(null, rng(seed * 7919));
+    starts.add(`${g.s.adj} ${g.s.place}`);
+    assert.equal(PLACES[g.s.place].tier, 1);
+    assert.ok(g.s.clues.every((c) => PLACES[g.s.place].clues.some(([w]) => w === c)));
+    assert.ok(g.spellable().length && !g.s.swapWait);
+    const before = g.s.place;
+    g.startOver();
+    assert.ok(g.s.choices.every((c) => c.place !== before));
+    for (const c of g.s.choices) offers.add(`${c.adj} ${c.place}`);
+  }
+  assert.ok(starts.size > 25 && offers.size > 50, `${starts.size} starts, ${offers.size} offers`);
+});
