@@ -48,7 +48,7 @@ ASTEROID: One of these did for the dinosaurs
 EQUINOX: Day and night are the same length
 PULSAR: A dead star that blinks like a lighthouse
 SATURN: He's the one wearing the rings
-LENSES: Curved glass that brings things closer
+LENSES: Curved pieces of glass that bring things closer
 CRESCENT: A thin slice of moon
 DOME: The round roof that slides open at dusk
 SPECTRUM: Red at one end, violet at the other
@@ -132,7 +132,7 @@ STRIPES: The old black and white uniform had these
 TUNNEL: Hidden behind the poster
 SENTENCE: Life, or ten to twenty years
 RIOT: Everybody bangs their cup and sets fire to things
-VISITS: Your family talks to you through glass
+VISITS: Your family makes these, and talks through the glass
 alarm arrest armed bail ball bar barbed bed bench blanket block bribe bunk cafeteria cage camera captive cell cells chain chains chapel confine convict corridor count court crime criminal crook cruel cuffs custody dark death dig dog doors dungeon exercise fence fight file
 free freedom gang gate governor grim guard guilty gun hacksaw hard harsh iron island isolate jail jailer justice key keys kitchen labor ladder laundry lawyer lifer line lock locked lockdown lockup lonely mail meal mess murderer number orange outlaw outside pardon patrol penal plot police poster prison prisoner punish
 rat regret release robber rope rules search security shackles sheriff shower siren smuggle snitch solitary steel stone tattoo term thief time toilet tough tower trapped tray trustee uniform visitor wall walls weapon weights whistle wire work workshop yard
@@ -282,7 +282,7 @@ POPCORN: A warm paper bag of it, half on the ground
 TICKETS: Ten of these for one giant teddy
 DIZZY: How the spinning cups leave you
 SCREAM: Hands up and do this on the way down
-BUMPER: The cars you're meant to crash
+BUMPER: The sort of car you're meant to crash
 LOOP: For one second you're upside down
 FLUME: A log, a drop, and wet trousers
 SOUVENIR: A mug with your name, or nearly your name
@@ -300,7 +300,7 @@ PARROT: Pretty Polly wants a cracker
 CUCKOO: It lives in a clock, and shouts the hour
 CANARY: Miners took this yellow one underground
 FALCON: The fastest diver in the sky
-CROW: Seven of them on a wire looks like trouble
+CROW: Clever, all black, and it caws from the fence
 PELICAN: Its beak can hold more than its belly can
 SPARROW: Small, brown and everywhere
 STORK: It's said to deliver babies
@@ -347,7 +347,7 @@ MOUSE: A gift on the doormat, with no head
 LASER: A red dot it will never catch
 CREAM: Who's got it all round their mouth?
 NINE: How many lives?
-CURIOUS: What killed it, they say
+CURIOUS: What's in that box? And that one? And behind that door?
 aloof arch basket bed bell bird black bowl box brush burmese calico cardboard cat catch chase chin claw collar comb coat cozy cuddle cushion dish doze ear ears eat eyes fat feline fence fight fish fluffy fur furball furry ginger graceful groom hairball hide hunt jump kitty lap lazy leap lick lion loaf lynx mat milk mice moggy nap neck night nose
 paw paws pet persian play plump prowl puma pussycat quick rat roof rub scratch sharp shed shy sill silent sit sleek sleep sleepy slink sly smug sneak sniff snooze snuggle soft sofa spay spots spring stalk stare stray stretch string stripes stroke sunbeam tail tiger tom tongue tortoise toy treat tree tuna vet warm wash whisker wild window witch wool yarn yawn yowl
 
@@ -364,7 +364,7 @@ FERNS: Lunch for the ones with long necks
 HORNS: Triceratops had three
 AMBER: A mosquito got stuck in this golden stuff
 SWAMP: Warm, green, and steaming
-EGGS: As big as a football, in a nest of mud
+EGGS: Big as footballs, in a nest of mud
 ROAR: Nobody really knows if they did this
 STOMP: Ripples in your water glass, from far away
 ancient armor asteroid beak beast big bird bone bones brush chisel claw claws clay club cold cone crater creature crest crocodile cycad dig dinosaur dino discover dust earth egg era expert eye fang feather feathers fern fierce fight fish flying footprint forest fossils giant gigantic hatch heavy herd herbivore hide history horn huge hunt hunter ice
@@ -380,7 +380,7 @@ MANTIS: It looks like it's praying
 EARWIG: Pincers at the back, and no, it won't crawl in there
 TERMITE: It eats your house from the inside
 LARVA: A baby that looks nothing like mom
-ANTENNA: Two feelers on the head
+ANTENNA: One of two feelers on the head
 COCOON: Go in a crawler, come out a flyer
 WASP: Worse than a bee, and it knows it
 FIREFLY: A tiny lamp in the dusk

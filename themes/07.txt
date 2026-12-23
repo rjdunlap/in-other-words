@@ -50,7 +50,7 @@ microchip
 SURVEIL: Watch the house from a van across the street
 INFORMER: He tells us things, for money
 DOUBLE: This agent works for both sides
-COVERT: We were never here
+COVERT: We were never here. A cover with a T on the end
 GADGETS: A pen that shoots, a watch that cuts
 PASSPORT: I have six, all with different names
 LISTENER: Someone with headphones on the other end of the bug
@@ -151,7 +151,7 @@ COUTURE: Handmade in Paris, and it costs more than a car
 VOGUE: In style right now, or a thick glossy magazine
 PLEATS: Neat folds all the way round a skirt
 CORSET: Laced so tight I can't breathe
-TREND: Everyone will be wearing it next year
+TREND: Set one, and everyone wears it next year
 SCARVES: Silk squares tied at the neck
 GLAMOUR: Sparkle, poise and very good lighting
 accessory agent backstage bag beads beauty belt beret bikini black blazer blouse boots bow bracelet brand buckle buckles button camera cape cardigan casual catwalk celebrity chic chiffon cloak clothes coat collar color cotton cuff cut denim diamond diva drape dress earring elegant embroider eyeliner fabric fad fashion feather fitting flash flounce fringe front fur garment gems gloves gown
@@ -201,11 +201,11 @@ TORNADO: It picked up Dorothy's house
 FORECAST: Sunny tomorrow, but don't hold me to it
 HAIL: Ice balls bouncing off the car
 DROUGHT: It hasn't rained since March
-HUMID: So sticky that my shirt won't let go
+HUMID: The air's so wet, it's ninety percent this
 MONSOON: Weeks and weeks of pouring rain
 DRIZZLE: It's hardly raining, really
 barometer
-GALE: It took the umbrella right out of my hands
+GALE: More than a breeze, less than a hurricane
 FROST: Scrape it off the windshield
 lightning
 CYCLONE: A great wheel of wind over the ocean
@@ -219,7 +219,7 @@ adjective
 COMMA: Pause here, then go on
 PRONOUN: Say he, she, or it, and skip the name
 PLURAL: More than one of them
-ADVERB: Quickly, softly, badly, and words like that
+ADVERB: Quickly is one, and so is badly
 SYLLABLE: Banana has three of them
 VOWELS: A, E, I, O and U
 SIMILE: As busy as a bee, for example
@@ -252,7 +252,7 @@ prototype
 ROBOTICS: The art of making machines that move by themselves
 AXLE: The rod through the middle of two wheels
 hydraulic
-WELDING: Join steel to steel with a very hot spark
+WELDING: Joining steel to steel with a very hot spark
 DYNAMO: Pedal, and it powers the bike lamp
 aerospace alloy angle arch automate battery beam bearing belt bolt boiler brake build cable calculate calibrate cam capacitor carbon cement chain chip civil clutch coil column component compress computer concrete conductor construct control conveyor copper crane crank current cylinder dam data derrick design device diagram diameter diesel diode drill electric electron energy
 engine engineer erosion excavate fatigue flange flow frame fuel fuse gasket gauge generator girder gravity grid heat hinge hose hydro input insulate invent inventor iron jet joint kinetic laser load lubricate machine magnet material math measure mechanic mechanism metal meter microchip mill model modulus motor nut output patent physics pipe pivot plan plumb plastic power precision pressure project propel pump
@@ -272,7 +272,7 @@ BUTLER: You rang, sir?
 BANQUET: Forty at the table, and nine forks each
 CROWN: Heavy, gold, and full of diamonds
 CHAMBER: A grand old word for a bedroom
-REGAL: Fit for a king or queen
+REGAL: Queenly, and lager backwards
 SERVANTS: They have their own staircase
 TIARA: A small sparkly one for a princess
 ABDICATE: I don't want to be king any more

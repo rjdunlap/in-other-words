@@ -51,7 +51,7 @@ GAMBLE: Bet the rent on a hunch
 ACES: Four of these would be a very good hand
 BLUFF: Act as if you're holding better cards
 CROUPIER: Rakes in the losings at the wheel
-WAGER: Money on the line
+WAGER: Another word for a bet, and it rhymes with pager
 SHUFFLE: What the deck needs between hands
 DICE: Blow on them for luck, then roll
 SEVENS: Three lucky numbers on the slot machine
@@ -130,7 +130,7 @@ represent resident residence resolve rights secret secretary security seal signa
 
 # Desert | 2 | 26 44
 CAMEL: The ship that sails this sea of sand
-CACTUS: Full of and needles
+CACTUS: Full of water and needles
 OASIS: Palm trees, a pool, and you're saved
 MIRAGE: That lake up ahead isn't there
 DUNE: A hill the wind keeps moving
@@ -142,7 +142,7 @@ VULTURE: It circles overhead and waits
 SPHINX: Lion's body, human head, no nose
 LIZARD: It does push-ups on hot rocks
 CARAVAN: A long line of traders and their animals
-SANDAL: Open shoes for hot ground
+SANDAL: An open shoe for hot ground
 arid barren blaze bleach blister bone bones boot bright brush burn canteen canyon cobra coyote cracked crawl dates dawn dehydrate dig dry dust dusty egypt empty endless explorer fox glare gold gravel gust hat haze heat hot horizon hump
 journey land lonely lost mesa mummy night oil outpost palm parch parched plain plateau pharaoh quest rat rattler ravine robe rock rocky rug sahara salt sand sandstorm sandy scarf scorch shade shimmer silence sizzle snake spine storm sun sunburn sunrise sunset sunstroke
 sweat swelter tan temple tent thirst tomb tortoise tracks trade trek tribe turban vast venom wander warm wasteland well wind windy water
@@ -179,7 +179,7 @@ TOAST: Raise a glass, tap it with a spoon
 ORGANIST: Plays the march as everyone stands
 honeymoon
 AISLE: Walk down it slowly
-USHERS: Friends of the bride, or of the groom?
+USHERS: Bride's side or groom's? they ask
 FIANCEE: She said yes
 PROPOSAL: Down on one knee, holding a tiny box
 SPEECH: The father's is long, the best man's is worse

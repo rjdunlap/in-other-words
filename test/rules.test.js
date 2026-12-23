@@ -189,6 +189,21 @@ test('stacking: KING, WING, SWING', () => {
   assert.deepEqual(r.clues, ['SWING']);
   assert.deepEqual(g.ev.board.words.map((b) => b.w), ['SWING']);
 });
+test('a singular solves a plural clue, and the other way round', () => {
+  const solve = (place, clue, w) => { const g = game({ place, clues: [clue], here: [] }); return g.clueFor(w)?.word; };
+  assert.equal(solve('candy-store', 'JAW', 'JAWS'), 'JAW');
+  assert.equal(solve('circus', 'RINGS', 'RING'), 'RINGS');
+  assert.equal(solve('camping', 'MATCHES', 'MATCH'), 'MATCHES');
+  assert.equal(solve('autumn', 'LEAVES', 'LEAVE'), undefined);
+  assert.equal(solve('castle', 'PRINCESS', 'PRINCES'), undefined);
+});
+test('a saved board whose clue was rewritten gets the new one', () => {
+  const g = game();
+  const old = { ...structuredClone(g.s), place: 'candy-store', clues: ['JAWS', 'GUM', 'GONE'], here: ['JAWS'] };
+  const { clues, here } = new Game(old).s;
+  assert.deepEqual([clues[0], clues[1], here], ['JAW', 'GUM', ['JAW']]);
+  assert.ok(new Game(old).clues().every((c) => c.text));
+});
 test('stacking never covers a whole word, and crossing words must stay real', () => {
   const g = game({ rack: [...'BOATSXXX'], words: { KING: 1 }, cells: across('KING') });
   for (const p of g.spots('BOAT')) assert.ok(!p.replaces.length);

@@ -280,7 +280,7 @@ TOWER: Tall, round, with a very long stair
 JOUST: Two horses, two lances, one winner
 GOBLET: A cup fit for a king
 SIEGE: Surround the walls and wait
-ROYAL: Of the king and queen
+ROYAL: The kind of family that lives here
 SWORD: Pull it from the stone
 FORTRESS: A stronghold with very thick walls
 MINSTREL: Sings the news, with a lute
@@ -311,7 +311,7 @@ LAUNCH: Leave the pad
 JUPITER: The biggest, with a great red spot
 COSMOS: All of it, everywhere
 SHUTTLE: It went up like a rocket and landed like a plane
-STARS: Twinkle, twinkle
+STAR: Twinkle, twinkle, little one
 VACUUM: Nothing at all, and no sound in it
 UNIVERSE: Everything there is, and still growing
 ROVER: A robot car on Mars
@@ -324,7 +324,7 @@ explorer far flight float flyby fuel fusion future galactic gas glow hatch heat 
 infinite infinity ion jet land lander laser launchpad liftoff light lightyear mars martian mass matter
 mercury mission module moon moonlight nasa neptune night nova oxygen orb orbiter photon planetary plasma
 pluto pod probe pulsar quasar radar radiation radio ray robot satellite science signal silence sky solar
-spaceship spacesuit spacewalk speed star starlight starry station suit sun sunspot supernova stellar
+spaceship spacesuit spacewalk speed starlight starry station suit sun sunspot supernova stellar
 telescope thrust thruster time travel twilight ufo uranus venus void voyage voyager warp wormhole zenith
 zero zodiac
 

@@ -48,7 +48,7 @@ rosebud sage seedling shade shears shoot shovel shrub slug soil sow spray sprink
 tree trellis trim vegetable vine violet water watering wilt zinnia
 
 # Bakery | 1 | 28 45
-BREAD: The best thing before it was sliced
+BREAD: The best thing since it was sliced
 DOUGH: Punch it down and let it rise
 MUFFIN: A cupcake that calls itself breakfast
 YEAST: It makes the loaf puff up
@@ -146,7 +146,7 @@ BLEACH: It turns whites whiter and darks ruined
 LINT: Gray fluff in the filter
 BASKET: Carry the dirty ones down in this
 FOLD: The part after drying that nobody does
-QUARTER: The machine at the corner eats these
+QUARTER: The machine at the corner eats one per load
 WRINKLE: A crease you didn't want
 TOWEL: Fluffy, and hung by the shower
 SHRINK: What wool does in hot water
@@ -160,7 +160,7 @@ smell soak socks soften softener sort spin spot spray squeeze starch static stea
 FROG: It starts as a tadpole
 DUCK: Mother, then six fluffy ones in a line
 LILY: Its pad is a floating seat
-RIPPLE: Rings that spread from a dropped stone
+RIPPLE: A ring that spreads from a dropped stone
 TURTLE: It suns itself on a log, house and all
 REEDS: Tall stems at the water's edge
 SWAN: The ugly duckling, grown up

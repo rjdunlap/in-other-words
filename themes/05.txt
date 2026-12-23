@@ -17,7 +17,7 @@ kelp koi krill lobster manatee marine minnow net ocean octopus orca oyster pebbl
 tentacle ticket touch trout tuna tunnel turtle urchin visit visitor walrus water wave wet whale
 
 # Attic | 2 | 30 265
-TRUNK: Grandpa's old uniform is folded up in it
+TRUNK: Grandpa's packed one, or an elephant's nose
 COBWEB: A spider's work, long abandoned
 DUST: Write your name in it with a finger
 RAFTERS: Mind your head on these
@@ -159,9 +159,9 @@ LICORICE: Black twists that some love and some spit out
 FUDGE: Soft squares from a seaside shop
 MINTS: They freshen your breath
 TRUFFLE: A rich chocolate ball, or a pig's fungus
-JAWS: What you'd need strong ones of for a breaker of these
+JAW: Put it before breaker for the hardest candy here
 CAVITY: What the dentist says you'll get
-GUMMY: Bears and worms are this
+GUMMY: The chewy kind of bear or worm
 WRAPPER: It crinkles as you open it
 PEANUT: It goes with butter in a little cup
 SUGAR: What it's nearly all made of
@@ -171,7 +171,7 @@ sweet swirl taffy tart taste teeth tongue tooth treat treats twist wax worm wrap
 
 # Harbor | 2 | 206 18
 ANCHOR: Drop it and stay where you are
-DOCK: Tie up here
+DOCK: Hickory, dickory, and tie your boat up here
 FERRY: It takes cars across the water, all day long
 TUGBOAT: Small, stubborn, and pulls giants
 CRANE: It lifts containers off the deck
@@ -253,7 +253,7 @@ BALLET: Tutus and tiptoes
 TANGO: It takes two, and a rose in the teeth
 WALTZ: One two three, one two three
 RHYTHM: Two left feet means you don't have it
-PARTNER: Try not to step on theirs
+PARTNER: Try not to step on this person's toes
 TWIRL: Spin round until your skirt flies out
 DISCO: Mirror ball, white suit, one finger up
 LEOTARD: Stretchy, one-piece, worn at the barre

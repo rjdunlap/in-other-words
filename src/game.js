@@ -1,7 +1,7 @@
 // Game state and every action a player can take. No DOM in here.
 import { allPlacements, placementsUsing, lay, lift, thawedBy } from './board.js';
 import { evaluate, strength, hasRoot, hasRule, cursedLetter, ROOTS, TUNING } from './engine.js';
-import { isWord, familiarWords, count, lacking, fits, themed, isFamiliar, LETTER_POINTS } from './lexicon.js';
+import { isWord, familiarWords, count, lacking, fits, isPlural, themed, isFamiliar, LETTER_POINTS } from './lexicon.js';
 import { HINT_IDS } from './hints.js';
 import { INK } from './labels.js';
 import { PLACES, PLACE_IDS, ADJECTIVES, ADJ_IDS, TIERS, MAX_TIER, BOARD_CLUES, STARS, worldPages } from './worlds.js';
@@ -97,6 +97,7 @@ export class Game {
     // Saves from before hints: someone this far in has used everything already.
     if (state && !state.did && Object.keys(this.s.lexicon).length > 20) this.s.did = Object.fromEntries(HINT_IDS.filter((id) => !/^rule|^tier/.test(id)).map((id) => [id, 1]));
     this.rng = rng;
+    this.keepClues();
     this.s.stars = this.countStars();
     if (this.s.last && !this.s.choices) this.drawChoices();
     this.refresh();
@@ -173,6 +174,15 @@ export class Game {
     const { place, clues, here } = this.s;
     const all = clues.map((word) => ({ word, text: PLACES[place].clues.find((c) => c[0] === word)?.[1] || '', solved: here.includes(word) }));
     return [...all.filter((c) => !c.solved).slice(0, CLUES_SHOWN), ...all.filter((c) => c.solved)];
+  }
+  /** Clues get rewritten, so a saved board may hold an answer that is gone: swap in its new form, or another clue. */
+  keepClues() {
+    const { place, clues, here } = this.s;
+    const listed = PLACES[place].clues.map(([w]) => w);
+    const spare = listed.filter((w) => !clues.includes(w));
+    const now = new Map(clues.map((w) => [w, listed.includes(w) ? w : spare.splice(Math.max(0, spare.findIndex((o) => isPlural(o, w) || isPlural(w, o))), 1)[0]]));
+    this.s.clues = clues.map((w) => now.get(w));
+    this.s.here = here.map((w) => now.get(w) || w);
   }
   openClues() { return this.clues().filter((c) => !c.solved); }
   /** Eight clues for a new board: ones never solved come first. */
@@ -290,9 +300,10 @@ export class Game {
   hint() {
     const have = count(this.s.rack);
     const reach = count([...this.s.rack, ...Object.values(this.s.cells).map((c) => c.c)]);
-    const clues = new Set(this.openClues().map((c) => c.word));
-    const score = (f) => strength(this.s, f.w) * (f.w in this.s.words ? 0.1 : 1) * (clues.has(f.w) ? 0.001 : 1);
-    for (const f of familiarWords(this.s).filter((o) => !lacking(o.letters, reach).length).sort((a, b) => score(b) - score(a))) {
+    const score = (f) => strength(this.s, f.w) * (f.w in this.s.words ? 0.1 : 1) * (solves.has(f.w) ? 0.001 : 1);
+    const words = familiarWords(this.s).filter((o) => !lacking(o.letters, reach).length);
+    const solves = new Set(words.filter((f) => this.clueFor(f.w)).map((f) => f.w));
+    for (const f of words.sort((a, b) => score(b) - score(a))) {
       const [missing] = lacking(f.letters, have);
       if (!missing) return f;
       if (!this.onBoard(f.w) && placementsUsing(this.s.cells, missing, f.w, this.radius, isWord, this.s.ice).some((p) => !lacking(count(p.needs), have).length)) return f;
@@ -323,7 +334,8 @@ export class Game {
   chains(w) { return hasRule(this.s, 'echoing') && this.s.prev?.at(-1) === w[0]; }
   clueFor(w) {
     const root = fits(this.s.place, w);
-    return this.openClues().find((c) => c.word === w || c.word === root) || null;
+    const open = this.openClues();
+    return open.find((c) => c.word === w || c.word === root) || open.find((c) => isPlural(w, c.word)) || null;
   }
   payout(w, clue = null, bonus = 0) {
     const curse = w.includes(cursedLetter(this.s)) ? TUNING.curse : 1;

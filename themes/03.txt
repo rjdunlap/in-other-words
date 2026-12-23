@@ -9,7 +9,7 @@ NECTAR: Sipped from flowers, turned into something thicker
 WAGGLE: The dance that says where the flowers are
 SMOKE: The keeper puffs it to calm everyone down
 WAX: It becomes candles
-HEXAGON: Six sides, and every cell has them
+HEXAGON: The six-sided shape of every cell
 VEIL: Netting that hangs from the keeper's hat
 allergy ambrosia amber apiary bear bee beekeeper beeswax bloom blossom brood bumble busy buzz candle cell clover colony comb crawl dance egg entrance farm fields flight flower fly forage frame fuzzy
 garden gather gloves golden grub guard hat hive hornet hum insect jar jelly keeper labor larva lavender leg mead meadow nest nurse orchard pest petal pollinate pupa royal season sip spring
@@ -43,7 +43,7 @@ DRUMS: Boom, at the back
 SYMPHONY: Beethoven wrote nine of them
 HARP: Forty-seven strings, and angels like it
 ENCORE: Clap long enough and you get one more
-TEMPO: How fast it goes
+TEMPO: How fast the music goes, in Italian
 OBOE: It gives the note for everyone to tune to
 BASSOON: The long, low, grumbling woodwind
 TROMBONE: It has a slide
@@ -147,7 +147,7 @@ SHERIFF: He wears the tin star
 SALOON: Swinging doors and a piano player who ducks
 LASSO: A loop of rope to catch a steer
 HOLSTER: Where the six-shooter sits
-OUTLAW: His face is on the poster
+OUTLAW: He's got law in his name but not in his heart
 STAMPEDE: The whole herd, running at once
 CACTUS: It's green, it's prickly, don't lean on it
 BANDIT: A red scarf over the nose, and he wants the payroll

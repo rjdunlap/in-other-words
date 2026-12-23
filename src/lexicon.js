@@ -33,8 +33,15 @@ export const fitting = (world, word) => [world.place, world.adj].filter((id) => 
 /** Does a word fit this world, by its place or its adjective? */
 export const themed = (world, word) => fits(world.place, word) || fits(world.adj, word);
 const SUFFIXES = ['ING', 'ERS', 'ES', 'ED', 'ER', 'S', 'Y'];
+// Take the S off these and they mean something else.
+const NOT_SINGULAR = new Set('LEAVE CUSTOM MAR SPECIE PANT CLOTHE NEW BAS ARE MUS IDE TENS SUMMON SHORT LENSE CRAP BLUE FINE RAMS'.split(' '));
+/** Is the second word the first with S or ES on the end (WING and WINGS)? */
+export const isPlural = (one, many) => !NOT_SINGULAR.has(one)
+  && (many === `${one}S` ? !many.endsWith('SS') : many === `${one}ES` && /(S|X|Z|CH|SH)$/.test(one));
 function rootIn(roots, word) {
   if (roots.has(word)) return word;
+  const many = [`${word}S`, `${word}ES`].find((m) => roots.has(m) && isPlural(word, m));
+  if (many) return many;
   if (NOT_INFLECTED.has(word)) return null;
   let best = null; // the longest root wins, so TIRED comes from TIRE and not from TIR
   for (const suf of SUFFIXES) {
