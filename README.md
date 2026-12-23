@@ -16,7 +16,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 - **Worlds** are an adjective and a place, such as Frozen Kitchen. Words that fit either one count double. The adjective changes the rules, and harder places ask for longer words. Each board draws eight of its place's clues; solving them earns pages, and solving all eight in an Echoing, Warm or Deep world makes that rule work everywhere.
 - **Stars**, by the world’s name, come from the theme words found in each place: at 10, 20 and 35. Each one raises all ink for good, and tapping them lists every word found.
 - **The board:** words join a letter board. Letters already there are free to use, and new letters can be stacked on old ones (KING, WING, SWING), as long as every word that results is real and no word is covered whole in one move. Crossings and stacks strengthen words. A word that gets changed, or finds no room, keeps working.
-- **Letters** refill by themselves, and redrawing or shuffling them is free. A hint lays out a word for you, and takes longer to come back each time you use it on a board. Any missing letter can be crafted with ink; the price rises as you craft and cools down again.
+- **Letters** refill by themselves, and redrawing or shuffling them is free. A hint lays out a word for you, and takes longer to come back each time you use it on a board. Any missing letter can be crafted with ink; the price rises after each word you craft for, and cools down again.
 - **Turning the page** ends a board for a new one. It is always allowed and always pays pages. You then pick one of three worlds. Pages open harder worlds and buy permanent upgrades.
 
 ## Where things are
@@ -27,6 +27,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 | `src/adjectives.js` | The adjectives and their words. Their rules are in `engine.js` and `game.js`. |
 | `src/labels.js` | Names players see that may change: the currencies, starting over, the clue heading and tab. |
 | `src/worlds.js` | Tiers, prices and how worlds are put together. |
+| `definitions/` | What words mean, by first letter, shortened from WordNet (see its `LICENSE.txt`). Better or missing ones go in `tools/definitions.txt`, then `npm run definitions`. |
 | `src/words.js` | Everyday words, used for hints and to keep every rack playable. |
 | `src/engine.js` | Production rates, and most balance numbers (`TUNING`). |
 | `src/hints.js` | The single hint line: what to suggest, and when. |

@@ -5,6 +5,7 @@ import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldPages, look } from '.
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
 import { HEADING, TAB, INK, PAGE, PAGES, START_OVER, cap } from './labels.js';
 import { Hints } from './hints.js';
+import { define } from './definitions.js';
 import { Game, UPGRADES, LASTING, REROLL_COST, SAVE_VERSION } from './game.js';
 
 setDictionary(dictionary);
@@ -65,6 +66,7 @@ let typed = []; // letters in spelling order: { ch }, plus rack: position, or x 
 let pick = 0; // which spot
 let result = null; // what game.check says about the word so far
 let crafting = false; // the letter picker is open
+let lookedUp = null; // the finished word being read about
 let lastWord = null;
 let lastCells = null; // for dropping in only the new letters
 const word = () => typed.map((t) => t.ch).join('');
@@ -137,7 +139,7 @@ function drawTabs() {
   const open = [['board', 'Board']];
   if (!desktop.matches || game.wordCount) open.push(['clues', TAB]);
   if (game.unlocked('shop')) open.push(['shop', 'Workshop']);
-  $('tabs').replaceChildren(...open.map(([id, name]) => el('button', { textContent: name, className: (tab === id ? 'on' : ''), id: `tab-${id}`, onclick: () => { tab = id; draw(); $('view').scrollTop = 0; } })));
+  $('tabs').replaceChildren(...open.map(([id, name]) => el('button', { textContent: name, className: (tab === id ? 'on' : ''), id: `tab-${id}`, onclick: () => { tab = id; lookedUp = null; draw(); $('view').scrollTop = 0; } })));
 }
 function drawView() {
   const v = $('view');
@@ -217,7 +219,16 @@ function describe(w) {
   if (it.bonus) why.push(`board ${pct(it.bonus)}`);
   return [el('b', { textContent: w }), ` ${perMinute(it.rate)}`, el('div', { className: 'soft', textContent: why.join(' · ') })];
 }
-function showWord(w) { $('info').replaceChildren(...describe(w)); }
+const meanings = new Map(); // looked up so far
+/** What a word means, filled in once its file has loaded. */
+function meaning(w) {
+  const box = el('div', { className: 'meaning' });
+  const fill = (d) => { if (d) box.replaceChildren(...d.meanings.map((m, i) => el('p', {}, d.root && !i ? el('b', { textContent: `${d.root}: ` }) : null, m))); };
+  if (meanings.has(w)) fill(meanings.get(w));
+  else define(w).then((d) => { if (d) meanings.set(w, d); fill(d); });
+  return box;
+}
+function showWord(w) { lookedUp = w; if (typed.length) clearTyped(); else drawMaker(); }
 
 function shop() {
   const kids = Object.keys(UPGRADES).filter((id) => game.upgradeOpen(id)).map((id) => {
@@ -308,6 +319,7 @@ function sources() {
 }
 
 let rackSeen = 0;
+const craftLabel = (l) => fmt(game.letterPrice(l)).replace('.0', '');
 function drawMaker() {
   const from = sources();
   const r = result;
@@ -320,20 +332,23 @@ function drawMaker() {
     : []));
 
   const box = $('info');
+  if (typed.length) lookedUp = null;
+  box.classList.toggle('reading', !!lookedUp && game.ev.info.has(lookedUp));
   if (r?.w) box.replaceChildren(...explain(r));
   else if (typed.length === 1 && typed[0].x !== undefined) {
     const runs = (game.ev.board.at[`${typed[0].x},${typed[0].y}`] || []).filter(Boolean);
     box.replaceChildren(...runs.map((q) => el('div', {}, el('button', { textContent: 'Take off', ariaLabel: `Take ${q.w} off the board`, onclick: () => { if (game.takeOff(q.w)) { clearTyped(); draw(); save(); } else toast('Other words need it'); } }), ...describe(q.w))));
   } else if (r?.error) box.replaceChildren(el('span', { className: 'soft', textContent: r.error }));
-  else box.replaceChildren(el('span', { id: 'tip', className: 'soft', textContent: hints.line }));
+  else if (lookedUp && game.ev.info.has(lookedUp)) {
+    box.replaceChildren(...describe(lookedUp), meaning(lookedUp));
+  } else box.replaceChildren(el('span', { id: 'tip', className: 'soft', textContent: hints.line }));
 
   const used = new Set(from.filter((f) => f.from === 'rack').map((f) => f.i));
   const { rack } = s();
   const rackBox = $('rack');
   rackBox.className = crafting ? 'crafting' : '';
   if (crafting) {
-    const already = from.filter((f) => f.from === 'craft').length;
-    rackBox.replaceChildren(...[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((l) => el('button', { ariaLabel: `Craft ${l}`, onclick: () => add({ ch: l }) }, l, el('small', { textContent: fmt(Math.ceil(game.letterPrice(l, already))).replace('.0', '') }))));
+    rackBox.replaceChildren(...[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((l) => el('button', { ariaLabel: `Craft ${l}`, onclick: () => add({ ch: l }) }, l, el('small', { textContent: craftLabel(l) }))));
   } else {
     const tiles = rack.map((l, i) => el('button', { className: (used.has(i) ? 'used' : '') + (i >= rackSeen ? ' fresh' : ''), ariaLabel: `Letter ${l}`,
       onclick: () => { const at = typed.findIndex((t) => t.rack === i); if (at >= 0) removeAt(at); else add({ ch: l, rack: i }); } }, l, el('small', { textContent: LETTER_POINTS[l] })));
@@ -448,6 +463,19 @@ function openStartOver() {
 }
 /** The most pages a tier of worlds can multiply by. */
 const topPages = (tier) => Math.max(...Object.values(ADJECTIVES).filter((a) => a.tier <= tier).map((a) => a.pages)) * Math.max(...Object.values(PLACES).filter((p) => p.tier <= tier).map((p) => TIERS[p.tier].pages));
+/** Words to tap for their meaning. */
+function foundWords(found) {
+  const box = el('div', { className: 'found' });
+  box.append(...[...found].sort().map((w) => el('button', { textContent: w, onclick: (e) => {
+    const again = e.target.classList.contains('on');
+    box.querySelector('.on')?.classList.remove('on');
+    box.querySelector('.meaning')?.remove();
+    if (again) return;
+    e.target.classList.add('on');
+    e.target.after(meaning(w));
+  } })));
+  return box;
+}
 /** Every theme word found so far, by place, and the stars they have earned. */
 function openStars() {
   const percent = (n) => `+${Math.round(n * TUNING.star * 100)}% ${INK}`;
@@ -457,7 +485,7 @@ function openStars() {
       const page = el('details', { className: 'item', open: id === s().place },
         el('summary', {}, el('b', { textContent: PLACES[id].name }), el('span', { className: 'price', textContent: '★'.repeat(n) + '☆'.repeat(STARS.length - n) }),
           el('small', { textContent: `${found.length}${n < STARS.length ? `/${STARS[n]}` : ''} words${n ? `, ${percent(n)}` : ''}` })),
-        el('p', { textContent: [...found].sort().join(', ') }));
+        foundWords(found));
       page.style.setProperty('--world', PLACES[id].color);
       return page;
     }), el('div', { className: 'row sticky' }, closeBtn()));
@@ -562,6 +590,7 @@ for (const type of ['pointerdown', 'blur']) addEventListener(type, () => { shift
 let last = Date.now();
 let saveIn = 5;
 let pulseIn = 1;
+let coolIn = 1;
 let fadeIn = 4;
 function frame() {
   const now = Date.now();
@@ -586,6 +615,12 @@ function frame() {
   if (rule && rule.textContent !== ruleNow()) rule.textContent = ruleNow();
   tickButtons();
   if (s().adj === 'haunted' && tab === 'board' && !typed.length && (fadeIn -= dt) < 0) { fadeIn = 4; drawView(); }
+  // Prices cool while you look at them, so show it as it happens.
+  if (s().heat > 0 && (coolIn -= dt) < 0) {
+    coolIn = 1;
+    if (result?.cost) respell(true);
+    else if (crafting) for (const b of $('rack').children) b.lastChild.textContent = craftLabel(b.firstChild.data);
+  }
   if ((pulseIn -= dt) < 0) {
     pulseIn = 0.6;
     const tiles = document.querySelectorAll('.chip, #board button');

@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node tools/build.mjs",
+    "definitions": "node tools/definitions.mjs",
     "start": "python3 -m http.server 8080",
     "test": "node --test test/*.test.js",
     "sim": "node tools/simulate.js"

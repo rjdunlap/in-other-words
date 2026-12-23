@@ -4,6 +4,7 @@ import dictionary from '../src/dictionary.js';
 import { setDictionary, fits, isWord, letterPower } from '../src/lexicon.js';
 import { COMMON } from '../src/words.js';
 import { PLACES, PLACE_IDS, ADJ_IDS, themeWords } from '../src/worlds.js';
+import { define } from '../src/definitions.js';
 import { cursedLetter } from '../src/engine.js';
 import { readThemes, problems } from '../tools/themes.mjs';
 import { Hints, HINT_IDS } from '../src/hints.js';
@@ -131,6 +132,7 @@ test('missing letters can be crafted, and the price rises and cools', () => {
   assert.ok(g.letterPrice('W') > 20 && g.letterPrice('E') < g.letterPrice('Q'));
   for (let i = 0; i < 40; i++) g.tick(1);
   close(g.letterPrice('W'), 20);
+  assert.equal(game({ rack: [...'XXXXXXXX'], ink: 500 }).check('CAT').cost, ['C', 'A', 'T'].reduce((n, l) => n + g.letterPrice(l), 0), 'the prices shown add up');
 });
 test('a word with nowhere to go still works', () => {
   const g = game({ rack: [...'QUIZXXXX'], up: { land: -3 }, words: { TREES: 1 }, cells: across('TREES') });
@@ -333,4 +335,11 @@ test('shuffling keeps the same letters and says where each one went', () => {
   assert.deepEqual([...g.s.rack].sort(), [...before].sort());
   before.forEach((l, i) => assert.equal(g.s.rack[to[i]], l));
   assert.deepEqual(game({ rack: ['A'] }).shuffle(), [0]);
+});
+
+test('every theme word has a meaning, and forms point to the word they come from', async () => {
+  for (const w of new Set(PLACE_IDS.flatMap((id) => [...PLACES[id].clues.map(([c]) => c), ...PLACES[id].fits]))) assert.ok((await define(w))?.meanings[0], w);
+  assert.equal((await define('SWINGS')).root, 'SWING');
+  assert.equal((await define('MICE')).root, 'MOUSE');
+  assert.equal(await define('ZZZQX'), null);
 });

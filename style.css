@@ -149,7 +149,13 @@ details.item summary::-webkit-details-marker { display: none; }
 details.item summary .price { margin-left: auto; }
 details.item summary small { flex-basis: 100%; }
 details.item b, details.item .price { color: var(--world); }
-details.item p { margin: 0; padding: 0 0 10px; font-size: 15px; line-height: 1.35; }
+.found { display: flex; flex-wrap: wrap; gap: 0 4px; padding: 0 0 8px; margin: 0 -6px; }
+.found button { background: none; color: var(--text); font-size: 15px; min-height: 34px; padding: 0 6px; border-radius: 6px; text-decoration: underline dotted; text-underline-offset: 4px; text-decoration-color: var(--soft); }
+.found button.on { background: var(--deep); text-decoration: none; }
+.found .meaning { flex-basis: 100%; padding: 2px 6px 6px; }
+.meaning p { margin: 0 0 3px; font-size: 15px; line-height: 1.3; }
+/* Room for a meaning. It grows upward, so the words above stay where they are. */
+#info.reading { height: auto; min-height: 74px; max-height: 150px; }
 #toast.moment { top: 24vh; padding: 18px 24px; border-radius: 12px; font-size: 24px; line-height: 1.3; font-weight: 500; box-shadow: 0 12px 40px #0009; }
 #toast.moment i { display: block; font-style: normal; font-size: 18px; margin-bottom: 6px; opacity: .75; }
 #toast.moment div + i { margin-top: 10px; }

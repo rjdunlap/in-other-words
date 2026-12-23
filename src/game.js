@@ -262,13 +262,13 @@ export class Game {
     this.s.letterTimer = 0;
     return true;
   }
-  /** What a letter costs to craft, after `already` others in the same word. */
-  letterPrice(l, already = 0) {
-    return (TUNING.craftBase + TUNING.craftPoint * LETTER_POINTS[l]) * this.ev.pay
-      * TUNING.craftHeat ** (this.s.heat + already) * TUNING.craftSkill ** this.s.perm.craft
-      * TIERS[PLACES[this.s.place].tier].craft * (this.s.adj === 'windy' ? TUNING.windCraft : 1);
+  /** What a letter costs to craft. It rises once a word is set, never while you are still spelling it. */
+  letterPrice(l) {
+    return Math.ceil((TUNING.craftBase + TUNING.craftPoint * LETTER_POINTS[l]) * this.ev.pay
+      * TUNING.craftHeat ** this.s.heat * TUNING.craftSkill ** this.s.perm.craft
+      * TIERS[PLACES[this.s.place].tier].craft * (this.s.adj === 'windy' ? TUNING.windCraft : 1) - 1e-6);
   }
-  priceOf(letters) { return Math.ceil(letters.reduce((sum, l, i) => sum + this.letterPrice(l, i), 0)); }
+  priceOf(letters) { return letters.reduce((sum, l) => sum + this.letterPrice(l), 0); }
   /** Rearranges the rack. Returns where each letter went, by its old position. */
   shuffle() {
     const old = this.s.rack;
