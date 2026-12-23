@@ -26,7 +26,7 @@ export const MAX_TIER = Math.max(...PLACE_IDS.map((id) => PLACES[id].tier), ...A
 export const BOARD_CLUES = 8;
 export const STARS = [10, 20, 35]; // different theme words found for each star in the book
 
-export const worldName = (w) => `${ADJECTIVES[w.adj].name} ${PLACES[w.place].name}`;
+export const worldName = (w) => `${ADJECTIVES[w.adj].name} ${PLACES[w.place].name}`.trim();
 export const worldPages = (w) => ADJECTIVES[w.adj].pages * TIERS[PLACES[w.place].tier].pages;
 /** Screen colours for a place, all from its one hue. */
 export function look(place) {

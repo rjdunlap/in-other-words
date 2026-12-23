@@ -1,0 +1,3 @@
+#!/bin/sh
+# Turn on once per clone with: git config core.hooksPath tools/hooks
+node tools/version.mjs && git add version.json src/version.js

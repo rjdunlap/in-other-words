@@ -1,11 +1,14 @@
 // Everything the player sees and touches. Rules live in game.js.
 import dictionary from './dictionary.js';
 import { setDictionary, LETTER_POINTS, fitting } from './lexicon.js';
+import { bonusFor } from './adjectives.js';
 import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldPages, look } from './worlds.js';
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
 import { HEADING, TAB, INK, PAGE, PAGES, START_OVER, cap } from './labels.js';
 import { Hints } from './hints.js';
 import { define } from './definitions.js';
+import { VERSION } from './version.js';
+import { findUpdate, fetchUpdate } from './update.js';
 import { Game, UPGRADES, LASTING, REROLL_COST, SAVE_VERSION } from './game.js';
 
 const $ = (id) => document.getElementById(id);
@@ -163,7 +166,7 @@ function drawView() {
 /** What each adjective asks for right now, in as few words as will do. The full rule is shown where worlds are chosen. */
 const NOW = {
   echoing: () => (s().prev ? `Start with ${s().prev.at(-1)} for ×${TUNING.chain}` : ''),
-  warm: () => `${cap(INK)} ×${warmth(s()).toFixed(1)}${s().simmer < 1 ? ' and warming' : ''}`,
+  warm: () => `Keep spelling for up to ×${1 + TUNING.simmer}, now ×${warmth(s()).toFixed(1)}`,
   deep: () => `${TUNING.deepLetters}+ letters for ×${TUNING.deep}`,
   frozen: () => (Object.keys(s().ice).length ? `Spell beside ice for extra ${INK}` : ''),
   giant: () => `${TUNING.giantLetters}+ letters for ×${TUNING.giant}`,
@@ -174,9 +177,15 @@ const NOW = {
   cursed: () => '', // the letter is by the world's name
   secret: () => `Solve for double ${PAGES}`,
 };
+/** What an adjective asks of the next word. It changes from word to word, or by the second. */
+function askNow() {
+  const { name, ask, times } = ADJECTIVES[s().adj];
+  const asked = ask?.(s());
+  return asked ? `${name}: ${asked} for ×${times}` : '';
+}
 function ruleNow() {
   const short = Math.max(TIERS[PLACES[s().place].tier].short, s().adj === 'giant' ? TUNING.giantShort : 0);
-  return [...Object.keys(NOW).filter((id) => hasRule(s(), id)).map((id) => NOW[id]() && `${ADJECTIVES[id].name}: ${NOW[id]()}`), short ? `Under ${short} letters ×½` : ''].filter(Boolean).join('\n');
+  return [askNow(), ...Object.keys(NOW).filter((id) => hasRule(s(), id)).map((id) => NOW[id]() && `${ADJECTIVES[id].name}: ${NOW[id]()}`), short ? `Under ${short} letters ×½` : ''].filter(Boolean).join('\n');
 }
 const tierRule = (place) => { const { short } = TIERS[PLACES[place].tier]; return short ? `Under ${short} letters ×½` : ''; };
 /** Clue text, or nothing in a secret world. */
@@ -362,7 +371,9 @@ function drawMaker() {
   } else if (r?.error) box.replaceChildren(el('span', { className: 'soft', textContent: r.error }));
   else if (lookedUp && game.ev.info.has(lookedUp)) {
     box.replaceChildren(...describe(lookedUp), meaning(lookedUp));
-  } else box.replaceChildren(el('span', { id: 'tip', className: 'soft', textContent: hints.line }));
+  } else box.replaceChildren(el('span', { id: 'tip', className: 'soft', textContent: hints.line }),
+    // A phone has the rule on another tab, too far away for one that keeps changing.
+    ...(desktop.matches ? [] : [el('span', { id: 'ask', textContent: askNow() })]));
 
   const used = new Set(from.filter((f) => f.from === 'rack').map((f) => f.i));
   const { rack } = s();
@@ -392,6 +403,7 @@ function explain(r) {
   if (r.clues.length) why.push('solved ×3');
   why.push(...fitLabels(r.w));
   if (r.chain) why.push('chain ×2');
+  if (r.asked > 1) why.push(`${ADJECTIVES[s().adj].name.toLowerCase()} ×${+r.asked.toFixed(1)}`);
   if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'deep')) why.push(`long word ×${TUNING.deep}`);
   if (s().adj === 'tiny' && r.w.length < TUNING.tinyShort) why.push(`tiny ×${TUNING.tiny}`);
   if (s().adj === 'giant' && r.w.length >= TUNING.giantLetters) why.push(`giant ×${TUNING.giant}`);
@@ -548,7 +560,8 @@ function openMenu() {
     storageWorks ? null : el('p', { textContent: 'This browser is not letting the game save.' }),
     el('div', { className: 'row' }, words),
     el('div', { className: 'row' }, el('button', { textContent: muted ? 'Sound on' : 'Sound off', onclick: (e) => { muted = !muted; setSetting('muted', muted); e.target.textContent = muted ? 'Sound on' : 'Sound off'; } }),
-      reset, closeBtn()));
+      reset, closeBtn()),
+    el('small', { className: 'soft', textContent: `Version ${VERSION}` }));
 }
 
 let toastTimer;
@@ -639,9 +652,12 @@ function frame() {
   if (did.helped) { payFloat(did.helped.paid, game.ev.info.get(did.helped.w).fits); if (tab === 'clues') drawView(); }
   if (!typed.length) { const line = hints.tick(dt); if ($('tip') && $('tip').textContent !== line) $('tip').textContent = line; }
   drawTop();
+  if ($('ask') && $('ask').textContent !== askNow()) $('ask').textContent = askNow();
   const rule = document.querySelector('.rule');
   if (rule && rule.textContent !== ruleNow()) rule.textContent = ruleNow();
   tickButtons();
+  // Some adjectives go by the clock, so what a word would pay can change while it waits.
+  if (result?.w && bonusFor(s(), result.w, result.spot.missing.length) !== result.asked) respell(true);
   if (s().adj === 'haunted' && tab === 'board' && !typed.length && (fadeIn -= dt) < 0) { fadeIn = 4; drawView(); }
   // Prices cool while you look at them, so show it as it happens.
   if (s().heat > 0 && (coolIn -= dt) < 0) {
@@ -657,6 +673,21 @@ function frame() {
   }
   if ((saveIn -= dt) < 0) { saveIn = 5; save(); }
 }
+/** Offers a newer version, but never loads it unasked. */
+async function checkForUpdate() {
+  const found = await findUpdate();
+  const button = $('update-btn');
+  if (!found || !button.hidden) return;
+  button.hidden = false;
+  button.onclick = async () => {
+    button.disabled = true;
+    try {
+      await fetchUpdate(found);
+      save();
+      location.reload();
+    } catch { button.disabled = false; toast('That needs a connection'); }
+  };
+}
 function welcomeBack(seconds) {
   const got = game.away(seconds);
   typed = [];
@@ -665,7 +696,7 @@ function welcomeBack(seconds) {
   if (seconds > 120 && got > 1) dialog(el('h2', { textContent: `+${fmt(got)} ${INK} while away` }), el('div', { className: 'row' }, closeBtn('OK')));
   save();
 }
-addEventListener('visibilitychange', () => { if (document.hidden) save(); });
+addEventListener('visibilitychange', () => { if (document.hidden) save(); else checkForUpdate(); });
 addEventListener('pagehide', save);
 
 dress();
@@ -676,3 +707,5 @@ if (oldSave) toast('New rules, fresh start');
 if (saved?.t) { const gone = (Date.now() - saved.t) / 1000; if (gone > 5) welcomeBack(gone); }
 last = Date.now();
 setInterval(frame, 100);
+checkForUpdate();
+setInterval(checkForUpdate, 30 * 60 * 1000);

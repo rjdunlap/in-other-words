@@ -24,7 +24,7 @@ export const TUNING = {
   star: 0.05, // all ink, per star in the book
   // Adjectives:
   chain: 2, // Echoing
-  simmer: 1, simmerMinutes: 5, // Warm
+  simmer: 0.5, simmerWords: 12, simmerMinutes: 5, // Warm: words to full heat, minutes to lose it all
   deep: 1.5, deepLetters: 6, deepRack: 2, // Deep
   ice: 0.35, thaw: 0.25, // Frozen: how much of the board, and what each thawed square adds to the pay
   giant: 2, giantLetters: 6, giantShort: 5, // Giant

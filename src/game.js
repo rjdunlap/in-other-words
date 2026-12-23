@@ -4,6 +4,7 @@ import { evaluate, strength, hasRoot, hasRule, cursedLetter, ROOTS, TUNING } fro
 import { isWord, familiarWords, count, lacking, fits, isPlural, themed, isFamiliar, LETTER_POINTS } from './lexicon.js';
 import { HINT_IDS } from './hints.js';
 import { INK } from './labels.js';
+import { bonusFor } from './adjectives.js';
 import { PLACES, PLACE_IDS, ADJECTIVES, ADJ_IDS, TIERS, MAX_TIER, BOARD_CLUES, STARS, worldPages } from './worlds.js';
 
 export const SAVE_VERSION = 5;
@@ -48,7 +49,7 @@ export function newState() {
     place: 'playground', adj: 'echoing', clues: PLACES.playground.clues.slice(0, BOARD_CLUES).map((c) => c[0]), here: [], cluePages: 0,
     ice: {}, touched: {}, clock: 0, spelt: 0, choices: null, hinted: null, hints: 0, hintWait: 0, swapClicks: 0,
     up: { type: 0, pay: 0, rack: 0, post: 0, hint: 0, help: 0, land: 0 }, letterTimer: 0, swapWait: 0, helpTimer: 0,
-    aim: null, prev: null, heat: 0,
+    aim: null, prev: null, prevAt: 0, heat: 0,
     // Kept from board to board:
     lexicon: {}, tier: 1, book: {}, stars: 0, seen: {}, did: {}, solved: [], mastered: [], roots: [], pages: 0, board: 1,
     perm: { rack: 0, keep: 0, memory: 0, craft: 0, draws: 0, help: 0 }, played: 0, t: 0,
@@ -128,11 +129,8 @@ export class Game {
     s.swapWait = Math.max(0, s.swapWait - dt);
     s.hintWait = Math.max(0, s.hintWait - dt);
     s.heat = Math.max(0, s.heat - dt / TUNING.craftCool);
-    if (s.simmer < 1 && hasRule(s, 'warm')) {
-      s.simmer = Math.min(1, s.simmer + dt / 60 / TUNING.simmerMinutes);
-      this.ev = evaluate(s);
-    }
-    if (s.adj === 'haunted' && Math.floor(s.clock) > second) this.refresh();
+    if (s.simmer > 0) s.simmer = Math.max(0, s.simmer - dt / 60 / TUNING.simmerMinutes);
+    if ((s.adj === 'haunted' || hasRule(s, 'warm')) && Math.floor(s.clock) > second) this.refresh();
     const did = { dealt: false, helped: null };
     if (s.rack.length < this.rackSize) {
       s.letterTimer += dt;
@@ -381,16 +379,17 @@ export class Game {
     const thaw = 1 + TUNING.thaw * (spot.thaws?.length || 0);
     const loose = this.s.adj === 'tangled' && !after.info.get(w).crosses.length ? TUNING.loose : 1;
     const chain = this.chains(w);
+    const asked = bonusFor(this.s, w, spot.missing.length);
     const clues = [];
     let paid = 0;
     for (const o of spelled) {
       const clue = this.clueFor(o);
       const first = clue && !clues.includes(clue.word);
       if (first) clues.push(clue.word);
-      paid += this.payout(o, first ? clue : null, after.info.get(o).bonus) * (o === w ? (chain ? TUNING.chain : 1) * thaw * loose : 1);
+      paid += this.payout(o, first ? clue : null, after.info.get(o).bonus) * (o === w ? (chain ? TUNING.chain : 1) * asked * thaw * loose : 1);
     }
     paid = Math.max(1, Math.round(paid));
-    return { w, level: words[w], clues, fits: !!themed(this.s, w), chain, touched, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink + paid >= spot.cost };
+    return { w, level: words[w], clues, fits: !!themed(this.s, w), chain, asked, touched, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink + paid >= spot.cost };
   }
   /** Set a word. Ink is only ever spent here: `shown` is the check the player saw, in case prices moved since. */
   spell(w, pins, pick, shown) {
@@ -414,6 +413,8 @@ export class Game {
     s.last = null; // the new board has begun
     s.choices = null;
     s.prev = w;
+    s.prevAt = s.clock;
+    if (hasRule(s, 'warm')) s.simmer = Math.min(1, s.simmer + 1 / TUNING.simmerWords);
     s.hinted = null;
     s.spelt++;
     const used = { spell: true, reuse: r.spot.kept.length, stack: r.spot.stack, craft: r.spot.missing.length, fits: r.fits, clue: r.clues.length, 'rule-echoing': r.chain };
@@ -494,11 +495,11 @@ export class Game {
     this.drawChoices();
     this.goTo(this.s.choices[0]);
   }
-  /** A new game starts in any easy place, with one of the gentlest adjectives. */
+  /** A new game starts in any easy place, with no adjective yet. */
   firstWorld() {
     const any = (ids) => ids[Math.floor(this.rng() * ids.length)];
     this.s.place = any(PLACE_IDS.filter((id) => PLACES[id].tier === 1));
-    this.s.adj = any(ADJ_IDS.filter((id) => ADJECTIVES[id].keepsRule));
+    this.s.adj = 'plain';
     this.s.clues = this.drawClues();
     this.refresh();
     this.swap();

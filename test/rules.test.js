@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import dictionary from '../src/dictionary.js';
 import expanded from '../src/expanded.js';
+import { versionNow } from '../tools/version.mjs';
 import { setDictionary, fits, isWord, letterPower } from '../src/lexicon.js';
 import { COMMON } from '../src/words.js';
 import { PLACES, PLACE_IDS, ADJ_IDS, themeWords } from '../src/worlds.js';
@@ -71,8 +72,9 @@ test('each world plays by its own rule', () => {
   close(play.check('TOP').paid, 2 * plain);
   const cook = game({ adj: 'warm', words: { TABLE: 1 } });
   const cold = cook.ev.rate;
-  for (let i = 0; i < 400; i++) cook.tick(1);
-  assert.ok(Math.abs(cook.ev.rate - 2 * cold) < 0.1);
+  cook.s.simmer = 1;
+  cook.refresh();
+  assert.ok(Math.abs(cook.ev.rate - 1.5 * cold) < 0.1);
   const sea = game({ adj: 'deep' });
   assert.equal(sea.rackSize, 10);
 });
@@ -333,18 +335,48 @@ test('new games start in different easy worlds, and restarts keep varying', () =
   const offers = new Set();
   for (let seed = 1; seed <= 60; seed++) {
     const g = new Game(null, rng(seed * 7919));
-    starts.add(`${g.s.adj} ${g.s.place}`);
+    starts.add(g.s.place);
+    assert.equal(g.s.adj, 'plain');
     assert.equal(PLACES[g.s.place].tier, 1);
     assert.ok(g.s.clues.every((c) => PLACES[g.s.place].clues.some(([w]) => w === c)));
     assert.ok(g.spellable().length && !g.s.swapWait);
     const before = g.s.place;
     g.startOver();
-    assert.ok(g.s.choices.every((c) => c.place !== before));
+    assert.ok(g.s.choices.every((c) => c.place !== before && c.adj !== 'plain'));
     for (const c of g.s.choices) offers.add(`${c.adj} ${c.place}`);
   }
-  assert.ok(starts.size > 25 && offers.size > 50, `${starts.size} starts, ${offers.size} offers`);
+  assert.ok(starts.size > 15 && offers.size > 50, `${starts.size} starts, ${offers.size} offers`);
 });
 
+test('adjectives that ask for something pay when they get it', () => {
+  const asked = (state, w) => game({ rack: [...'BALOONTREXSIGW'], ...state }).check(w).asked;
+  for (const [adj, state, yes, no] of [
+    ['growing', { prev: 'TREE' }, 'BALLOON', 'BOOT'],
+    ['tidy', { prev: 'GOAT' }, 'TREE', 'BOAT'],
+    ['doubled', {}, 'BALLOON', 'BOAT'],
+    ['curious', { lexicon: { BOAT: 1 } }, 'GOAT', 'BOAT'],
+    ['poetic', { prev: 'GOAT' }, 'BOAT', 'TREE'],
+    ['fickle', { prev: 'TREE' }, 'LION', 'BOAT'],
+    ['golden', { rack: [...'BOA'] }, 'BOAT', 'BOA'],
+  ]) {
+    assert.ok(asked({ adj, ...state }, yes) > 1, `${adj} ${yes}`);
+    assert.equal(asked({ adj, ...state }, no), 1, `${adj} ${no}`);
+  }
+  assert.deepEqual([10, 60].map((clock) => asked({ adj: 'sleepy', prev: 'TREE', prevAt: 0, clock }, 'BOAT')), [1, 3]);
+  assert.deepEqual([5, 60].map((clock) => asked({ adj: 'hasty', prev: 'TREE', prevAt: 0, clock }, 'BOAT')), [2, 1]);
+});
+test('warmth comes from spelling and goes when you stop', () => {
+  const g = game({ adj: 'warm' });
+  g.spell(g.hint().w);
+  const warm = g.s.simmer;
+  assert.ok(warm > 0);
+  g.tick(30);
+  assert.ok(g.s.simmer < warm);
+});
+
+test('the version has gone up with every change', () => {
+  assert.ok(versionNow().fresh, 'run node tools/version.mjs');
+});
 test('shuffling keeps the same letters and says where each one went', () => {
   const g = game({ rack: [...'TAREXEOS'] });
   const before = [...g.s.rack];
