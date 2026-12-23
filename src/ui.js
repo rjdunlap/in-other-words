@@ -525,16 +525,24 @@ function chord(kind, n) {
 $('over-btn').onclick = openStartOver;
 $('menu-btn').onclick = openMenu;
 $('stars-btn').onclick = openStars;
+// Shift swaps when tapped by itself, not when held for a capital, a shortcut or a click.
+let shiftAlone = false;
 addEventListener('keydown', (e) => {
+  shiftAlone = e.key === 'Shift' && !e.ctrlKey && !e.metaKey && !e.altKey && (shiftAlone || !e.repeat);
   if (e.ctrlKey || e.metaKey || e.altKey || $('dialog').open) return;
   if (/^[a-z]$/i.test(e.key)) typeLetter(e.key.toUpperCase());
   else if (e.key === 'Backspace') { if (typed.length) removeAt(typed.length - 1); } else if (e.key === 'Escape') clearTyped();
   else if (e.key === 'Enter' && typed.length) spell();
   else if (/^Arrow/.test(e.key) && result?.w) { pick = (pick + (/Right|Down/.test(e.key) ? 1 : -1) + result.spots.length) % result.spots.length; s().did.move = 1; respell(true); }
-  else if (e.key === ' ' && !(document.activeElement instanceof HTMLButtonElement)) { s().did.space = 1; swap(); }
-  else return;
+  else if (e.key !== ' ') return; // Space is easy to hit while typing, so it does nothing, even on a focused button
   e.preventDefault();
 });
+addEventListener('keyup', (e) => {
+  if ($('dialog').open) return;
+  if (e.key === ' ') e.preventDefault();
+  if (e.key === 'Shift' && shiftAlone) { shiftAlone = false; s().did.shift = 1; swap(); }
+});
+for (const type of ['pointerdown', 'blur']) addEventListener(type, () => { shiftAlone = false; });
 
 // ---- loop ----
 let last = Date.now();
