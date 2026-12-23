@@ -90,9 +90,9 @@ function clearTyped() { typed = []; respell(); }
 
 function spell() {
   if (!result?.w) return;
-  if (!result.afford) return toast(`Crafting needs ${fmt(result.cost)} ${INK}`);
+  if (!result.afford) return toast(`Needs ${fmt(result.cost)} ${INK}`);
   lastCells = s().cells;
-  const r = game.spell(result.w, pins(), pick);
+  const r = game.spell(result.w, pins(), pick, result.cost);
   if (!r) return;
   typed = [];
  
@@ -366,7 +366,7 @@ function drawMaker() {
     shuffleButton(),
     el('button', { id: 'swap', textContent: 'Redraw', disabled: s().swapWait > 0, onclick: () => { if (desktop.matches) s().swapClicks++; swap(); } }),
     el('button', { id: 'craft', textContent: crafting ? 'Rack' : 'Craft', onclick: () => { crafting = !crafting; drawMaker(); } }),
-    el('button', { id: 'place', className: 'main', textContent: r?.cost ? `Set: ${fmt(r.cost).replace('.0', '')} ${INK}` : 'Set', disabled: !r?.w || !r.afford, onclick: spell }));
+    el('button', { id: 'place', className: 'main', textContent: r?.cost ? `${r.afford ? 'Set:' : 'Needs'} ${fmt(r.cost).replace('.0', '')} ${INK}` : 'Set', disabled: !r?.w || !r.afford, onclick: spell }));
 }
 /** What will happen, in up to three short lines. */
 function explain(r) {

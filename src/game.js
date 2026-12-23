@@ -377,10 +377,13 @@ export class Game {
     paid = Math.max(1, Math.round(paid));
     return { w, level: words[w], clues, fits: !!themed(this.s, w), chain, touched, paid, after, spots, spot, cells, words, spelled, cost: spot.cost, afford: this.s.ink >= spot.cost };
   }
-  spell(w, pins, pick) {
+  /** Set a word. Ink is only ever spent here: `price` is what the player was shown, in case prices moved since. */
+  spell(w, pins, pick, price) {
     const r = this.check(w, pins, pick);
-    if (!r.w || !r.afford) return null;
     const { s } = this;
+    if (!r.w) return null;
+    r.cost = price ?? r.cost;
+    if (s.ink < r.cost) return null;
     s.ink -= r.cost;
     s.heat += r.spot.missing.length;
     this.earn(r.paid);

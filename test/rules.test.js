@@ -345,3 +345,15 @@ test('every theme word has a meaning, and forms point to the word they come from
   assert.equal((await define('MICE')).root, 'MOUSE');
   assert.equal(await define('ZZZQX'), null);
 });
+
+test('ink is spent only when a word is set, at the price shown, and never below nothing', () => {
+  const g = game({ rack: [...'SINGXXXX'], ink: 500 });
+  const { cost } = g.check('SWING');
+  assert.equal(g.s.ink, 500);
+  g.s.heat = 3; // prices move before the word is set
+  const r = g.spell('SWING', [], 0, cost);
+  close(g.s.ink, 500 - cost + r.paid);
+  const poor = game({ rack: [...'SINGXXXX'], ink: cost - 1 });
+  assert.equal(poor.spell('SWING'), null);
+  assert.deepEqual([poor.s.ink, poor.wordCount], [cost - 1, 0]);
+});
