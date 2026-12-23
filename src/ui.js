@@ -144,21 +144,21 @@ function drawView() {
 
 /** What each adjective asks for right now, in as few words as will do. The full rule is shown where worlds are chosen. */
 const NOW = {
-  echoing: () => (s().prev ? `Start with ${s().prev.at(-1)}: ×${TUNING.chain}` : ''),
+  echoing: () => (s().prev ? `Start with ${s().prev.at(-1)} for ×${TUNING.chain}` : ''),
   warm: () => `Ink ×${warmth(s()).toFixed(1)}${s().simmer < 1 ? ' and warming' : ''}`,
-  deep: () => `${TUNING.deepLetters}+ letters ×${TUNING.deep}`,
-  frozen: () => (Object.keys(s().ice).length ? 'Spell beside ice: extra ink' : ''),
-  giant: () => `${TUNING.giantLetters}+ letters ×${TUNING.giant}`,
+  deep: () => `${TUNING.deepLetters}+ letters for ×${TUNING.deep}`,
+  frozen: () => (Object.keys(s().ice).length ? 'Spell beside ice for extra ink' : ''),
+  giant: () => `${TUNING.giantLetters}+ letters for ×${TUNING.giant}`,
   windy: () => 'Fast swaps, dear crafting',
   haunted: () => 'Words fade until used again',
   tiny: () => `Stacks ×${TUNING.tinyStack}`,
   tangled: () => `Crossings ×${TUNING.tangle}, off the board ×½`,
   cursed: () => '', // the letter is by the world's name
-  secret: () => 'Solving: double lead',
+  secret: () => 'Solve for double lead',
 };
 function ruleNow() {
   const short = Math.max(TIERS[PLACES[s().place].tier].short, s().adj === 'giant' ? TUNING.giantShort : 0);
-  return [...Object.keys(NOW).filter((id) => hasRule(s(), id)).map((id) => NOW[id]()), short ? `Under ${short} letters ×½` : ''].filter(Boolean).join(' · ');
+  return [...Object.keys(NOW).filter((id) => hasRule(s(), id)).map((id) => NOW[id]() && `${ADJECTIVES[id].name}: ${NOW[id]()}`), short ? `Under ${short} letters ×½` : ''].filter(Boolean).join('\n');
 }
 const tierRule = (place) => { const { short } = TIERS[PLACES[place].tier]; return short ? `Under ${short} letters ×½` : ''; };
 /** Clue text, or nothing in a secret world. */
