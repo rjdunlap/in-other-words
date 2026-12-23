@@ -84,7 +84,7 @@ function typeLetter(ch) {
   const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j));
   add(i >= 0 ? { ch, rack: i } : { ch });
 }
-function add(t) { typed.push(t); click(300 + typed.length * 40); respell(); }
+function add(t) { hideToast(); typed.push(t); click(300 + typed.length * 40); respell(); }
 function removeAt(i) { typed.splice(i, 1); respell(); }
 function clearTyped() { typed = []; respell(); }
 
@@ -450,6 +450,7 @@ function shuffleButton() {
 function askHint() {
   const w = game.takeHint();
   if (!w) return toast(s().rack.length < game.rackSize ? 'Wait for a letter' : 'Nothing here. Redraw.');
+  hideToast();
   typed = [];
   for (const ch of w) { const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j)); typed.push(i >= 0 ? { ch, rack: i } : { ch }); }
   respell();
@@ -544,8 +545,9 @@ function toast(text, ms = 2600) {
   $('toast').classList.toggle('moment', typeof text !== 'string');
   $('toast').classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => $('toast').classList.remove('show'), ms);
+  toastTimer = setTimeout(hideToast, ms);
 }
+function hideToast() { $('toast').classList.remove('show'); }
 function payFloat(n, isFit) {
   const f = el('span', { className: 'pay', textContent: `+${fmt(n)}`, style: { '--c': color(isFit) }, onanimationend: () => f.remove() });
   $('ink').append(f);
