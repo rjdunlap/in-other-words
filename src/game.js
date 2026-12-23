@@ -14,7 +14,7 @@ export const UPGRADES = {
   type: { name: `All ${INK} ×1.3`, cost: 40, grow: 2.2 },
   pay: { name: 'Spelling pays ×1.4', cost: 60, grow: 2.4 },
   rack: { name: '+1 rack letter', cost: 80, grow: 2.6, max: 4 },
-  post: { name: 'Letters and swaps 25% faster', cost: 50, grow: 2, max: 6 },
+  post: { name: 'Letters and redraws 25% faster', cost: 50, grow: 2, max: 6 },
   hint: { name: 'Hints 25% faster', cost: 60, grow: 2.2, max: 6 },
   help: { name: 'Respell words automatically', cost: 300, grow: 2.5, max: 6 },
   land: { name: 'Bigger board', cost: 150, grow: 4, max: 3 },
@@ -25,7 +25,7 @@ export const LASTING = {
   keep: { name: 'Bring 3 more words to each board', cost: 20, grow: 2, max: 5 },
   memory: { name: 'Words from past boards +50%', cost: 20, grow: 2, max: 4 },
   craft: { name: 'Crafting 25% cheaper', cost: 40, grow: 2, max: 4 },
-  draws: { name: 'Swaps hide longer words', cost: 40, grow: 2.2, max: 3 },
+  draws: { name: 'Redraws hide longer words', cost: 40, grow: 2.2, max: 3 },
   help: { name: 'Start with automatic respelling', cost: 80, grow: 2, max: 2 },
 };
 const ROOT_COST = 60;
@@ -269,9 +269,17 @@ export class Game {
       * TIERS[PLACES[this.s.place].tier].craft * (this.s.adj === 'windy' ? TUNING.windCraft : 1);
   }
   priceOf(letters) { return Math.ceil(letters.reduce((sum, l, i) => sum + this.letterPrice(l, i), 0)); }
+  /** Rearranges the rack. Returns where each letter went, by its old position. */
   shuffle() {
-    const r = this.s.rack;
-    for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(this.rng() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; }
+    const old = this.s.rack;
+    const order = old.map((_, i) => i);
+    // A few tries, so that it looks different whenever it can.
+    for (let tries = 0; tries < 5; tries++) {
+      for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(this.rng() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+      if (order.some((from, to) => old[from] !== old[to])) break;
+    }
+    this.s.rack = order.map((from) => old[from]);
+    return old.map((_, i) => order.indexOf(i));
   }
   /** The best familiar word that needs no crafting, preferring new ones. Never gives a clue away. */
   hint() {

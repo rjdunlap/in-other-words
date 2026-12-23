@@ -324,3 +324,13 @@ test('new games start in different easy worlds, and restarts keep varying', () =
   }
   assert.ok(starts.size > 25 && offers.size > 50, `${starts.size} starts, ${offers.size} offers`);
 });
+
+test('shuffling keeps the same letters and says where each one went', () => {
+  const g = game({ rack: [...'TAREXEOS'] });
+  const before = [...g.s.rack];
+  const to = g.shuffle();
+  assert.notDeepEqual(g.s.rack, before);
+  assert.deepEqual([...g.s.rack].sort(), [...before].sort());
+  before.forEach((l, i) => assert.equal(g.s.rack[to[i]], l));
+  assert.deepEqual(game({ rack: ['A'] }).shuffle(), [0]);
+});

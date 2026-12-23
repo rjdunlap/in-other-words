@@ -31,8 +31,8 @@ const HINTS = [
   { id: 'craft', text: (g) => g.wordCount > 3 && g.s.ink > 3 * TUNING.craftBase && `Missing a letter? Craft it with ${INK}` },
   { id: 'clue', text: (g) => g.wordCount > 3 && `Solve one under ${TAB} for ${PAGES}` },
   { id: 'buy', text: (g) => Object.keys(g.s.up).some((id) => g.canBuy(id)) && 'You can afford an upgrade in the Workshop' },
-  { id: 'swap', text: (g) => g.wordCount > 0 && g.s.swapWait <= 0 && 'Stuck? Swap your letters, it’s free' },
-  { id: 'shift', text: (g) => g.s.swapClicks >= 3 && 'Shift swaps too' }, // only counted on a wide screen
+  { id: 'swap', text: (g) => g.wordCount > 0 && g.s.swapWait <= 0 && 'Stuck? Redraw your letters, it’s free' },
+  { id: 'shift', text: (g) => g.s.swapClicks >= 3 && 'Shift redraws too' }, // only counted on a wide screen
   { id: 'over', text: (g) => g.pagesNow() >= 60 && `${START_OVER} for ${PAGES} and a new world` },
   { id: 'tier', text: (g) => !g.s.last && g.s.pages >= g.tierPrice() && `You have the ${PAGES} to open harder worlds` },
   ...ADJ_IDS.map((adj) => ({ id: `rule-${adj}`, adj, once: adj !== 'echoing', text: (g) => (adj !== 'echoing' ? ADJECTIVES[adj].rule : g.s.prev && `Start with ${g.s.prev.at(-1)} for double ${INK}`) })),

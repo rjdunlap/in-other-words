@@ -154,7 +154,7 @@ const NOW = {
   deep: () => `${TUNING.deepLetters}+ letters for ×${TUNING.deep}`,
   frozen: () => (Object.keys(s().ice).length ? `Spell beside ice for extra ${INK}` : ''),
   giant: () => `${TUNING.giantLetters}+ letters for ×${TUNING.giant}`,
-  windy: () => 'Fast swaps, dear crafting',
+  windy: () => 'Fast redraws, dear crafting',
   haunted: () => 'Words fade until used again',
   tiny: () => `Stacks ×${TUNING.tinyStack}`,
   tangled: () => `Crossings ×${TUNING.tangle}, off the board ×½`,
@@ -343,7 +343,8 @@ function drawMaker() {
   rackSeen = rack.length;
   $('actions').replaceChildren(
     typed.length ? el('button', { id: 'clear', textContent: 'Clear', onclick: clearTyped }) : el('button', { id: 'hint', onclick: askHint }, 'Hint', el('small')),
-    el('button', { id: 'swap', textContent: 'Swap', disabled: s().swapWait > 0, onclick: () => { if (desktop.matches) s().swapClicks++; swap(); } }),
+    shuffleButton(),
+    el('button', { id: 'swap', textContent: 'Redraw', disabled: s().swapWait > 0, onclick: () => { if (desktop.matches) s().swapClicks++; swap(); } }),
     el('button', { id: 'craft', textContent: crafting ? 'Rack' : 'Craft', onclick: () => { crafting = !crafting; drawMaker(); } }),
     el('button', { id: 'place', className: 'main', textContent: r?.cost ? `Set: ${fmt(r.cost).replace('.0', '')} ${INK}` : 'Set', disabled: !r?.w || !r.afford, onclick: spell }));
 }
@@ -404,10 +405,22 @@ function tickButtons() {
 
 // ---- actions ----
 function swap() { if (game.swap()) { s().did.swap = 1; typed = []; crafting = false; rackSeen = 0; click(220); respell(); save(); } }
+/** The same letters in another order. Whatever is half spelled stays as it is. */
+function shuffle() {
+  const to = game.shuffle();
+  for (const t of typed) if (t.rack !== undefined) t.rack = to[t.rack];
+  click(260);
+  drawMaker();
+}
+function shuffleButton() {
+  const b = el('button', { id: 'shuffle', ariaLabel: 'Shuffle', title: 'Shuffle', onclick: shuffle });
+  b.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7h3.5c5 0 6 10 11 10H21M3 17h3.5c2 0 3.3-1.6 4.4-3.5M13.2 10.4C14.3 8.5 15.5 7 17.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  return b;
+}
 /** Lay out a word, ready to set. */
 function askHint() {
   const w = game.takeHint();
-  if (!w) return toast(s().rack.length < game.rackSize ? 'Wait for a letter' : 'Nothing here. Swap.');
+  if (!w) return toast(s().rack.length < game.rackSize ? 'Wait for a letter' : 'Nothing here. Redraw.');
   typed = [];
   for (const ch of w) { const i = s().rack.findIndex((l, j) => l === ch && !typed.some((t) => t.rack === j)); typed.push(i >= 0 ? { ch, rack: i } : { ch }); }
   respell();
@@ -525,7 +538,7 @@ function chord(kind, n) {
 $('over-btn').onclick = openStartOver;
 $('menu-btn').onclick = openMenu;
 $('stars-btn').onclick = openStars;
-// Shift swaps when tapped by itself, not when held for a capital, a shortcut or a click.
+// Shift redraws when tapped by itself, not when held for a capital, a shortcut or a click.
 let shiftAlone = false;
 addEventListener('keydown', (e) => {
   shiftAlone = e.key === 'Shift' && !e.ctrlKey && !e.metaKey && !e.altKey && (shiftAlone || !e.repeat);
@@ -534,7 +547,8 @@ addEventListener('keydown', (e) => {
   else if (e.key === 'Backspace') { if (typed.length) removeAt(typed.length - 1); } else if (e.key === 'Escape') clearTyped();
   else if (e.key === 'Enter' && typed.length) spell();
   else if (/^Arrow/.test(e.key) && result?.w) { pick = (pick + (/Right|Down/.test(e.key) ? 1 : -1) + result.spots.length) % result.spots.length; s().did.move = 1; respell(true); }
-  else if (e.key !== ' ') return; // Space is easy to hit while typing, so it does nothing, even on a focused button
+  else if (e.key === ' ') shuffle(); // easy to hit while typing, so it must do no harm, even with a button in focus
+  else return;
   e.preventDefault();
 });
 addEventListener('keyup', (e) => {

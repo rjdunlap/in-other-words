@@ -22,7 +22,7 @@ export const ADJECTIVES = {
     rule: '6+ letters ×2, under 5 letters ×½',
     fits: list('big bulky colossal elephant enormous epic expand giant gigantic grand great grow heavy high huge immense jumbo large massive mega mighty monster mountain ogre stomp strong super tall titan tower towering vast whale wide') },
   windy: { name: 'Windy', tier: 2, pages: 1.4,
-    rule: 'Swaps 4 times as fast, crafting costs more',
+    rule: 'Redraw 4 times as fast, crafting costs more',
     fits: list('air billow blast blow blown blustery breeze breezy drift fan flag flap float flutter fly gale gust gusty howl hurricane kite pinwheel puff sail storm sway swirl tornado turbine twister whirl whistle whoosh wind windmill windy') },
   haunted: { name: 'Haunted', tier: 3, pages: 1.9,
     rule: 'Theme words ×3, but words fade until used again',

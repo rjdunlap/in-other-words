@@ -106,7 +106,7 @@ dialog h3 { font-size: 17px; margin: 12px 0 6px; }
 #rack.crafting { display: grid; grid-template-columns: repeat(9, 1fr); }
 #rack.crafting button { height: 42px; min-height: 0; font-size: 20px; background: var(--accent); padding-bottom: 8px; }
 #rack.crafting button small { left: 0; right: 0; text-align: center; font-size: 12px; }
-#actions { display: grid; grid-auto-flow: column; grid-template-columns: auto auto auto 1fr; gap: 5px; }
+#actions { display: grid; grid-auto-flow: column; grid-template-columns: auto auto auto auto 1fr; gap: 5px; }
 #actions button { font-size: 16px; padding: 0 12px; white-space: nowrap; }
 #side { display: none; }
 #swap, #hint { background: linear-gradient(to right, var(--lift) var(--p, 100%), var(--deep) 0); }
@@ -134,7 +134,7 @@ dialog h2 + p { margin-top: 0; }
   #side { display: block; grid-column: 2; grid-row: 5; overflow-y: auto; max-height: calc(100dvh - 356px); }
   #side p { margin: 0 0 8px; }
 }
-@media (max-width: 380px) { #actions button { padding: 0 9px; } #rack, #strip { gap: 3px; } #over-btn { font-size: 15px; } }
+@media (max-width: 380px) {  #rack, #strip { gap: 3px; } #over-btn { font-size: 15px; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } #ink .pay { display: none; } }
 [hidden] { display: none !important; }
 @media (max-width: 599px) { h1 { display: none; } }
@@ -157,3 +157,5 @@ details.item p { margin: 0; padding: 0 0 10px; font-size: 15px; line-height: 1.3
 /* The list already shows the chosen clue. */
 #view.clues ~ #maker #clue-bar { display: none; }
 @media (max-width: 599px) { #ink { line-height: 1; } #rate { display: block; font-size: 13px; line-height: 1.1; } }
+#actions #shuffle { padding: 0 9px; display: grid; place-items: center; }
+@media (max-width: 400px) { #actions { gap: 4px; } #actions button, #actions #shuffle { padding: 0 6px; } }
