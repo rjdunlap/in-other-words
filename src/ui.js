@@ -121,9 +121,12 @@ function drawTop() {
   const text = `Start over: +${lead.toFixed(1)} lead`;
   if (over.textContent !== text) over.textContent = text;
   over.classList.toggle('good', lead >= 3);
+  // Arrives with the first star.
+  $('stars-btn').hidden = !s().stars;
+  if ($('stars-btn').textContent !== `★ ${s().stars}`) $('stars-btn').textContent = `★ ${s().stars}`;
   const name = worldName(s());
   const curse = cursedLetter(s());
-  const goal = `${s().here.length}/${s().clues.length} solved${curse ? ` · Words with ${curse} ×¼` : ''}`;
+  const goal = `${s().here.length}/${s().clues.length} solved${curse ? ` · ${curse} words ×¼` : ''}`;
   if ($('goal').textContent !== `${name}  ${goal}`) $('goal').replaceChildren(el('b', { textContent: name }), `  ${goal}`);
 }
 
@@ -179,7 +182,6 @@ function clueList() {
   const done = clues.filter((c) => c.solved);
   if (done.length) kids.push(el('p', { className: 'solved' }, 'Solved: ', el('b', { textContent: done.map((c) => c.word).join(', ') })));
   kids.push(el('p', { className: 'rule', textContent: ruleNow() }));
-  if (Object.keys(s().book).length) kids.push(el('button', { id: 'book', textContent: `Book  ★ ${s().stars}`, onclick: openBook }));
   return kids;
 }
 /** Every word at work, on the board or not. */
@@ -431,14 +433,18 @@ function openStartOver() {
 }
 /** The most lead a tier of worlds can multiply by. */
 const topLead = (tier) => Math.max(...Object.values(ADJECTIVES).filter((a) => a.tier <= tier).map((a) => a.lead)) * Math.max(...Object.values(PLACES).filter((p) => p.tier <= tier).map((p) => TIERS[p.tier].lead));
-/** Theme words found in each place. */
-function openBook() {
-  dialog(el('h2', { textContent: `★ ${s().stars}: all ink +${Math.round(s().stars * TUNING.star * 100)}%` }),
+/** Every theme word found so far, by place, and the stars they have earned. */
+function openStars() {
+  const percent = (n) => `+${Math.round(n * TUNING.star * 100)}% ink`;
+  dialog(el('h2', { textContent: 'Words you’ve found' }), el('p', { textContent: `★ ${s().stars}, ${percent(s().stars)}` }),
     ...Object.entries(s().book).sort((a, b) => b[1].length - a[1].length).map(([id, found]) => {
       const n = game.starsFor(id);
-      const row = el('div', { className: 'item' }, el('b', { textContent: PLACES[id].name }), el('small', { textContent: `${found.length}${n < STARS.length ? `/${STARS[n]}` : ''} words` }), el('span', { className: 'price', textContent: '★'.repeat(n) + '☆'.repeat(STARS.length - n) }));
-      row.style.setProperty('--world', PLACES[id].color);
-      return row;
+      const page = el('details', { className: 'item', open: id === s().place },
+        el('summary', {}, el('b', { textContent: PLACES[id].name }), el('span', { className: 'price', textContent: '★'.repeat(n) + '☆'.repeat(STARS.length - n) }),
+          el('small', { textContent: `${found.length}${n < STARS.length ? `/${STARS[n]}` : ''} words${n ? `, ${percent(n)}` : ''}` })),
+        el('p', { textContent: [...found].sort().join(', ') }));
+      page.style.setProperty('--world', PLACES[id].color);
+      return page;
     }), el('div', { className: 'row sticky' }, closeBtn()));
 }
 function openFoundry() {
@@ -517,6 +523,7 @@ function chord(kind, n) {
 // ---- input ----
 $('over-btn').onclick = openStartOver;
 $('menu-btn').onclick = openMenu;
+$('stars-btn').onclick = openStars;
 addEventListener('keydown', (e) => {
   if (e.ctrlKey || e.metaKey || e.altKey || $('dialog').open) return;
   if (/^[a-z]$/i.test(e.key)) typeLetter(e.key.toUpperCase());
