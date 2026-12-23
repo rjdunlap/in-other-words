@@ -11,6 +11,7 @@ import { cursedLetter } from '../src/engine.js';
 import { readThemes, problems } from '../tools/themes.mjs';
 import { Hints, HINT_IDS } from '../src/hints.js';
 import { Game, newState } from '../src/game.js';
+import { Lesson } from '../src/lesson.js';
 
 setDictionary(dictionary);
 const rng = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 2 ** 32; };
@@ -438,4 +439,26 @@ test('the expanded dictionary adds the rest, but no slurs', () => {
   for (const w of ['ZZXQ', 'KAFFIR', 'YIDS', 'DAGOES', 'WOPS']) assert.ok(!isWord(w), w);
   setDictionary(dictionary);
   assert.ok(!isWord('WISHA'));
+});
+
+test('the first mission teaches every move in order', () => {
+  const g = new Lesson(rng(1));
+  const made = [];
+  while (!g.over && made.length < 9) { made.push(g.target.w); assert.ok(g.pointer('') || g.step.puzzle); assert.ok(g.spell(g.target.w)); }
+  assert.deepEqual(made, ['KING', 'TAG', 'WING', 'SWING', 'JUMP']);
+  assert.deepEqual(Object.keys(g.done).sort(), ['clue', 'craft', 'reuse', 'spell', 'stack']);
+  assert.ok(g.pointer('').turn);
+});
+test('the first mission never gets stuck on other words', () => {
+  for (let seed = 1; seed <= 60; seed++) {
+    const r = rng(seed);
+    const g = new Lesson(rng(seed));
+    let turns = 0;
+    while (!g.over) {
+      assert.ok(turns++ < 60, `seed ${seed}: ${g.line}`);
+      if (r() < 0.2) g.swap();
+      const own = g.spellable().filter((f) => !(f.w in g.s.words));
+      assert.ok(g.spell(r() < 0.7 && own.length ? own[Math.floor(r() * own.length)].w : g.target.w));
+    }
+  }
 });

@@ -6,6 +6,7 @@ import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldPages, look } from '.
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
 import { HEADING, TAB, INK, PAGE, PAGES, START_OVER, cap } from './labels.js';
 import { Hints } from './hints.js';
+import { Lesson } from './lesson.js';
 import { define } from './definitions.js';
 import { VERSION } from './version.js';
 import { findUpdate, fetchUpdate } from './update.js';
@@ -27,14 +28,16 @@ function load() {
   return null;
 }
 function save() {
-  if (resetting) return;
+  if (resetting || asking || lesson) return;
   game.s.t = Date.now();
   try { localStorage.setItem(SAVE_KEY, JSON.stringify(game.s)); } catch { storageWorks = false; }
 }
 const saved = load();
-const game = new Game(saved);
+let game = new Game(saved);
 const s = () => game.s;
-const hints = new Hints(game);
+let hints = new Hints(game);
+let asking = false; // a new player is choosing whether to learn first
+let lesson = null; // the first mission, while it stands in for the game: { real, began, first }
 hints.tick(0);
 
 // ---- small helpers ----
@@ -115,12 +118,13 @@ function spell() {
   rackSeen = Math.min(rackSeen, s().rack.length);
   chord(r.clues.length ? 'clue' : r.fits ? 'fit' : 'plain', r.w.length);
   payFloat(r.paid, r.fits);
+  if (lesson) rackSeen = 0;
   hints.refresh();
   if (r.clues.length) {
     const lines = r.clues.flatMap((c) => [el('i', { textContent: PLACES[s().place].clues.find(([a]) => a === c)[1] }), el('div', {}, 'In other words, ', el('b', { textContent: c }))]);
     const all = r.cleared ? ', all solved' : '';
     const kept = r.mastered ? `. ${ADJECTIVES[r.mastered].name} now works everywhere` : '';
-    toast([...lines, el('small', { textContent: `+${pages(Math.round(r.pages))}${all}${kept}` })], r.cleared ? 6000 : 4000);
+    toast(lesson ? lines : [...lines, el('small', { textContent: `+${pages(Math.round(r.pages))}${all}${kept}` })], r.cleared ? 6000 : 4000);
   }
   else if (r.star) toast(`★ ${PLACES[s().place].name}: all ${INK} +${TUNING.star * 100}%`);
   respell();
@@ -135,25 +139,26 @@ function drawTop() {
   $('rate').textContent = game.wordCount ? perMinute(game.ev.rate) : '';
   const worth = game.pagesNow();
   const over = $('over-btn');
-  over.style.visibility = game.unlocked('shop') ? '' : 'hidden';
-  const text = `${START_OVER}: +${fmt(worth)}`;
+  over.style.visibility = (lesson ? game.over : game.unlocked('shop')) ? '' : 'hidden';
+  const text = lesson ? START_OVER : `${START_OVER}: +${fmt(worth)}`;
   if (over.textContent !== text) over.textContent = text;
   over.classList.toggle('good', worth >= 60);
   // Arrives with the first star.
-  $('stars-btn').hidden = !s().stars;
+  $('stars-btn').hidden = !s().stars || !!lesson;
+  $('menu-btn').textContent = lesson ? 'Skip' : 'Menu';
   if ($('stars-btn').textContent !== `★ ${s().stars}`) $('stars-btn').textContent = `★ ${s().stars}`;
-  const name = worldName(s());
+  const name = lesson ? LEARN : worldName(s());
   const curse = cursedLetter(s());
-  const goal = `${s().here.length}/${s().clues.length} solved${curse ? ` · ${curse} words ×¼` : ''}`;
+  const goal = lesson ? `${game.at}/${game.count}` : `${s().here.length}/${s().clues.length} solved${curse ? ` · ${curse} words ×¼` : ''}`;
   if ($('goal').textContent !== `${name}  ${goal}`) $('goal').replaceChildren(el('b', { textContent: name }), `  ${goal}`);
 }
 
 function drawTabs() {
   // A wide screen always shows the clues at the side, so there the tab is only for finished words.
   const open = [['board', 'Board']];
-  if (!desktop.matches || game.wordCount) open.push(['clues', TAB]);
+  if (!lesson && (!desktop.matches || game.wordCount)) open.push(['clues', TAB]);
   if (game.unlocked('shop')) open.push(['shop', 'Workshop']);
-  $('tabs').replaceChildren(...open.map(([id, name]) => el('button', { textContent: name, className: (tab === id ? 'on' : ''), id: `tab-${id}`, onclick: () => { tab = id; lookedUp = null; draw(); $('view').scrollTop = 0; } })));
+  $('tabs').replaceChildren(...(lesson ? [] : open).map(([id, name]) => el('button', { textContent: name, className: (tab === id ? 'on' : ''), id: `tab-${id}`, onclick: () => { tab = id; lookedUp = null; draw(); $('view').scrollTop = 0; } })));
 }
 function drawView() {
   const v = $('view');
@@ -161,6 +166,7 @@ function drawView() {
   if (tab === 'shop') v.replaceChildren(...shop());
   else if (tab === 'clues') v.replaceChildren(...(desktop.matches ? [] : clueList()), ...wall());
   else v.replaceChildren(board());
+  if (lesson) point();
 }
 
 /** What each adjective asks for right now, in as few words as will do. The full rule is shown where worlds are chosen. */
@@ -220,7 +226,7 @@ function wall() {
 function aim(w) { game.aimAt(w); click(400); draw(); save(); }
 function drawClueBar() {
   const c = game.aim;
-  if (!c) return $('clue-bar').replaceChildren(el('span', { className: 'text soft', textContent: 'All solved' }));
+  if (!c) return $('clue-bar').replaceChildren(el('span', { className: 'text soft', textContent: lesson ? '' : 'All solved' }));
   $('clue-bar').replaceChildren(
     el('span', { className: 'text', textContent: clueText(c) }),
     el('span', { className: 'blanks' }, ...[...c.word].map((l, i) => el('span', { textContent: i < known() ? l : '' }))));
@@ -311,6 +317,8 @@ function tapBoard(e) {
   const y = Number(t.dataset.y);
   const spots = result?.w ? result.spots.filter((p) => !p.loose) : [];
   const covers = (p) => (p.d ? x === p.x && y >= p.y && y < p.y + p.w.length : y === p.y && x >= p.x && x < p.x + p.w.length);
+  const wanted = lesson && game.pointer(word());
+  if (wanted?.x === x && wanted.y === y) return add({ ch: s().cells[`${x},${y}`].c, x, y });
   // A finished word: tap where you want it. Tapping the same place again tries the next way it fits there.
   if (spots.length > 1 && spots.some(covers)) {
     for (let n = 1; n <= result.spots.length; n++) {
@@ -394,6 +402,7 @@ function drawMaker() {
     el('button', { id: 'swap', textContent: 'Redraw', disabled: s().swapWait > 0, onclick: () => { if (desktop.matches) s().swapClicks++; swap(); } }),
     el('button', { id: 'craft', textContent: crafting ? 'Rack' : 'Craft', onclick: () => { crafting = !crafting; drawMaker(); } }),
     el('button', { id: 'place', className: 'main', textContent: setLabel(r), disabled: !r?.w || !r.afford, onclick: spell }));
+  if (lesson) point();
 }
 /** What will happen, in up to three short lines. */
 function explain(r) {
@@ -427,7 +436,7 @@ function draw() {
   if (desktop.matches && tab === 'clues' && !game.wordCount) tab = 'board';
   drawTop();
   drawTabs(); drawView(); drawClueBar(); drawMaker();
-  $('side').replaceChildren(...(desktop.matches ? clueList() : []));
+  $('side').replaceChildren(...(desktop.matches && (!lesson || game.aim) ? clueList() : []));
   tickButtons();
 }
 function tickButtons() {
@@ -480,8 +489,8 @@ function askHint() {
 
 function dialog(...kids) { $('dialog').replaceChildren(...kids.filter(Boolean)); if (!$('dialog').open) $('dialog').showModal(); $('dialog').scrollTop = 0; }
 const closeBtn = (text = 'Close') => el('button', { textContent: text, onclick: () => $('dialog').close() });
-$('dialog').addEventListener('close', () => draw());
-$('dialog').addEventListener('click', (e) => { if (e.target === $('dialog')) $('dialog').close(); });
+$('dialog').addEventListener('close', () => { if (asking) { asking = false; save(); } draw(); });
+$('dialog').addEventListener('click', (e) => { if (e.target === $('dialog') && !asking) $('dialog').close(); });
 
 function openStartOver() {
   const keep = game.keepsakes();
@@ -558,10 +567,62 @@ function openMenu() {
   const words = el('button', { textContent: name(), onclick: async () => { words.disabled = true; await chooseDictionary(!expanded); words.disabled = false; words.textContent = name(); } });
   dialog(desktop.matches ? null : el('h2', { textContent: 'In Other Words' }), // a wide screen has it in the header
     storageWorks ? null : el('p', { textContent: 'This browser is not letting the game save.' }),
-    el('div', { className: 'row' }, words),
+    el('div', { className: 'row' }, words, el('button', { textContent: LEARN, onclick: () => { startLesson(false); $('dialog').close(); } })),
     el('div', { className: 'row' }, el('button', { textContent: muted ? 'Sound on' : 'Sound off', onclick: (e) => { muted = !muted; setSetting('muted', muted); e.target.textContent = muted ? 'Sound on' : 'Sound off'; } }),
       reset, closeBtn()),
     el('small', { className: 'soft', textContent: `Version ${VERSION}` }));
+}
+
+// ---- the first mission ----
+const LEARN = 'Learn to play';
+/** The real game waits, as saved, until the mission is over. */
+function startLesson(first) {
+  if (!first) save();
+  lesson = { real: game, began: Date.now(), first };
+  game = new Lesson();
+  game.keys = matchMedia('(hover: hover)').matches;
+  hints = game.hints;
+  enter();
+}
+/** Finished or skipped: back to the real game, which has kept earning. */
+function endLesson() {
+  const { real, began, first } = lesson;
+  const { done, over } = game;
+  lesson = null;
+  game = real;
+  Object.assign(s().did, done);
+  // The mission was at the playground, so begin somewhere new.
+  while (first && s().place === 'playground') game.firstWorld();
+  if (game.wordCount) game.away((Date.now() - began) / 1000);
+  hints = new Hints(game);
+  hints.tick(0);
+  hideToast();
+  if (over) chord('clue', 8);
+  enter();
+  save();
+}
+/** A game has taken the screen: start clean. */
+function enter() {
+  typed = []; result = null; pick = 0; crafting = false; lookedUp = null; tab = 'board'; rackSeen = 0;
+  document.body.classList.toggle('lesson', !!lesson);
+  dress();
+  draw();
+}
+/** Lights up what to touch next. */
+function point() {
+  for (const e of document.querySelectorAll('.next')) e.classList.remove('next');
+  const to = game.pointer(word());
+  if (!to) return;
+  const tile = (l) => [...$('rack').children].find((b) => b.firstChild?.data === l && !b.classList.contains('used'));
+  const e = to.turn ? $('over-btn') : to.set ? $('place')
+    : to.x !== undefined ? document.querySelector(`#board [data-x="${to.x}"][data-y="${to.y}"]`)
+      : to.rack || crafting ? tile(to.rack || to.craft) : $('craft');
+  e?.classList.add('next');
+}
+function askToLearn() {
+  asking = true;
+  dialog(el('h2', { textContent: 'In Other Words' }), el('div', { className: 'row' },
+    el('button', { className: 'main', textContent: LEARN, onclick: () => { asking = false; startLesson(true); $('dialog').close(); } }), closeBtn('Skip')));
 }
 
 let toastTimer;
@@ -604,8 +665,8 @@ function chord(kind, n) {
 }
 
 // ---- input ----
-$('over-btn').onclick = openStartOver;
-$('menu-btn').onclick = openMenu;
+$('over-btn').onclick = () => (lesson ? endLesson() : openStartOver());
+$('menu-btn').onclick = () => (lesson ? endLesson() : openMenu());
 $('stars-btn').onclick = openStars;
 // Shift redraws when tapped by itself, not when held for a capital, a shortcut or a click.
 let shiftAlone = false;
@@ -652,6 +713,7 @@ function frame() {
   if (did.helped) { payFloat(did.helped.paid, game.ev.info.get(did.helped.w).fits); if (tab === 'clues') drawView(); }
   if (!typed.length) { const line = hints.tick(dt); if ($('tip') && $('tip').textContent !== line) $('tip').textContent = line; }
   drawTop();
+  if (lesson) point();
   if ($('ask') && $('ask').textContent !== askNow()) $('ask').textContent = askNow();
   const rule = document.querySelector('.rule');
   if (rule && rule.textContent !== ruleNow()) rule.textContent = ruleNow();
@@ -693,7 +755,7 @@ function welcomeBack(seconds) {
   typed = [];
   result = null;
   draw();
-  if (seconds > 120 && got > 1) dialog(el('h2', { textContent: `+${fmt(got)} ${INK} while away` }), el('div', { className: 'row' }, closeBtn('OK')));
+  if (!lesson && seconds > 120 && got > 1) dialog(el('h2', { textContent: `+${fmt(got)} ${INK} while away` }), el('div', { className: 'row' }, closeBtn('OK')));
   save();
 }
 addEventListener('visibilitychange', () => { if (document.hidden) save(); else checkForUpdate(); });
@@ -707,5 +769,6 @@ if (oldSave) toast('New rules, fresh start');
 if (saved?.t) { const gone = (Date.now() - saved.t) / 1000; if (gone > 5) welcomeBack(gone); }
 last = Date.now();
 setInterval(frame, 100);
+if (!saved && !oldSave) askToLearn();
 checkForUpdate();
 setInterval(checkForUpdate, 30 * 60 * 1000);

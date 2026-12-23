@@ -31,6 +31,7 @@ It is a static site with no build step. On GitHub Pages it is served from the ro
 | `src/words.js` | Everyday words, used for hints and to keep every rack playable. |
 | `src/engine.js` | Production rates, and most balance numbers (`TUNING`). |
 | `src/hints.js` | The single hint line: what to suggest, and when. |
+| `src/lesson.js` | The optional first mission: its steps, and the words it suggests. |
 | `src/game.js` | State, letters, clues, upgrades, starting over. |
 | `src/board.js` | The letter board: placing, stacking and checking words. |
 | `src/ui.js` | Everything on screen. |
