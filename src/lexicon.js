@@ -11,7 +11,7 @@ let dictionary = new Set();
 export function setDictionary(text) { dictionary = new Set(text.split(' ')); }
 export const isWord = (w) => dictionary.has(w);
 
-const LENGTH_BONUS = [0, 0, 0.6, 1, 1.4, 2, 2.8, 3.8, 5, 6.5, 8];
+const LENGTH_BONUS = [0, 0, 6, 10, 14, 20, 28, 38, 50, 65, 80];
 /** Scrabble-style letter points times a bonus that climbs steeply with length. */
 export function letterPower(word) {
   let sum = 0;

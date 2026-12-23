@@ -6,18 +6,18 @@ import { HINT_IDS } from './hints.js';
 import { INK } from './labels.js';
 import { PLACES, PLACE_IDS, ADJECTIVES, ADJ_IDS, TIERS, MAX_TIER, BOARD_CLUES, STARS, worldPages } from './worlds.js';
 
-export const SAVE_VERSION = 4;
+export const SAVE_VERSION = 5;
 const FREQ = { A: 8, B: 2, C: 3, D: 4, E: 11, F: 2, G: 3, H: 3, I: 7, J: 0.7, K: 2, L: 5, M: 3, N: 6, O: 7, P: 3, Q: 0.2, R: 6, S: 5, T: 6, U: 3, V: 1, W: 2.5, X: 0.7, Y: 2, Z: 0.5 };
 const VOWELS = 'AEIOU';
 
 export const UPGRADES = {
-  type: { name: `All ${INK} ×1.3`, cost: 40, grow: 2.6 },
-  pay: { name: 'Spelling pays ×1.4', cost: 60, grow: 3 },
-  rack: { name: '+1 rack letter', cost: 80, grow: 2.6, max: 4 },
-  post: { name: 'Letters and redraws 25% faster', cost: 50, grow: 2, max: 6 },
-  hint: { name: 'Hints 25% faster', cost: 60, grow: 2.2, max: 6 },
-  help: { name: 'Respell words automatically', cost: 300, grow: 2.5, max: 6 },
-  land: { name: 'Bigger board', cost: 150, grow: 4, max: 3 },
+  type: { name: `All ${INK} ×1.3`, cost: 400, grow: 2.6 },
+  pay: { name: 'Spelling pays ×1.4', cost: 600, grow: 3 },
+  rack: { name: '+1 rack letter', cost: 800, grow: 2.6, max: 4 },
+  post: { name: 'Letters and redraws 25% faster', cost: 500, grow: 2, max: 6 },
+  hint: { name: 'Hints 25% faster', cost: 600, grow: 2.2, max: 6 },
+  help: { name: 'Respell words automatically', cost: 3000, grow: 2.5, max: 6 },
+  land: { name: 'Bigger board', cost: 1500, grow: 4, max: 3 },
 };
 /** Bought with pages, kept for good. Each one changes how a board plays, not just its numbers. */
 export const LASTING = {
@@ -80,8 +80,10 @@ function fromOldWorlds(old) {
 
 /** Pages were once called lead, and came in fractions of a twentieth. */
 function fromLead({ lead = 0, clueLead = 0, ...rest }) {
-  return { ...rest, v: SAVE_VERSION, pages: whole(lead * 20), cluePages: clueLead * 20 };
+  return { ...rest, v: 4, pages: whole(lead * 20), cluePages: clueLead * 20 };
 }
+/** All ink once came in tenths of what it does now. */
+const fromSmallInk = (old) => ({ ...old, v: 5, ink: old.ink * 10, made: old.made * 10 });
 /** Rounds up, but not for what only floating point left over. */
 const whole = (n) => Math.max(0, Math.ceil(n - 1e-6));
 
@@ -89,7 +91,8 @@ export class Game {
   constructor(state, rng = Math.random) {
     const fresh = newState();
     if (state?.world) state = fromOldWorlds(state);
-    if (state && state.v < 4) state = fromLead(state);
+    if (state?.v < 4) state = fromLead(state);
+    if (state?.v < 5) state = fromSmallInk(state);
     this.s = state ? { ...fresh, ...state, up: { ...fresh.up, ...state.up }, perm: { ...fresh.perm, ...state.perm } } : fresh;
     // Saves from before hints: someone this far in has used everything already.
     if (state && !state.did && Object.keys(this.s.lexicon).length > 20) this.s.did = Object.fromEntries(HINT_IDS.filter((id) => !/^rule|^tier/.test(id)).map((id) => [id, 1]));
@@ -465,7 +468,7 @@ export class Game {
    */
   pagesNow() {
     const { made, found, cluePages } = this.s;
-    return whole(((made < 100 ? made / 100 : (made / 100) ** 0.27) * 20 + found + cluePages) * worldPages(this.s));
+    return whole(((made < 1000 ? made / 1000 : (made / 1000) ** 0.27) * 20 + found + cluePages) * worldPages(this.s));
   }
   strongest() { return Object.keys(this.s.words).sort((a, b) => strength(this.s, b) - strength(this.s, a)); }
   keepsakes() { return this.strongest().slice(0, this.s.perm.keep * 3); }

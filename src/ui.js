@@ -19,7 +19,7 @@ let oldSave = false;
 function load() {
   try {
     const s = JSON.parse(localStorage.getItem(SAVE_KEY));
-    if (s?.v === SAVE_VERSION || s?.v === 3) return s;
+    if (s?.v >= 3 && s.v <= SAVE_VERSION) return s;
     oldSave = !!s;
   } catch { /* no storage, or an unreadable save: start fresh */ }
   return null;

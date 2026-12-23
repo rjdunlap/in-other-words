@@ -71,7 +71,7 @@ test('each world plays by its own rule', () => {
   const cook = game({ adj: 'warm', words: { TABLE: 1 } });
   const cold = cook.ev.rate;
   for (let i = 0; i < 400; i++) cook.tick(1);
-  close(cook.ev.rate, 2 * cold);
+  assert.ok(Math.abs(cook.ev.rate - 2 * cold) < 0.1);
   const sea = game({ adj: 'deep' });
   assert.equal(sea.rackSize, 10);
 });
@@ -124,17 +124,17 @@ test('letters on the board are free to use', () => {
   assert.equal(g.s.words.SWING, 1, 'still working');
 });
 test('missing letters can be crafted, and the price rises and cools', () => {
-  const g = game({ rack: [...'SINGXXXX'], ink: 500 });
+  const g = game({ rack: [...'SINGXXXX'], ink: 5000 });
   const r = g.check('SWING');
   assert.deepEqual(r.spot.missing, ['W']);
-  assert.equal(r.cost, 20);
+  assert.equal(r.cost, 200);
   g.spell('SWING');
   assert.equal(g.s.rack.join(''), 'XXXX');
-  close(g.s.ink, 500 - r.cost + r.paid);
-  assert.ok(g.letterPrice('W') > 20 && g.letterPrice('E') < g.letterPrice('Q'));
+  close(g.s.ink, 5000 - r.cost + r.paid);
+  assert.ok(g.letterPrice('W') > 200 && g.letterPrice('E') < g.letterPrice('Q'));
   for (let i = 0; i < 40; i++) g.tick(1);
-  close(g.letterPrice('W'), 20);
-  assert.equal(game({ rack: [...'XXXXXXXX'], ink: 500 }).check('CAT').cost, ['C', 'A', 'T'].reduce((n, l, i) => n + g.letterPrice(l, i), 0), 'the prices shown add up');
+  close(g.letterPrice('W'), 200);
+  assert.equal(game({ rack: [...'XXXXXXXX'], ink: 5000 }).check('CAT').cost, ['C', 'A', 'T'].reduce((n, l, i) => n + g.letterPrice(l, i), 0), 'the prices shown add up');
 });
 test('a word with nowhere to go still works', () => {
   const g = game({ rack: [...'QUIZXXXX'], up: { land: -3 }, words: { TREES: 1 }, cells: across('TREES') });
@@ -247,7 +247,7 @@ test('adjectives do what they say', () => {
   const h = game({ adj: 'haunted', words, cells, rack: [...'WSXXXXXX'] });
   const fresh = h.ev.rate;
   for (let i = 0; i < 400; i++) h.tick(1);
-  close(h.ev.rate, 0.3 * fresh);
+  assert.ok(Math.abs(h.ev.rate - 0.3 * fresh) < 0.05);
   // Cursed: the letter moves on.
   const c = game({ adj: 'cursed' });
   const l = cursedLetter(c.s);
@@ -262,8 +262,8 @@ test('saves from the three fixed worlds carry on', () => {
     for (const k of ['place', 'adj', 'clues', 'here', 'cluePages', 'tier', 'book', 'stars', 'seen', 'choices', 'touched', 'clock', 'ice', 'spelt']) delete st[k];
     return new Game(JSON.parse(JSON.stringify(st))).s;
   };
-  const a = old({ world: 'kitchen', worlds: ['playground', 'kitchen', 'seaside'], solved: ['OVEN', 'SWING'], solvedNow: 1, lead: 4.31, words: { OVEN: 2 }, ink: 50, lexicon: { OVEN: 1, SWINGS: 1 }, mastered: ['playground'] });
-  assert.deepEqual([a.place, a.adj, a.tier, a.pages, a.here, a.cluePages, a.ink, a.words.OVEN], ['kitchen', 'warm', 2, 87, ['OVEN'], 10, 50, 2]);
+  const a = old({ world: 'kitchen', worlds: ['playground', 'kitchen', 'seaside'], solved: ['OVEN', 'SWING'], solvedNow: 1, lead: 4.31, words: { OVEN: 2 }, ink: 50, made: 70, lexicon: { OVEN: 1, SWINGS: 1 }, mastered: ['playground'] });
+  assert.deepEqual([a.place, a.adj, a.tier, a.pages, a.here, a.cluePages, a.ink, a.made, a.words.OVEN], ['kitchen', 'warm', 2, 87, ['OVEN'], 10, 500, 700, 2]);
   assert.deepEqual([a.mastered, a.solved, a.book.playground], [['echoing'], ['playground:SWING', 'kitchen:OVEN'], ['SWING']]);
   assert.equal(old({ worlds: ['playground', 'seaside'], lead: 1 }).pages, 80, 'one bought world is paid back');
   const between = old({ last: ['CAT'], words: {}, board: 2 });
@@ -347,12 +347,12 @@ test('every theme word has a meaning, and forms point to the word they come from
 });
 
 test('ink is spent only when a word is set, at the price shown', () => {
-  const g = game({ rack: [...'SINGXXXX'], ink: 500 });
+  const g = game({ rack: [...'SINGXXXX'], ink: 5000 });
   const shown = g.check('SWING');
-  assert.equal(g.s.ink, 500);
+  assert.equal(g.s.ink, 5000);
   g.s.heat = 3; // prices move before the word is set
   g.spell('SWING', [], 0, shown);
-  close(g.s.ink, 500 - shown.cost + shown.paid);
+  close(g.s.ink, 5000 - shown.cost + shown.paid);
 });
 test('what a word pays goes toward what its letters cost', () => {
   const short = (ink) => game({ rack: [...'XXXXXXXX'], ink });
@@ -362,4 +362,12 @@ test('what a word pays goes toward what its letters cost', () => {
   const g = short(cost - paid);
   assert.ok(g.spell('CAT'));
   close(g.s.ink, 0);
+});
+
+test('every word earns at least one ink a minute, and they add up to the total', () => {
+  const words = Object.fromEntries(['KING', 'AA', 'QI', 'TREE', 'JACKET'].map((w) => [w, 1]));
+  const g = game({ words, cells: across('KING') });
+  const each = [...g.ev.info.values()].map((it) => it.rate * 60);
+  for (const n of each) { assert.ok(n >= 1); close(n, Math.round(n)); }
+  close(g.ev.rate * 60, each.reduce((a, b) => a + b));
 });

@@ -14,7 +14,7 @@ export const TUNING = {
   offBoard: 0.1, // what a word earns once it is not on the board, such as KING after it became WING
   crossFit: 0.5, // when both words fit the world
   memory: 0.5, // per level of Good memory
-  craftBase: 8, craftPoint: 3, // ink for a missing letter: base + points x this
+  craftBase: 80, craftPoint: 30, // ink for a missing letter: base + points x this
   craftHeat: 1.2, craftCool: 12, // each one raises the price, which cools again (seconds per step)
   craftSkill: 0.75, // per level of cheaper crafting
   hintFirst: 60, hintGrow: 1.3, hintMost: 300, // seconds before the next hint: after the first, times this each time, at most
@@ -92,7 +92,8 @@ export function evaluate(state, words = state.words, cells = state.cells) {
     if (!it.onBoard) it.power *= TUNING.offBoard;
     if (state.adj === 'tangled' && !it.crosses.length) it.power *= TUNING.loose;
     if (state.adj === 'haunted') { it.fade = faded(state, it.w); it.power *= it.fade; }
-    it.rate = it.power * TUNING.rate * all;
+    // Whole ink by the minute, and never nothing, so that what each word shows adds up to the total.
+    it.rate = Math.max(1, Math.round(it.power * TUNING.rate * all * 60)) / 60;
     rate += it.rate;
   }
   return { info, board, rate, pay: all * TUNING.pay ** state.up.pay };
