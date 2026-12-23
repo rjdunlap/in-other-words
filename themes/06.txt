@@ -1,0 +1,392 @@
+# Parliament | 5 | 100 45
+SPEAKER: Order! Order! The one in the big chair
+BALLOT: Mark it in secret and drop it in the box
+VETO: I can stop this law on my own
+SENATOR: Two from every state
+MAJORITY: More than half of us agree
+OPPOSE: We will vote against it
+CAMPAIGN: Months of handshakes, babies and promises
+MINISTER: In charge of a department, or a church
+LOBBYIST: Paid to change a politician's mind
+coalition
+AMEND: Change a word or two of the law
+CABINET: The leader's closest team, or a cupboard
+DEBATE: You talk, I talk, nobody listens
+manifesto
+REFORM: Change the system for the better
+act address adjourn agenda aide ally assembly balcony bench bill budget candidate capitol caucus census chair chamber citizen civic clause clerk committee congress consent council crisis debates decree democracy democrat deputy dissolve district dome duty elect
+election electoral govern governor hall hearing house inquiry issue law lawmaker lead leader left legal liberal lobby lower mace mandate mayor member motion nation negotiate notion office official opinion opponent order party passage petition platform pledge podium policy politics poll polls
+populist power premier president propose protest public quorum ratify regulate represent republic resign resolve right rival scandal seat secretary senate session speech spin state statute swing table tax taxes term treasury treaty upper vote voter votes whip
+
+# Submarine | 4 | 210 135
+TORPEDO: Tube one, fire!
+SONAR: Ping... ping... something's out there
+HATCH: Close it before we go under
+CAPTAIN: Up periscope, says this one
+BALLAST: Take on water to sink, blow it out to rise
+SUBMERGE: Dive! Dive! Dive!
+PRESSURE: The deeper you go, the more it squeezes
+CREW: Months together with no windows
+LEAK: The last thing you want at a thousand feet
+NAUTILUS: Captain Nemo's famous boat
+BUNKS: Sleep in shifts in these narrow beds
+RIVET: It pops out of the wall when we go too deep
+SILENT: Not a sound, or they'll hear us
+SURFACE: Come up for air
+abyss admiral airlock alarm alert ascend atomic attack battery blind blip boat bottom bow bridge bulkhead bunk cabin cable chart chief cold compass control course crush current damage dark deep depth descend destroyer detect dial dive diver dock drill drown echo emergency enemy
+engine engineer exhaust explode fathom fins fleet float flood fuel galley gauge gyro helm hide hull iron junior ladder lever lock lurk marine mate metal military mine missile mission monitor motor naval navigate navy nuclear ocean officer oxygen panel patrol periscope pipe pipes pipeline pitch plot port powder probe
+propeller pump quarters quiet radar radio rank reactor ready red repair rescue rudder sailor salvage sea seal secret ship signal silence sink siren stealth steel steer stern sub sunken switch tank target tight tower trench tube turbine uniform valve vent vessel war warfare water weld whale
+
+# Observatory | 4 | 252 58
+telescope
+ECLIPSE: Night in the middle of the day
+NEBULA: A cloud between the stars, glowing pink
+ORBIT: Going round in circles, forever
+COMET: Halley's comes back every seventy-six years
+GALAXY: Billions of suns in one big swirl
+ASTEROID: One of these did for the dinosaurs
+EQUINOX: Day and night are the same length
+PULSAR: A dead star that blinks like a lighthouse
+SATURN: He's the one wearing the rings
+LENSES: Curved glass that brings things closer
+CRESCENT: A thin slice of moon
+DOME: The round roof that slides open at dusk
+SPECTRUM: Red at one end, violet at the other
+angle array astronomy atlas aurora axis azimuth big binary black bright calculate calendar celestial chart clear climate cloud cluster coma cosmic cosmos crater dark darkness data dawn degree detect dim dipper disc discover distance distant dusk dwarf earth
+elliptic evening expand eyepiece faint far field flare focus galileo giant glow gravity halo haze horizon hubble image infinite infrared ion jupiter latitude lens light lunar magnify magnitude map mars mass matter measure mercury meteor midnight milky mirror moon moonlight mountain neptune night
+north nova object observe parallax phase photon planet pluto polar polaris pole quasar radio ray record reflect refractor rotate satellite scan shine signal sirius sky solar solstice south space sphere spiral spot star starlight stars sun sunset sunspot supernova survey theory tilt time transit twilight twinkle universe uranus venus wave zenith zodiac
+
+# Stock Exchange | 5 | 158 130
+BROKER: Buys and sells for you, and takes a cut
+DIVIDEND: Your slice of the company's profit
+CRASH: 1929 had the big one
+BEAR: This market only goes down
+BULL: This market charges upward
+SHARES: Small pieces of a company
+TICKER: Letters and prices scrolling along the wall
+MERGER: Two firms become one
+PANIC: Sell! Sell everything!
+TYCOON: A very rich captain of industry
+recession
+HEDGE: Bet both ways, just in case
+RALLY: Prices climb back after a bad week
+VOLATILE: Up, down, up, down, all before lunch
+TRADER: Shouts into two phones at once
+portfolio
+account analyst annual asset assets audit auction bailout bank banker bargain bell bid billion blue bond bonds bonus boom bubble budget business buy buyer capital cash chart chief close commodity company copper corporate credit currency data deal debt decline default deficit demand deposit digital
+dollar economy equity euro exchange finance firm floor forecast founder fraud fund funds future futures gain gains gamble gold greed gross growth index inflation insider insure interest invest investor launch lend leverage limit liquid list listing long loss market margin million money net nickel offer oil open option options order
+peak percent plunge point premium price profit public quarter quote rate ratio report return revenue rise risk risky screen sector security sell seller share short silver slump soar speculate split spread stake steel stock street suit supply surge swap takeover tax tech tip trade trading treasury trend turnover value venture wall wealth yield
+
+# Opera House | 4 | 350 45
+SOPRANO: She sings high enough to break a glass
+TENOR: The high-voiced man who gets the girl
+ARIA: One singer, one big song, one broken heart
+LIBRETTO: The words of the whole thing, in a little book
+BARITONE: Lower than a tenor, higher than a bass
+MAESTRO: He bows, lifts his stick, and it begins
+CHORUS: The crowd of singers behind the star
+BALCONY: Up in the gods, with opera glasses
+VALKYRIE: Horned helmet, long braids, loud voice
+VELVET: What the red curtains are made of
+CARMEN: A fiery girl, a bullfighter, and trouble
+INTERVAL: Twenty minutes to find a drink
+DIVA: A great singer, and doesn't she know it
+VIBRATO: That wobble on a long note
+FIGARO: The barber of Seville
+act acoustic alto applause audience ballet baroque bass box bravo cape cast castrato chord cloak comic compose composer concert conductor costume crescendo cue curtain dagger death drama dramatic duet encore ensemble epic faint falsetto finale flower german glasses gown grand
+harmony hero heroine italian key lament lead love lyric makeup mask masked melody mezzo mozart murder music musical note octave opera operetta orchestra overture passion performer phantom pit pitch playbill plot poison premiere program prologue puccini range recital rehearse revenge role romance rose row score serenade
+sing singer solo soloist song spotlight stage star strings swan swoon sword theater throat ticket tragedy tragic trill trio tuxedo verdi verse vienna villain vocal voice wagner wail wig
+
+# Chess Club | 4 | 32 60
+BISHOP: It only moves on the diagonal
+KNIGHT: Two steps, then one to the side
+PAWN: The smallest, and the first to go
+CASTLE: Tuck the king away behind a rook
+QUEEN: She goes wherever she likes, as far as she likes
+stalemate
+GAMBIT: Give something up now to win later
+OPENING: The first few moves, learned by heart
+CHECK: Watch out for your king!
+RESIGN: Tip over your king and shake hands
+CLOCK: Hit it after every move
+SQUARES: There are sixty-four of them
+CAPTURE: Take the other side's piece
+TACTICS: Clever tricks over the next few turns
+sacrifice
+advance advantage adjourn algebra analysis attack battle beat bishops black blitz block blunder board brain calculate captured careful center champion chess choice clever clocks club coach computer concede corner cunning danger dark decide defeat defend defense diagonal draw duel edge endgame
+endgames enemy exchange expert file final focus force fork forward game genius grand greedy guard hour invade jump kill king kings knights lead league learn light logic lose loser loss master match mate mental middle mind minute mistake move moves notation officer opponent patience patient pawns piece pieces
+pin plan play player position power practice predict pressure prodigy promote protect puzzle quiet rank rapid rating recapture remove replay reverse rival rook rooks round rule score set side silence skewer skill smart square stare storm strategy strong study surrender swap swindle table tactic take tempo tense thinker threat threaten
+time timer touch trade trap turn victory weak white win winner wooden
+
+# Prison | 3 | 215 30
+WARDEN: Runs the place, and has the big keys
+INMATE: A guest who isn't free to leave
+ESCAPE: Tunnel out with a spoon
+ALCATRAZ: The Rock, out in San Francisco Bay
+PAROLE: Out early, for good behavior
+CELLMATE: You share a bunk bed and a bucket
+GUARDS: They patrol with flashlights and dogs
+BARS: You grip two of these and look sad
+HANDCUFF: Join two wrists together
+STRIPES: The old black and white uniform had these
+TUNNEL: Hidden behind the poster
+SENTENCE: Life, or ten to twenty years
+RIOT: Everybody bangs their cup and sets fire to things
+VISITS: Your family talks to you through glass
+alarm arrest armed bail ball bar barbed bed bench blanket block bribe bunk cafeteria cage camera captive cell cells chain chains chapel confine convict corridor count court crime criminal crook cruel cuffs custody dark death dig dog doors dungeon exercise fence fight file
+free freedom gang gate governor grim guard guilty gun hacksaw hard harsh iron island isolate jail jailer justice key keys kitchen labor ladder laundry lawyer lifer line lock locked lockdown lockup lonely mail meal mess murderer number orange outlaw outside pardon patrol penal plot police poster prison prisoner punish
+rat regret release robber rope rules search security shackles sheriff shower siren smuggle snitch solitary steel stone tattoo term thief time toilet tough tower trapped tray trustee uniform visitor wall walls weapon weights whistle wire work workshop yard
+
+# Barbecue | 1 | 14 44
+BURGER: Flip it once, then add cheese
+CHARCOAL: Black lumps that glow orange
+SAUCE: Sticky, smoky, and all over your chin
+TONGS: Click them twice before you use them
+APRON: Kiss the cook, it says
+SKEWER: A stick through meat, pepper, onion, meat
+MARINADE: Soak the chicken in it overnight
+RIBS: Eat them with your fingers, down to the bone
+SIZZLE: The sound of dinner hitting the grill
+NEIGHBOR: You'd better invite them, they can smell it
+COOLER: Ice and cans in here
+SMOKE: It always blows toward whoever is sitting down
+PICNIC: A sort of table with benches attached
+BRISKET: Low and slow for twelve hours
+backyard bacon baste bean beans beef beer blaze brush bun buns burn burnt char chicken chop chops coal coals coleslaw cook cookout corn cup deck dip dish drink drumstick eat family fan fat feast fire fish flame flames flip foil fork friends garlic gas glaze grate grease grill ham heat hickory honey hot hungry
+ice juicy kebab ketchup lamb lawn lemonade lettuce lid lighter lunch maple match matches meat mesquite mustard napkin oil onion outdoor outside party patio patty pepper pickle pit plate platter pork potato propane pulled rack relish roast rub salad salt sausage season serve shade shrimp slaw smoky smoker soda spatula spice spicy
+steak steam stove summer sun sunny tangy tasty tender toast tomato turkey veggie vinegar weekend wing wings wood yard yum
+
+# Garage | 2 | 220 25
+WRENCH: It turns nuts and gets thrown in frustration
+ENGINE: Lift the hood and there it is
+TIRES: Kick them before you buy the car
+MECHANIC: Lies on his back under a car all day
+BATTERY: Yours is flat, got any cables?
+SPANNER: One of these in the works is trouble
+BRAKES: They squeak when you stop
+OIL: Black drips on the driveway
+JACK: It lifts the car so you can change a wheel
+TOOLBOX: Red metal, full of drawers and sockets
+RUST: It eats old cars from the bottom up
+EXHAUST: It puffs at the back
+GREASE: Black stuff that never leaves your fingernails
+DENTED: Backed into a post, wasn't it?
+air axle bench bicycle bike body bolt bolts boot brake bumper cable car chain check chrome clamp clunk clutch coolant crank cylinder dashboard dent diesel dipstick door drain drill drip drive driveway electric fan fender filter fix flat fluid fuel fumes funnel fuse garage gas gasket gauge gear gears gloves
+hammer headlight hinge hood horn hose hubcap ignition inflate junk key ladder lamp leak lever license lift lube lug machine metal mileage mirror motor muffler nail nut nuts overalls paint panel park part parts patch pedal petrol pipe piston pliers plug polish pump puncture race radiator radio ratchet repair replace rev rim road roof
+rusty saw scratch screw seat seatbelt service shaft shelf socket spare spark speed spray starter steer steering storage tank tape tool tools tow tread truck trunk tube tune valve van vehicle vise wax weld wheel wheels window wiper wire wrenches
+
+# Post Office | 2 | 356 215
+STAMP: Lick it and stick it in the corner
+PARCEL: Brown paper, tied up with string
+LETTER: One sheet, folded in three, love from me
+MAILBOX: The flag goes up when there's something in it
+POSTCARD: Wish you were here!
+ADDRESS: Street, city, and zip code
+ENVELOPE: It has a flap that tastes of glue
+POSTAGE: What it costs to send
+COURIER: Rides a bike through traffic with your package
+FRAGILE: Written on the box, and ignored
+COUNTER: Next customer, please, at this window
+PIGEON: A bird that once did this job
+QUEUE: Stand in it for half an hour at Christmas
+FORWARD: Send it on to my new house
+airmail bag barcode bill box boxes bubble cancel card cards cart catalog christmas city clerk code collect country customs customer deliver delivery desk dispatch dog door drop email express fold form freight gift glue greeting home ink invite invoice jacket junk key label line lost love magazine mail
+mailman message money notice number office order pack package pad paper pen penny post postal postman postmark priority receipt receive reply return ribbon route sack satchel scale scales scissors seal send sender ship shipping shorts sign signature slip slot sort sorter string swift tape telegram track tracking truck uniform van
+weigh weight window wrap write zip
+
+# School Bus | 1 | 46 210
+DRIVER: Sit down back there! yells this one
+YELLOW: The color you can't miss
+STOP: The red sign that swings out at the side
+SEAT: Someone's saving it for a friend
+LUNCHBOX: It's rolling down the aisle, and the apple's out
+WHEELS: They go round and round, all through the town
+WIPERS: Swish, swish, swish
+ROUTE: The same corners every morning
+HOMEWORK: Finish it on your knees before we get there
+BUMPY: What the ride is like at the very back
+WINDOW: Draw a face on it when it's foggy
+LATE: Run! It's pulling away!
+SPITBALL: Wet paper, a straw, and good aim
+aisle arrive backpack bag band beep bell bench big book boy brake bully bump bus candy chat chew child children class coach corner crossing crowd curb depot dog door early emergency engine exit field friend friends front fun game girl giggle gravel gum hat headlight hill hiss home honk horn jacket jokes journey jump kid kids
+laugh lean light lights line loud mirror monitor mother music neighbor noise noisy park pickup pull push queue rain ramp ride road row rowdy rubber rule rules school shoe shout sign sing sit sleepy smell snack snow song squeak squeal stairs stand steer step street student talk teacher tease ticket tire traffic trip turn vinyl
+wait wave wheel whisper whistle windows wobble yell
+
+# Doll House | 1 | 312 30
+TINY: Everything in here is this size
+CHIMNEY: No smoke has ever come out of it
+STAIRS: Thirteen little steps, half an inch each
+CRADLE: Rock it with one finger
+TEACUP: It holds a single drop
+CURTAINS: A hankie, cut in two and hung up
+PIANO: It has painted keys and plays nothing
+FAMILY: Mother, father, two kids, all one inch tall
+furniture
+KITCHEN: The plastic ham lives here
+CARPET: A scrap of felt on the floor
+BEDROOM: Tuck them in up here, under the roof
+MANSION: Three floors, and it opens at the front
+HINGE: It lets the whole front wall swing open
+apron arm armchair attic baby balcony basket bath bathtub bed bell blanket book bow box broom brush button cabinet candle carve chair child clock clothes collect cot couch cup cupboard curtain cushion dad daughter decorate delicate desk dinner dish dishes doll dolls door dress drawer eyes father fence figure fireplace floor frame garden
+girl glue grandma hair hall hat house imagine kettle kid lace lamp little lounge maid matchbox mini miniature mirror mom mother mouse move nursery oven paint parlor patio pet picture pillow plastic plate play pot pretend pretty quilt ribbon rocking roof room rose rug sew shelf shoe shoes shutter sink small sofa son spoon stove string sweet table tea toy
+tub vase velvet wall wallpaper window wood wooden yarn
+
+# Magic Show | 3 | 270 55
+RABBIT: Out of the hat by its ears
+WAND: Tap the hat three times with this
+VANISH: Now you see it, now you don't
+ILLUSION: It only looks real
+CABINET: Step inside, and when it opens you're gone
+ESCAPE: Houdini, chained up under water, would do it
+SPADES: Is your card the ace of these?
+HYPNOTIC: You're feeling very sleepy...
+assistant
+SLEEVE: There's something up it
+LEVITATE: Float above the table with no strings
+DOVE: A white bird from a silk scarf
+AUDIENCE: I need a volunteer from this
+SECRET: A good performer never tells it
+PRESTO: Hey! And there it is
+ace act amaze amazing appear applause ball balls baffle banner bird black blindfold bow box cape card cards case chain chains chosen clap clever cloak coin coins collar conjure crowd crystal cup cups curtain danger deceive deck deft disappear distract dramatic drum ears fake finger fingers fire flash floating flourish fool gasp glove gloves guess hand
+hands hat hidden hide impress invisible jack joker key king knife lady lights locks magic magical magician mask master mind mirror misdirect mystery mystic mystify palm paper performer pick pigeon pocket poof prop psychic puff queen quick reveal ribbon ring rings rope saw scarf shuffle silk smoke spell stage stare string stunt surprise swallow switch sword swords tail
+thread theater tiger trance transform trap trapdoor trick tricks trickster trunk trust turban twist unlock velvet volunteer water white wizard wonder
+
+# Medieval Village | 3 | 34 110
+PEASANT: Works the fields and owns a turnip
+MILLER: Grinds the corn by the river
+
+PLAGUE: Bring out your dead!
+TAVERN: Ale, stew, and a fight by nightfall
+STOCKS: Lock him in and throw tomatoes
+MINSTREL: Sings for his supper, with a lute
+MONK: Shaved head, brown robe, copies books all day
+THATCH: A roof of straw
+COBBLER: Mends your boots, or a fruit pudding
+FEUDAL: The lord owns the land, and you owe the lord
+BEGGAR: Alms for the poor!
+JOUST: Knights knock each other off horses at the fair
+HERALD: Hear ye! Hear ye!
+WELL: Lower a bucket into it
+ale alms anvil archer arrow axe bake baker barley barn barrel baron barter basket bell bishop bow bread brew brewer bridge butcher candle carpenter cart castle cathedral cattle chapel chicken church cloak cloth clogs cloister cottage cow crop crops crown dagger dairy donkey dung earl fair farm farmer feast field fire fish flag flour forest forge
+friar gate goat goose grain guard guild harvest hay hearth hen herb hood horse hovel hunt hut inn iron jester justice keep king knight ladle lady land lantern leech linen lord loom lute maid maiden manor market mason mead merchant mill mud noble oats ox pike pilgrim pitchfork plow poacher poor porridge pottage potter priest prince queen reeve relic rustic
+sack saddle sermon serf servant sheep shepherd sheriff shield sickle smith spear spin spinner squire stable stone straw sword tailor tax taxes tithe toil torch tower trade tunic turnip village villager wagon weaver wheat wheel widow witch wolf wood wool yeoman
+
+# Theme Park | 2 | 300 175
+COASTER: Click, click, click up, then everybody screams
+CARNIVAL: Rides, stalls, lights and music
+CAROUSEL: Up and down on a painted horse
+QUEUE: Ninety minutes from this point
+FERRIS: The kind of wheel that stops with you at the top
+MASCOT: A giant mouse who hugs you
+POPCORN: A warm paper bag of it, half on the ground
+TICKETS: Ten of these for one giant teddy
+DIZZY: How the spinning cups leave you
+SCREAM: Hands up and do this on the way down
+BUMPER: The cars you're meant to crash
+LOOP: For one second you're upside down
+FLUME: A log, a drop, and wet trousers
+SOUVENIR: A mug with your name, or nearly your name
+arcade balloon ball banner bench bounce brave bumpy burger cable camera candy car cars castle character child children chute clown coins cola corkscrew cotton crash crowd cup dart darts dive donut drop engineer entrance exit fairy family fast fear fireworks float food fried fries fudge fun funnel game games gate gravity harness haunted height
+hoop hotdog ice jump kid kids lap laugh launch lemonade lift lights line lollipop loops loud magic map maze mirror monster music nausea neon parade park pass pendulum photo pirate pizza plush pony prize puke queasy race ride rider rides ring river rocket roller safe seat shoot show shriek sick skelter slide snack soaked soda speed spin splash stall stand steep stomach summer
+sunscreen swing swirl teacup teddy thrill ticket tilt track train trash tunnel turn twist vomit wait water wave wheel whirl whoosh win yell zoom
+
+# Birds | 2 | 195 40
+OWL: Wise, they say, and up all night
+EAGLE: Bald, but proud
+ROBIN: A red breast on a Christmas card
+PIGEON: It wants your sandwich, in the city square
+SWALLOW: One doesn't make a summer
+PARROT: Pretty Polly wants a cracker
+CUCKOO: It lives in a clock, and shouts the hour
+CANARY: Miners took this yellow one underground
+FALCON: The fastest diver in the sky
+CROW: Seven of them on a wire looks like trouble
+PELICAN: Its beak can hold more than its belly can
+SPARROW: Small, brown and everywhere
+STORK: It's said to deliver babies
+MAGPIE: Black, white, and fond of shiny things
+ROOSTER: Cock-a-doodle-doo!
+FEATHER: As light as one of these
+albatross aviary beak bill bird blackbird bluebird bluejay branch buzzard cage caw chick chicken chirp claw cockatoo condor crane crest dive dodo dove duck duckling egg eggs emu finch flap flight flock flutter fly gander glide goose grouse gull hatch hawk hen heron hoot hornbill hover ibis jay kestrel kiwi kite lark loon macaw mallard
+martin migrate molt nest nestling nuthatch osprey ostrich oriole partridge peacock peck penguin perch pheasant plover plumage puffin quail raptor raven roost sandpiper seagull seed sing snipe soar song songbird squawk starling swan swift swoop tail talon tern thrush toucan turkey tweet vulture wader warble warbler wing wings wingspan woodcock wren
+
+# Dogs | 1 | 28 200
+POODLE: The fancy haircut on four legs
+BARK: What it does when the doorbell rings
+FETCH: Throw the ball and shout this
+PUPPY: It chews shoes and is forgiven
+LEASH: Clip it on before the walk
+BEAGLE: Snoopy is one
+BONE: Bury it in the yard for later
+COLLAR: Its name and phone number hang from this
+KENNEL: A little house in the yard
+TAIL: It wags when you come home
+HUSKY: Built to pull sleds, happiest in snow
+BULLDOG: Wrinkles, snores, and a stubborn face
+FLEAS: Scratch, scratch, scratch
+TERRIER: Small, scruffy, and down every rabbit hole
+GROWL: A low warning before the bite
+dalmatian
+ball bath beg best bite black bowl boxer breed brown brush buddy canine cat catch chase chew chihuahua collie command companion corgi cuddle cur dig dinner dirt dish dog doggy drool ear ears eat energy fang fetching flea floppy food friend friendly frisbee fur furry good grass greyhound groom guard guide hair heel hound howl hunt hydrant jaws jump
+labrador lap lick litter loyal mastiff master mongrel mud mutt muzzle nail nap neck nose obey pack pant park paw paws pet play pointer postman pug pup rescue retriever ride roll rover run scent scratch setter shaggy shake shed sheepdog shepherd sit sleep sniff snore snout snuggle spaniel spot squirrel stay stick teeth tick toy train trainer treat
+trick vet wag walk walkies water wet whimper whine whippet whistle wolf woof yap yard yelp
+
+# Cats | 1 | 265 28
+KITTEN: It fights a ball of wool and loses
+WHISKERS: They measure the gap before the head goes in
+PURR: The little engine that means happy
+MEOW: Feed me, it says, at five in the morning
+LITTER: A box in the corner nobody wants to clean
+TABBY: Stripes, on the sofa, all day
+CLAWS: They come out when you've stroked enough
+CATNIP: One sniff and it rolls about on the floor
+SIAMESE: Blue eyes, dark face, from Thailand
+HISS: Back off, says the arched back
+POUNCE: Wiggle, wiggle, leap!
+MOUSE: A gift on the doormat, with no head
+LASER: A red dot it will never catch
+CREAM: Who's got it all round their mouth?
+NINE: How many lives?
+CURIOUS: What killed it, they say
+aloof arch basket bed bell bird black bowl box brush burmese calico cardboard cat catch chase chin claw collar comb coat cozy cuddle cushion dish doze ear ears eat eyes fat feline fence fight fish fluffy fur furball furry ginger graceful groom hairball hide hunt jump kitty lap lazy leap lick lion loaf lynx mat milk mice moggy nap neck night nose
+paw paws pet persian play plump prowl puma pussycat quick rat roof rub scratch sharp shed shy sill silent sit sleek sleep sleepy slink sly smug sneak sniff snooze snuggle soft sofa spay spots spring stalk stare stray stretch string stripes stroke sunbeam tail tiger tom tongue tortoise toy treat tree tuna vet warm wash whisker wild window witch wool yarn yawn yowl
+
+# Dinosaurs | 3 | 95 25
+FOSSIL: Sixty-five million years in the ground
+EXTINCT: Gone, every last one
+METEOR: The bad news that fell from the sky
+RAPTOR: Clever girl, and she can open doors
+JURASSIC: The period with its own park
+SKELETON: It takes a whole museum hall to stand it up
+carnivore
+REPTILE: Scaly, like its cousin the crocodile
+FERNS: Lunch for the ones with long necks
+HORNS: Triceratops had three
+AMBER: A mosquito got stuck in this golden stuff
+SWAMP: Warm, green, and steaming
+EGGS: As big as a football, in a nest of mud
+ROAR: Nobody really knows if they did this
+STOMP: Ripples in your water glass, from far away
+ancient armor asteroid beak beast big bird bone bones brush chisel claw claws clay club cold cone crater creature crest crocodile cycad dig dinosaur dino discover dust earth egg era expert eye fang feather feathers fern fierce fight fish flying footprint forest fossils giant gigantic hatch heavy herd herbivore hide history horn huge hunt hunter ice
+insect jaw jaws jungle large leaf leaves legs lizard long mammal mammoth meat million monster mud museum neck nest pack plant plates predator prey print quarry rock run scale scales scaly science scientist sediment skin skull small spike spikes spine stampede stone tail tar teeth thunder toe tooth track tracks tree triassic trilobite tusk tyrant
+volcano walk wing wings
+
+# Insects | 2 | 72 330
+BEETLE: A hard shell, or a small round car
+CRICKET: It chirps all night, or takes five days to play
+MOTH: It loves your lamp and your sweater
+LOCUST: One is fine, but a swarm eats everything
+MANTIS: It looks like it's praying
+EARWIG: Pincers at the back, and no, it won't crawl in there
+TERMITE: It eats your house from the inside
+LARVA: A baby that looks nothing like mom
+ANTENNA: Two feelers on the head
+COCOON: Go in a crawler, come out a flyer
+WASP: Worse than a bee, and it knows it
+FIREFLY: A tiny lamp in the dusk
+FLEA: It can jump two hundred times its length
+MAGGOT: A wriggler in old meat
+THORAX: The middle one of three body parts
+PINCER: The nipping end
+abdomen ant antennae anthill aphid army ants bed bee bees bite blowfly bug bugs bumblebee butterfly buzz buzzing centipede chirp chrysalis cicada cockroach colony compound crawl creep critter crunchy damselfly dragonfly drone dung egg eggs eye eyes flies flight flutter fly garden gnat grass grub hatch hive honey hop hopper horde hornet
+infest insect itch jaw jumper katydid ladybird ladybug leaf leg legs louse lice mandible midge mite molt monarch mosquito nectar nest net nit nymph parasite pest plague pollen pupa queen roach scale scarab scuttle segment shell silk silkworm six skin small spider spray stag sting stinger stings swarm swat tick tiny tunnel venom web weevil wing wings wood worker worm

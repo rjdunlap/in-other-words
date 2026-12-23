@@ -1,4 +1,3 @@
-// What players see the clues called. Change it here and it changes everywhere.
-export const ONE = 'saying';
-export const MANY = 'sayings';
-export const TITLE = 'Sayings';
+// What players see around the clues. The clues themselves have no name on screen.
+export const HEADING = 'In other words…';
+export const TAB = 'Words';

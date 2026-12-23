@@ -3,7 +3,7 @@ import dictionary from './dictionary.js';
 import { setDictionary, LETTER_POINTS } from './lexicon.js';
 import { PLACES, ADJECTIVES, TIERS, STARS, worldName, worldLead, look } from './worlds.js';
 import { ROOTS, TUNING, isOldFriend, warmth, hasRule, cursedLetter, tooShort } from './engine.js';
-import { ONE, MANY, TITLE } from './labels.js';
+import { HEADING, TAB } from './labels.js';
 import { Hints } from './hints.js';
 import { Game, UPGRADES, FOUNDRY, REROLL_COST, SAVE_VERSION } from './game.js';
 
@@ -101,7 +101,7 @@ function spell() {
   hints.refresh();
   if (r.clues.length) {
     const lines = r.clues.flatMap((c) => [el('i', { textContent: PLACES[s().place].clues.find(([a]) => a === c)[1] }), el('div', {}, 'In other words, ', el('b', { textContent: c }))]);
-    const all = r.cleared ? `, all ${MANY} solved` : '';
+    const all = r.cleared ? ', all solved' : '';
     const kept = r.mastered ? `. ${ADJECTIVES[r.mastered].name} now works everywhere` : '';
     toast([...lines, el('small', { textContent: `+${r.lead.toFixed(1)} lead${all}${kept}` })], r.cleared ? 6000 : 4000);
   }
@@ -124,12 +124,12 @@ function drawTop() {
   over.classList.toggle('good', lead >= 3);
   const name = worldName(s());
   const curse = cursedLetter(s());
-  const goal = `${s().here.length}/${s().clues.length} ${MANY}${curse ? ` · ${curse} is cursed` : ''}`;
+  const goal = `${s().here.length}/${s().clues.length} solved${curse ? ` · ${curse} is cursed` : ''}`;
   if ($('goal').textContent !== `${name}  ${goal}`) $('goal').replaceChildren(el('b', { textContent: name }), `  ${goal}`);
 }
 
 function drawTabs() {
-  const open = [['board', 'Board'], ['clues', TITLE]];
+  const open = [['board', 'Board'], ['clues', TAB]];
   if (game.unlocked('shop')) open.push(['shop', 'Workshop']);
   $('tabs').replaceChildren(...open.map(([id, name]) => el('button', { textContent: name, className: (tab === id ? 'on' : ''), id: `tab-${id}`, onclick: () => { tab = id; draw(); $('view').scrollTop = 0; } })));
 }
@@ -160,10 +160,11 @@ function clueRow(c) {
 }
 function clueList() {
   const clues = game.clues();
-  const kids = [el('p', { className: 'intro' }, el('b', { textContent: `${worldName(s())} words ×${s().adj === 'haunted' ? TUNING.hauntFits : TUNING.fits}` }))];
+  const kids = [el('h3', { textContent: HEADING })];
   kids.push(...clues.filter((c) => !c.solved).map(clueRow));
   const done = clues.filter((c) => c.solved);
   if (done.length) kids.push(el('p', { className: 'solved' }, 'Solved: ', el('b', { textContent: done.map((c) => c.word).join(', ') })));
+  kids.push(el('p', { className: 'rule' }, `${worldName(s())} words ×${s().adj === 'haunted' ? TUNING.hauntFits : TUNING.fits}`));
   for (const id of Object.keys(ADJECTIVES)) if (hasRule(s(), id)) kids.push(el('p', { className: 'rule' }, ruleText(id)));
   if (tierRule(s().place)) kids.push(el('p', { className: 'rule' }, tierRule(s().place)));
   if (Object.keys(s().book).length) kids.push(el('button', { id: 'book', textContent: `Book  ★ ${s().stars}`, onclick: openBook }));
@@ -183,7 +184,7 @@ function wall() {
 function aim(w) { game.aimAt(w); click(400); draw(); save(); }
 function drawClueBar() {
   const c = game.aim;
-  if (!c) return $('clue-bar').replaceChildren(el('span', { className: 'text soft', textContent: `All ${MANY} solved` }));
+  if (!c) return $('clue-bar').replaceChildren(el('span', { className: 'text soft', textContent: 'All solved' }));
   const shown = s().shown[c.word] || 0;
   const cost = game.revealCost(c.word);
   $('clue-bar').replaceChildren(
@@ -339,7 +340,7 @@ function explain(r) {
   const gain = r.after.rate - game.ev.rate;
   const { spot } = r;
   const why = [];
-  if (r.clues.length) why.push(`${ONE} ×3`);
+  if (r.clues.length) why.push('solved ×3');
   if (r.fits) why.push(fitLabel());
   if (r.chain) why.push('chain ×2');
   if (r.w.length >= TUNING.deepLetters && hasRule(s(), 'deep')) why.push(`long word ×${TUNING.deep}`);

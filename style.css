@@ -36,7 +36,7 @@ h1 { font-size: 21px; margin: 0 12px 0 0; }
 
 #view { flex: 1 1 0; min-height: 90px; overflow-y: auto; background: var(--deep); border-radius: 8px; padding: 10px; overscroll-behavior: contain; }
 #view h2, dialog h2 { font-size: 22px; margin: 0 0 8px; line-height: 1.1; }
-#view h3 { font-size: 16px; margin: 0 0 6px; }
+#view h3, #side h3 { font-size: 16px; margin: 0 0 6px; }
 #view p { margin: 0 0 8px; }
 .soft { color: var(--soft); }
 
@@ -49,7 +49,6 @@ h1 { font-size: 21px; margin: 0 12px 0 0; }
 .chip.pulse { animation: pulse .5s; }
 @keyframes drop { from { transform: scale(1.7) translateY(-40%); opacity: 0; } }
 @keyframes pulse { 40% { filter: brightness(1.3); transform: translateY(-2px); } }
-.intro { font-size: 15px; line-height: 1.25; }
 .clue { width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 10px; text-align: left; padding: 6px 10px; margin-bottom: 5px; line-height: 1.2; }
 .clue .text { flex: 1 1 130px; }
 .clue.on { box-shadow: inset 0 0 0 3px var(--world); }

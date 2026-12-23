@@ -1,8 +1,6 @@
 // The first half of a world's name. Each adjective changes the rules, and its own
 // words count as theme words too. `lead` multiplies what a board pays.
 // Clearing a board (all its clues) with a `keepsRule` one makes its rule work everywhere.
-import { TITLE } from './labels.js';
-
 const list = (s) => s.trim().split(/\s+/).map((w) => w.toUpperCase());
 
 export const ADJECTIVES = {
@@ -37,7 +35,7 @@ export const ADJECTIVES = {
     rule: 'Words with the cursed letter pay ¼',
     fits: list('bad bane blight charm cruel curse dagger danger dark doom dread evil fate fear foul gloom grim grudge hag harm hex idol jinx luck magic mummy omen pain peril plague poison potion rot ruin sin spell toad trouble unlucky vile warlock wicked witch woe wrath') },
   secret: { name: 'Secret', tier: 4, lead: 2.6,
-    rule: `${TITLE} are blank, but earn double lead`,
+    rule: 'Only blanks to go on, but double lead for solving',
     fits: list('agent alias cipher clue code covert crypt cryptic decode detective disguise door encrypt hidden hide hint hush key lock map mask message mystery password private puzzle quiet riddle safe secret shadow silent sleuth sly sneak sneaky spy stealth trap unknown vault veil whisper') },
 };
 export const ADJ_IDS = Object.keys(ADJECTIVES);
